@@ -31,7 +31,33 @@
     "answer": 0,
     "kunci_id": "黒い",
     "mnn": "Mojigoi",
-    "explanation": "Baju pada gambar berwarna hitam (黒い / kuroi)."
+    "explanation": "Baju pada gambar berwarna hitam (黒い / kuroi).",
+    "opt_detail": [
+      {
+        "kana": "黒い [ くろい ]",
+        "rom": "kuroi",
+        "arti": "hitam",
+        "alasan": "Tepat sekali. Baju pada gambar berwarna hitam."
+      },
+      {
+        "kana": "赤い [ あかい ]",
+        "rom": "akai",
+        "arti": "merah",
+        "alasan": "Salah. Baju pada gambar bukan berwarna merah."
+      },
+      {
+        "kana": "白い [ しろい ]",
+        "rom": "shiroi",
+        "arti": "putih",
+        "alasan": "Salah. Baju pada gambar bukan berwarna putih."
+      },
+      {
+        "kana": "青い [ あおい ]",
+        "rom": "aoi",
+        "arti": "biru",
+        "alasan": "Salah. Baju pada gambar bukan berwarna biru."
+      }
+    ]
   },
   {
     "no": 2,
@@ -61,7 +87,27 @@
     "answer": 1,
     "kunci_id": "しんごう",
     "mnn": "Mojigoi",
-    "explanation": "信号 dibaca しんごう (shingou)."
+    "explanation": "信号 dibaca しんごう (shingou).",
+    "opt_detail": [
+      {
+        "kana": "うち",
+        "rom": "uchi",
+        "arti": "rumah",
+        "alasan": "Salah. Kanji rumah adalah 家."
+      },
+      {
+        "kana": "しんごう",
+        "rom": "shingou",
+        "arti": "lampu lalu lintas",
+        "alasan": "Tepat sekali. 信号 dibaca しんごう."
+      },
+      {
+        "kana": "みち",
+        "rom": "michi",
+        "arti": "jalan",
+        "alasan": "Salah. Kanji jalan adalah 道."
+      }
+    ]
   },
   {
     "no": 3,
@@ -91,7 +137,27 @@
     "answer": 1,
     "kunci_id": "われます",
     "mnn": "Mojigoi",
-    "explanation": "割れます dibaca われます (waremasu)."
+    "explanation": "割れます dibaca われます (waremasu).",
+    "opt_detail": [
+      {
+        "kana": "はれます",
+        "rom": "haremasu",
+        "arti": "cerah / bengkak",
+        "alasan": "Salah."
+      },
+      {
+        "kana": "われます",
+        "rom": "waremasu",
+        "arti": "pecah / memecahkan",
+        "alasan": "Tepat sekali. 割れる / 割れます dibaca われる / われます."
+      },
+      {
+        "kana": "おわります",
+        "rom": "owarimasu",
+        "arti": "selesai",
+        "alasan": "Salah. Kanji selesai adalah 終わります."
+      }
+    ]
   },
   {
     "no": 4,
@@ -121,7 +187,27 @@
     "answer": 2,
     "kunci_id": "きっぷ",
     "mnn": "Mojigoi",
-    "explanation": "きっぷ (tiket/karcis) dihitung menggunakan satuan 枚 (まい)."
+    "explanation": "きっぷ (tiket/karcis) dihitung menggunakan satuan 枚 (まい).",
+    "opt_detail": [
+      {
+        "kana": "たばこ",
+        "rom": "tabako",
+        "arti": "rokok",
+        "alasan": "Salah. Rokok tidak dihitung dengan 枚 (lembar)."
+      },
+      {
+        "kana": "エンピツ",
+        "rom": "enpitsu",
+        "arti": "pensil",
+        "alasan": "Salah. Pensil dihitung dengan 本 (hon), bukan 枚 (mai)."
+      },
+      {
+        "kana": "きっぷ",
+        "rom": "kippu",
+        "arti": "karcis / tiket",
+        "alasan": "Tepat sekali. Tiket/benda tipis dihitung dengan satuan 枚 (まい)."
+      }
+    ]
   },
   {
     "no": 5,
@@ -151,7 +237,27 @@
     "answer": 1,
     "kunci_id": "つめたい",
     "mnn": "Mojigoi",
-    "explanation": "つめたいもの berarti minuman/sesuatu yang dingin."
+    "explanation": "つめたいもの berarti minuman/sesuatu yang dingin.",
+    "opt_detail": [
+      {
+        "kana": "さむい",
+        "rom": "samui",
+        "arti": "dingin (cuaca/udara)",
+        "alasan": "Salah. さむい dipakai untuk suhu udara/cuaca, bukan minuman."
+      },
+      {
+        "kana": "つめたい",
+        "rom": "tsumetai",
+        "arti": "dingin (benda/minuman)",
+        "alasan": "Tepat sekali. つめたい dipakai untuk minuman atau benda yang dingin."
+      },
+      {
+        "kana": "いくい",
+        "rom": "ikui",
+        "arti": "(tidak ada kata ini)",
+        "alasan": "Salah."
+      }
+    ]
   },
   {
     "no": 6,
@@ -181,7 +287,27 @@
     "answer": 0,
     "kunci_id": "あいさつします",
     "mnn": "Mojigoi",
-    "explanation": "挨拶します dibaca あいさつします (aisatsu shimasu)."
+    "explanation": "挨拶します dibaca あいさつします (aisatsu shimasu).",
+    "opt_detail": [
+      {
+        "kana": "あいさつします",
+        "rom": "aisatsu shimasu",
+        "arti": "memberi salam",
+        "alasan": "Tepat sekali. 挨拶します dibaca あいさつします."
+      },
+      {
+        "kana": "かんないします",
+        "rom": "kannai shimasu",
+        "arti": "(salah baca)",
+        "alasan": "Salah."
+      },
+      {
+        "kana": "さそいます",
+        "rom": "sasoimasu",
+        "arti": "mengajak",
+        "alasan": "Salah. Kanji mengajak adalah 誘います."
+      }
+    ]
   },
   {
     "no": 7,
@@ -211,7 +337,27 @@
     "answer": 2,
     "kunci_id": "とうきょう",
     "mnn": "Mojigoi",
-    "explanation": "東京 dibaca とうきょう (Toukyou)."
+    "explanation": "東京 dibaca とうきょう (Toukyou).",
+    "opt_detail": [
+      {
+        "kana": "ほかいど",
+        "rom": "hokaido",
+        "arti": "(salah eja Hokkaido)",
+        "alasan": "Salah."
+      },
+      {
+        "kana": "きょうと",
+        "rom": "Kyouto",
+        "arti": "Kyoto",
+        "alasan": "Salah. Kanji Kyoto adalah 京都."
+      },
+      {
+        "kana": "とうきょう",
+        "rom": "Toukyou",
+        "arti": "Tokyo",
+        "alasan": "Tepat sekali. 東京 dibaca とうきょう."
+      }
+    ]
   },
   {
     "no": 8,
@@ -241,7 +387,27 @@
     "answer": 2,
     "kunci_id": "すくない",
     "mnn": "Mojigoi",
-    "explanation": "少ない dibaca すくない (sukunai)."
+    "explanation": "少ない dibaca すくない (sukunai).",
+    "opt_detail": [
+      {
+        "kana": "しゅくない",
+        "rom": "shukunai",
+        "arti": "(salah baca)",
+        "alasan": "Salah."
+      },
+      {
+        "kana": "ちさい",
+        "rom": "chisai",
+        "arti": "(salah baca 小さい)",
+        "alasan": "Salah. 小さい dibaca ちいさい."
+      },
+      {
+        "kana": "すくない",
+        "rom": "sukunai",
+        "arti": "sedikit",
+        "alasan": "Tepat sekali. 少ない dibaca すくない."
+      }
+    ]
   },
   {
     "no": 9,
@@ -271,7 +437,27 @@
     "answer": 0,
     "kunci_id": "休み",
     "mnn": "Mojigoi",
-    "explanation": "休み (やすみ / yasumi) berarti libur/istirahat."
+    "explanation": "休み (やすみ / yasumi) berarti libur/istirahat.",
+    "opt_detail": [
+      {
+        "kana": "休み [ やすみ ]",
+        "rom": "yasumi",
+        "arti": "libur / istirahat",
+        "alasan": "Tepat sekali. Kanji untuk libur adalah 休み."
+      },
+      {
+        "kana": "体み",
+        "rom": "karadami",
+        "arti": "(bukan kanji yang benar)",
+        "alasan": "Salah. 体 berarti tubuh."
+      },
+      {
+        "kana": "本み",
+        "rom": "honmi",
+        "arti": "(bukan kanji yang benar)",
+        "alasan": "Salah. 本 berarti buku."
+      }
+    ]
   },
   {
     "no": 10,
@@ -301,7 +487,27 @@
     "answer": 2,
     "kunci_id": "かんがえます",
     "mnn": "Mojigoi",
-    "explanation": "考えます dibaca かんがえます (kangaemasu)."
+    "explanation": "考えます dibaca かんがえます (kangaemasu).",
+    "opt_detail": [
+      {
+        "kana": "まちがえます",
+        "rom": "machigaemasu",
+        "arti": "salah / keliru",
+        "alasan": "Salah. Kanjinya 間違えます."
+      },
+      {
+        "kana": "つたえます",
+        "rom": "tsutaemasu",
+        "arti": "menyampaikan",
+        "alasan": "Salah. Kanjinya 伝えます."
+      },
+      {
+        "kana": "かんがえます",
+        "rom": "kangaemasu",
+        "arti": "berpikir / memikirkan",
+        "alasan": "Tepat sekali. 考えます dibaca かんがえます."
+      }
+    ]
   },
   {
     "no": 11,
@@ -331,7 +537,27 @@
     "answer": 0,
     "kunci_id": "せつめいする",
     "mnn": "Mojigoi",
-    "explanation": "説明する dibaca せつめいする (setsumei suru)."
+    "explanation": "説明する dibaca せつめいする (setsumei suru).",
+    "opt_detail": [
+      {
+        "kana": "せつめいする",
+        "rom": "setsumei suru",
+        "arti": "menjelaskan",
+        "alasan": "Tepat sekali. 説明する dibaca せつめいする."
+      },
+      {
+        "kana": "せつうめいする",
+        "rom": "setsuumei suru",
+        "arti": "(salah eja)",
+        "alasan": "Salah."
+      },
+      {
+        "kana": "あつめる",
+        "rom": "atsumeru",
+        "arti": "mengumpulkan",
+        "alasan": "Salah. あつめる adalah cara baca 集める."
+      }
+    ]
   },
   {
     "no": 12,
@@ -361,7 +587,27 @@
     "answer": 1,
     "kunci_id": "止まります",
     "mnn": "Mojigoi",
-    "explanation": "止まります (tomarimasu) berarti berhenti."
+    "explanation": "止まります (tomarimasu) berarti berhenti.",
+    "opt_detail": [
+      {
+        "kana": "遊びます [ あそびます ]",
+        "rom": "asobimasu",
+        "arti": "bermain",
+        "alasan": "Salah. Tidak cocok untuk lift."
+      },
+      {
+        "kana": "止まります [ とまります ]",
+        "rom": "tomarimasu",
+        "arti": "berhenti",
+        "alasan": "Tepat sekali. Lift berhenti sementara dari jam 1 sampai jam 2."
+      },
+      {
+        "kana": "ならいます",
+        "rom": "naraimasu",
+        "arti": "belajar (dari seseorang)",
+        "alasan": "Salah."
+      }
+    ]
   },
   {
     "no": 13,
@@ -391,7 +637,27 @@
     "answer": 2,
     "kunci_id": "せいさんする",
     "mnn": "Mojigoi",
-    "explanation": "生産する dibaca せいさんする (seisan suru)."
+    "explanation": "生産する dibaca せいさんする (seisan suru).",
+    "opt_detail": [
+      {
+        "kana": "そうだんする",
+        "rom": "soudan suru",
+        "arti": "berkonsultasi",
+        "alasan": "Salah. Kanjinya 相談する."
+      },
+      {
+        "kana": "かくにんする",
+        "rom": "kakunin suru",
+        "arti": "memastikan",
+        "alasan": "Salah. Kanjinya 確認する."
+      },
+      {
+        "kana": "せいさんする",
+        "rom": "seisan suru",
+        "arti": "memproduksi",
+        "alasan": "Tepat sekali. 生産する dibaca せいさんする."
+      }
+    ]
   },
   {
     "no": 14,
@@ -1647,7 +1913,27 @@
     "answer": 0,
     "kunci_id": "バドミントン",
     "mnn": "Dokkai",
-    "explanation": "Dalam teks tertulis: 日本に行く前、よくバドミントンをしていました (Sebelum ke Jepang, sering bermain badminton)."
+    "explanation": "Dalam teks tertulis: 日本に行く前、よくバドミントンをしていました (Sebelum ke Jepang, sering bermain badminton).",
+    "opt_detail": [
+      {
+        "kana": "バドミントン",
+        "rom": "badominton",
+        "arti": "bulu tangkis",
+        "alasan": "Tepat sekali. Sebelum ke Jepang, Ari sering bermain badminton."
+      },
+      {
+        "kana": "テニス",
+        "rom": "tenisu",
+        "arti": "tenis",
+        "alasan": "Salah. Tenis baru dimulai setelah di Jepang."
+      },
+      {
+        "kana": "サッカー",
+        "rom": "sakkaa",
+        "arti": "sepak bola",
+        "alasan": "Salah. Sepak bola hanya ditonton di TV."
+      }
+    ]
   },
   {
     "no": 38,
@@ -1677,7 +1963,27 @@
     "answer": 0,
     "kunci_id": "週に2回（水曜日と土曜日）",
     "mnn": "Dokkai",
-    "explanation": "Dalam teks tertulis: 毎週水曜日と土曜日にテニスコートで練習しています (2 kali seminggu)."
+    "explanation": "Dalam teks tertulis: 毎週水曜日と土曜日にテニスコートで練習しています (2 kali seminggu).",
+    "opt_detail": [
+      {
+        "kana": "週に2回（水曜日と土曜日）",
+        "rom": "shuu ni nikai (suiyoubi to doyoubi)",
+        "arti": "2 kali seminggu (Rabu & Sabtu)",
+        "alasan": "Tepat sekali. Tertulis 毎週水曜日と土曜日."
+      },
+      {
+        "kana": "週に1回（日曜日）",
+        "rom": "shuu ni ikkai (nichiyoubi)",
+        "arti": "1 kali seminggu (Minggu)",
+        "alasan": "Salah."
+      },
+      {
+        "kana": "毎日",
+        "rom": "mainichi",
+        "arti": "setiap hari",
+        "alasan": "Salah."
+      }
+    ]
   },
   {
     "no": 39,
@@ -1707,7 +2013,27 @@
     "answer": 0,
     "kunci_id": "日本語を勉強している人・インドネシア人",
     "mnn": "Dokkai",
-    "explanation": "Karangan ditulis dengan huruf hiragana sederhana untuk pelajar bahasa Jepang."
+    "explanation": "Karangan ditulis dengan huruf hiragana sederhana untuk pelajar bahasa Jepang.",
+    "opt_detail": [
+      {
+        "kana": "日本語を勉強している人・インドネシア人",
+        "rom": "Nihongo o benkyou shite iru hito / Indoneshia-jin",
+        "arti": "pelajar bahasa Jepang / orang Indonesia",
+        "alasan": "Tepat sekali. Karangan ditulis untuk pelajar bahasa Jepang."
+      },
+      {
+        "kana": "日本の先生",
+        "rom": "Nihon no sensei",
+        "arti": "guru Jepang",
+        "alasan": "Salah."
+      },
+      {
+        "kana": "北海道の人",
+        "rom": "Hokkaidou no hito",
+        "arti": "orang Hokkaido",
+        "alasan": "Salah."
+      }
+    ]
   },
   {
     "no": 40,
@@ -1737,7 +2063,27 @@
     "answer": 0,
     "kunci_id": "ひらがな・やさしい日本語",
     "mnn": "Dokkai",
-    "explanation": "Teks seluruhnya menggunakan hiragana/katakana sederhana."
+    "explanation": "Teks seluruhnya menggunakan hiragana/katakana sederhana.",
+    "opt_detail": [
+      {
+        "kana": "ひらがな・やさしい日本語",
+        "rom": "hiragana / yasashii Nihongo",
+        "arti": "hiragana / bahasa Jepang sederhana",
+        "alasan": "Tepat sekali. Teks ditulis seluruhnya dengan hiragana sederhana."
+      },
+      {
+        "kana": "難しい漢字だけ",
+        "rom": "muzukashii kanji dake",
+        "arti": "hanya kanji sulit",
+        "alasan": "Salah."
+      },
+      {
+        "kana": "英語だけ",
+        "rom": "Eigo dake",
+        "arti": "hanya bahasa Inggris",
+        "alasan": "Salah."
+      }
+    ]
   },
   {
     "no": 41,
@@ -1767,7 +2113,27 @@
     "answer": 0,
     "kunci_id": "3000円以上買ってレジで見せる",
     "mnn": "Dokkai",
-    "explanation": "Tertulis: 3000円以上買わなければなりません。レジでこのクーポンを見せてください。"
+    "explanation": "Tertulis: 3000円以上買わなければなりません。レジでこのクーポンを見せてください。",
+    "opt_detail": [
+      {
+        "kana": "3000円以上買ってレジで見せる",
+        "rom": "sanzen-en ijou katte reji de miseru",
+        "arti": "belanja minimal 3000 yen dan tunjukkan di kasir",
+        "alasan": "Tepat sekali. Sesuai syarat pada kupon."
+      },
+      {
+        "kana": "1000円以上買う",
+        "rom": "sen-en ijou kau",
+        "arti": "belanja minimal 1000 yen",
+        "alasan": "Salah."
+      },
+      {
+        "kana": "何度でも使える",
+        "rom": "nando demo tsukaeru",
+        "arti": "bisa dipakai berkali-kali",
+        "alasan": "Salah. Hanya berlaku 1 kali per orang."
+      }
+    ]
   },
   {
     "no": 42,
@@ -1797,7 +2163,27 @@
     "answer": 0,
     "kunci_id": "一人一回だけ（レジで会計の時）",
     "mnn": "Dokkai",
-    "explanation": "Tertulis: ※このクーポンは一人一回だけ使えます。"
+    "explanation": "Tertulis: ※このクーポンは一人一回だけ使えます。",
+    "opt_detail": [
+      {
+        "kana": "一人一回だけ（レジで会計の時）",
+        "rom": "hitori ikkai dake (reji de kaikei no toki)",
+        "arti": "1 orang 1 kali saja (saat bayar di kasir)",
+        "alasan": "Tepat sekali. Tertulis ※このクーポンは一人一回だけ使えます."
+      },
+      {
+        "kana": "毎日何回でも",
+        "rom": "mainichi nankai demo",
+        "arti": "setiap hari berapa kali pun",
+        "alasan": "Salah."
+      },
+      {
+        "kana": "週に2回",
+        "rom": "shuu ni nikai",
+        "arti": "2 kali seminggu",
+        "alasan": "Salah."
+      }
+    ]
   },
   {
     "no": 43,
@@ -1827,7 +2213,27 @@
     "answer": 0,
     "kunci_id": "フィリピンの映画",
     "mnn": "Dokkai",
-    "explanation": "Tertulis: フィリピンのえいがが一番好きです。"
+    "explanation": "Tertulis: フィリピンのえいがが一番好きです。",
+    "opt_detail": [
+      {
+        "kana": "フィリピンの映画",
+        "rom": "Firipin no eiga",
+        "arti": "film Filipina",
+        "alasan": "Tepat sekali. Tertulis フィリピンのえいがが一番好きです."
+      },
+      {
+        "kana": "日本の映画",
+        "rom": "Nihon no eiga",
+        "arti": "film Jepang",
+        "alasan": "Salah."
+      },
+      {
+        "kana": "アメリカの映画",
+        "rom": "Amerika no eiga",
+        "arti": "film Amerika",
+        "alasan": "Salah."
+      }
+    ]
   },
   {
     "no": 44,
@@ -1857,7 +2263,27 @@
     "answer": 0,
     "kunci_id": "さとうさん",
     "mnn": "Dokkai",
-    "explanation": "Tertulis: さとうさんのしゅみはえいがを見ることです。"
+    "explanation": "Tertulis: さとうさんのしゅみはえいがを見ることです。",
+    "opt_detail": [
+      {
+        "kana": "さとうさん",
+        "rom": "Satou-san",
+        "arti": "Sato-san",
+        "alasan": "Tepat sekali. Tertulis さとうさんのしゅみはえいがを見ることです."
+      },
+      {
+        "kana": "アリさん",
+        "rom": "Ari-san",
+        "arti": "Ari-san",
+        "alasan": "Salah."
+      },
+      {
+        "kana": "鈴木さん",
+        "rom": "Suzuki-san",
+        "arti": "Suzuki-san",
+        "alasan": "Salah."
+      }
+    ]
   },
   {
     "no": 45,
@@ -1887,7 +2313,27 @@
     "answer": 0,
     "kunci_id": "1200円",
     "mnn": "Dokkai",
-    "explanation": "Tertulis: 食べものは1つ1200円です。"
+    "explanation": "Tertulis: 食べものは1つ1200円です。",
+    "opt_detail": [
+      {
+        "kana": "1200円",
+        "rom": "sen-nihyaku-en",
+        "arti": "1200 yen",
+        "alasan": "Tepat sekali. Tertulis 食べものは1つ1200円です."
+      },
+      {
+        "kana": "300円",
+        "rom": "sanbyaku-en",
+        "arti": "300 yen",
+        "alasan": "Salah."
+      },
+      {
+        "kana": "3000円",
+        "rom": "sanzen-en",
+        "arti": "3000 yen",
+        "alasan": "Salah."
+      }
+    ]
   },
   {
     "no": 46,
@@ -1917,6 +2363,26 @@
     "answer": 0,
     "kunci_id": "午後6時",
     "mnn": "Dokkai",
-    "explanation": "Tertulis: 音楽フェスティバルは午後6時から始まります。"
+    "explanation": "Tertulis: 音楽フェスティバルは午後6時から始まります。",
+    "opt_detail": [
+      {
+        "kana": "午後6時",
+        "rom": "gogo rokuji",
+        "arti": "pukul 6 sore",
+        "alasan": "Tepat sekali. Tertulis 音楽フェスティバルは午後6時から始まります."
+      },
+      {
+        "kana": "午前6時",
+        "rom": "gozen rokuji",
+        "arti": "pukul 6 pagi",
+        "alasan": "Salah."
+      },
+      {
+        "kana": "午後3時",
+        "rom": "gogo sanji",
+        "arti": "pukul 3 sore",
+        "alasan": "Salah."
+      }
+    ]
   }
 ]
