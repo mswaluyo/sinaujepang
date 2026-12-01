@@ -5,7 +5,7 @@
     "section": "SESI 1 : MOJIGOI",
     "img": "assets/s1_img_7.jpg",
     "audio": "",
-    "subTitle": "1. 何の写真？",
+    "subTitle": "何の写真？",
     "title": "何の写真？",
     "trans_rom": "Nan no shashin?",
     "trans": "Foto apakah ini?",
@@ -55,7 +55,7 @@
     "section": "SESI 1 : MOJIGOI",
     "img": "assets/s1_img_6.jpg",
     "audio": "",
-    "subTitle": "2. Pilih kata katakana yang tepat sesuai gambar.",
+    "subTitle": "Pilih kata katakana yang tepat sesuai gambar.",
     "title": "これは 何ですか。",
     "trans_rom": "Kore wa nan desu ka.",
     "trans": "Apakah ini?",
@@ -105,7 +105,7 @@
     "section": "SESI 1 : MOJIGOI",
     "img": "assets/s1_img_5.jpg",
     "audio": "",
-    "subTitle": "3. Pilih kata yang tepat sesuai gambar.",
+    "subTitle": "Pilih kata yang tepat sesuai gambar.",
     "title": "どんな 気持ちですか。",
     "trans_rom": "Donna kimochi desu ka.",
     "trans": "Perasaan seperti apa ini?",
@@ -162,20 +162,20 @@
     "analisis": "Kyoto terkenal sebagai kota tua/bersejarah (古い / furui).",
     "options": [
       {
-        "text": "A. 古い",
+        "text": "古い",
         "is_correct": true
       },
       {
-        "text": "B. 高い",
+        "text": "高い",
         "is_correct": false
       },
       {
-        "text": "C. 安い",
+        "text": "安い",
         "is_correct": false
       }
     ],
     "answer": 0,
-    "kunci_id": "A. 古い",
+    "kunci_id": "古い",
     "mnn": "Mojigoi",
     "explanation": "古い (ふるい / furui) berarti tua/kuno.",
     "opt_detail": [
@@ -205,27 +205,27 @@
     "section": "SESI 1 : MOJIGOI",
     "img": "assets/s1_img_4.png",
     "audio": "",
-    "subTitle": "4. Pilih ungkapan yang tepat sesuai gambar.",
+    "subTitle": "Pilih ungkapan yang tepat sesuai gambar.",
     "title": "これは 何ですか。",
     "trans_rom": "Kore wa nan desu ka.",
     "trans": "Apakah ini?",
     "analisis": "Gambar menunjukkan pemandangan alam yang indah (うつくしいけしき).",
     "options": [
       {
-        "text": "A. うつくしいけしき",
+        "text": "うつくしいけしき",
         "is_correct": true
       },
       {
-        "text": "B. にぎやかなまつり",
+        "text": "にぎやかなまつり",
         "is_correct": false
       },
       {
-        "text": "C. あぶないところ",
+        "text": "あぶないところ",
         "is_correct": false
       }
     ],
     "answer": 0,
-    "kunci_id": "A. うつくしいけしき",
+    "kunci_id": "うつくしいけしき",
     "mnn": "Mojigoi",
     "explanation": "うつくしいけしき (美しい景色) berarti pemandangan yang indah.",
     "opt_detail": [
@@ -255,27 +255,27 @@
     "section": "SESI 1 : MOJIGOI",
     "img": "assets/s1_img_3.jpg",
     "audio": "",
-    "subTitle": "5. Pilih cara baca kanji 親切.",
+    "subTitle": "Pilih cara baca kanji 親切.",
     "title": "親切 にしてくれてありがとう。",
     "trans_rom": "Shinsetsu ni shite kurete arigatou.",
     "trans": "Terima kasih sudah bersikap baik/ramah.",
     "analisis": "親切 dibaca しんせつ (shinsetsu) yang berarti baik hati / ramah.",
     "options": [
       {
-        "text": "A. しんせつ",
+        "text": "しんせつ",
         "is_correct": true
       },
       {
-        "text": "B. しんぱい",
+        "text": "しんぱい",
         "is_correct": false
       },
       {
-        "text": "C. しずか",
+        "text": "しずか",
         "is_correct": false
       }
     ],
     "answer": 0,
-    "kunci_id": "A. しんせつ",
+    "kunci_id": "しんせつ",
     "mnn": "Mojigoi",
     "explanation": "親切 dibaca しんせつ (shinsetsu).",
     "opt_detail": [
@@ -305,7 +305,7 @@
     "section": "SESI 1 : MOJIGOI",
     "img": "",
     "audio": "",
-    "subTitle": "6. Pilih cara baca kanji 去年.",
+    "subTitle": "Pilih cara baca kanji 去年.",
     "title": "去年",
     "trans_rom": "Kyonen",
     "trans": "Tahun lalu",
@@ -355,27 +355,27 @@
     "section": "SESI 1 : MOJIGOI",
     "img": "",
     "audio": "",
-    "subTitle": "7. Pilih kata benda yang tepat dengan kata kerja 吸いません (すいません).",
+    "subTitle": "Pilih kata benda yang tepat dengan kata kerja 吸いません (すいません).",
     "title": "わたし は ___ を すいません",
     "trans_rom": "Watashi wa ___ o suimasen",
     "trans": "Saya tidak merokok / menghisap ___.",
     "analisis": "Kata kerja すいます/すいません (menghisap) berpasangan dengan たばこ (rokok).",
     "options": [
       {
-        "text": "A. たばこ",
+        "text": "たばこ",
         "is_correct": true
       },
       {
-        "text": "B. みず",
+        "text": "みず",
         "is_correct": false
       },
       {
-        "text": "C. ごはん",
+        "text": "ごはん",
         "is_correct": false
       }
     ],
     "answer": 0,
-    "kunci_id": "A. たばこ",
+    "kunci_id": "たばこ",
     "mnn": "Mojigoi",
     "explanation": "たばこをすいません berarti 'tidak merokok'.",
     "opt_detail": [
@@ -405,27 +405,27 @@
     "section": "SESI 1 : MOJIGOI",
     "img": "",
     "audio": "",
-    "subTitle": "8. Pilih kata keterangan yang tepat.",
+    "subTitle": "Pilih kata keterangan yang tepat.",
     "title": "_____ うんどう する ように して います",
     "trans_rom": "_____ undou suru you ni shite imasu",
     "trans": "Saya berusaha untuk berolahraga _____.",
     "analisis": "できるだけ (sebisa mungkin) cocok dengan pola ～ようにしています (berusaha melakukan).",
     "options": [
       {
-        "text": "A. ぜんぜん",
+        "text": "ぜんぜん",
         "is_correct": false
       },
       {
-        "text": "B. できるだけ",
+        "text": "できるだけ",
         "is_correct": true
       },
       {
-        "text": "C. たぶん",
+        "text": "たぶん",
         "is_correct": false
       }
     ],
     "answer": 1,
-    "kunci_id": "B. できるだけ",
+    "kunci_id": "できるだけ",
     "mnn": "Mojigoi",
     "explanation": "できるだけ運動するようにしています berarti 'saya berusaha berolahraga sebisa mungkin'.",
     "opt_detail": [
@@ -455,7 +455,7 @@
     "section": "SESI 1 : MOJIGOI",
     "img": "",
     "audio": "",
-    "subTitle": "9. Pilih cara baca kanji 東口.",
+    "subTitle": "Pilih cara baca kanji 東口.",
     "title": "東口 のドアから出る",
     "trans_rom": "Higashiguchi no doa kara deru",
     "trans": "Keluar dari pintu keluar timur.",
@@ -505,27 +505,27 @@
     "section": "SESI 1 : MOJIGOI",
     "img": "assets/s1_img_2.jpg",
     "audio": "",
-    "subTitle": "10. Pilih ucapan yang tepat sesuai gambar.",
+    "subTitle": "Pilih ucapan yang tepat sesuai gambar.",
     "title": "どんな あいさつですか。",
     "trans_rom": "Donna aisatsu desu ka.",
     "trans": "Salam apa yang tepat?",
     "analisis": "Gambar menunjukkan kembang api perayaan Tahun Baru (あけましておめでとう).",
     "options": [
       {
-        "text": "A. おやすみなさい",
+        "text": "おやすみなさい",
         "is_correct": false
       },
       {
-        "text": "B. あけましておめでとう",
+        "text": "あけましておめでとう",
         "is_correct": true
       },
       {
-        "text": "C. いただきます",
+        "text": "いただきます",
         "is_correct": false
       }
     ],
     "answer": 1,
-    "kunci_id": "B. あけましておめでとう",
+    "kunci_id": "あけましておめでとう",
     "mnn": "Mojigoi",
     "explanation": "あけましておめでとう adalah ucapan Selamat Tahun Baru.",
     "opt_detail": [
@@ -555,27 +555,27 @@
     "section": "SESI 1 : MOJIGOI",
     "img": "",
     "audio": "",
-    "subTitle": "11. Pilih kata sifat-na yang tepat.",
+    "subTitle": "Pilih kata sifat-na yang tepat.",
     "title": "お正月の料理は＿＿＿料理です",
     "trans_rom": "Oshougatsu no ryouri wa ___ ryouri desu",
     "trans": "Masakan Tahun Baru adalah masakan yang ___.",
     "analisis": "Masakan Tahun Baru adalah masakan yang spesial/khusus (とくべつな / tokubetsu na).",
     "options": [
       {
-        "text": "A. しずかな",
+        "text": "しずかな",
         "is_correct": false
       },
       {
-        "text": "B. にぎやかな",
+        "text": "にぎやかな",
         "is_correct": false
       },
       {
-        "text": "C. とくべつな",
+        "text": "とくべつな",
         "is_correct": true
       }
     ],
     "answer": 2,
-    "kunci_id": "C. とくべつな",
+    "kunci_id": "とくべつな",
     "mnn": "Mojigoi",
     "explanation": "とくべつな (特別な) berarti spesial/istimewa.",
     "opt_detail": [
@@ -605,27 +605,27 @@
     "section": "SESI 1 : MOJIGOI",
     "img": "",
     "audio": "",
-    "subTitle": "12. Pilih respons yang tepat.",
+    "subTitle": "Pilih respons yang tepat.",
     "title": "A: あした、学校へ行きますか。\nB: ＿＿＿＿。",
     "trans_rom": "A: Ashita, gakkou e ikimasu ka.\nB: ____.",
     "trans": "A: Besok pergi ke sekolah?\nB: ____.",
     "analisis": "そうですか (begitu ya) adalah ungkapan yang paling sesuai di antara pilihan yang tersedia.",
     "options": [
       {
-        "text": "A. そうですか",
+        "text": "そうですか",
         "is_correct": true
       },
       {
-        "text": "B. いただきます",
+        "text": "いただきます",
         "is_correct": false
       },
       {
-        "text": "C. おやすみなさい",
+        "text": "おやすみなさい",
         "is_correct": false
       }
     ],
     "answer": 0,
-    "kunci_id": "A. そうですか",
+    "kunci_id": "そうですか",
     "mnn": "Mojigoi",
     "explanation": "そうですか (sou desu ka) berarti 'begitu ya'.",
     "opt_detail": [
@@ -655,27 +655,27 @@
     "section": "SESI 1 : MOJIGOI",
     "img": "",
     "audio": "",
-    "subTitle": "13. Pilih bentuk kata kerja yang tepat.",
+    "subTitle": "Pilih bentuk kata kerja yang tepat.",
     "title": "わがし が 自分 で ____、たのしかった",
     "trans_rom": "Wagashi ga jibun de ____, tanoshikatta",
     "trans": "Bisa membuat wagashi sendiri, sangat menyenangkan.",
     "analisis": "作れて (tsukurete) adalah bentuk -te dari kata kerja potensial 作れる (bisa membuat).",
     "options": [
       {
-        "text": "A. 作れて（つくれて）",
+        "text": "作れて（つくれて）",
         "is_correct": true
       },
       {
-        "text": "B. 作ると（つくると）",
+        "text": "作ると（つくると）",
         "is_correct": false
       },
       {
-        "text": "C. 作るのに（つくるのに）",
+        "text": "作るのに（つくるのに）",
         "is_correct": false
       }
     ],
     "answer": 0,
-    "kunci_id": "A. 作れて（つくれて）",
+    "kunci_id": "作れて（つくれて）",
     "mnn": "Mojigoi",
     "explanation": "自分で作れて (bisa membuat sendiri), lalu diikuti たのしかった (menyenangkan).",
     "opt_detail": [
@@ -705,7 +705,7 @@
     "section": "SESI 1 : MOJIGOI",
     "img": "assets/s1_img_1.jpg",
     "audio": "",
-    "subTitle": "14. Pilih kata yang tepat sesuai gambar.",
+    "subTitle": "Pilih kata yang tepat sesuai gambar.",
     "title": "シャツが どうなりましたか。",
     "trans_rom": "Shatsu ga dou narimashita ka.",
     "trans": "Kemejanya menjadi bagaimana?",
@@ -755,27 +755,27 @@
     "section": "SESI 1 : MOJIGOI",
     "img": "",
     "audio": "",
-    "subTitle": "15. Pilih kanji yang tepat untuk でんき.",
+    "subTitle": "Pilih kanji yang tepat untuk でんき.",
     "title": "（ でんき ）を けしてください",
     "trans_rom": "(Denki) o keshite kudasai",
     "trans": "Tolong matikan lampu/listrik.",
     "analisis": "でんき ditulis dengan kanji 電気 (listrik/lampu).",
     "options": [
       {
-        "text": "A. 電話",
+        "text": "電話",
         "is_correct": false
       },
       {
-        "text": "B. 電気",
+        "text": "電気",
         "is_correct": true
       },
       {
-        "text": "C. 電車",
+        "text": "電車",
         "is_correct": false
       }
     ],
     "answer": 1,
-    "kunci_id": "B. 電気",
+    "kunci_id": "電気",
     "mnn": "Mojigoi",
     "explanation": "電気 (でんき / denki) berarti listrik / lampu.",
     "opt_detail": [
