@@ -1386,12 +1386,12 @@
     "options": [
       {
         "text": "車のトランク",
-        "is_correct": false,
+        "is_correct": true,
         "img": "assets/k3_img_18.jpg"
       },
       {
         "text": "冷蔵庫（れいぞうこ）",
-        "is_correct": true,
+        "is_correct": false,
         "img": "assets/k3_img_17.jpg"
       },
       {
@@ -1400,30 +1400,30 @@
         "img": "assets/k3_img_16.jpg"
       }
     ],
-    "answer": 1,
+    "answer": 0,
     "opt_detail": [
       {
         "kana": "車のトランク",
         "rom": "kuruma no toranku",
         "arti": "bagasi mobil",
-        "alasan": "Salah. Itu tempat awal sebelum dipindahkan ke kulkas."
+        "alasan": "Tepat sekali. Oleh-oleh dari Hokkaido berada di bagasi mobil."
       },
       {
         "kana": "冷蔵庫 [ れいぞうこ ]",
         "rom": "reizouko",
         "arti": "kulkas",
-        "alasan": "Tepat sekali. Karena oleh-olehnya makanan, diminta dimasukkan ke kulkas."
+        "alasan": "Salah."
       },
       {
         "kana": "戸棚 [ とだな ]",
         "rom": "todana",
         "arti": "lemari",
-        "alasan": "Salah. Tidak disebutkan disimpan di lemari."
+        "alasan": "Salah."
       }
     ],
-    "kunci_id": "冷蔵庫（れいぞうこ）",
+    "kunci_id": "車のトランク",
     "mnn": "Choukai",
-    "explanation": "Oleh-oleh dari Hokkaido diletakkan di dalam kulkas (冷蔵庫 / reizouko), yaitu gambar B, bukan di bagasi mobil (A) atau lemari (C)."
+    "explanation": "Oleh-oleh dari Hokkaido saat ini berada di bagasi mobil (車のトランク / kuruma no toranku), yaitu gambar A."
   },
   {
     "no": 27,
