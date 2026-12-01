@@ -1511,622 +1511,759 @@
   },
   {
     "no": 31,
-    "title": "男: すみません、明日の会議の準備ですが、何を持っていけばいいですか？\n女: ああ、会議室に椅子が足りないので、椅子を持っていってください。\n男: わかりました。椅子ですね。\n\n【質問】何を持っていきますか。",
-    "subTitle": "Barang apa yang harus dibawa?",
+    "sec_no": 1,
+    "section": "SESI 3 : CHOUKAI",
     "img": "",
-    "audio": "assets/c3.mp3",
+    "audio": "assets/c1.mp3",
+    "subTitle": "Siapa yang mengambil foto guru?",
+    "title": "1. Cokai. Ada percakapan pria dan wanita mengenai siapa yang mengambil foto guru.",
+    "trans_rom": "Choukai 1 (c1.mp3)",
+    "trans": "Percakapan pria dan wanita mengenai siapa yang mengambil foto guru.",
+    "analisis": "Dalam percakapan, yang mengambil foto guru adalah siswa laki-laki memfoto guru laki-laki.",
     "options": [
       {
-        "text": "椅子",
-        "img": ""
+        "text": "Cowok foto guru cowok",
+        "is_correct": true
       },
       {
-        "text": "皿",
-        "img": ""
+        "text": "Cewek foto guru cewek",
+        "is_correct": false
       },
       {
-        "text": "机",
-        "img": ""
+        "text": "Cowok foto guru cowok dan cewek",
+        "is_correct": false
       }
     ],
     "answer": 0,
-    "score": "0/4",
-    "section": "SESI 3 : CHOUKAI",
-    "trans": "Pria: Permisi, untuk persiapan rapat besok, barang apa yang harus saya bawa?\nWanita: Oh, karena di ruang rapat kursinya kurang, tolong bawakan kursi ya.\nPria: Baik, saya mengerti. Kursi ya.\n\n[Pertanyaan] Barang apa yang harus dibawa?",
-    "trans_rom": "Otoko: Sumimasen, ashita no kaigi no junbi desu ga, nani o motte ikeba ii desu ka?\nOnna: Aa, kaigishitsu ni isu ga tarinai node, isu o motte itte kudasai.\nOtoko: Wakarimashita. Isu desu ne.\n\n[Shitsumon] Nani o motte ikimasu ka.",
+    "kunci_id": "Cowok foto guru cowok",
     "mnn": "Choukai",
-    "analisis": "[JFT Choukai - Pemahaman Tugas & Benda] Percakapan membahas perlengkapan yang diminta untuk dipindahkan/dibawa. Instruksi jelas menyebutkan kata 椅子 (いす - isu = kursi). 皿 (さら) adalah piring, dan 机 (つくえ) adalah meja.",
+    "explanation": "Siswa laki-laki memfoto guru laki-laki (pilihan A).",
     "opt_detail": [
       {
-        "kana": "椅子 [ いす ]",
-        "rom": "isu",
-        "arti": "kursi",
-        "alasan": "Tepat sekali. Barang yang diminta dalam audio percakapan adalah kursi."
+        "kana": "Cowok foto guru cowok",
+        "rom": "-",
+        "arti": "Cowok foto guru cowok",
+        "alasan": "Tepat sekali."
       },
       {
-        "kana": "皿 [ さら ]",
-        "rom": "sara",
-        "arti": "piring",
-        "alasan": "皿 berarti piring makan, bukan benda yang diinstruksikan untuk dibawa."
+        "kana": "Cewek foto guru cewek",
+        "rom": "-",
+        "arti": "Cewek foto guru cewek",
+        "alasan": "Salah."
       },
       {
-        "kana": "机 [ つくえ ]",
-        "rom": "tsukue",
-        "arti": "meja kerja",
-        "alasan": "机 berarti meja, bukan barang yang diminta oleh pembicara."
+        "kana": "Cowok foto guru cowok dan cewek",
+        "rom": "-",
+        "arti": "Cowok foto guru cowok dan cewek",
+        "alasan": "Salah."
       }
-    ],
-    "kunci_id": "椅子",
-    "salah": "Pilihan lain tidak sesuai dengan rekaman percakapan choukai.",
-    "opt_note": [
-      "(isu) kursi",
-      "(sara) piring",
-      "(tsukue) meja"
-    ],
-    "sec_no": 1
+    ]
   },
   {
     "no": 32,
-    "title": "男: 椅子は いくつ 持っていけば いいですか？\n女: えーと、6つ 持ってきてください。\n男: 6つですね。わかりました。\n\n【質問】椅子は いくつ 持っていきますか。",
-    "subTitle": "Berapa banyak kursi (椅子) yang disuruh bawa?",
-    "img": "",
-    "audio": "assets/c4.mp3",
+    "sec_no": 2,
+    "section": "SESI 3 : CHOUKAI",
+    "img": "assets/s3_img_11.jpg",
+    "audio": "assets/c2.mp3",
+    "subTitle": "Pilih nomor yang sesuai dengan posisi/instruksi pada audio.",
+    "title": "2. Perhatikan gambar dan dengarkan audio.",
+    "trans_rom": "Choukai 2 (c2.mp3)",
+    "trans": "Perhatikan gambar dan dengarkan audio.",
+    "analisis": "Sesuaikan nomor pada gambar dengan penjelasan di audio c2.mp3.",
     "options": [
       {
-        "text": "6 みつ",
-        "img": ""
+        "text": "1",
+        "is_correct": true
       },
       {
-        "text": "5 みつ",
-        "img": ""
+        "text": "2",
+        "is_correct": false
       },
       {
-        "text": "4 みつ",
-        "img": ""
+        "text": "3",
+        "is_correct": false
       }
     ],
     "answer": 0,
-    "score": "0/4",
-    "section": "SESI 3 : CHOUKAI",
-    "trans": "Pria: Kursinya harus dibawa berapa buah?\nWanita: Hmm, tolong bawakan 6 buah ya.\nPria: 6 buah ya. Baik, saya mengerti.\n\n[Pertanyaan] Berapa banyak kursi yang harus dibawa?",
-    "trans_rom": "Otoko: Isu wa ikutsu motte ikeba ii desu ka?\nOnna: Eeto, muttsu motte kite kudasai.\nOtoko: Muttsu desu ne. Wakarimashita.\n\n[Shitsumon] Isu wa ikutsu motte ikimasu ka.",
+    "kunci_id": "1",
     "mnn": "Choukai",
-    "analisis": "[MNN Bab 11 - Kata Bantu Bilangan Universal (ひとつ・ふたつ...)] Pembicara menegaskan kebutuhan jumlah kursi sebanyak 6 buah (むっつ / 6つ). Pilihan menyebutkan angka 6 (むっつ).",
+    "explanation": "Jawaban yang tepat adalah nomor 1.",
     "opt_detail": [
       {
-        "kana": "6 みつ [ むっつ ]",
-        "rom": "muttsu",
-        "arti": "6 buah",
-        "alasan": "Tepat sekali. Jumlah kursi yang dipastikan dalam dialog adalah 6 buah."
+        "kana": "1",
+        "rom": "ichi",
+        "arti": "1",
+        "alasan": "Tepat sekali."
       },
       {
-        "kana": "5 みつ [ いつつ ]",
-        "rom": "itsutsu",
-        "arti": "5 buah",
-        "alasan": "Salah hitungan kuantitas."
+        "kana": "2",
+        "rom": "ni",
+        "arti": "2",
+        "alasan": "Salah."
       },
       {
-        "kana": "4 みつ [ よっつ ]",
-        "rom": "yottsu",
-        "arti": "4 buah",
-        "alasan": "Salah hitungan kuantitas."
+        "kana": "3",
+        "rom": "san",
+        "arti": "3",
+        "alasan": "Salah."
       }
-    ],
-    "kunci_id": "6 みつ",
-    "salah": "Pilihan lain tidak cocok dengan angka jumlah yang disebutkan pada percakapan.",
-    "opt_note": [
-      "(muttsu) 6 buah",
-      "(itsutsu) 5 buah",
-      "(yottsu) 4 buah"
-    ],
-    "sec_no": 2
+    ]
   },
   {
     "no": 33,
-    "title": "男: 台所で 何か 手伝いましょうか？\n女: ありがとうございます。じゃあ、野菜を 切ってください。\n男: はい、野菜を 切りますね。\n\n【質問】台所で 何を 手伝いますか。",
-    "subTitle": "Di dapur diminta membantu melakukan apa?",
-    "img": "",
-    "audio": "assets/c5.mp3",
+    "sec_no": 3,
+    "section": "SESI 3 : CHOUKAI",
+    "img": "assets/s3_img_10.jpg",
+    "audio": "assets/c3.mp3",
+    "subTitle": "Ke arah mana nenek diinstruksikan oleh polisi?",
+    "title": "3. Percakapan nenek dan polisi tentang petunjuk arah pada gambar.",
+    "trans_rom": "Choukai 3 (c3.mp3)",
+    "trans": "Percakapan nenek dan polisi tentang petunjuk arah.",
+    "analisis": "Ikuti petunjuk arah yang dijelaskan polisi kepada nenek pada gambar.",
     "options": [
       {
-        "text": "Memotong sayuran  / 野菜を切る",
-        "img": ""
+        "text": "1",
+        "is_correct": true
       },
       {
-        "text": "Memotong daging",
-        "img": ""
+        "text": "2",
+        "is_correct": false
       },
       {
-        "text": "Memotong buah",
-        "img": ""
+        "text": "3",
+        "is_correct": false
+      },
+      {
+        "text": "4",
+        "is_correct": false
       }
     ],
     "answer": 0,
-    "score": "0/4",
-    "section": "SESI 3 : CHOUKAI",
-    "trans": "Pria: Apakah ada yang bisa saya bantu di dapur?\nWanita: Terima kasih. Kalau begitu, tolong potong sayurannya ya.\nPria: Baik, saya akan memotong sayurannya.\n\n[Pertanyaan] Apa yang dibantu di dapur?",
-    "trans_rom": "Otoko: Daidokoro de nanika tetsudaimashou ka?\nOnna: Arigatou gozaimasu. Jaa, yasai o kitte kudasai.\nOtoko: Hai, yasai o kirimasu ne.\n\n[Shitsumon] Daidokoro de nani o tetsudaimasu ka.",
+    "kunci_id": "1",
     "mnn": "Choukai",
-    "analisis": "[MNN Bab 14 - Instruksi Memasak (きります)] Kalimat instruksi jelas berbunyi 野菜を切ってください (yasai o kitte kudasai) yang berarti tolong potong sayur-sayuran. Daging adalah 肉 (niku) dan buah adalah 果物 (kudamono).",
+    "explanation": "Jawaban yang tepat adalah nomor 1.",
     "opt_detail": [
       {
-        "kana": "Memotong sayuran / 野菜を切る",
-        "rom": "yasai o kiru",
-        "arti": "memotong sayur",
-        "alasan": "Tepat sekali. Sesuai perkataan 野菜 (yasai = sayuran) dan 切る (kiru = memotong)."
+        "kana": "1",
+        "rom": "ichi",
+        "arti": "1",
+        "alasan": "Tepat sekali."
       },
       {
-        "kana": "Memotong daging",
-        "rom": "niku o kiru",
-        "arti": "memotong daging",
-        "alasan": "Daging disebut 肉 (niku), bukan yang diperintahkan dalam dialog."
+        "kana": "2",
+        "rom": "ni",
+        "arti": "2",
+        "alasan": "Salah."
       },
       {
-        "kana": "Memotong buah",
-        "rom": "kudamono o kiru",
-        "arti": "memotong buah",
-        "alasan": "Buah disebut 果物 (kudamono), bukan yasai."
+        "kana": "3",
+        "rom": "san",
+        "arti": "3",
+        "alasan": "Salah."
+      },
+      {
+        "kana": "4",
+        "rom": "yon",
+        "arti": "4",
+        "alasan": "Salah."
       }
-    ],
-    "kunci_id": "Memotong sayuran  / 野菜を切る",
-    "salah": "Pilihan lain salah bahan masakan.",
-    "opt_note": [
-      "(yasai o kiru) potong sayur",
-      "(niku) daging",
-      "(kudamono) buah"
-    ],
-    "sec_no": 3
+    ]
   },
   {
     "no": 34,
-    "title": "客: すみません、東京まで 何で行くのが 便利ですか？\n係員: 車は道が混みますから、地下鉄が 一番 便利ですよ。\n客: そうですか。じゃあ 地下鉄で行きます。\n\n【質問】東京まで 何で行くのが 便利ですか。",
-    "subTitle": "Transportasi apa yang paling praktis menuju Tokyo?",
+    "sec_no": 4,
+    "section": "SESI 3 : CHOUKAI",
     "img": "",
-    "audio": "assets/c2.mp3",
+    "audio": "assets/c4.mp3",
+    "subTitle": "Berapa kursi yang harus dibawa?",
+    "title": "4. Percakapan disuruh membawa kursi dari dalam kamar.",
+    "trans_rom": "Choukai 4 (c4.mp3)",
+    "trans": "Percakapan disuruh membawa kursi dari dalam kamar.",
+    "analisis": "Jumlah kursi yang diminta untuk dibawa adalah 4 kursi.",
     "options": [
       {
-        "text": "くるま。車",
-        "img": ""
+        "text": "6 kursi",
+        "is_correct": false
       },
       {
-        "text": "自転車。。じてんしゃ",
-        "img": ""
+        "text": "5 kursi",
+        "is_correct": false
       },
       {
-        "text": "地下鉄 。ちかてつ",
-        "img": ""
+        "text": "4 kursi",
+        "is_correct": true
       }
     ],
     "answer": 2,
-    "score": "0/4",
-    "section": "SESI 3 : CHOUKAI",
-    "trans": "Pengunjung: Permisi, untuk pergi ke Tokyo paling praktis naik apa ya?\nPetugas: Karena jalanan macet kalau naik mobil, kereta bawah tanah (chikatetsu) yang paling praktis.\nPengunjung: Begitu ya. Kalau begitu saya naik kereta bawah tanah.\n\n[Pertanyaan] Transportasi apa yang paling praktis menuju Tokyo?",
-    "trans_rom": "Kyaku: Sumimasen, Toukyou made nani de iku no ga benri desu ka?\nKakariin: Kuruma wa michi ga komimasu kara, chikatetsu ga ichiban benri desu yo.\nKyaku: Sou desu ka. Jaa chikatetsu de ikimasu.\n\n[Shitsumon] Toukyou made nani de iku no ga benri desu ka.",
+    "kunci_id": "4 kursi",
     "mnn": "Choukai",
-    "analisis": "[MNN Bab 10/12 - Moda Transportasi Praktis (地下鉄)] Dalam tanya jawab arah perjalanan di kota besar Tokyo, petugas stasiun merekomendasikan subway / kereta bawah tanah (地下鉄 / ちかてつ - chikatetsu). 車 (mobil) rawan macet dan 自転車 (sepeda) terlalu jauh.",
+    "explanation": "Jumlah kursi yang dibawa adalah 4 kursi.",
     "opt_detail": [
       {
-        "kana": "くるま。車 [ くるま ]",
-        "rom": "kuruma",
-        "arti": "mobil",
-        "alasan": "Mobil bukan rekomendasi tercepat karena lalu lintas kota Tokyo padat."
+        "kana": "6 kursi",
+        "rom": "rokkyaku",
+        "arti": "6 kursi",
+        "alasan": "Salah."
       },
       {
-        "kana": "自転車。。じてんしゃ",
-        "rom": "jitensha",
-        "arti": "sepeda",
-        "alasan": "Sepeda tidak memungkinkan untuk jarak jauh antarkota/wilayah Tokyo."
+        "kana": "5 kursi",
+        "rom": "gokyaku",
+        "arti": "5 kursi",
+        "alasan": "Salah."
       },
       {
-        "kana": "地下鉄 。ちかてつ [ 地下鉄 ]",
-        "rom": "chikatetsu",
-        "arti": "kereta bawah tanah (subway)",
-        "alasan": "Tepat sekali. Sesuai rekomendasi petugas yang menyebutkan chikatetsu."
+        "kana": "4 kursi",
+        "rom": "yonkyaku",
+        "arti": "4 kursi",
+        "alasan": "Tepat sekali."
       }
-    ],
-    "kunci_id": "地下鉄 。ちかてつ",
-    "salah": "Pilihan lain bukan saran moda yang disampaikan petugas.",
-    "opt_note": [
-      "(kuruma) mobil",
-      "(jitensha) sepeda",
-      "(chikatetsu) subway"
-    ],
-    "sec_no": 4
+    ]
   },
   {
     "no": 35,
-    "title": "女: 韓国語が 上手ですね。どうやって 勉強していますか？\n男: 毎日 テレビを見て 勉強しています。ドラマが 面白いですよ。\n女: へえ、そうなんですね。\n\n【質問】韓国語は どうやって 勉強していますか。",
-    "subTitle": "Bagaimana cara dia belajar bahasa Korea?",
+    "sec_no": 5,
+    "section": "SESI 3 : CHOUKAI",
     "img": "",
-    "audio": "assets/c6.mp3",
+    "audio": "assets/c5.mp3",
+    "subTitle": "Apa yang harus dilakukan pertama kali oleh pria?",
+    "title": "5. Di dapur ada percakapan pria dan wanita.",
+    "trans_rom": "Choukai 5 (c5.mp3)",
+    "trans": "Di dapur ada percakapan pria dan wanita mengenai langkah memasak.",
+    "analisis": "Langkah pertama yang dilakukan pria adalah memotong sayur.",
     "options": [
       {
-        "text": "Nonton TV   / テレビを見る",
-        "img": ""
+        "text": "Memotong sayur",
+        "is_correct": true
       },
       {
-        "text": "Membaca buku / 本を読む",
-        "img": ""
+        "text": "Menghidupkan api",
+        "is_correct": false
       },
       {
-        "text": "Ngbrol",
-        "img": ""
+        "text": "Memasukan minyak",
+        "is_correct": false
       }
     ],
     "answer": 0,
-    "score": "0/4",
-    "section": "SESI 3 : CHOUKAI",
-    "trans": "Wanita: Bahasa Koreanya pintar ya. Bagaimana cara Anda belajarnya?\nPria: Setiap hari saya belajar dengan menonton TV. Dramanya menarik lho.\nWanita: Wah, begitu ya.\n\n[Pertanyaan] Bagaimana cara dia belajar bahasa Korea?",
-    "trans_rom": "Onna: Kankokugo ga jouzu desu ne. Douyatte benkyou shite imasu ka?\nOtoko: Mainichi terebi o mite benkyou shite imasu. Dorama ga omoshiroi desu yo.\nOnna: Hee, sou nan desu ne.\n\n[Shitsumon] Kankokugo wa douyatte benkyou shite imasu ka.",
+    "kunci_id": "Memotong sayur",
     "mnn": "Choukai",
-    "analisis": "[JFT Choukai - Cara Belajar Bahasa Asing] Pembicara menceritakan metodenya menguasai bahasa Korea secara mandiri, yaitu dengan sering menonton siaran televisi dan drama (テレビを見ます / テレビを見る).",
+    "explanation": "Langkah pertama yang dilakukan pria adalah memotong sayur.",
     "opt_detail": [
       {
-        "kana": "Nonton TV / テレビを見る",
-        "rom": "terebi o miru",
-        "arti": "menonton TV",
-        "alasan": "Tepat sekali. Pembicara menegaskan metode utamanya adalah menonton televisi."
+        "kana": "Memotong sayur",
+        "rom": "yasai o kiru",
+        "arti": "Memotong sayur",
+        "alasan": "Tepat sekali."
       },
       {
-        "kana": "Membaca buku / 本を読む",
-        "rom": "hon o yomu",
-        "arti": "membaca buku",
-        "alasan": "Bukan metode yang disebutkan dalam isi dialog."
+        "kana": "Menghidupkan api",
+        "rom": "hi o tsukeru",
+        "arti": "Menghidupkan api",
+        "alasan": "Salah."
       },
       {
-        "kana": "Ngobrol",
-        "rom": "kaiwa",
-        "arti": "mengobrol",
-        "alasan": "Tidak dinyatakan sebagai cara belajar yang dijalaninya."
+        "kana": "Memasukan minyak",
+        "rom": "abura o ireru",
+        "arti": "Memasukkan minyak",
+        "alasan": "Salah."
       }
-    ],
-    "kunci_id": "Nonton TV   / テレビを見る",
-    "salah": "Pilihan lain tidak sesuai pengakuan pembicara dalam audio.",
-    "opt_note": [
-      "(terebi o miru) nonton tv",
-      "(hon o yomu) baca buku",
-      "(kaiwa) ngobrol"
-    ],
-    "sec_no": 5
+    ]
   },
   {
     "no": 36,
-    "title": "配達員: お荷物は いつ お届けしましょうか？\n客: 平日は 仕事で いませんので、土曜日の夜に お願いします。\n配達員: かしこまりました。土曜日の夜ですね。\n\n【質問】いつ 届けてもらいますか。",
-    "subTitle": "Paket barang diminta dikirim pada hari dan waktu kapan?",
+    "sec_no": 6,
+    "section": "SESI 3 : CHOUKAI",
     "img": "",
-    "audio": "assets/c7-8.mp3",
+    "audio": "assets/c6.mp3",
+    "subTitle": "Bagaimana cara wanita belajar bahasa Korea?",
+    "title": "6. Percakapan tentang cara belajar bahasa Korea.",
+    "trans_rom": "Choukai 6 (c6.mp3)",
+    "trans": "Wanita belajar bahasa Korea dengan cara menonton drama.",
+    "analisis": "Wanita belajar bahasa Korea dengan cara menonton drama di TV.",
     "options": [
       {
-        "text": "土曜の夜 。どよう の よる",
-        "img": ""
+        "text": "Menonton TV / drama",
+        "is_correct": true,
+        "img": "assets/s3_img_9.jpg"
       },
       {
-        "text": "土曜の午後。どよう の ごご",
-        "img": ""
+        "text": "Belajar di kelas",
+        "is_correct": false,
+        "img": "assets/s3_img_8.jpg"
       },
       {
-        "text": "日曜日の夜。にちようび  の よる",
-        "img": ""
+        "text": "Membaca buku",
+        "is_correct": false,
+        "img": "assets/s3_img_7.jpg"
       }
     ],
     "answer": 0,
-    "score": "0/4",
-    "section": "SESI 3 : CHOUKAI",
-    "trans": "Kurir: Paketnya mau diantarkan kapan ya?\nPelanggan: Karena hari kerja saya tidak ada di rumah, tolong antarkan pada Sabtu malam ya.\nKurir: Baik, saya mengerti. Sabtu malam ya.\n\n[Pertanyaan] Kapan paket diminta untuk diantarkan?",
-    "trans_rom": "Haitatsuin: Onimotsu wa itsu otodoke shimashou ka?\nKyaku: Heijitsu wa shigoto de imasen node, doyoubi no yoru ni onegai shimasu.\nHaitatsuin: Kashikomarimashita. Doyoubi no yoru desu ne.\n\n[Shitsumon] Itsu todokete moraimasu ka.",
+    "kunci_id": "Menonton TV / drama",
     "mnn": "Choukai",
-    "analisis": "[MNN Bab 4/A2 - Jadwal Pengiriman Paket (配達日時)] Pembeli menyatakan hanya berada di rumah pada akhir pekan saat malam hari, sehingga memesan jadwal pengiriman pada Sabtu malam (土曜の夜 - doyou no yoru).",
+    "explanation": "Wanita belajar bahasa Korea dengan menonton drama di TV (gambar A).",
     "opt_detail": [
       {
-        "kana": "土曜の夜 [ どようのよる ]",
-        "rom": "doyou no yoru",
-        "arti": "Sabtu malam",
-        "alasan": "Tepat sekali. Waktu spesifik yang disepakati untuk menerima kiriman barang."
+        "kana": "Menonton TV / drama",
+        "rom": "terebi o miru",
+        "arti": "Menonton TV / drama",
+        "alasan": "Tepat sekali."
       },
       {
-        "kana": "土曜の午後 [ どようのごご ]",
-        "rom": "doyou no gogo",
-        "arti": "Sabtu siang/sore",
-        "alasan": "Pembicara mengonfirmasi belum berada di rumah saat sore hari."
+        "kana": "Belajar di kelas",
+        "rom": "kurasu de benkyou suru",
+        "arti": "Belajar di kelas",
+        "alasan": "Salah."
       },
       {
-        "kana": "日曜日の夜 [ にちようびのよる ]",
-        "rom": "nichiyoubi no yoru",
-        "arti": "Minggu malam",
-        "alasan": "Bukan hari Minggu yang diminta pelanggan."
+        "kana": "Membaca buku",
+        "rom": "hon o yomu",
+        "arti": "Membaca buku",
+        "alasan": "Salah."
       }
-    ],
-    "kunci_id": "土曜の夜 。どよう の よる",
-    "salah": "Pilihan hari/waktu lain tidak sesuai dengan kesepakatan pembeli.",
-    "opt_note": [
-      "(doyou no yoru) sabtu malam",
-      "(doyou no gogo) sabtu sore",
-      "(nichiyoubi no yoru) minggu malam"
-    ],
-    "sec_no": 6
+    ]
   },
   {
     "no": 37,
-    "title": "客: すみません、この 古い壺は 何に 使いますか？\n案内: これは 花を 飾るために 使います。花瓶ですよ。\n客: なるほど、花瓶なんですね。\n\n【質問】この壺は 何に 使いますか。",
-    "subTitle": "Vas keramik kuno tersebut digunakan untuk apa?",
-    "img": "",
-    "audio": "assets/c9-10.mp3",
-    "options": [
-      {
-        "text": "Buat osake",
-        "img": ""
-      },
-      {
-        "text": "Buat vas bunga",
-        "img": ""
-      },
-      {
-        "text": "Buat halaman",
-        "img": ""
-      }
-    ],
-    "answer": 1,
-    "score": "0/4",
+    "sec_no": 7,
     "section": "SESI 3 : CHOUKAI",
-    "trans": "Pengunjung: Permisi, guci kuno ini digunakan untuk apa ya?\nPemandu: Ini digunakan untuk menghias/memajang bunga. Ini adalah vas bunga.\nPengunjung: Begitu ya, ternyata vas bunga.\n\n[Pertanyaan] Vas keramik ini digunakan untuk apa?",
-    "trans_rom": "Kyaku: Sumimasen, kono furui tsubo wa nani ni tsukaimasu ka?\nAnnai: Kore wa hana o kazaru tame ni tsukaimasu. Kabin desu yo.\nKyaku: Naruhodo, kabin nan desu ne.\n\n[Shitsumon] Kono tsubo wa nani ni tsukaimasu ka.",
-    "mnn": "Choukai",
-    "analisis": "[JFT Choukai - Fungsi Benda Kesenian Tradisional] Penjelasan dalam dialog mengklarifikasi bahwa wadah keramik antik tersebut difungsikan sebagai wadah merangkai bunga hias (vas bunga / 花瓶 - kabin).",
-    "opt_detail": [
-      {
-        "kana": "Buat osake",
-        "rom": "osake",
-        "arti": "wadah minuman sake",
-        "alasan": "Bukan wadah sake (tokkuri), melainkan vas bunga."
-      },
-      {
-        "kana": "Buat vas bunga",
-        "rom": "kabin",
-        "arti": "wadah merangkai bunga",
-        "alasan": "Tepat sekali. Difungsikan sebagai vas hiasan bunga."
-      },
-      {
-        "kana": "Buat halaman",
-        "rom": "niwa",
-        "arti": "hiasan kebun",
-        "alasan": "Tidak diletakkan di halaman luar."
-      }
-    ],
-    "kunci_id": "Buat vas bunga",
-    "salah": "Pilihan fungsi lain tidak sesuai penjelasan benda antik.",
-    "opt_note": [
-      "(osake) minuman keras",
-      "(kabin) vas bunga",
-      "(niwa) halaman"
-    ],
-    "sec_no": 7
-  },
-  {
-    "no": 38,
-    "title": "客: この花瓶は いつの時代のものですか？\n案内: 16世紀のものだと 言われています。\n客: 16世紀ですか。すごいですね。\n\n【質問】何世紀の ものですか。",
-    "subTitle": "Vas bunga tersebut berasal dari abad ke berapa?",
-    "img": "",
-    "audio": "assets/c9-10.mp3",
+    "img": "assets/s3_img_6.jpg",
+    "audio": "assets/c7-8.mp3",
+    "subTitle": "A. Jam berapa barang diantar?",
+    "title": "7. Percakapan melalui telepon mengenai pengiriman barang.",
+    "trans_rom": "Choukai 7 (c7-8.mp3)",
+    "trans": "Percakapan telepon mengenai waktu pengantaran barang.",
+    "analisis": "Simak jam pengantaran yang disebutkan dalam audio c7-8.mp3.",
     "options": [
       {
-        "text": "16",
-        "img": ""
+        "text": "A",
+        "is_correct": true
       },
       {
-        "text": "15",
-        "img": ""
+        "text": "B",
+        "is_correct": false
       },
       {
-        "text": "17",
-        "img": ""
+        "text": "C",
+        "is_correct": false
       }
     ],
     "answer": 0,
-    "score": "0/4",
-    "section": "SESI 3 : CHOUKAI",
-    "trans": "Pengunjung: Vas bunga ini berasal dari zaman kapan?\nPemandu: Konon ini adalah peninggalan dari abad ke-16.\nPengunjung: Abad ke-16 ya. Luar biasa.\n\n[Pertanyaan] Berasal dari abad ke berapa?",
-    "trans_rom": "Kyaku: Kono kabin wa itsu no jidai no mono desu ka?\nAnnai: Juu-roku seiki no mono da to iwarete imasu.\nKyaku: Juu-roku seiki desu ka. Sugoi desu ne.\n\n[Shitsumon] Nan-seiki no mono desu ka.",
+    "kunci_id": "A",
     "mnn": "Choukai",
-    "analisis": "[JFT Choukai - Angka dan Abad Sejarah (~世紀)] Pemandu museum menerangkan bahwa vas tersebut diperkirakan berasal dari abad ke-16 (16世紀 / じゅうろくせいき - juu-roku seiki).",
+    "explanation": "Sesuai audio c7-8.mp3, jawabannya adalah A.",
     "opt_detail": [
       {
-        "kana": "16",
-        "rom": "juuroku",
-        "arti": "abad ke-16",
-        "alasan": "Tepat sekali. Angka abad yang disebutkan oleh pembicara dalam rekaman."
+        "kana": "A",
+        "rom": "-",
+        "arti": "Pilihan A",
+        "alasan": "Tepat sekali."
       },
       {
-        "kana": "15",
-        "rom": "juugo",
-        "arti": "abad ke-15",
-        "alasan": "Salah informasi abad."
+        "kana": "B",
+        "rom": "-",
+        "arti": "Pilihan B",
+        "alasan": "Salah."
       },
       {
-        "kana": "17",
-        "rom": "juunana",
-        "arti": "abad ke-17",
-        "alasan": "Salah informasi abad."
+        "kana": "C",
+        "rom": "-",
+        "arti": "Pilihan C",
+        "alasan": "Salah."
+      }
+    ]
+  },
+  {
+    "no": 38,
+    "sec_no": 8,
+    "section": "SESI 3 : CHOUKAI",
+    "img": "assets/s3_img_5.png",
+    "audio": "assets/c7-8.mp3",
+    "subTitle": "B. Berapa kursi yang diantar?",
+    "title": "8. Percakapan melalui telepon mengenai jumlah kursi yang diantar.",
+    "trans_rom": "Choukai 8 (c7-8.mp3)",
+    "trans": "Percakapan telepon mengenai jumlah kursi yang diantar.",
+    "analisis": "Simak jumlah kursi yang disebutkan dalam audio c7-8.mp3.",
+    "options": [
+      {
+        "text": "A",
+        "is_correct": true
+      },
+      {
+        "text": "B",
+        "is_correct": false
+      },
+      {
+        "text": "C",
+        "is_correct": false
       }
     ],
-    "kunci_id": "16",
-    "salah": "Pilihan abad lain tidak cocok dengan rekaman audio.",
-    "opt_note": [
-      "(16) abad 16",
-      "(15) abad 15",
-      "(17) abad 17"
-    ],
-    "sec_no": 8
+    "answer": 0,
+    "kunci_id": "A",
+    "mnn": "Choukai",
+    "explanation": "Sesuai audio c7-8.mp3, jawabannya adalah A.",
+    "opt_detail": [
+      {
+        "kana": "A",
+        "rom": "-",
+        "arti": "Pilihan A",
+        "alasan": "Tepat sekali."
+      },
+      {
+        "kana": "B",
+        "rom": "-",
+        "arti": "Pilihan B",
+        "alasan": "Salah."
+      },
+      {
+        "kana": "C",
+        "rom": "-",
+        "arti": "Pilihan C",
+        "alasan": "Salah."
+      }
+    ]
   },
   {
     "no": 39,
-    "title": "店員: いらっしゃいませ。ただいま 冬物のコートを お安く 売っていますよ。\n客: あ、このコート 素敵ですね。見てもいいですか？\n店員: はい、どうぞ。\n\n【質問】何を 売っていますか。",
-    "subTitle": "Toko tersebut sedang menjual apa?",
-    "img": "",
-    "audio": "assets/c11-12.mp3",
+    "sec_no": 9,
+    "section": "SESI 3 : CHOUKAI",
+    "img": "assets/s3_img_4.jpg",
+    "audio": "assets/c9-10.mp3",
+    "subTitle": "A. Vas bunga berasal dari mana?",
+    "title": "9. Percakapan mengenai asal vas bunga.",
+    "trans_rom": "Choukai 9 (c9-10.mp3)",
+    "trans": "Percakapan mengenai asal vas bunga.",
+    "analisis": "Simak asal vas bunga pada audio c9-10.mp3.",
     "options": [
       {
-        "text": "Sepatu",
-        "img": ""
+        "text": "A",
+        "is_correct": true
       },
       {
-        "text": "Celana",
-        "img": ""
+        "text": "B",
+        "is_correct": false
       },
       {
-        "text": "Coat",
-        "img": ""
+        "text": "C",
+        "is_correct": false
+      },
+      {
+        "text": "D",
+        "is_correct": false
       }
     ],
-    "answer": 2,
-    "score": "0/4",
-    "section": "SESI 3 : CHOUKAI",
-    "trans": "Pelayan: Selamat datang. Saat ini kami sedang menjual mantel (coat) musim dingin dengan harga murah.\nPelanggan: Wah, mantel ini bagus ya. Boleh saya lihat-lihat?\nPelayan: Ya, silakan.\n\n[Pertanyaan] Apa yang sedang dijual di toko tersebut?",
-    "trans_rom": "Ten'in: Irasshaimase. Tadaima fuyumono no kooto o oyasuku utte imasu yo.\nKyaku: A, kono kooto suteki desu ne. Mite mo ii desu ka?\nTen'in: Hai, douzo.\n\n[Shitsumon] Nani o utte imasu ka.",
+    "answer": 0,
+    "kunci_id": "A",
     "mnn": "Choukai",
-    "analisis": "[JFT Choukai - Informasi Belanja Pakaian Musim Dingin] Percakapan di toko busana membicarakan diskon dan penjualan mantel hangat luar: coat / コート (kooto). Sepatu = 靴 (くつ), Celana = ズボン (zubon).",
+    "explanation": "Sesuai audio c9-10.mp3, jawabannya adalah A.",
     "opt_detail": [
       {
-        "kana": "Sepatu",
-        "rom": "kutsu",
-        "arti": "sepatu",
-        "alasan": "Toko tidak sedang mempromosikan sepatu."
+        "kana": "A",
+        "rom": "-",
+        "arti": "Pilihan A",
+        "alasan": "Tepat sekali."
       },
       {
-        "kana": "Celana",
-        "rom": "zubon",
-        "arti": "celana panjang",
-        "alasan": "Bukan jenis pakaian yang sedang didiskusikan."
+        "kana": "B",
+        "rom": "-",
+        "arti": "Pilihan B",
+        "alasan": "Salah."
       },
       {
-        "kana": "Coat",
-        "rom": "kooto",
-        "arti": "mantel / jaket tebal",
-        "alasan": "Tepat sekali. Produk pakaian yang dipromosikan adalah coat (コート)."
+        "kana": "C",
+        "rom": "-",
+        "arti": "Pilihan C",
+        "alasan": "Salah."
+      },
+      {
+        "kana": "D",
+        "rom": "-",
+        "arti": "Pilihan D",
+        "alasan": "Salah."
       }
-    ],
-    "kunci_id": "Coat",
-    "salah": "Pilihan jenis barang lain tidak sesuai dengan audio.",
-    "opt_note": [
-      "(kutsu) sepatu",
-      "(zubon) celana",
-      "(kooto) mantel"
-    ],
-    "sec_no": 9
+    ]
   },
   {
     "no": 40,
-    "title": "アナウンス: まもなく 電車が まいります。この電車は 7時30分に 到着いたします。\n\n【質問】何時に 着きますか。",
-    "subTitle": "Kereta tiba pukul berapa?",
-    "img": "",
-    "audio": "assets/c13-14.mp3",
+    "sec_no": 10,
+    "section": "SESI 3 : CHOUKAI",
+    "img": "assets/s3_img_3.jpg",
+    "audio": "assets/c9-10.mp3",
+    "subTitle": "B. Pertanyaan lanjutan dari percakapan vas bunga.",
+    "title": "10. Pertanyaan lanjutan percakapan c9-10.",
+    "trans_rom": "Choukai 10 (c9-10.mp3)",
+    "trans": "Pertanyaan lanjutan dari percakapan c9-10.",
+    "analisis": "Simak detail lanjutan pada audio c9-10.mp3.",
     "options": [
       {
-        "text": "7.15",
-        "img": ""
+        "text": "A",
+        "is_correct": true
       },
       {
-        "text": "7.25",
-        "img": ""
+        "text": "B",
+        "is_correct": false
       },
       {
-        "text": "7.30",
-        "img": ""
+        "text": "C",
+        "is_correct": false
+      },
+      {
+        "text": "D",
+        "is_correct": false
       }
     ],
-    "answer": 2,
-    "score": "0/4",
-    "section": "SESI 3 : CHOUKAI",
-    "trans": "Pengumuman: Sebentar lagi kereta akan tiba. Kereta ini akan tiba pada pukul 7:30.\n\n[Pertanyaan] Kereta tiba pukul berapa?",
-    "trans_rom": "Anaunsu: Mamonaku densha ga mairimasu. Kono densha wa shichi-ji sanjuppun ni touchaku itashimasu.\n\n[Shitsumon] Nan-ji ni tsukimasu ka.",
+    "answer": 0,
+    "kunci_id": "A",
     "mnn": "Choukai",
-    "analisis": "[MNN Bab 4 - Keterangan Waktu Menit (30分 / 半)] Pengumuman stasiun mengonfirmasi bahwa jadwal kedatangan kereta adalah pukul 7 lebih 30 menit (7時30分 / 7時半 - shichi-ji sanjuppun / shichi-ji han).",
+    "explanation": "Sesuai audio c9-10.mp3, jawabannya adalah A.",
     "opt_detail": [
       {
-        "kana": "7.15",
-        "rom": "shichi-ji juugo-fun",
-        "arti": "pukul 7 lewat 15",
-        "alasan": "Bukan menit kedatangan yang diumumkan."
+        "kana": "A",
+        "rom": "-",
+        "arti": "Pilihan A",
+        "alasan": "Tepat sekali."
       },
       {
-        "kana": "7.25",
-        "rom": "shichi-ji nijuugo-fun",
-        "arti": "pukul 7 lewat 25",
-        "alasan": "Bukan menit kedatangan yang diumumkan."
+        "kana": "B",
+        "rom": "-",
+        "arti": "Pilihan B",
+        "alasan": "Salah."
       },
       {
-        "kana": "7.30",
-        "rom": "shichi-ji han",
-        "arti": "pukul 7 lewat 30 (setengah 8)",
-        "alasan": "Tepat sekali. Sesuai waktu yang disebutkan dalam audio pengumuman."
+        "kana": "C",
+        "rom": "-",
+        "arti": "Pilihan C",
+        "alasan": "Salah."
+      },
+      {
+        "kana": "D",
+        "rom": "-",
+        "arti": "Pilihan D",
+        "alasan": "Salah."
       }
-    ],
-    "kunci_id": "7.30",
-    "salah": "Pilihan waktu lain tidak sesuai pengumuman.",
-    "opt_note": [
-      "(7.15) 7:15",
-      "(7.25) 7:25",
-      "(7.30) 7:30"
-    ],
-    "sec_no": 10
+    ]
   },
   {
     "no": 41,
-    "title": "店員: お会計は 2000円になります。ポイントカードは お持ちですか？\n客: はい、あります。全部 ポイントカードで 払います。\n店員: かしこまりました。\n\n【質問】何で 払いますか。",
-    "subTitle": "Pelanggan membayar tagihan menggunakan apa?",
-    "img": "",
-    "audio": "assets/c13-14.mp3",
+    "sec_no": 11,
+    "section": "SESI 3 : CHOUKAI",
+    "img": "assets/s3_img_2.jpg",
+    "audio": "assets/c11-12.mp3",
+    "subTitle": "A. Event winter di mall lantai berapa?",
+    "title": "11. Pengumuman di mall tentang event winter di lantai 4.",
+    "trans_rom": "Choukai 11 (c11-12.mp3)",
+    "trans": "Pengumuman di mall mengenai event winter.",
+    "analisis": "Simak informasi event winter di mall pada audio c11-12.mp3.",
     "options": [
       {
-        "text": "Okane",
-        "img": ""
+        "text": "A",
+        "is_correct": true
       },
       {
-        "text": "Okane dan poincard",
-        "img": ""
+        "text": "B",
+        "is_correct": false
       },
       {
-        "text": "Poincard",
-        "img": ""
+        "text": "C",
+        "is_correct": false
+      },
+      {
+        "text": "D",
+        "is_correct": false
       }
     ],
-    "answer": 2,
-    "score": "0/4",
-    "section": "SESI 3 : CHOUKAI",
-    "trans": "Pelayan: Total belanjanya menjadi 2.000 yen. Apakah Anda memiliki kartu poin?\nPelanggan: Ya, punya. Saya bayar semuanya pakai kartu poin saja.\nPelayan: Baik, saya mengerti.\n\n[Pertanyaan] Pelanggan membayar menggunakan apa?",
-    "trans_rom": "Ten'in: Okaikei wa nisen-en ni narimasu. Pointo kaado wa omochi desu ka?\nKyaku: Hai, arimasu. Zenbu pointo kaado de haraimasu.\nTen'in: Kashikomarimashita.\n\n[Shitsumon] Nani de haraimasu ka.",
+    "answer": 0,
+    "kunci_id": "A",
     "mnn": "Choukai",
-    "analisis": "[JFT Choukai - Transaksi Kasir (ポイントカード支払い)] Kasir menawarkan opsi pembayaran poin. Pelanggan mengecek saldo poinnya mencukupi dan memutuskan membayar menggunakan kartu poin saja tanpa uang tunai tambahan.",
+    "explanation": "Sesuai audio c11-12.mp3, jawabannya adalah A.",
     "opt_detail": [
       {
-        "kana": "Okane",
-        "rom": "okane",
-        "arti": "uang tunai (cash)",
-        "alasan": "Pelanggan tidak membayar dengan uang tunai."
+        "kana": "A",
+        "rom": "-",
+        "arti": "Pilihan A",
+        "alasan": "Tepat sekali."
       },
       {
-        "kana": "Okane dan poincard",
-        "rom": "okane to pointo kaado",
-        "arti": "gabungan uang dan poin",
-        "alasan": "Poin belanja mencukupi seluruh total, sehingga tidak perlu kombinasi uang tunai."
+        "kana": "B",
+        "rom": "-",
+        "arti": "Pilihan B",
+        "alasan": "Salah."
       },
       {
-        "kana": "Poincard",
-        "rom": "pointo kaado",
-        "arti": "kartu poin",
-        "alasan": "Tepat sekali. Pembayaran dituntaskan penuh dengan memotong saldo poin."
+        "kana": "C",
+        "rom": "-",
+        "arti": "Pilihan C",
+        "alasan": "Salah."
+      },
+      {
+        "kana": "D",
+        "rom": "-",
+        "arti": "Pilihan D",
+        "alasan": "Salah."
       }
-    ],
-    "kunci_id": "Poincard",
-    "salah": "Pilihan metode bayar lain tidak sesuai kesepakatan di kasir.",
-    "opt_note": [
-      "(okane) uang tunai",
-      "(kombinasi) uang & poin",
-      "(pointo kaado) kartu poin"
-    ],
-    "sec_no": 11
+    ]
   },
   {
     "no": 42,
+    "sec_no": 12,
+    "section": "SESI 3 : CHOUKAI",
+    "img": "assets/s3_img_1.jpg",
+    "audio": "assets/c11-12.mp3",
+    "subTitle": "B. Pertanyaan lanjutan pengumuman event winter di mall.",
+    "title": "12. Pertanyaan lanjutan pengumuman di mall.",
+    "trans_rom": "Choukai 12 (c11-12.mp3)",
+    "trans": "Pertanyaan lanjutan pengumuman event winter di mall.",
+    "analisis": "Simak detail lanjutan pada audio c11-12.mp3.",
+    "options": [
+      {
+        "text": "A",
+        "is_correct": true
+      },
+      {
+        "text": "B",
+        "is_correct": false
+      },
+      {
+        "text": "C",
+        "is_correct": false
+      },
+      {
+        "text": "D",
+        "is_correct": false
+      }
+    ],
+    "answer": 0,
+    "kunci_id": "A",
+    "mnn": "Choukai",
+    "explanation": "Sesuai audio c11-12.mp3, jawabannya adalah A.",
+    "opt_detail": [
+      {
+        "kana": "A",
+        "rom": "-",
+        "arti": "Pilihan A",
+        "alasan": "Tepat sekali."
+      },
+      {
+        "kana": "B",
+        "rom": "-",
+        "arti": "Pilihan B",
+        "alasan": "Salah."
+      },
+      {
+        "kana": "C",
+        "rom": "-",
+        "arti": "Pilihan C",
+        "alasan": "Salah."
+      },
+      {
+        "kana": "D",
+        "rom": "-",
+        "arti": "Pilihan D",
+        "alasan": "Salah."
+      }
+    ]
+  },
+  {
+    "no": 43,
+    "sec_no": 13,
+    "section": "SESI 3 : CHOUKAI",
+    "img": "",
+    "audio": "assets/c13-14.mp3",
+    "subTitle": "Acara Festival Natal sampai jam berapa?",
+    "title": "13. Pengumuman acara Festival Natal.",
+    "trans_rom": "Choukai 13 (c13-14.mp3)",
+    "trans": "Pengumuman jam selesai acara Festival Natal.",
+    "analisis": "Simak jam selesai acara Festival Natal pada audio c13-14.mp3.",
+    "options": [
+      {
+        "text": "7:30",
+        "is_correct": false
+      },
+      {
+        "text": "8:00",
+        "is_correct": true
+      },
+      {
+        "text": "8:30",
+        "is_correct": false
+      }
+    ],
+    "answer": 1,
+    "kunci_id": "8:00",
+    "mnn": "Choukai",
+    "explanation": "Acara Festival Natal berlangsung sampai jam 8:00.",
+    "opt_detail": [
+      {
+        "kana": "7:30",
+        "rom": "shichiji han",
+        "arti": "7:30",
+        "alasan": "Salah."
+      },
+      {
+        "kana": "8:00",
+        "rom": "hachiji",
+        "arti": "8:00",
+        "alasan": "Tepat sekali."
+      },
+      {
+        "kana": "8:30",
+        "rom": "hachiji han",
+        "arti": "8:30",
+        "alasan": "Salah."
+      }
+    ]
+  },
+  {
+    "no": 44,
+    "sec_no": 14,
+    "section": "SESI 3 : CHOUKAI",
+    "img": "",
+    "audio": "assets/c13-14.mp3",
+    "subTitle": "Untuk membayarnya pakai apa?",
+    "title": "14. Cara pembayaran pada acara Festival Natal.",
+    "trans_rom": "Choukai 14 (c13-14.mp3)",
+    "trans": "Cara pembayaran pada acara Festival Natal.",
+    "analisis": "Simak cara pembayaran yang disebutkan pada audio c13-14.mp3.",
+    "options": [
+      {
+        "text": "Tiket",
+        "is_correct": false
+      },
+      {
+        "text": "Uang tunai",
+        "is_correct": true
+      },
+      {
+        "text": "Kartu ATM",
+        "is_correct": false
+      }
+    ],
+    "answer": 1,
+    "kunci_id": "Uang tunai",
+    "mnn": "Choukai",
+    "explanation": "Pembayaran dilakukan menggunakan uang tunai.",
+    "opt_detail": [
+      {
+        "kana": "Tiket",
+        "rom": "chiketto",
+        "arti": "Tiket",
+        "alasan": "Salah."
+      },
+      {
+        "kana": "Uang tunai",
+        "rom": "genkin",
+        "arti": "Uang tunai",
+        "alasan": "Tepat sekali."
+      },
+      {
+        "kana": "Kartu ATM",
+        "rom": "kaado",
+        "arti": "Kartu ATM",
+        "alasan": "Salah."
+      }
+    ]
+  },
+  {
+    "no": 45,
     "title": "肉が入っているのはどれですか？",
     "subTitle": "Niku ga haitte iru no wa dore desu ka.",
     "img": "assets/4_img_49.jpg",
@@ -2182,7 +2319,7 @@
     "sec_no": 1
   },
   {
-    "no": 43,
+    "no": 46,
     "title": "買うとき、何が無料ですか？",
     "subTitle": "Kau toki, nani ga muryou desu ka.",
     "img": "assets/4_img_49.jpg",
@@ -2238,7 +2375,7 @@
     "sec_no": 2
   },
   {
-    "no": 44,
+    "no": 47,
     "title": "「なすの」に乗ると、待つ所は何番線ですか？",
     "subTitle": "'Nasuno' ni noru to, matsu tokoro wa nan-bansen desu ka.",
     "img": "assets/4_img_48.jpg",
@@ -2294,7 +2431,7 @@
     "sec_no": 3
   },
   {
-    "no": 45,
+    "no": 48,
     "title": "Di mana bisa transit / ganti kereta? (Pilihlah kanji yang tepat)",
     "subTitle": "Doko de norikae dekimasu ka.",
     "img": "assets/4_img_47.jpg",
@@ -2350,7 +2487,7 @@
     "sec_no": 4
   },
   {
-    "no": 46,
+    "no": 49,
     "title": "Pemberitahuan email: Apa yang akan dilakukan oleh Yamada-san?",
     "subTitle": "Yamada-san wa nani o shimasu ka.",
     "img": "",
@@ -2406,7 +2543,7 @@
     "sec_no": 5
   },
   {
-    "no": 47,
+    "no": 50,
     "title": "Di mana kegiatan tersebut dilaksanakan?",
     "subTitle": "Doko de shimasu ka.",
     "img": "",
@@ -2462,7 +2599,7 @@
     "sec_no": 6
   },
   {
-    "no": 48,
+    "no": 51,
     "title": "Tentang rapat: Di mana rapat diadakan?",
     "subTitle": "Kaigi wa doko de okonawaremasu ka.",
     "img": "assets/4_img_42.jpg",
@@ -2518,7 +2655,7 @@
     "sec_no": 7
   },
   {
-    "no": 49,
+    "no": 52,
     "title": "Rapat diubah dari tanggal 21 menjadi tanggal berapa?",
     "subTitle": "Kaigi wa 21-nichi kara nan-nichi ni henkou saremashita ka.",
     "img": "",
@@ -2574,7 +2711,7 @@
     "sec_no": 8
   },
   {
-    "no": 50,
+    "no": 53,
     "title": "Pada tanggal 31 Desember, toko buka sampai jam berapa?",
     "subTitle": "12-gatsu 31-nichi wa nan-ji made desu ka.",
     "img": "assets/4_img_41.jpg",
@@ -2630,7 +2767,7 @@
     "sec_no": 9
   },
   {
-    "no": 51,
+    "no": 54,
     "title": "Hari libur toko jatuh pada tanggal berapa?",
     "subTitle": "Kyuumibi wa itsu desu ka.",
     "img": "",
@@ -2686,7 +2823,7 @@
     "sec_no": 10
   },
   {
-    "no": 52,
+    "no": 55,
     "title": "Siapa saja yang boleh ikut serta dalam tarian festival tersebut?",
     "subTitle": "Dare ga dansu ni sanka dekimasu ka.",
     "img": "",
@@ -2742,7 +2879,7 @@
     "sec_no": 11
   },
   {
-    "no": 53,
+    "no": 56,
     "title": "Mengapa tarian tradisional tersebut diadakan?",
     "subTitle": "Naze sono dansu wa okonawaremasu ka.",
     "img": "",
@@ -2798,7 +2935,7 @@
     "sec_no": 12
   },
   {
-    "no": 54,
+    "no": 57,
     "title": "Kereta tersebut akan berhenti di stasiun mana? (電車はどこに止まりますか？)",
     "subTitle": "Densha wa doko ni tomarimasu ka.",
     "img": "",
@@ -2854,7 +2991,7 @@
     "sec_no": 13
   },
   {
-    "no": 55,
+    "no": 58,
     "title": "Kereta nomor berapa yang akan tiba? (何番の電車が到着しますか？)",
     "subTitle": "Nan-ban no densha ga touchaku shimasu ka.",
     "img": "",
@@ -2910,7 +3047,7 @@
     "sec_no": 14
   },
   {
-    "no": 56,
+    "no": 59,
     "title": "Kapan jadwal toko libur beroperasi?",
     "subTitle": "Teikyuubi wa itsu desu ka.",
     "img": "",
