@@ -1747,9 +1747,9 @@
     "img": "",
     "audio": "assets/c9-10.mp3",
     "subTitle": "Berapa kali sehari obat berwarna biru harus diminum?",
-    "title": "医師: こちらは 青い薬です。1日に 2回、朝と 夜に 飲んでください。\n\n【質問】青い薬は 1日に 何回 飲みますか。",
-    "trans_rom": "Ishi: Kochira wa aoi kusuri desu. Ichinichi ni nikai, asa to yoru ni nonde kudasai.\n\n[Shitsumon] Aoi kusuri wa ichinichi ni nankai nomimasu ka.",
-    "trans": "Dokter: Ini adalah obat berwarna biru. Tolong diminum 2 kali sehari, pagi dan malam hari.\n\n[Pertanyaan] Berapa kali sehari obat biru diminum?",
+    "title": "薬剤師: こちらは 青い 薬です。\n一日に 二回、朝と 夜に 飲んでください。\nそして、白い 薬は こちらです。\n一日に 三回、食後に 飲んでください。\nただし、白い 薬を 飲んだ後は 牛乳を 飲まないでください。\n患者: 分かりました、ありがとうございます。\n\n【質問】青い 薬は 一日に 何回 飲みますか。",
+    "trans_rom": "Yakuzaishi: Kochira wa aoi kusuri desu.\nIchinichi ni nikai, asa to yoru ni nonde kudasai.\nSoshite, shiroi kusuri wa kochira desu.\nIchinichi ni sankai, shokugo ni nonde kudasai.\nTadashi, shiroi kusuri o nonda ato wa gyuunyuu o nomanaide kudasai.\nKanja: Wakarimashita, arigatou gozaimasu.\n\n[Shitsumon] Aoi kusuri wa ichinichi ni nankai nomimasu ka.",
+    "trans": "Apoteker: Ini adalah obat yang berwarna biru.\nMinumlah 2 kali sehari, pada pagi dan malam hari.\nLalu, obat yang berwarna putih adalah yang ini.\nMinumlah 3 kali sehari, setelah makan.\nNamun, setelah minum obat yang berwarna putih, jangan minum susu.\nPasien: Baik, mengerti. Terima kasih.\n\n[Pertanyaan] Obat yang berwarna biru diminum berapa kali sehari?",
     "analisis": "[MNN Bab 11 - Menyimak Dosis Obat (1日に2回)] Dokter menginstruksikan obat biru diminum 2 kali sehari (朝と夜 = pagi dan malam).",
     "options": [
       {
@@ -1797,9 +1797,9 @@
     "img": "",
     "audio": "assets/c9-10.mp3",
     "subTitle": "Setelah minum obat berwarna putih, tidak boleh minum apa?",
-    "title": "医師: そして 白い薬は こちらです。1日に 3回 食後に 飲んでください。ただし 白い薬を 飲んだ後は 牛乳を 飲まないでください。\n患者: わかりました。ありがとうございます。\n\n【質問】白い薬を 飲んだ後、何を 飲んでは いけませんか。",
-    "trans_rom": "Ishi: Soshite shiroi kusuri wa kochira desu. Ichinichi ni sankai shokugo ni nonde kudasai. Tadashi shiroi kusuri o nonda ato wa gyuunyuu o nomanaide kudasai.\nKanja: Wakarimashita. Arigatou gozaimasu.\n\n[Shitsumon] Shiroi kusuri o nonda ato, nani o nonde wa ikemasen ka.",
-    "trans": "Dokter: Lalu ini adalah obat putih. Tolong diminum 3 kali sehari setelah makan. Namun, setelah minum obat putih jangan minum susu.\nPasien: Baik, mengerti. Terima kasih.\n\n[Pertanyaan] Setelah minum obat warna putih, tidak boleh minum apa?",
+    "title": "薬剤師: こちらは 青い 薬です。\n一日に 二回、朝と 夜に 飲んでください。\nそして、白い 薬は こちらです。\n一日に 三回、食後に 飲んでください。\nただし、白い 薬を 飲んだ後は 牛乳を 飲まないでください。\n患者: 分かりました、ありがとうございます。\n\n【質問】白い 薬を 飲んだ後、何を 飲んでは いけませんか。",
+    "trans_rom": "Yakuzaishi: Kochira wa aoi kusuri desu.\nIchinichi ni nikai, asa to yoru ni nonde kudasai.\nSoshite, shiroi kusuri wa kochira desu.\nIchinichi ni sankai, shokugo ni nonde kudasai.\nTadashi, shiroi kusuri o nonda ato wa gyuunyuu o nomanaide kudasai.\nKanja: Wakarimashita, arigatou gozaimasu.\n\n[Shitsumon] Shiroi kusuri o nonda ato, nani o nonde wa ikemasen ka.",
+    "trans": "Apoteker: Ini adalah obat yang berwarna biru.\nMinumlah 2 kali sehari, pada pagi dan malam hari.\nLalu, obat yang berwarna putih adalah yang ini.\nMinumlah 3 kali sehari, setelah makan.\nNamun, setelah minum obat yang berwarna putih, jangan minum susu.\nPasien: Baik, mengerti. Terima kasih.\n\n[Pertanyaan] Setelah minum obat berwarna putih, apa yang tidak boleh diminum?",
     "analisis": "[MNN Bab 17 - Menyimak Larangan Medis (牛乳を飲まないでください)] Dokter melarang minum susu (牛乳 / ぎゅうにゅう) setelah meminum obat putih.",
     "options": [
       {
