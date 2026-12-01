@@ -1236,7 +1236,7 @@
     "title": "男: すみません、明日の会議の準備ですが、何を持っていけばいいですか？\n女: ああ、会議室に椅子が足りないので、椅子を持っていってください。\n男: わかりました。椅子ですね。\n\n【質問】何を持っていきますか。",
     "subTitle": "Barang apa yang harus dibawa?",
     "img": "",
-    "audio": "",
+    "audio": "assets/c3.mp3",
     "options": [
       {
         "text": "椅子",
@@ -1292,7 +1292,7 @@
     "title": "男: 椅子は いくつ 持っていけば いいですか？\n女: えーと、6つ 持ってきてください。\n男: 6つですね。わかりました。\n\n【質問】椅子は いくつ 持っていきますか。",
     "subTitle": "Berapa banyak kursi (椅子) yang disuruh bawa?",
     "img": "",
-    "audio": "",
+    "audio": "assets/c4.mp3",
     "options": [
       {
         "text": "6 みつ",
@@ -1348,7 +1348,7 @@
     "title": "男: 台所で 何か 手伝いましょうか？\n女: ありがとうございます。じゃあ、野菜を 切ってください。\n男: はい、野菜を 切りますね。\n\n【質問】台所で 何を 手伝いますか。",
     "subTitle": "Di dapur diminta membantu melakukan apa?",
     "img": "",
-    "audio": "",
+    "audio": "assets/c5.mp3",
     "options": [
       {
         "text": "Memotong sayuran  / 野菜を切る",
@@ -1404,7 +1404,7 @@
     "title": "客: すみません、東京まで 何で行くのが 便利ですか？\n係員: 車は道が混みますから、地下鉄が 一番 便利ですよ。\n客: そうですか。じゃあ 地下鉄で行きます。\n\n【質問】東京まで 何で行くのが 便利ですか。",
     "subTitle": "Transportasi apa yang paling praktis menuju Tokyo?",
     "img": "",
-    "audio": "",
+    "audio": "assets/c2.mp3",
     "options": [
       {
         "text": "くるま。車",
@@ -1460,7 +1460,7 @@
     "title": "女: 韓国語が 上手ですね。どうやって 勉強していますか？\n男: 毎日 テレビを見て 勉強しています。ドラマが 面白いですよ。\n女: へえ、そうなんですね。\n\n【質問】韓国語は どうやって 勉強していますか。",
     "subTitle": "Bagaimana cara dia belajar bahasa Korea?",
     "img": "",
-    "audio": "",
+    "audio": "assets/c6.mp3",
     "options": [
       {
         "text": "Nonton TV   / テレビを見る",
@@ -1516,7 +1516,7 @@
     "title": "配達員: お荷物は いつ お届けしましょうか？\n客: 平日は 仕事で いませんので、土曜日の夜に お願いします。\n配達員: かしこまりました。土曜日の夜ですね。\n\n【質問】いつ 届けてもらいますか。",
     "subTitle": "Paket barang diminta dikirim pada hari dan waktu kapan?",
     "img": "",
-    "audio": "",
+    "audio": "assets/c7-8.mp3",
     "options": [
       {
         "text": "土曜の夜 。どよう の よる",
@@ -1572,7 +1572,7 @@
     "title": "客: すみません、この 古い壺は 何に 使いますか？\n案内: これは 花を 飾るために 使います。花瓶ですよ。\n客: なるほど、花瓶なんですね。\n\n【質問】この壺は 何に 使いますか。",
     "subTitle": "Vas keramik kuno tersebut digunakan untuk apa?",
     "img": "",
-    "audio": "",
+    "audio": "assets/c9-10.mp3",
     "options": [
       {
         "text": "Buat osake",
@@ -1628,7 +1628,7 @@
     "title": "客: この花瓶は いつの時代のものですか？\n案内: 16世紀のものだと 言われています。\n客: 16世紀ですか。すごいですね。\n\n【質問】何世紀の ものですか。",
     "subTitle": "Vas bunga tersebut berasal dari abad ke berapa?",
     "img": "",
-    "audio": "",
+    "audio": "assets/c9-10.mp3",
     "options": [
       {
         "text": "16",
@@ -1684,7 +1684,7 @@
     "title": "店員: いらっしゃいませ。ただいま 冬物のコートを お安く 売っていますよ。\n客: あ、このコート 素敵ですね。見てもいいですか？\n店員: はい、どうぞ。\n\n【質問】何を 売っていますか。",
     "subTitle": "Toko tersebut sedang menjual apa?",
     "img": "",
-    "audio": "",
+    "audio": "assets/c11-12.mp3",
     "options": [
       {
         "text": "Sepatu",
@@ -1740,7 +1740,7 @@
     "title": "アナウンス: まもなく 電車が まいります。この電車は 7時30分に 到着いたします。\n\n【質問】何時に 着きますか。",
     "subTitle": "Kereta tiba pukul berapa?",
     "img": "",
-    "audio": "",
+    "audio": "assets/c13-14.mp3",
     "options": [
       {
         "text": "7.15",
@@ -1796,7 +1796,7 @@
     "title": "店員: お会計は 2000円になります。ポイントカードは お持ちですか？\n客: はい、あります。全部 ポイントカードで 払います。\n店員: かしこまりました。\n\n【質問】何で 払いますか。",
     "subTitle": "Pelanggan membayar tagihan menggunakan apa?",
     "img": "",
-    "audio": "",
+    "audio": "assets/c13-14.mp3",
     "options": [
       {
         "text": "Okane",
