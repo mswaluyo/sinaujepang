@@ -1369,7 +1369,8 @@
       }
     ],
     "kunci_id": "コンビニ",
-    "mnn": "Choukai"
+    "mnn": "Choukai",
+    "explanation": "Dalam percakapan telepon, pria mengatakan posisinya sedang berada di minimarket (コンビニ / konbini), bukan di rumah sakit (病院) maupun bioskop (映画館)."
   },
   {
     "no": 26,
@@ -1421,7 +1422,8 @@
       }
     ],
     "kunci_id": "冷蔵庫（れいぞうこ）",
-    "mnn": "Choukai"
+    "mnn": "Choukai",
+    "explanation": "Oleh-oleh dari Hokkaido diletakkan di dalam kulkas (冷蔵庫 / reizouko), yaitu gambar B, bukan di bagasi mobil (A) atau lemari (C)."
   },
   {
     "no": 27,
@@ -1436,17 +1438,17 @@
     "analisis": "[MNN Bab 6 - Menyimak Jenis Benda (食べ物)] Wanita menjelaskan alasan menaruh di kulkas: 『このお土産、食べ物なので』 (Karena oleh-oleh ini adalah makanan).",
     "options": [
       {
-        "text": "食べ物（たべもの）",
+        "text": "ケーキ",
         "is_correct": true,
         "img": "assets/k3_img_15.jpg"
       },
       {
-        "text": "飲み物（のみもの）",
+        "text": "チョコレート",
         "is_correct": false,
         "img": "assets/k3_img_14.jpg"
       },
       {
-        "text": "洋服（ようふく）",
+        "text": "あめ（キャンディ）",
         "is_correct": false,
         "img": "assets/k3_img_13.jpg"
       }
@@ -1473,7 +1475,8 @@
       }
     ],
     "kunci_id": "食べ物（たべもの）",
-    "mnn": "Choukai"
+    "mnn": "Choukai",
+    "explanation": "Oleh-oleh makanan dari Hokkaido yang dibahas adalah kue/cake (ケーキ), yaitu gambar A."
   },
   {
     "no": 28,
@@ -1488,17 +1491,17 @@
     "analisis": "[MNN Bab 10 - Menyimak Barang Bawaan (食べ物・お皿・コップ)] Pria membawa barang berat (tenda & tikar), sedangkan wanita membawa makanan, piring, dan gelas (お皿とコップ).",
     "options": [
       {
-        "text": "食べ物・お皿・コップ",
+        "text": "食べ物・飲み物（クーラーバッグ）",
         "is_correct": true,
         "img": "assets/k3_img_12.jpg"
       },
       {
-        "text": "テントとシート",
+        "text": "レジャーシート",
         "is_correct": false,
         "img": "assets/k3_img_11.jpg"
       },
       {
-        "text": "スプーンとフォーク",
+        "text": "お皿・コップ・スプーン",
         "is_correct": false,
         "img": "assets/k3_img_10.jpg"
       }
@@ -1525,7 +1528,8 @@
       }
     ],
     "kunci_id": "食べ物・お皿・コップ",
-    "mnn": "Choukai"
+    "mnn": "Choukai",
+    "explanation": "Saat piknik, wanita membawa makanan dan minuman di dalam tas pendingin (クーラーバッグ), yaitu gambar A."
   },
   {
     "no": 29,
@@ -1545,12 +1549,12 @@
         "img": "assets/k3_img_9.jpg"
       },
       {
-        "text": "ポストに入れる",
+        "text": "お金を払う（銀行）",
         "is_correct": false,
         "img": "assets/k3_img_8.jpg"
       },
       {
-        "text": "オンラインで返す",
+        "text": "修理屋（パンク修理）",
         "is_correct": false,
         "img": "assets/k3_img_7.jpg"
       }
@@ -1577,7 +1581,8 @@
       }
     ],
     "kunci_id": "図書館の人（カウンター）に戻す",
-    "mnn": "Choukai"
+    "mnn": "Choukai",
+    "explanation": "Cara mengembalikan buku di perpustakaan adalah dengan menyerahkannya langsung kepada petugas di konter perpustakaan (図書館のカウンター), yaitu gambar A."
   },
   {
     "no": 30,
@@ -1592,22 +1597,22 @@
     "analisis": "[MNN Bab 18 - Menyimak Izin & Larangan (使うことができます)] Di perpustakaan dilarang berisik/merokok, tetapi diperbolehkan belajar/membaca dengan tenang dan membawa serta memakai laptop (パソコンを使う).",
     "options": [
       {
-        "text": "静かに勉強・本を読む・パソコンを使う",
-        "is_correct": true,
+        "text": "タバコを吸う",
+        "is_correct": false,
         "img": "assets/k3_img_6.jpg"
       },
       {
-        "text": "友達と大声で話す",
-        "is_correct": false,
+        "text": "パソコンを使う・静かに勉強する",
+        "is_correct": true,
         "img": "assets/k3_img_5.jpg"
       },
       {
-        "text": "タバコを吸う",
+        "text": "運動する（ボクシング）",
         "is_correct": false,
         "img": "assets/k3_img_4.jpg"
       }
     ],
-    "answer": 0,
+    "answer": 1,
     "opt_detail": [
       {
         "kana": "静かに勉強・パソコンを使う",
@@ -1629,7 +1634,8 @@
       }
     ],
     "kunci_id": "静かに勉強・本を読む・パソコンを使う",
-    "mnn": "Choukai"
+    "mnn": "Choukai",
+    "explanation": "Kegiatan yang boleh dilakukan di perpustakaan adalah menggunakan komputer dan belajar dengan tenang (パソコンを使う・静かに勉強する), yaitu gambar B. Merokok (A) dan olahraga (C) dilarang."
   },
   {
     "no": 31,
@@ -1681,7 +1687,8 @@
       }
     ],
     "kunci_id": "ディズニーランド",
-    "mnn": "Choukai"
+    "mnn": "Choukai",
+    "explanation": "Tujuan jalan-jalan ke Kanagawa yang disebutkan dalam audio adalah taman hiburan/kastil (gambar A)."
   },
   {
     "no": 32,
@@ -1730,7 +1737,8 @@
       }
     ],
     "kunci_id": "ABC5101",
-    "mnn": "Choukai"
+    "mnn": "Choukai",
+    "explanation": "Password Wi-Fi yang disebutkan dalam audio adalah ABC5101 (pilihan A)."
   },
   {
     "no": 33,
@@ -1779,7 +1787,8 @@
       }
     ],
     "kunci_id": "2回（朝と夜）",
-    "mnn": "Choukai"
+    "mnn": "Choukai",
+    "explanation": "Obat yang dibahas diminum 2 kali sehari, yaitu pada pagi dan malam hari (2回・朝と夜)."
   },
   {
     "no": 34,
@@ -1828,7 +1837,8 @@
       }
     ],
     "kunci_id": "牛乳（ぎゅうにゅう）",
-    "mnn": "Choukai"
+    "mnn": "Choukai",
+    "explanation": "Setelah minum obat berwarna putih, tidak boleh minum susu (牛乳 / gyuunyuu)."
   },
   {
     "no": 35,
@@ -1877,7 +1887,8 @@
       }
     ],
     "kunci_id": "22枚",
-    "mnn": "Choukai"
+    "mnn": "Choukai",
+    "explanation": "Jumlah lembar yang difotokopi oleh pria dalam audio adalah 22 lembar (22枚)."
   },
   {
     "no": 36,
@@ -1926,7 +1937,8 @@
       }
     ],
     "kunci_id": "4時半前まで（4:30前）",
-    "mnn": "Choukai"
+    "mnn": "Choukai",
+    "explanation": "Tempat fotokopi buka sampai sebelum pukul 4:30 sore (4時半前まで)."
   },
   {
     "no": 37,
