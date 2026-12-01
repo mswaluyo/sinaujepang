@@ -661,611 +661,606 @@
   },
   {
     "no": 14,
+    "sec_no": 1,
     "section": "SESI 2 : HYOUGEN",
-    "title": "A: さむい!!!今は２０度ですか\nB: この町には毎日さむいですよ\nA: ええいつ_______なるですか",
-    "img": "",
+    "img": "assets/k2_img_10.png",
     "audio": "",
+    "subTitle": "Pilih kata yang tepat untuk melengkapi percakapan.",
+    "title": "A: これは 私が 作った 料理です。カレーライス どうぞ。\nB: ああ、これは 私の ________ りょうりです。",
+    "trans_rom": "A: Kore wa watashi ga tsukutta ryouri desu. Kareeraisu douzo.\nB: Aa, kore wa watashi no ________ ryouri desu.",
+    "trans": "A: Ini masakan yang saya buat. Silakan nasi karinya.\nB: Wah, ini adalah masakan ________ saya.",
+    "analisis": "Kata sifat-na 好き (suki) jika diikuti kata benda (りょうり) menjadi 好きな (suki na), yang berarti 'favorit / yang disukai'.",
     "options": [
       {
-        "text": "すずしく",
-        "img": ""
+        "text": "好きな",
+        "is_correct": true
       },
       {
-        "text": "あたたかく / あたたく",
-        "img": ""
+        "text": "大変な",
+        "is_correct": false
       },
       {
-        "text": "あたたかい",
-        "img": ""
+        "text": "暇な",
+        "is_correct": false
       }
     ],
-    "answer": 1,
-    "score": "0/5",
-    "trans": "A: Dingin!!! Sekarang 20 derajat ya?\nB: Di kota ini setiap hari memang dingin lho.\nA: Wah, kapan akan menjadi ......?",
-    "trans_rom": "A: Samui!!! Ima wa nijuu-do desu ka.\nB: Kono machi ni wa mainichi samui desu yo.\nA: Ee, itsu ...... naru desu ka.",
+    "answer": 0,
+    "kunci_id": "好きな",
     "mnn": "Hyougen",
-    "analisis": "[MNN Bab 19 - Perubahan Kata Sifat-i + なる (あたたかくなる)] Dialog: A mengeluh dingin dan bertanya kapan akan menjadi hangat: 『いつ暖かくなりますか』 (あたたかくなる). Kata sifat-i berubah akhiran い menjadi く sebelum なる.",
+    "explanation": "好きな料理 (suki na ryouri) berarti masakan favorit/kesukaan.",
     "opt_detail": [
       {
-        "kana": "すずしく [ 涼しく ]",
-        "rom": "suzushiku",
-        "arti": "sejuk",
-        "alasan": "Salah. Saat sedang kedinginan, yang diharapkan adalah cuaca menjadi hangat, bukan sejuk."
+        "kana": "好きな [ すきな ]",
+        "rom": "suki na",
+        "arti": "favorit / yang disukai",
+        "alasan": "Tepat sekali. 私の好きな料理 berarti masakan favorit saya."
       },
       {
-        "kana": "あたたかく [ 暖かく ]",
-        "rom": "atatakaku",
-        "arti": "hangat (bentuk keterangan + naru)",
-        "alasan": "Tepat sekali. 暖かい → 暖かくなる berarti 'menjadi hangat'."
+        "kana": "大変な [ たいへんな ]",
+        "rom": "taihen na",
+        "arti": "berat / merepotkan",
+        "alasan": "Salah. Tidak sesuai konteks."
       },
       {
-        "kana": "あたたかい [ 暖かい ]",
-        "rom": "atatakai",
-        "arti": "hangat (bentuk dasar)",
-        "alasan": "Salah secara tata bahasa. Sebelum なる harus berubah menjadi く (あたたかく)."
+        "kana": "暇な [ ひまな ]",
+        "rom": "hima na",
+        "arti": "senggang / luang",
+        "alasan": "Salah. Tidak cocok untuk makanan."
       }
-    ],
-    "opt_note": [
-      "すずしく",
-      "あたたかく / あたたく",
-      "あたたかい"
-    ],
-    "kunci_id": "あたたかく / あたたく",
-    "salah": "Pilihan lain tidak cocok dengan konteks soal atau kunci jawaban resmi.",
-    "sec_no": 2
+    ]
   },
   {
     "no": 15,
+    "sec_no": 2,
     "section": "SESI 2 : HYOUGEN",
-    "title": "A: ほんださんこちらは私の父です\nB: どうぞよろしくお願いします\nA: すみません父は日本語がぜんぜん________",
-    "img": "",
+    "img": "assets/k2_img_9.png",
     "audio": "",
+    "subTitle": "Pilih bentuk perubahan kata sifat yang tepat sebelum なる.",
+    "title": "A: さむい、今は 20度ですか。\nB: この町には 毎日 さむいですよ。\nA: ええ、いつ ________ なるですか。",
+    "trans_rom": "A: Samui, ima wa nijuu-do desu ka.\nB: Kono machi ni wa mainichi samui desu yo.\nA: Ee, itsu ________ naru desu ka.",
+    "trans": "A: Dinginnya, sekarang 20 derajat ya?\nB: Di kota ini setiap hari dingin lho.\nA: Eh, kapan akan menjadi ________?",
+    "analisis": "Kata sifat-i あたたかい (hangat) jika diikuti なる (menjadi) berubah dari ～い menjadi ～く: あたたかく なる.",
     "options": [
       {
+        "text": "あたたかく",
+        "is_correct": true
+      },
+      {
+        "text": "あたたかい",
+        "is_correct": false
+      },
+      {
+        "text": "むずしく",
+        "is_correct": false
+      }
+    ],
+    "answer": 0,
+    "kunci_id": "あたたかく",
+    "mnn": "Hyougen",
+    "explanation": "Bentuk kata sifat-i + なる mengubah akhiran い menjadi く (あたたかくなる = menjadi hangat).",
+    "opt_detail": [
+      {
+        "kana": "あたたかく",
+        "rom": "atatakaku",
+        "arti": "menjadi hangat",
+        "alasan": "Tepat sekali. Kata sifat-i + なる menggunakan bentuk ～く."
+      },
+      {
+        "kana": "あたたかい",
+        "rom": "atatakai",
+        "arti": "hangat",
+        "alasan": "Salah. Belum diubah ke bentuk ～く."
+      },
+      {
+        "kana": "むずしく",
+        "rom": "muzushiku",
+        "arti": "(tidak tepat)",
+        "alasan": "Salah."
+      }
+    ]
+  },
+  {
+    "no": 16,
+    "sec_no": 3,
+    "section": "SESI 2 : HYOUGEN",
+    "img": "assets/k2_img_8.png",
+    "audio": "",
+    "subTitle": "Pilih kata kerja yang tepat untuk melengkapi percakapan.",
+    "title": "A: ほんださん、こちらは 私の 父です。\nB: どうぞ よろしく お願いします。\nC: ......\nA: すみません、父は 日本語が ぜんぜん ________。",
+    "trans_rom": "A: Honda-san, kochira wa watashi no chichi desu.\nB: Douzo yoroshiku onegaishimasu.\nC: ......\nA: Sumimasen, chichi wa Nihongo ga zenzen ________.",
+    "trans": "A: Honda-san, ini ayah saya.\nB: Senang berkenalan dengan Anda.\nC: ......\nA: Maaf, ayah saya sama sekali ________ bahasa Jepang.",
+    "analisis": "Kata ぜんぜん (sama sekali) selalu diikuti bentuk negatif (～ません): 分かりません (tidak mengerti).",
+    "options": [
+      {
+        "text": "分かりません",
+        "is_correct": true
+      },
+      {
         "text": "分かります",
-        "img": ""
+        "is_correct": false
       },
       {
         "text": "分かる",
-        "img": ""
-      },
-      {
-        "text": "分かりません",
-        "img": ""
+        "is_correct": false
       }
     ],
-    "answer": 2,
-    "score": "0/5",
-    "trans": "A: Honda-san, ini ayah saya.\nB: Senang berkenalan dengan Anda.\nA: Maaf, ayah saya sama sekali ...... bahasa Jepang.",
-    "trans_rom": "A: Honda-san, kochira wa watashi no chichi desu.\nB: Douzo yoroshiku onegai shimasu.\nA: Sumimasen, chichi wa Nihongo ga zenzen ......",
+    "answer": 0,
+    "kunci_id": "分かりません",
     "mnn": "Hyougen",
-    "analisis": "[MNN Bab 9 - Pola Negatif dengan ぜんぜん (全然〜ません)] Kata keterangan ぜんぜん (sama sekali) wajib berpasangan dengan bentuk negatif: 『ぜんぜん分かりません』 (sama sekali tidak mengerti).",
+    "explanation": "ぜんぜん selalu berpasangan dengan bentuk negatif: ぜんぜん分かりません (sama sekali tidak mengerti).",
     "opt_detail": [
+      {
+        "kana": "分かりません [ わかりません ]",
+        "rom": "wakarimasen",
+        "arti": "tidak mengerti",
+        "alasan": "Tepat sekali. ぜんぜん diikuti bentuk negatif ～ません."
+      },
       {
         "kana": "分かります [ わかります ]",
         "rom": "wakarimasu",
-        "arti": "mengerti (positif)",
-        "alasan": "Salah. Kata ぜんぜん harus diikuti bentuk negatif."
+        "arti": "mengerti",
+        "alasan": "Salah. Bentuk positif tidak cocok dengan ぜんぜん."
       },
       {
         "kana": "分かる [ わかる ]",
         "rom": "wakaru",
-        "arti": "mengerti (kamus positif)",
-        "alasan": "Salah. Tidak berpasangan dengan ぜんぜん."
-      },
-      {
-        "kana": "分かりません [ わかりません ]",
-        "rom": "wakarimasen",
-        "arti": "tidak mengerti (negatif)",
-        "alasan": "Tepat sekali. 全然分かりません berarti 'sama sekali tidak bisa/mengerti'."
+        "arti": "mengerti (kamus)",
+        "alasan": "Salah."
       }
-    ],
-    "opt_note": [
-      "分かります",
-      "分かる",
-      "分かりません"
-    ],
-    "kunci_id": "分かりません",
-    "salah": "Pilihan lain tidak cocok dengan konteks soal atau kunci jawaban resmi.",
-    "sec_no": 3
+    ]
   },
   {
-    "no": 16,
+    "no": 17,
+    "sec_no": 4,
     "section": "SESI 2 : HYOUGEN",
-    "title": "A: 料理をならいたいんですが, おすすめがありますか\nB: _______,このアプリどうですか\nA: いいですね分かりやすいです",
-    "img": "",
+    "img": "assets/k2_img_7.png",
     "audio": "",
+    "subTitle": "Pilih kata penghubung yang tepat.",
+    "title": "A: 料理を ならいたいんですが、おすすめが ありますか。\nB: ________、このアプリ どうですか。\nA: いいですね、分かりやすいです。",
+    "trans_rom": "A: Ryouri o naraitai n desu ga, osusume ga arimasu ka.\nB: ________, kono apuri dou desu ka.\nA: Ii desu ne, wakariyasui desu.",
+    "trans": "A: Saya ingin belajar memasak, apakah ada rekomendasi?\nB: ________, bagaimana dengan aplikasi ini?\nA: Bagus ya, mudah dimengerti.",
+    "analisis": "それなら (jika begitu / kalau begitu) digunakan untuk menanggapi keinginan lawan bicara dan memberikan saran.",
     "options": [
       {
         "text": "それから",
-        "img": ""
+        "is_correct": false
       },
       {
         "text": "それなら",
-        "img": ""
+        "is_correct": true
       },
       {
         "text": "そして",
-        "img": ""
+        "is_correct": false
       }
     ],
     "answer": 1,
-    "score": "0/5",
-    "trans": "A: Saya ingin belajar memasak, apakah ada rekomendasi?\nB: ......, bagaimana dengan aplikasi ini?\nA: Bagus ya, mudah dimengerti.",
-    "trans_rom": "A: Ryouri o naraitai n desu ga, osusume ga arimasu ka.\nB: ......, kono apuri dou desu ka.\nA: Ii desu ne, wakariyasui desu.",
+    "kunci_id": "それなら",
     "mnn": "Hyougen",
-    "analisis": "[MNN Bab 15/Ungkapan - Kata Sambung Pengandaian (それなら)] A bertanya rekomendasi belajar masak, lalu B merespons: 『それなら、このアプリどうですか』 (Kalau begitu, bagaimana dengan aplikasi ini?).",
+    "explanation": "それなら berarti 'kalau begitu', cocok untuk memberikan rekomendasi setelah mendengar keinginan A.",
     "opt_detail": [
       {
         "kana": "それから",
         "rom": "sorekara",
         "arti": "setelah itu / lalu",
-        "alasan": "Salah. それから dipakai untuk urutan waktu/tambahan informasi."
+        "alasan": "Salah. Menyatakan urutan waktu."
       },
       {
         "kana": "それなら",
-        "rom": "sore nara",
-        "arti": "kalau begitu (jika demikian)",
-        "alasan": "Tepat sekali. それなら dipakai untuk memberi saran berdasarkan kondisi lawan bicara."
+        "rom": "sorenara",
+        "arti": "kalau begitu",
+        "alasan": "Tepat sekali. Menanggapi situasi lawan bicara dengan saran."
       },
       {
         "kana": "そして",
         "rom": "soshite",
         "arti": "dan / kemudian",
-        "alasan": "Salah. そして berfungsi menggabungkan dua kalimat setara."
+        "alasan": "Salah."
       }
-    ],
-    "opt_note": [
-      "それから",
-      "それなら",
-      "そして"
-    ],
-    "kunci_id": "それなら",
-    "salah": "Pilihan lain tidak cocok dengan konteks soal atau kunci jawaban resmi.",
-    "sec_no": 4
+    ]
   },
   {
-    "no": 17,
+    "no": 18,
+    "sec_no": 5,
     "section": "SESI 2 : HYOUGEN",
-    "title": "A: 何の運動をしていますか\nB: 夜は____前に, たいそうです",
-    "img": "",
+    "img": "assets/k2_img_6.png",
     "audio": "",
+    "subTitle": "Pilih bentuk kata kerja yang tepat sebelum 前に.",
+    "title": "A: 何の 運動を していますか。\nB: 夜は ________ 前に、たいそうです。",
+    "trans_rom": "A: Nan no undou o shite imasu ka.\nB: Yoru wa ________ mae ni, taisou desu.",
+    "trans": "A: Olahraga apa yang Anda lakukan?\nB: Malam hari sebelum ________, saya senam.",
+    "analisis": "Pola 'sebelum melakukan ...' menggunakan kata kerja bentuk kamus + 前に: 寝る前に (sebelum tidur).",
     "options": [
       {
+        "text": "寝る",
+        "is_correct": true
+      },
+      {
         "text": "寝た",
-        "img": ""
+        "is_correct": false
       },
       {
         "text": "寝ない",
-        "img": ""
-      },
-      {
-        "text": "寝る。ねる",
-        "img": ""
+        "is_correct": false
       }
     ],
-    "answer": 2,
-    "score": "0/5",
-    "trans": "A: Olahraga apa yang sedang Anda lakukan?\nB: Malam hari sebelum ......, saya senam.",
-    "trans_rom": "A: Nan no undou o shite imasu ka.\nB: Yoru wa ...... mae ni, taisou desu.",
+    "answer": 0,
+    "kunci_id": "寝る",
     "mnn": "Hyougen",
-    "analisis": "[MNN Bab 18 - Pola Sebelum Melakukan (辞書形 + 前に)] Sebelum 前に (mae ni), kata kerja wajib dalam bentuk kamus (辞書形): 『寝る前に』 (sebelum tidur).",
+    "explanation": "Sebelum 前に (mae ni), kata kerja harus menggunakan bentuk kamus (寝る前に = sebelum tidur).",
     "opt_detail": [
+      {
+        "kana": "寝る [ ねる ]",
+        "rom": "neru",
+        "arti": "tidur (bentuk kamus)",
+        "alasan": "Tepat sekali. Pola V-kamus + 前に."
+      },
       {
         "kana": "寝た [ ねた ]",
         "rom": "neta",
-        "arti": "sudah tidur (bentuk -ta)",
-        "alasan": "Salah. Pola 〜前に selalu memakai bentuk kamus, bukan bentuk -ta."
+        "arti": "sudah tidur (bentuk ta)",
+        "alasan": "Salah. Bentuk ta tidak dipakai sebelum 前に."
       },
       {
         "kana": "寝ない [ ねない ]",
         "rom": "nenai",
         "arti": "tidak tidur",
-        "alasan": "Salah. Tidak sesuai pola 〜前に."
-      },
-      {
-        "kana": "寝る [ ねる ]",
-        "rom": "neru",
-        "arti": "tidur (bentuk kamus)",
-        "alasan": "Tepat sekali. 寝る前に berarti 'sebelum tidur'."
+        "alasan": "Salah."
       }
-    ],
-    "opt_note": [
-      "寝た",
-      "寝ない",
-      "寝る。ねる"
-    ],
-    "kunci_id": "寝る。ねる",
-    "salah": "Pilihan lain tidak cocok dengan konteks soal atau kunci jawaban resmi.",
-    "sec_no": 5
+    ]
   },
   {
-    "no": 18,
+    "no": 19,
+    "sec_no": 6,
     "section": "SESI 2 : HYOUGEN",
-    "title": "A: いつも週末かいものしますか\nB: はい昨日はスーツケースを買いました\nA: それは________どのぐらいかかりますか",
-    "img": "",
+    "img": "assets/k2_img_5.png",
     "audio": "",
+    "subTitle": "Pilih ungkapan yang tepat untuk menanyakan lama waktu sampai barang tiba.",
+    "title": "A: いつも 週末 買い物しますか。\nB: はい、昨日は スーツケースを 買いました。\nA: それは ________ どのくらい かかりますか。",
+    "trans_rom": "A: Itsumo shuumatsu kaimono shimasu ka.\nB: Hai, kinou wa suutsukeesu o kaimashita.\nA: Sore wa ________ donokurai kakarimasu ka.",
+    "trans": "A: Apakah Anda selalu berbelanja di akhir pekan?\nB: Ya, kemarin saya membeli koper.\nA: Itu ________ berapa lama (sampai tiba)?",
+    "analisis": "とどくまで (sampai tiba/terkirim) digunakan untuk menanyakan berapa lama waktu pengiriman barang.",
     "options": [
       {
-        "text": "届くまで、ととくまで",
-        "img": ""
+        "text": "たしかに",
+        "is_correct": false
       },
       {
         "text": "いつまで",
-        "img": ""
+        "is_correct": false
       },
       {
-        "text": "たしかに",
-        "img": ""
+        "text": "とどくまで",
+        "is_correct": true
       }
     ],
-    "answer": 0,
-    "score": "5/5",
-    "trans": "A: Apakah akhir pekan selalu berbelanja?\nB: Ya, kemarin saya membeli koper.\nA: Itu ...... memakan waktu/biaya sekitar berapa?",
-    "trans_rom": "A: Itsumo shuumatsu kaimono shimasu ka.\nB: Hai, kinou wa suutsukeesu o kaimashita.\nA: Sore wa ...... dono gurai kakarimasu ka.",
+    "answer": 2,
+    "kunci_id": "とどくまで",
     "mnn": "Hyougen",
-    "analisis": "[MNN Bab 38/Ungkapan - Batas Waktu Pengiriman (届くまで)] B membeli koper (seperti belanja online), lalu A bertanya: 『それは届くまでどのぐらいかかりますか』 (Kira-kira butuh berapa lama sampai barang itu tiba?).",
+    "explanation": "とどくまでどのくらいかかりますか berarti 'berapa lama waktu yang dibutuhkan sampai barangnya tiba?'.",
     "opt_detail": [
       {
-        "kana": "届くまで [ とどくまで ]",
-        "rom": "todoku made",
-        "arti": "sampai tiba / terkirim",
-        "alasan": "Tepat sekali. 届くまでどのぐらいかかりますか menanyakan estimasi waktu pengiriman."
+        "kana": "たしかに",
+        "rom": "tashika ni",
+        "arti": "memang / tentu saja",
+        "alasan": "Salah."
       },
       {
         "kana": "いつまで",
         "rom": "itsu made",
         "arti": "sampai kapan",
-        "alasan": "Salah. Tidak cocok disambung langsung dengan どのぐらいかかりますか."
+        "alasan": "Salah. Tidak tepat digabung dengan どのくらいかかりますか."
       },
       {
-        "kana": "たしかに",
-        "rom": "tashika ni",
-        "arti": "memang benar / pasti",
-        "alasan": "Salah. Tidak sesuai konteks."
+        "kana": "とどくまで",
+        "rom": "todoku made",
+        "arti": "sampai tiba / terkirim",
+        "alasan": "Tepat sekali."
       }
-    ],
-    "opt_note": [
-      "届くまで、ととくまで",
-      "いつまで",
-      "たしかに"
-    ],
-    "kunci_id": "届くまで、ととくまで",
-    "salah": "Pilihan lain tidak cocok dengan konteks soal atau kunci jawaban resmi.",
-    "sec_no": 6
-  },
-  {
-    "no": 19,
-    "section": "SESI 2 : HYOUGEN",
-    "title": "A: もしもし、やまだです。\nB:山田さん、お元気ですか。\nA:はい。。。。病気が、もうなおりました。 \nB:よかった。",
-    "img": "",
-    "audio": "",
-    "options": [
-      {
-        "text": "どうぞよろしく",
-        "img": ""
-      },
-      {
-        "text": "しつれいですか",
-        "img": ""
-      },
-      {
-        "text": "おかげさまで、お蔭さまで",
-        "img": ""
-      }
-    ],
-    "answer": 2,
-    "score": "0/5",
-    "trans": "A: Halo, saya Yamada.\nB: Yamada-san, apakah Anda sehat?\nA: Ya ...... Penyakit saya sudah sembuh.\nB: Syukurlah.",
-    "trans_rom": "A: Moshimoshi, Yamada desu.\nB: Yamada-san, ogenki desu ka.\nA: Hai ...... Byouki ga, mou naorimashita.\nB: Yokatta.",
-    "mnn": "Hyougen",
-    "analisis": "[MNN Bab 1/Ungkapan Sopan - おかげさまで] Saat ditanya kabar kesembuhan sakit, ungkapan sopan yang tepat adalah 『おかげさまで』 (Berkat doa/perhatian Anda, sudah sembuh).",
-    "opt_detail": [
-      {
-        "kana": "どうぞよろしく",
-        "rom": "douzo yoroshiku",
-        "arti": "mohon bantuannya / salam kenal",
-        "alasan": "Salah. Dipakai saat perkenalan atau meminta tolong."
-      },
-      {
-        "kana": "しつれいですが",
-        "rom": "shitsurei desu ga",
-        "arti": "permisi / maaf sebelumnya",
-        "alasan": "Salah. Dipakai saat hendak bertanya hal pribadi atau menyela."
-      },
-      {
-        "kana": "おかげさまで [ お蔭さまで ]",
-        "rom": "okagesama de",
-        "arti": "berkat doa Anda / puji Tuhan",
-        "alasan": "Tepat sekali. Ungkapan standar untuk bersyukur saat menjawab kabar baik."
-      }
-    ],
-    "opt_note": [
-      "どうぞよろしく",
-      "しつれいですか",
-      "おかげさまで、お蔭さまで"
-    ],
-    "kunci_id": "おかげさまで、お蔭さまで",
-    "salah": "Pilihan lain tidak cocok dengan konteks soal atau kunci jawaban resmi.",
-    "sec_no": 7
+    ]
   },
   {
     "no": 20,
+    "sec_no": 7,
     "section": "SESI 2 : HYOUGEN",
-    "title": "A：すみません、。。。。\nＢ：だいじょうぶですか？きゅうきゅうしゃをよびましょう",
-    "img": "",
+    "img": "assets/k2_img_4.png",
     "audio": "",
+    "subTitle": "Pilih jawaban yang tepat untuk menanggapi pertanyaan kabarnya pekerjaan.",
+    "title": "A: しごとは どうですか。\nB: ________________。",
+    "trans_rom": "A: Shigoto wa dou desu ka.\nB: ________________.",
+    "trans": "A: Bagaimana pekerjaannya?\nB: ________________.",
+    "analisis": "おかげさまで (berkat doa/dukungan Anda, baik-baik saja) adalah ungkapan sopan yang umum dipakai saat ditanya kabar pekerjaan atau keadaan.",
     "options": [
       {
-        "text": "いつか",
-        "img": ""
+        "text": "そうですね",
+        "is_correct": false
       },
       {
-        "text": "なんにか",
-        "img": ""
+        "text": "おかげさまで",
+        "is_correct": true
       },
       {
-        "text": "だれか",
-        "img": ""
+        "text": "いやになりますね",
+        "is_correct": false
       }
     ],
-    "answer": 2,
-    "score": "0/5",
-    "trans": "A: Permisi, ......\nB: Apakah Anda baik-baik saja? Mari kita panggil ambulans.",
-    "trans_rom": "A: Sumimasen, ......\nB: Daijoubu desu ka? Kyuukyuusha o yobimashou.",
+    "answer": 1,
+    "kunci_id": "おかげさまで",
     "mnn": "Hyougen",
-    "analisis": "[MNN Bab 13/Situasi Darurat - だれか (Seseorang)] A meminta pertolongan darurat (『すみません、だれか…』 / Permisi, tolong seseorang...), lalu B menawari memanggil ambulans.",
+    "explanation": "おかげさまで adalah jawaban sopan yang berarti 'berkat dukungan Anda, lancar/baik'.",
     "opt_detail": [
       {
-        "kana": "いつか",
-        "rom": "itsuka",
-        "arti": "kapan-kapan / suatu hari",
-        "alasan": "Salah. Tidak digunakan untuk memanggil bantuan."
+        "kana": "そうですね",
+        "rom": "sou desu ne",
+        "arti": "begitu ya / benar juga",
+        "alasan": "Salah."
       },
       {
-        "kana": "なにか",
-        "rom": "nanika",
-        "arti": "sesuatu",
-        "alasan": "Salah. Memanggil orang untuk menolong memakai だれか, bukan なにか."
+        "kana": "おかげさまで",
+        "rom": "okagesama de",
+        "arti": "berkat dukungan Anda (baik-baik saja)",
+        "alasan": "Tepat sekali."
       },
       {
-        "kana": "だれか [ 誰か ]",
-        "rom": "dareka",
-        "arti": "seseorang",
-        "alasan": "Tepat sekali. だれか dipakai untuk memanggil siapa saja yang ada di sekitar saat darurat."
+        "kana": "いやになりますね",
+        "rom": "iya ni narimasu ne",
+        "arti": "jadi sebal/bosan ya",
+        "alasan": "Salah. Tidak sopan."
       }
-    ],
-    "opt_note": [
-      "いつか",
-      "なんにか",
-      "だれか"
-    ],
-    "kunci_id": "だれか",
-    "salah": "Pilihan lain tidak cocok dengan konteks soal atau kunci jawaban resmi.",
-    "sec_no": 8
+    ]
   },
   {
     "no": 21,
+    "sec_no": 8,
     "section": "SESI 2 : HYOUGEN",
-    "title": "A: 土よう日の夜、かいものに行くんですが、 一緒に行きませんか。\nB:いいですね, ぜひ\nA:では、あした4時にひかり駅で会いましょう。\nB: はい 、______________。",
     "img": "",
     "audio": "",
+    "subTitle": "Pilih ungkapan salam yang tepat.",
+    "title": "A: 305 の へやです。______________\nB: こちらこそ おせわになります。",
+    "trans_rom": "A: San-maru-go no heya desu. ______________\nB: Kochira koso osewa ni narimasu.",
+    "trans": "A: Kamar 305. ______________\nB: Sama-sama, mohon bantuannya juga.",
+    "analisis": "Karena B menjawab こちらこそ おせわになります (sama-sama, mohon bantuannya), maka A sebelumnya mengucapkan おせわになります.",
     "options": [
       {
-        "text": "たのしみにしてます",
-        "img": ""
+        "text": "おせわになります",
+        "is_correct": true
       },
       {
-        "text": "たのみます",
-        "img": ""
+        "text": "おまちしております",
+        "is_correct": false
       },
       {
-        "text": "ずっと",
-        "img": ""
+        "text": "おまたせしました",
+        "is_correct": false
       }
     ],
     "answer": 0,
-    "score": "0/5",
-    "trans": "A: Sabtu malam saya mau pergi berbelanja, maukah pergi bersama?\nB: Bagus sekali, tentu saja.\nA: Kalau begitu, besok jam 4 mari bertemu di Stasiun Hikari.\nB: Baik, ......",
-    "trans_rom": "A: Doyoubi no yoru, kaimono ni iku n desu ga, issho ni ikimasen ka.\nB: Ii desu ne, zehi.\nA: Dewa, ashita yo-ji ni Hikari-eki de aimashou.\nB: Hai, ......",
+    "kunci_id": "おせわになります",
     "mnn": "Hyougen",
-    "analisis": "[MNN Bab 25/Ungkapan Janji - たのしみにしています] Setelah menyepakati janji bertemu jam 4 di Stasiun Hikari, respons yang tepat adalah 『楽しみにしています』 (Saya menantikannya!).",
+    "explanation": "Pasangan alami dari こちらこそ おせわになります adalah おせわになります.",
     "opt_detail": [
       {
-        "kana": "たのしみにしています [ 楽しみにしています ]",
-        "rom": "tanoshimi ni shite imasu",
-        "arti": "saya menantikannya",
-        "alasan": "Tepat sekali. Ungkapan antusiasme setelah membuat janji bertemu."
+        "kana": "おせわになります",
+        "rom": "osewa ni narimasu",
+        "arti": "mohon bantuannya",
+        "alasan": "Tepat sekali. Cocok dengan balasan B."
       },
       {
-        "kana": "たのみます [ 頼みます ]",
-        "rom": "tanomimasu",
-        "arti": "saya minta tolong",
-        "alasan": "Salah. Tidak cocok untuk menutup janji jalan bersama."
+        "kana": "おまちしております",
+        "rom": "omachi shite orimasu",
+        "arti": "kami tunggu",
+        "alasan": "Salah."
+      },
+      {
+        "kana": "おまたせしました",
+        "rom": "omatase shimashita",
+        "arti": "maaf telah membuat menunggu",
+        "alasan": "Salah."
+      }
+    ]
+  },
+  {
+    "no": 22,
+    "sec_no": 9,
+    "section": "SESI 2 : HYOUGEN",
+    "img": "assets/k2_img_3.png",
+    "audio": "",
+    "subTitle": "Pilih kata tanya yang tepat untuk orang.",
+    "title": "A: すみません、________ いますか。\nB: だいじょうぶですか。きゅうきゅうしゃを よびましょう。",
+    "trans_rom": "A: Sumimasen, ________ imasu ka.\nB: Daijoubu desu ka. Kyuukyuusha o yobimashou.",
+    "trans": "A: Permisi, apakah ada ________ (orang)?\nB: Apakah Anda baik-baik saja? Ayo panggil ambulans.",
+    "analisis": "だれか (dareka) berarti 'seseorang' (untuk orang, berpasangan dengan いますか).",
+    "options": [
+      {
+        "text": "なにか",
+        "is_correct": false
+      },
+      {
+        "text": "だれか",
+        "is_correct": true
+      },
+      {
+        "text": "どこか",
+        "is_correct": false
+      }
+    ],
+    "answer": 1,
+    "kunci_id": "だれか",
+    "mnn": "Hyougen",
+    "explanation": "だれかいますか berarti 'apakah ada seseorang?' (meminta pertolongan).",
+    "opt_detail": [
+      {
+        "kana": "なにか",
+        "rom": "nanika",
+        "arti": "sesuatu (benda)",
+        "alasan": "Salah. Benda memakai ありますか."
+      },
+      {
+        "kana": "だれか",
+        "rom": "dareka",
+        "arti": "seseorang (orang)",
+        "alasan": "Tepat sekali. Orang memakai いますか."
+      },
+      {
+        "kana": "どこか",
+        "rom": "dokoka",
+        "arti": "suatu tempat",
+        "alasan": "Salah."
+      }
+    ]
+  },
+  {
+    "no": 23,
+    "sec_no": 10,
+    "section": "SESI 2 : HYOUGEN",
+    "img": "assets/k2_img_2.png",
+    "audio": "",
+    "subTitle": "Pilih ungkapan yang tepat saat menantikan janji bertemu.",
+    "title": "A: 土よう日の 夜、かいものに 行くんですが、一緒に行きませんか。\nB: いいですね、ぜひ。\nA: では、あした 4時に ひかり駅で 会いましょう。\nB: はい、________。",
+    "trans_rom": "A: Doyoubi no yoru, kaimono ni iku n desu ga, issho ni ikimasen ka.\nB: Ii desu ne, zehi.\nA: Dewa, ashita yoji ni Hikari-eki de aimashou.\nB: Hai, ________.",
+    "trans": "A: Sabtu malam saya mau pergi belanja, mau ikut bersama?\nB: Boleh, tentu saja.\nA: Kalau begitu, besok jam 4 mari bertemu di Stasiun Hikari.\nB: Ya, ________.",
+    "analisis": "たのしみにしてます (tanoshimi ni shitemasu) berarti 'saya menantikannya dengan senang hati'.",
+    "options": [
+      {
+        "text": "たのしみにしてます",
+        "is_correct": true
+      },
+      {
+        "text": "ずっと",
+        "is_correct": false
+      },
+      {
+        "text": "たのみます",
+        "is_correct": false
+      }
+    ],
+    "answer": 0,
+    "kunci_id": "たのしみにしてます",
+    "mnn": "Hyougen",
+    "explanation": "たのしみにしてます digunakan untuk menyatakan antusiasme menantikan janji pertemuan.",
+    "opt_detail": [
+      {
+        "kana": "たのしみにしてます",
+        "rom": "tanoshimi ni shitemasu",
+        "arti": "saya menantikannya",
+        "alasan": "Tepat sekali."
       },
       {
         "kana": "ずっと",
         "rom": "zutto",
-        "arti": "terus-menerus / jauh lebih",
-        "alasan": "Salah. Hanya kata keterangan, tidak membentuk kalimat penutup."
+        "arti": "terus-menerus",
+        "alasan": "Salah."
+      },
+      {
+        "kana": "たのみます",
+        "rom": "tanomimasu",
+        "arti": "saya mohon/minta",
+        "alasan": "Salah."
       }
-    ],
-    "opt_note": [
-      "たのしみにしてます",
-      "たのみます",
-      "ずっと"
-    ],
-    "kunci_id": "たのしみにしてます",
-    "salah": "Pilihan lain tidak cocok dengan konteks soal atau kunci jawaban resmi.",
-    "sec_no": 9
+    ]
   },
   {
-    "no": 22,
+    "no": 24,
+    "sec_no": 11,
     "section": "SESI 2 : HYOUGEN",
-    "title": "A: ここは________\nB: はい, どうぞ",
     "img": "",
     "audio": "",
+    "subTitle": "Pilih ungkapan izin yang tepat.",
+    "title": "A: ここ は ________。\nB: はい、どうぞ。",
+    "trans_rom": "A: Koko wa ________.\nB: Hai, douzo.",
+    "trans": "A: Apakah di sini ________ (boleh)?\nB: Ya, silakan.",
+    "analisis": "いいですか (ii desu ka) digunakan untuk meminta izin, dan dijawab dengan はい、どうぞ (ya, silakan).",
     "options": [
       {
         "text": "なんですか",
-        "img": ""
-      },
-      {
-        "text": "いいですか",
-        "img": ""
+        "is_correct": false
       },
       {
         "text": "といますか",
-        "img": ""
+        "is_correct": false
+      },
+      {
+        "text": "いいですか",
+        "is_correct": true
       }
     ],
-    "answer": 1,
-    "score": "0/5",
-    "trans": "A: Di sini ......\nB: Ya, silakan.",
-    "trans_rom": "A: Koko wa ......\nB: Hai, douzo.",
+    "answer": 2,
+    "kunci_id": "いいですか",
     "mnn": "Hyougen",
-    "analisis": "[MNN Bab 15 - Meminta Izin / Menanyakan Tempat (ここはいいですか)] A bertanya apakah boleh duduk/menggunakan tempat tersebut (『ここはいいですか』), lalu B menjawab 『はい、どうぞ』 (Ya, silakan).",
+    "explanation": "ここはいいですか berarti 'apakah di sini boleh (duduk/pakai)?', dijawab はい、どうぞ.",
     "opt_detail": [
       {
         "kana": "なんですか",
         "rom": "nan desu ka",
         "arti": "apa ini?",
-        "alasan": "Salah. Jawaban untuk なんですか bukan はい、どうぞ."
+        "alasan": "Salah."
+      },
+      {
+        "kana": "といますか",
+        "rom": "toimasu ka",
+        "arti": "(tidak tepat)",
+        "alasan": "Salah."
       },
       {
         "kana": "いいですか",
         "rom": "ii desu ka",
         "arti": "bolehkah?",
-        "alasan": "Tepat sekali. ここはいいですか dijawab dengan はい、どうぞ (Ya, silakan)."
-      },
-      {
-        "kana": "といますか",
-        "rom": "to imasu ka",
-        "arti": "salah bentuk kata",
-        "alasan": "Salah. Tidak ada ungkapan seperti ini."
+        "alasan": "Tepat sekali."
       }
-    ],
-    "opt_note": [
-      "なんですか",
-      "いいですか",
-      "といますか"
-    ],
-    "kunci_id": "いいですか",
-    "salah": "Pilihan lain tidak cocok dengan konteks soal atau kunci jawaban resmi.",
-    "sec_no": 10
+    ]
   },
   {
-    "no": 23,
+    "no": 25,
+    "sec_no": 12,
     "section": "SESI 2 : HYOUGEN",
-    "title": "A: 大阪に行ったことがありますか?\nB:うん、ありますよ。\nA:おおさかで何を食べましたか?\nB: たこやきとか、うどんとか、いろいろな 食べ物を食べました。おおさかで何を________おいしいですよ",
-    "img": "",
+    "img": "assets/k2_img_1.png",
     "audio": "",
+    "subTitle": "Pilih bentuk kata kerja yang tepat untuk melengkapi percakapan.",
+    "title": "A: 大阪に 行ったことが ありますか。\nB: うん、ありますよ。\nA: おおさかで 何を 食べましたか。\nB: たこやきとか、うどんとか、いろいろな 食べ物を 食べました。________ おいしいですよ。",
+    "trans_rom": "A: Oosaka ni itta koto ga arimasu ka.\nB: Un, arimasu yo.\nA: Oosaka de nani o tabemashita ka.\nB: Takoyaki toka, udon toka, iroiro na tabemono o tabemashita. ________ oishii desu yo.",
+    "trans": "A: Apakah kamu pernah pergi ke Osaka?\nB: Ya, pernah.\nA: Di Osaka makan apa?\nB: Makan berbagai makanan seperti takoyaki, udon, dll. ________ enak lho.",
+    "analisis": "食べても (tabete mo) — atau dalam konteks 'makan apa pun enak' / bentuk -te mo.",
     "options": [
       {
         "text": "食べない",
-        "img": ""
+        "is_correct": false
       },
       {
-        "text": "食べても。たべても",
-        "img": ""
+        "text": "食べても",
+        "is_correct": true
       },
       {
-        "text": "たべる",
-        "img": ""
+        "text": "食べる",
+        "is_correct": false
       }
     ],
     "answer": 1,
-    "score": "5/5",
-    "trans": "A: Apakah Anda pernah pergi ke Osaka?\nB: Ya, pernah.\nA: Di Osaka makan apa?\nB: Makan takoyaki, udon, dan berbagai makanan lainnya. Di Osaka makan apa pun ...... enak lho.",
-    "trans_rom": "A: Oosaka ni itta koto ga arimasu ka?\nB: Un, arimasu yo.\nA: Oosaka de nani o tabemashita ka?\nB: Takoyaki toka, udon toka, iroiro na tabemono o tabemashita. Oosaka de nani o ...... oishii desu yo.",
+    "kunci_id": "食べても",
     "mnn": "Hyougen",
-    "analisis": "[MNN Bab 15/25 - Pola Pengandaian/Umum (何を〜ても)] Kalimat: 大阪で何を食べてもおいしいですよ (Di Osaka makan apa pun enak lho). Pola kata tanya + V-ても berarti '...apa pun'.",
+    "explanation": "食べてもおいしいですよ (meskipun/apa pun yang dimakan enak lho).",
     "opt_detail": [
       {
-        "kana": "食べない",
+        "kana": "食べない [ たべない ]",
         "rom": "tabenai",
         "arti": "tidak makan",
-        "alasan": "Salah. Tidak membentuk makna 'makan apa pun'."
+        "alasan": "Salah."
       },
       {
         "kana": "食べても [ たべても ]",
         "rom": "tabete mo",
-        "arti": "makan (apa) pun",
-        "alasan": "Tepat sekali. 何を食べてもおいしい berarti 'makan apa pun enak'."
+        "arti": "makan (pun)",
+        "alasan": "Tepat sekali."
       },
       {
-        "kana": "たべる [ 食べる ]",
+        "kana": "食べる [ たべる ]",
         "rom": "taberu",
-        "arti": "makan (kamus)",
-        "alasan": "Salah. Tanpa ても kalimat tidak lengkap."
+        "arti": "makan",
+        "alasan": "Salah."
       }
-    ],
-    "opt_note": [
-      "食べない",
-      "食べても。たべても",
-      "たべる"
-    ],
-    "kunci_id": "食べても。たべても",
-    "salah": "Pilihan lain tidak cocok dengan konteks soal atau kunci jawaban resmi.",
-    "sec_no": 11
+    ]
   },
   {
-    "no": 24,
-    "section": "SESI 2 : HYOUGEN",
-    "title": "A: 305 のへや です。。。。。。\nB:  こちらこそ ありがとうございます。",
-    "img": "",
-    "audio": "",
-    "options": [
-      {
-        "text": "おせわ に なります",
-        "img": ""
-      },
-      {
-        "text": "おせわ に あいます",
-        "img": ""
-      },
-      {
-        "text": "おせわ に なりました",
-        "img": ""
-      }
-    ],
-    "answer": 2,
-    "score": "0/4",
-    "trans": "A: Kamar 305 ......\nB: Sama-sama, terima kasih kembali.",
-    "trans_rom": "A: San-maru-go no heya desu ......\nB: Kochira koso arigatou gozaimasu.",
-    "mnn": "Hyougen",
-    "analisis": "[MNN Bab 1/Ungkapan Perpisahan Hotel/Asrama - お世話になりました] Saat keluar/berpamitan dari kamar 305, ungkapan terima kasih atas bantuan selama ini adalah 『お世話になりました』 (lampau), lalu B membalas 『こちらこそありがとうございます』.",
-    "opt_detail": [
-      {
-        "kana": "おせわになります [ お世話になります ]",
-        "rom": "osewa ni narimasu",
-        "arti": "mohon bantuannya (akan datang)",
-        "alasan": "Kurang tepat jika berpamitan selesai tinggal/menginap."
-      },
-      {
-        "kana": "おせわにあいます",
-        "rom": "osewa ni aimasu",
-        "arti": "tidak lazim",
-        "alasan": "Salah. Bukan kolokasi bahasa Jepang yang benar."
-      },
-      {
-        "kana": "おせわになりました [ お世話になりました ]",
-        "rom": "osewa ni narimashita",
-        "arti": "terima kasih atas bantuan Anda selama ini",
-        "alasan": "Tepat sekali. Bentuk lampau digunakan saat berterima kasih setelah selesai dibantu/menginap."
-      }
-    ],
-    "opt_note": [
-      "おせわ に なります",
-      "おせわ に あいます",
-      "おせわ に なりました"
-    ],
-    "kunci_id": "おせわ に なりました",
-    "salah": "Pilihan lain tidak cocok dengan konteks soal atau kunci jawaban resmi.",
-    "sec_no": 12
-  },
-  {
-    "no": 25,
+    "no": 26,
     "sec_no": 1,
     "section": "SESI 3 : CHOUKAI",
     "img": "",
@@ -1318,7 +1313,7 @@
     "explanation": "Dalam percakapan telepon, pria mengatakan posisinya sedang berada di minimarket (コンビニ / konbini), bukan di rumah sakit (病院) maupun bioskop (映画館)."
   },
   {
-    "no": 26,
+    "no": 27,
     "sec_no": 2,
     "section": "SESI 3 : CHOUKAI",
     "img": "",
@@ -1371,7 +1366,7 @@
     "explanation": "Oleh-oleh dari Hokkaido saat ini berada di bagasi mobil (車のトランク / kuruma no toranku), yaitu gambar A."
   },
   {
-    "no": 27,
+    "no": 28,
     "sec_no": 3,
     "section": "SESI 3 : CHOUKAI",
     "img": "",
@@ -1424,7 +1419,7 @@
     "explanation": "Oleh-oleh makanan dari Hokkaido yang dibahas adalah kue/cake (ケーキ), yaitu gambar A."
   },
   {
-    "no": 28,
+    "no": 29,
     "sec_no": 4,
     "section": "SESI 3 : CHOUKAI",
     "img": "",
@@ -1477,7 +1472,7 @@
     "explanation": "Saat piknik, wanita membawa makanan dan minuman di dalam tas pendingin (クーラーバッグ), yaitu gambar A."
   },
   {
-    "no": 29,
+    "no": 30,
     "sec_no": 5,
     "section": "SESI 3 : CHOUKAI",
     "img": "",
@@ -1530,7 +1525,7 @@
     "explanation": "Cara mengembalikan buku di perpustakaan adalah dengan menyerahkannya langsung kepada petugas di konter perpustakaan (図書館のカウンター), yaitu gambar A."
   },
   {
-    "no": 30,
+    "no": 31,
     "sec_no": 6,
     "section": "SESI 3 : CHOUKAI",
     "img": "",
@@ -1583,7 +1578,7 @@
     "explanation": "Kegiatan yang boleh dilakukan di perpustakaan adalah menggunakan komputer dan belajar dengan tenang (パソコンを使う・静かに勉強する), yaitu gambar B. Merokok (A) dan olahraga (C) dilarang."
   },
   {
-    "no": 31,
+    "no": 32,
     "sec_no": 7,
     "section": "SESI 3 : CHOUKAI",
     "img": "",
@@ -1636,7 +1631,7 @@
     "explanation": "Tujuan jalan-jalan wanita ke Kanagawa adalah Disneyland (gambar C), sedangkan piknik ke pantai (gambar B) adalah rencana Suzuki-san."
   },
   {
-    "no": 32,
+    "no": 33,
     "sec_no": 8,
     "section": "SESI 3 : CHOUKAI",
     "img": "",
@@ -1686,7 +1681,7 @@
     "explanation": "Password Wi-Fi yang disebutkan dalam audio adalah ABC5101 (pilihan A)."
   },
   {
-    "no": 33,
+    "no": 34,
     "sec_no": 9,
     "section": "SESI 3 : CHOUKAI",
     "img": "",
@@ -1736,7 +1731,7 @@
     "explanation": "Obat yang dibahas diminum 2 kali sehari, yaitu pada pagi dan malam hari (2回・朝と夜)."
   },
   {
-    "no": 34,
+    "no": 35,
     "sec_no": 10,
     "section": "SESI 3 : CHOUKAI",
     "img": "",
@@ -1786,7 +1781,7 @@
     "explanation": "Setelah minum obat berwarna putih, tidak boleh minum susu (牛乳 / gyuunyuu)."
   },
   {
-    "no": 35,
+    "no": 36,
     "sec_no": 11,
     "section": "SESI 3 : CHOUKAI",
     "img": "",
@@ -1836,7 +1831,7 @@
     "explanation": "Jumlah lembar yang difotokopi oleh pria dalam audio adalah 22 lembar (22枚)."
   },
   {
-    "no": 36,
+    "no": 37,
     "sec_no": 12,
     "section": "SESI 3 : CHOUKAI",
     "img": "",
@@ -1886,7 +1881,7 @@
     "explanation": "Tempat fotokopi buka sampai sebelum pukul 4:30 sore (4時半前まで)."
   },
   {
-    "no": 37,
+    "no": 38,
     "sec_no": 1,
     "section": "SESI 4 : DOKKAI",
     "img": "assets/k4_img_5.jpg",
@@ -1936,7 +1931,7 @@
     ]
   },
   {
-    "no": 38,
+    "no": 39,
     "sec_no": 2,
     "section": "SESI 4 : DOKKAI",
     "img": "assets/k4_img_5.jpg",
@@ -1986,7 +1981,7 @@
     ]
   },
   {
-    "no": 39,
+    "no": 40,
     "sec_no": 3,
     "section": "SESI 4 : DOKKAI",
     "img": "assets/k4_img_4.png",
@@ -2036,7 +2031,7 @@
     ]
   },
   {
-    "no": 40,
+    "no": 41,
     "sec_no": 4,
     "section": "SESI 4 : DOKKAI",
     "img": "assets/k4_img_4.png",
@@ -2086,7 +2081,7 @@
     ]
   },
   {
-    "no": 41,
+    "no": 42,
     "sec_no": 5,
     "section": "SESI 4 : DOKKAI",
     "img": "assets/k4_img_3.jpg",
@@ -2136,7 +2131,7 @@
     ]
   },
   {
-    "no": 42,
+    "no": 43,
     "sec_no": 6,
     "section": "SESI 4 : DOKKAI",
     "img": "assets/k4_img_3.jpg",
@@ -2186,7 +2181,7 @@
     ]
   },
   {
-    "no": 43,
+    "no": 44,
     "sec_no": 7,
     "section": "SESI 4 : DOKKAI",
     "img": "assets/k4_img_2.jpg",
@@ -2236,7 +2231,7 @@
     ]
   },
   {
-    "no": 44,
+    "no": 45,
     "sec_no": 8,
     "section": "SESI 4 : DOKKAI",
     "img": "assets/k4_img_2.jpg",
@@ -2286,7 +2281,7 @@
     ]
   },
   {
-    "no": 45,
+    "no": 46,
     "sec_no": 9,
     "section": "SESI 4 : DOKKAI",
     "img": "assets/k4_img_1.jpg",
@@ -2336,7 +2331,7 @@
     ]
   },
   {
-    "no": 46,
+    "no": 47,
     "sec_no": 10,
     "section": "SESI 4 : DOKKAI",
     "img": "assets/k4_img_1.jpg",
