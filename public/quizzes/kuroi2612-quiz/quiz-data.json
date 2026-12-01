@@ -1428,11 +1428,11 @@
     "title": "女: 日曜日の ピクニック 楽しみですね。\n男: そうですね。天気も 良さそうです。荷物は どうしますか？僕は テントと シートと 重いものを 持っていきます。\n女: わかりました。じゃあ 私は 食べ物や お皿、コップなどを 持っていきますね。\n男: ありがとう。助かります。\n\n【質問】女の人は 何を 持っていきますか。",
     "trans_rom": "Onna: Nichiyoubi no pikunikku tanoshimi desu ne.\nOtoko: Sou desu ne. Tenki mo yosasou desu. Nimotsu wa dou shimasu ka? Boku wa tento to shiito to omoi mono o motte ikimasu.\nOnna: Wakarimashita. Jaa watashi wa tabemono ya osara, koppu nado o motte ikimasu ne.\nOtoko: Arigatou. Tasukarimasu.\n\n[Shitsumon] Onna no hito wa nani o motte ikimasu ka.",
     "trans": "Wanita: Piknik hari Minggu nanti menyenangkan ya.\nPria: Benar. Cuacanya juga sepertinya bagus. Bagaimana dengan barang bawaan? Saya akan membawa tenda, tikar, dan barang-barang berat.\nWanita: Baik, mengerti. Kalau begitu saya akan membawa makanan, piring, gelas/cup, dan lain-lain ya.\nPria: Terima kasih. Sangat terbantu.\n\n[Pertanyaan] Apa yang dibawa oleh wanita saat piknik?",
-    "analisis": "[MNN Bab 10 - Menyimak Barang Bawaan (食べ物・お皿・コップ)] Pria membawa barang berat (tenda & tikar), sedangkan wanita membawa makanan, piring, dan gelas (お皿とコップ).",
+    "analisis": "Dalam dialog, wanita mengatakan akan membawa makanan, piring (お皿), gelas (コップ), dan lain-lain (食べ物や お皿、コップなどを 持っていきますね). Gambar C menampilkan piring dan gelas tersebut.",
     "options": [
       {
         "text": "食べ物・飲み物（クーラーバッグ）",
-        "is_correct": true,
+        "is_correct": false,
         "img": "assets/k3_img_12.jpg"
       },
       {
@@ -1442,34 +1442,34 @@
       },
       {
         "text": "お皿・コップ・スプーン",
-        "is_correct": false,
+        "is_correct": true,
         "img": "assets/k3_img_10.jpg"
       }
     ],
-    "answer": 0,
+    "answer": 2,
     "opt_detail": [
       {
-        "kana": "食べ物・お皿・コップ",
-        "rom": "tabemono, osara, koppu",
-        "arti": "makanan, piring, dan gelas/cup",
-        "alasan": "Tepat sekali. Sesuai ucapan wanita di audio."
-      },
-      {
-        "kana": "テントとシート",
-        "rom": "tento to shiito",
-        "arti": "tenda dan tikar",
-        "alasan": "Salah. Ini dibawa oleh pria."
-      },
-      {
-        "kana": "スプーンとフォーク",
-        "rom": "supuun to fooku",
-        "arti": "sendok dan garpu",
+        "kana": "食べ物・飲み物（クーラーバッグ）",
+        "rom": "tabemono / nomimono (kuuraa baggu)",
+        "arti": "tas pendingin makanan & minuman",
         "alasan": "Salah."
+      },
+      {
+        "kana": "レジャーシート",
+        "rom": "rejaa shiito",
+        "arti": "tikar piknik",
+        "alasan": "Salah. Tikar piknik (シート) dibawa oleh pria."
+      },
+      {
+        "kana": "お皿・コップ・スプーン",
+        "rom": "osara / koppu / supuun",
+        "arti": "piring, gelas, dan sendok",
+        "alasan": "Tepat sekali. Wanita menyebutkan akan membawa piring (お皿) dan gelas (コップ)."
       }
     ],
-    "kunci_id": "食べ物・お皿・コップ",
+    "kunci_id": "お皿・コップ・スプーン",
     "mnn": "Choukai",
-    "explanation": "Saat piknik, wanita membawa makanan dan minuman di dalam tas pendingin (クーラーバッグ), yaitu gambar A."
+    "explanation": "Wanita membawa piring dan gelas (お皿・コップ), yang ditunjukkan pada gambar C."
   },
   {
     "no": 30,
