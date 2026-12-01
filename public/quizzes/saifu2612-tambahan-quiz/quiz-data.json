@@ -1,0 +1,99 @@
+[
+  {
+    "no": 1,
+    "sec_no": 1,
+    "section": "SESI 2 : HYOUGEN",
+    "image": null,
+    "audio": "",
+    "title": "A: きょうは 天気が いいですね。\nB: （　　　　）。\nA: 一緒に さんぽしましょうか。\nB: ええ、さんぽしましょう。",
+    "trans_rom": "A: Kyou wa tenki ga ii desu ne.\nB: (Sou desu ne / Hontou desu ne).\nA: Issho ni sanpo shimashou ka.\nB: Ee, sanpo shimashou.",
+    "trans": "A: Hari ini cuacanya bagus ya.\nB: (Benar sekali ya).\nA: Bagaimana kalau kita jalan-jalan bersama?\nB: Ya, mari jalan-jalan.",
+    "analisis": "[MNN Bab 8/14 - Ungkapan Persetujuan Cuaca (そうですね)] Saat lawan bicara memuji cuaca hari ini (天気がいいですね), respons alami untuk menyetujui dan membuka ajakan jalan-jalan adalah 『そうですね』 (Benar sekali ya).",
+    "options": [
+      {
+        "text": "そうですね",
+        "is_correct": true
+      },
+      {
+        "text": "すみません",
+        "is_correct": false
+      },
+      {
+        "text": "おつかれさまです",
+        "is_correct": false
+      }
+    ],
+    "answer": 0,
+    "opt_detail": [
+      {
+        "kana": "そうですね",
+        "rom": "sou desu ne",
+        "arti": "benar sekali ya",
+        "alasan": "Tepat sekali. Ungkapan untuk menyetujui pendapat lawan bicara tentang cuaca."
+      },
+      {
+        "kana": "すみません",
+        "rom": "sumimasen",
+        "arti": "permisi / maaf",
+        "alasan": "Salah. Tidak cocok untuk merespons pujian cuaca."
+      },
+      {
+        "kana": "おつかれさまです",
+        "rom": "otsukaresama desu",
+        "arti": "terima kasih atas kerja kerasnya",
+        "alasan": "Salah. Diucapkan saat selesai bekerja."
+      }
+    ],
+    "kunci_id": "そうですね",
+    "mnn": "Hyougen"
+  },
+  {
+    "no": 2,
+    "sec_no": 1,
+    "section": "SESI 3 : CHOUKAI",
+    "image": null,
+    "audio": "",
+    "title": "女: あの人の お仕事は 何ですか。\n男: あの人は 高校の 先生ですよ。\n\n【質問】あの人の お仕事は 何ですか。",
+    "subTitle": "Apa pekerjaan orang tersebut?",
+    "trans_rom": "Onna: Ano hito no oshigoto wa nan desu ka.\nOtoko: Ano hito wa koukou no sensei desu yo.\n\n[Shitsumon] Ano hito no oshigoto wa nan desu ka.",
+    "trans": "Wanita: Pekerjaan orang itu apa ya?\nPria: Orang itu adalah guru SMA lho.\n\n[Pertanyaan] Apa pekerjaan orang tersebut?",
+    "analisis": "[MNN Bab 1 - Menyimak Profesi (先生 / せんせい)] Dalam percakapan menanyakan pekerjaan seseorang, pembicara pria menjawab bahwa orang tersebut adalah guru (先生 / sensei).",
+    "options": [
+      {
+        "text": "先生（せんせい）",
+        "is_correct": true
+      },
+      {
+        "text": "医者（いしゃ）",
+        "is_correct": false
+      },
+      {
+        "text": "会社員（かいしゃいん）",
+        "is_correct": false
+      }
+    ],
+    "answer": 0,
+    "opt_detail": [
+      {
+        "kana": "先生 [ せんせい ]",
+        "rom": "sensei",
+        "arti": "guru / pengajar",
+        "alasan": "Tepat sekali. Sesuai informasi dalam percakapan (先生)."
+      },
+      {
+        "kana": "医者 [ いしゃ ]",
+        "rom": "isha",
+        "arti": "dokter",
+        "alasan": "Salah. Bukan dokter."
+      },
+      {
+        "kana": "会社員 [ かいしゃいん ]",
+        "rom": "kaishain",
+        "arti": "karyawan perusahaan",
+        "alasan": "Salah. Bukan karyawan perusahaan."
+      }
+    ],
+    "kunci_id": "先生（せんせい）",
+    "mnn": "Choukai"
+  }
+]

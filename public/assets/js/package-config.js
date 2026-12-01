@@ -11,7 +11,12 @@ window.PAKET_CONFIG = {
           "nama": "SAIFU 2612",
           "slug": "saifu2612-quiz",
           "total": 48,
-          "ikon": "S"
+          "ikon": "S",
+          "soalTambahan": {
+            "nama": "Soal Tambahan",
+            "slug": "saifu2612-tambahan-quiz",
+            "total": 2
+          }
         },
         {
           "nama": "JITENSHA 2612",
