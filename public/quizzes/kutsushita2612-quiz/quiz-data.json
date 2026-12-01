@@ -8,18 +8,21 @@
     "options": [
       {
         "text": "辞書",
-        "img": ""
+        "img": "",
+        "is_correct": false
       },
       {
         "text": "靴",
-        "img": ""
+        "img": "",
+        "is_correct": false
       },
       {
         "text": "靴下  / くつした",
-        "img": ""
+        "img": "",
+        "is_correct": true
       }
     ],
-    "answer": 1,
+    "answer": 2,
     "score": "5/5",
     "trans": "Gambar menunjukkan kaus kaki (靴下 / くつした).",
     "trans_rom": "Kutsushita",
@@ -50,7 +53,7 @@
       "靴",
       "靴下  / くつした"
     ],
-    "kunci_id": "靴",
+    "kunci_id": "靴下  / くつした",
     "salah": "Pilihan lain tidak cocok dengan konteks soal atau kunci jawaban resmi.",
     "sec_no": 1
   },
