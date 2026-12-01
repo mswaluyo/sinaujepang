@@ -1887,11 +1887,15 @@
     "img": "assets/k4_img_5.jpg",
     "audio": "",
     "subTitle": "1. Olahraga apa yang pernah dilakukan sebelum ke Jepang?",
-    "title": "アリさんはスポーツが好きです。日本に行く前、よくバドミントンをしていました。サッカーも好きで、テレビで試合を見るのが楽しいです。最近、アリさんは日本でテニスを始めました。毎週水曜日と土曜日にテニスコートで練習しています。",
-    "trans_rom": "Ari-san wa supootsu ga suki desu. Nihon ni iku mae, yoku badominton o shite imashita. Sakkaa mo suki de, terebi de shiai o miru no ga tanoshii desu. Saikin, Ari-san wa Nihon de tenisu o hajimemashita. Maishuu suiyoubi to doyoubi ni tenisu kooto de renshuu shite imasu.",
-    "trans": "Ari suka olahraga. Sebelum pergi ke Jepang, dia sering bermain bulu tangkis (badminton). Dia juga suka sepak bola, dan senang menonton pertandingannya di TV. Akhir-akhir ini, Ari mulai bermain tenis di Jepang. Setiap minggu hari Rabu dan Sabtu dia berlatih di lapangan tenis.",
+    "title": "私は 日本に来る前、よく バドミントンを していました。友達と いっしょに 体育館へ 行って、週末に 練習していました。バドミントンを することが 好きで、試合にも 参加したことが あります。\n日本に 来てからは、テニスを 始めました。毎週 水曜日と 土曜日に テニスを しています。水曜日は 仕事のあとで、土曜日は 午前中に 友達と 練習します。\nテニスは まだ 上手ではありませんが、体を 動かすことが できるので、とても 楽しいです。これからも 続けたいと 思っています。",
+    "trans_rom": "Watashi wa Nihon ni kuru mae, yoku badominton o shite imashita. Tomodachi to issho ni taiikukan e itte, shuumatsu ni renshuu shite imashita. Badominton o suru koto ga suki de, shiai ni mo sanka shita koto ga arimasu.\nNihon ni kite kara wa, tenisu o hajimemashita. Maishuu suiyoubi to doyoubi ni tenisu o shite imasu. Suiyoubi wa shigoto no ato de, doyoubi wa gozenchuu ni tomodachi to renshuu shimasu.\nTenisu wa mada jouzu dewa arimasen ga, karada o ugokasu koto ga dekiru node, totemo tanoshii desu. Korekara mo tsuzuketai to omotte imasu.",
+    "trans": "Sebelum datang ke Jepang, saya sering bermain bulu tangkis (badminton). Saya pergi ke gedung olahraga bersama teman-teman dan berlatih di akhir pekan. Karena suka bermain badminton, saya juga pernah ikut pertandingan.\nSetelah datang ke Jepang, saya mulai bermain tenis. Setiap minggu hari Rabu dan Sabtu saya bermain tenis. Hari Rabu setelah kerja, dan hari Sabtu pagi saya berlatih bersama teman.\nSaya belum terlalu mahir bermain tenis, tetapi karena bisa menggerakkan tubuh, rasanya sangat menyenangkan. Ke depannya saya ingin terus melanjutkannya.",
     "analisis": "Sebelum pergi ke Jepang (日本に行く前), Ari sering bermain bulu tangkis (バドミントン).",
     "options": [
+      {
+        "text": "サッカー",
+        "is_correct": false
+      },
       {
         "text": "バドミントン",
         "is_correct": true
@@ -1899,34 +1903,30 @@
       {
         "text": "テニス",
         "is_correct": false
-      },
-      {
-        "text": "サッカー",
-        "is_correct": false
       }
     ],
-    "answer": 0,
+    "answer": 1,
     "kunci_id": "バドミントン",
     "mnn": "Dokkai",
-    "explanation": "Dalam teks tertulis: 日本に行く前、よくバドミントンをしていました (Sebelum ke Jepang, sering bermain badminton).",
+    "explanation": "Dalam teks tertulis: 私は日本に来る前、よくバドミントンをしていました (Sebelum datang ke Jepang, sering bermain badminton).",
     "opt_detail": [
+      {
+        "kana": "サッカー",
+        "rom": "sakkaa",
+        "arti": "sepak bola",
+        "alasan": "Salah. Tidak disebutkan dalam bacaan."
+      },
       {
         "kana": "バドミントン",
         "rom": "badominton",
         "arti": "bulu tangkis",
-        "alasan": "Tepat sekali. Sebelum ke Jepang, Ari sering bermain badminton."
+        "alasan": "Tepat sekali. Tertulis 私は日本に来る前、よくバドミントンをしていました."
       },
       {
         "kana": "テニス",
         "rom": "tenisu",
         "arti": "tenis",
-        "alasan": "Salah. Tenis baru dimulai setelah di Jepang."
-      },
-      {
-        "kana": "サッカー",
-        "rom": "sakkaa",
-        "arti": "sepak bola",
-        "alasan": "Salah. Sepak bola hanya ditonton di TV."
+        "alasan": "Salah. Tenis baru dimulai setelah datang ke Jepang."
       }
     ]
   },
@@ -1937,9 +1937,9 @@
     "img": "assets/k4_img_5.jpg",
     "audio": "",
     "subTitle": "2. Seminggu berapa kali bermain tenis?",
-    "title": "アリさんはスポーツが好きです。日本に行く前、よくバドミントンをしていました。サッカーも好きで、テレビで試合を見るのが楽しいです。最近、アリさんは日本でテニスを始めました。毎週水曜日と土曜日にテニスコートで練習しています。",
-    "trans_rom": "Ari-san wa supootsu ga suki desu. Nihon ni iku mae, yoku badominton o shite imashita. Sakkaa mo suki de, terebi de shiai o miru no ga tanoshii desu. Saikin, Ari-san wa Nihon de tenisu o hajimemashita. Maishuu suiyoubi to doyoubi ni tenisu kooto de renshuu shite imasu.",
-    "trans": "Ari suka olahraga. Sebelum pergi ke Jepang, dia sering bermain bulu tangkis (badminton). Dia juga suka sepak bola, dan senang menonton pertandingannya di TV. Akhir-akhir ini, Ari mulai bermain tenis di Jepang. Setiap minggu hari Rabu dan Sabtu dia berlatih di lapangan tenis.",
+    "title": "私は 日本に来る前、よく バドミントンを していました。友達と いっしょに 体育館へ 行って、週末に 練習していました。バドミントンを することが 好きで、試合にも 参加したことが あります。\n日本に 来てからは、テニスを 始めました。毎週 水曜日と 土曜日に テニスを しています。水曜日は 仕事のあとで、土曜日は 午前中に 友達と 練習します。\nテニスは まだ 上手ではありませんが、体を 動かすことが できるので、とても 楽しいです。これからも 続けたいと 思っています。",
+    "trans_rom": "Watashi wa Nihon ni kuru mae, yoku badominton o shite imashita. Tomodachi to issho ni taiikukan e itte, shuumatsu ni renshuu shite imashita. Badominton o suru koto ga suki de, shiai ni mo sanka shita koto ga arimasu.\nNihon ni kite kara wa, tenisu o hajimemashita. Maishuu suiyoubi to doyoubi ni tenisu o shite imasu. Suiyoubi wa shigoto no ato de, doyoubi wa gozenchuu ni tomodachi to renshuu shimasu.\nTenisu wa mada jouzu dewa arimasen ga, karada o ugokasu koto ga dekiru node, totemo tanoshii desu. Korekara mo tsuzuketai to omotte imasu.",
+    "trans": "Sebelum datang ke Jepang, saya sering bermain bulu tangkis (badminton). Saya pergi ke gedung olahraga bersama teman-teman dan berlatih di akhir pekan. Karena suka bermain badminton, saya juga pernah ikut pertandingan.\nSetelah datang ke Jepang, saya mulai bermain tenis. Setiap minggu hari Rabu dan Sabtu saya bermain tenis. Hari Rabu setelah kerja, dan hari Sabtu pagi saya berlatih bersama teman.\nSaya belum terlalu mahir bermain tenis, tetapi karena bisa menggerakkan tubuh, rasanya sangat menyenangkan. Ke depannya saya ingin terus melanjutkannya.",
     "analisis": "Ari berlatih tenis setiap hari Rabu dan Sabtu (毎週水曜日と土曜日), yaitu 2 kali seminggu.",
     "options": [
       {
