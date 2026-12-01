@@ -1384,22 +1384,22 @@
     "analisis": "[MNN Bab 10/26 - Menyimak Lokasi Penyimpanan (冷蔵庫に入れます)] Wanita meminta oleh-oleh makanan dari bagasi mobil dipindahkan ke dalam kulkas (冷蔵庫).",
     "options": [
       {
-        "text": "冷蔵庫（れいぞうこ）",
-        "is_correct": true,
+        "text": "車のトランク",
+        "is_correct": false,
         "img": "assets/k3_img_18.jpg"
       },
       {
-        "text": "車のトランク",
-        "is_correct": false,
+        "text": "冷蔵庫（れいぞうこ）",
+        "is_correct": true,
         "img": "assets/k3_img_17.jpg"
       },
       {
-        "text": "テーブルの上",
+        "text": "戸棚（とだな）",
         "is_correct": false,
         "img": "assets/k3_img_16.jpg"
       }
     ],
-    "answer": 0,
+    "answer": 1,
     "opt_detail": [
       {
         "kana": "冷蔵庫 [ れいぞうこ ]",
