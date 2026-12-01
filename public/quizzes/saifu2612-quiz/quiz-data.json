@@ -1572,39 +1572,39 @@
     "analisis": "Sesuaikan nomor pada gambar dengan penjelasan di audio c2.mp3.",
     "options": [
       {
-        "text": "1",
+        "text": "1. イルミネーション（Iluminasi malam）",
         "is_correct": true
       },
       {
-        "text": "2",
+        "text": "2. ショー・ライブ（Pertunjukan / Konser）",
         "is_correct": false
       },
       {
-        "text": "3",
+        "text": "3. お祭り（Festival tradisional）",
         "is_correct": false
       }
     ],
     "answer": 0,
-    "kunci_id": "1",
+    "kunci_id": "1. イルミネーション（Iluminasi malam）",
     "mnn": "Choukai",
-    "explanation": "Jawaban yang tepat adalah nomor 1.",
+    "explanation": "Dalam audio c2.mp3, wanita melihat iluminasi malam hari (夜のイルミネーションを見ました), yaitu gambar ①.",
     "opt_detail": [
       {
-        "kana": "1",
-        "rom": "ichi",
-        "arti": "1",
-        "alasan": "Tepat sekali."
+        "kana": "1. イルミネーション",
+        "rom": "irumineeshon",
+        "arti": "iluminasi / lampu hias malam",
+        "alasan": "Tepat sekali. Wanita melihat iluminasi malam hari."
       },
       {
-        "kana": "2",
-        "rom": "ni",
-        "arti": "2",
-        "alasan": "Salah."
+        "kana": "2. ショー・ライブ",
+        "rom": "shoo / raibu",
+        "arti": "pertunjukan / konser",
+        "alasan": "Salah. Wanita tidak sempat menonton pertunjukan."
       },
       {
-        "kana": "3",
-        "rom": "san",
-        "arti": "3",
+        "kana": "3. お祭り [ おまつり ]",
+        "rom": "omatsuri",
+        "arti": "festival tradisional",
         "alasan": "Salah."
       }
     ]
