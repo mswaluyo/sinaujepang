@@ -1321,835 +1321,594 @@
   },
   {
     "no": 25,
+    "sec_no": 1,
     "section": "SESI 3 : CHOUKAI",
-    "title": "男: 今度 友達と 金沢へ 旅行に 行くんです。どこか おすすめは ありますか？\n女: 金沢なら、有名な博物館が ありますよ。ぜひ 行ってみてください。\n男: 有名な博物館ですね。わかりました！\n\n【質問】金沢で どこへ 行くように 勧められましたか。",
     "img": "",
     "audio": "assets/c1.mp3",
+    "subTitle": "Di manakah posisi pria tersebut sekarang?",
+    "title": "女: もしもし、佐藤さん、今 どこに いますか？\n男: あ、田中さん。今は コンビニに いますよ。\n女: そうですか、どこか 行きましたか？\n男: はい、さっき 映画館で 映画を 見ました。\n女: いいですね。それから？\n男: これから 病院に 行きます。友達に 会いに 行きます。\n女: そうなんですね。気をつけてくださいね。\n\n【質問】男の人は 今 どこに いますか。",
+    "trans_rom": "Onna: Moshimoshi, Satou-san, ima doko ni imasu ka?\nOtoko: A, Tanaka-san. Ima wa konbini ni imasu yo.\nOnna: Sou desu ka, dokoka ikimashita ka?\nOtoko: Hai, sakki eigakan de eiga o mimashita.\nOnna: Ii desu ne. Sorekara?\nOtoko: Korekara byouin ni ikimasu. Tomodachi ni ai ni ikimasu.\nOnna: Sou nan desu ne. Ki o tsukete kudasai ne.\n\n[Shitsumon] Otoko no hito wa ima doko ni imasu ka.",
+    "trans": "Wanita: Halo, Satou-san, sekarang ada di mana?\nPria: Oh, Tanaka-san. Sekarang saya ada di konbini (minimarket).\nWanita: Begitu ya, tadi pergi ke suatu tempat?\nPria: Ya, tadi saya menonton film di bioskop.\nWanita: Bagus ya. Setelah itu?\nPria: Setelah ini saya mau pergi ke rumah sakit. Mau menjenguk teman.\nWanita: Oh begitu ya. Hati-hati di jalan ya.\n\n[Pertanyaan] Di manakah posisi pria itu sekarang?",
+    "analisis": "[MNN Bab 10 - Menyimak Lokasi Saat Ini (今はコンビニにいます)] Pria menjawab pertanyaan wanita tentang posisinya sekarang: 『今はコンビニにいますよ』 (Sekarang ada di minimarket).",
     "options": [
       {
-        "text": "有名な図書館。ゆうめいなとしょかん",
-        "img": ""
+        "text": "コンビニ",
+        "is_correct": true
       },
       {
-        "text": "有名な博物館 。ゆうめいな はくぶつかん",
-        "img": ""
+        "text": "えいがかん（映画館）",
+        "is_correct": false
       },
       {
-        "text": "有名な海  。ゆうめいな うみ",
-        "img": ""
+        "text": "びょういん（病院）",
+        "is_correct": false
       }
     ],
-    "answer": 1,
-    "score": "4/4",
-    "trans": "Pria: Nanti saya mau berwisata ke Kanazawa bersama teman. Apakah ada tempat rekomendasi?\nWanita: Kalau Kanazawa, ada museum terkenal lho. Silakan coba kunjungi.\nPria: Museum terkenal ya. Baik, mengerti!\n\n[Pertanyaan] Tempat mana yang disarankan untuk dikunjungi di Kanazawa?",
-    "trans_rom": "Otoko: Kondo tomodachi to Kanazawa e ryokou ni iku n desu. Dokoka osusume wa arimasu ka?\nOnna: Kanazawa nara, yuumei na hakubutsukan ga arimasu yo. Zehi itte mite kudasai.\nOtoko: Yuumei na hakubutsukan desu ne. Wakarimashita!\n\n[Shitsumon] Kanazawa de doko e iku you ni susumeraremashita ka.",
-    "mnn": "Choukai",
-    "analisis": "[MNN Bab 26 - Menyimak Saran Tempat Wisata (Kanazawa)] Wanita menyarankan tempat terkenal di Kanazawa: 『金沢なら、有名な博物館がありますよ。ぜひ行ってみてください』 (Museum terkenal).",
+    "answer": 0,
     "opt_detail": [
       {
-        "kana": "有名な図書館 [ ゆうめいなとしょかん ]",
-        "rom": "yuumei na toshokan",
-        "arti": "perpustakaan terkenal",
-        "alasan": "Salah. Yang disarankan adalah museum, bukan perpustakaan."
+        "kana": "コンビニ",
+        "rom": "konbini",
+        "arti": "minimarket",
+        "alasan": "Tepat sekali. Saat menelepon, pria berada di konbini."
       },
       {
-        "kana": "有名な博物館 [ ゆうめいなはくぶつかん ]",
-        "rom": "yuumei na hakubutsukan",
-        "arti": "museum terkenal",
-        "alasan": "Tepat sekali. Sesuai rekomendasi wanita di dialog (有名な博物館)."
+        "kana": "映画館 [ えいがかん ]",
+        "rom": "eigakan",
+        "arti": "bioskop",
+        "alasan": "Salah. Bioskop adalah tempat yang dikunjungi sebelumnya (さっき)."
       },
       {
-        "kana": "有名な海 [ ゆうめいなうみ ]",
-        "rom": "yuumei na umi",
-        "arti": "laut/pantai terkenal",
-        "alasan": "Salah. Tidak disebutkan dalam saran wisata."
+        "kana": "病院 [ びょういん ]",
+        "rom": "byouin",
+        "arti": "rumah sakit",
+        "alasan": "Salah. Rumah sakit adalah tujuan berikutnya (これから)."
       }
     ],
-    "opt_note": [
-      "有名な図書館。ゆうめいなとしょかん",
-      "有名な博物館 。ゆうめいな はくぶつかん",
-      "有名な海  。ゆうめいな うみ"
-    ],
-    "kunci_id": "有名な博物館 。ゆうめいな はくぶつかん",
-    "salah": "Pilihan lain tidak cocok dengan konteks soal atau kunci jawaban resmi.",
-    "sec_no": 1,
-    "subTitle": "Tempat apa yang disarankan saat liburan ke Kanazawa?"
+    "kunci_id": "コンビニ",
+    "mnn": "Choukai"
   },
   {
     "no": 26,
+    "sec_no": 2,
     "section": "SESI 3 : CHOUKAI",
-    "title": "女: 佐藤さんは 今 どちらに いらっしゃいますか？\n男: 佐藤さんは 今 仕事で フィリピンに いますよ。\n女: そうですか、フィリピンですか。\n\n【質問】フィリピンに いるのは だれですか。",
     "img": "",
     "audio": "assets/c2-3.mp3",
+    "subTitle": "Oleh-oleh dari Hokkaido diletakkan di mana?",
+    "title": "女: すみません、ちょっと 頼みたいことが あるんですが。\n男: はい、なんですか。\n女: 昨日 北海道で お土産を 買いました。今 車の トランクに あります。\n男: そうですか。\n女: このお土産、食べ物なので 冷蔵庫に 入れてほしいです。\n男: わかりました。今 トランクから 出して 冷蔵庫に 入れますね。\n女: ありがとうございます。\n\n【質問】北海道の お土産は どこに 入れますか。",
+    "trans_rom": "Onna: Sumimasen, chotto tanomitai koto ga aru n desu ga.\nOtoko: Hai, nan desu ka.\nOnna: Kinou Hokkaidou de omiyage o kaimashita. Ima kuruma no toranku ni arimasu.\nOtoko: Sou desu ka.\nOnna: Kono omiyage, tabemono na node reizouko ni irete hoshii desu.\nOtoko: Wakarimashita. Ima toranku kara dashite reizouko ni iremasu ne.\nOnna: Arigatou gozaimasu.\n\n[Shitsumon] Hokkaidou no omiyage wa doko ni iremasu ka.",
+    "trans": "Wanita: Permisi, ada hal yang ingin saya minta tolong.\nPria: Ya, ada apa?\nWanita: Kemarin saya membeli oleh-oleh di Hokkaido. Sekarang ada di bagasi mobil.\nPria: Begitu ya.\nWanita: Oleh-oleh ini makanan, jadi saya ingin dimasukkan ke kulkas.\nPria: Baik, mengerti. Sekarang saya keluarkan dari bagasi dan masukkan ke kulkas ya.\nWanita: Terima kasih.\n\n[Pertanyaan] Oleh-oleh dari Hokkaido diletakkan di mana?",
+    "analisis": "[MNN Bab 10/26 - Menyimak Lokasi Penyimpanan (冷蔵庫に入れます)] Wanita meminta oleh-oleh makanan dari bagasi mobil dipindahkan ke dalam kulkas (冷蔵庫).",
     "options": [
       {
-        "text": "さとうさん",
-        "img": ""
+        "text": "冷蔵庫（れいぞうこ）",
+        "is_correct": true
       },
       {
-        "text": "やまださん",
-        "img": ""
+        "text": "車のトランク",
+        "is_correct": false
       },
       {
-        "text": "はなさん",
-        "img": ""
+        "text": "テーブルの上",
+        "is_correct": false
       }
     ],
     "answer": 0,
-    "score": "0/4",
-    "trans": "Wanita: Satou-san sekarang berada di mana ya?\nPria: Satou-san sekarang sedang berada di Filipina untuk urusan pekerjaan.\nWanita: Begitu ya, di Filipina.\n\n[Pertanyaan] Siapakah yang berada di Filipina?",
-    "trans_rom": "Onna: Satou-san wa ima dochira ni irasshaimasu ka?\nOtoko: Satou-san wa ima shigoto de Firipin ni imasu yo.\nOnna: Sou desu ka, Firipin desu ka.\n\n[Shitsumon] Firipin ni iru no wa dare desu ka.",
-    "mnn": "Choukai",
-    "analisis": "[MNN Bab 10 - Menyimak Keberadaan Orang (フィリピンにいます)] Pria menjawab pertanyaan tentang lokasi Satou-san: 『佐藤さんは今仕事でフィリピンにいますよ』.",
     "opt_detail": [
       {
-        "kana": "さとうさん [ 佐藤さん ]",
-        "rom": "Satou-san",
-        "arti": "Sdr. Satou",
-        "alasan": "Tepat sekali. Satou-san sedang bekerja di Filipina."
+        "kana": "冷蔵庫 [ れいぞうこ ]",
+        "rom": "reizouko",
+        "arti": "kulkas",
+        "alasan": "Tepat sekali. Karena makanan, diminta dimasukkan ke kulkas."
       },
       {
-        "kana": "やまださん [ 山田さん ]",
-        "rom": "Yamada-san",
-        "arti": "Sdr. Yamada",
-        "alasan": "Salah. Tidak disebut dalam percakapan."
+        "kana": "車のトランク",
+        "rom": "kuruma no toranku",
+        "arti": "bagasi mobil",
+        "alasan": "Salah. Itu tempat awal sebelum dipindahkan."
       },
       {
-        "kana": "はなさん [ 花さん ]",
-        "rom": "Hana-san",
-        "arti": "Sdri. Hana",
-        "alasan": "Salah. Tidak disebut dalam percakapan."
+        "kana": "テーブルの上",
+        "rom": "teeburu no ue",
+        "arti": "atas meja",
+        "alasan": "Salah."
       }
     ],
-    "opt_note": [
-      "さとうさん",
-      "やまださん",
-      "はなさん"
-    ],
-    "kunci_id": "さとうさん",
-    "salah": "Pilihan lain tidak cocok dengan konteks soal atau kunci jawaban resmi.",
-    "sec_no": 2,
-    "subTitle": "Siapa yang sedang berada di negara Filipina?"
+    "kunci_id": "冷蔵庫（れいぞうこ）",
+    "mnn": "Choukai"
   },
   {
     "no": 27,
+    "sec_no": 3,
     "section": "SESI 3 : CHOUKAI",
-    "title": "女: もしもし、今 どこに いますか？\n男: 今、コンビニの前に いますよ。ここで 待っていますね。\n女: わかりました。すぐ 行きます。\n\n【質問】男の人は 今 どこに いますか。",
     "img": "",
     "audio": "assets/c2-3.mp3",
+    "subTitle": "Oleh-oleh dari Hokkaido tersebut berupa apa?",
+    "title": "女: このお土産、食べ物なので 冷蔵庫に 入れてほしいです。\n男: わかりました。今 トランクから 出して 冷蔵庫に 入れますね。\n\n【質問】北海道の お土産は 何ですか。",
+    "trans_rom": "Onna: Kono omiyage, tabemono na node reizouko ni irete hoshii desu.\nOtoko: Wakarimashita. Ima toranku kara dashite reizouko ni iremasu ne.\n\n[Shitsumon] Hokkaidou no omiyage wa nan desu ka.",
+    "trans": "Wanita: Oleh-oleh ini makanan, jadi saya ingin dimasukkan ke kulkas.\nPria: Baik, mengerti. Sekarang saya keluarkan dari bagasi dan masukkan ke kulkas ya.\n\n[Pertanyaan] Oleh-oleh dari Hokkaido tersebut berupa apa?",
+    "analisis": "[MNN Bab 6 - Menyimak Jenis Benda (食べ物)] Wanita menjelaskan alasan menaruh di kulkas: 『このお土産、食べ物なので』 (Karena oleh-oleh ini adalah makanan).",
     "options": [
       {
-        "text": "Depan konbini",
-        "img": "assets/3_img_30.jpg"
+        "text": "食べ物（たべもの）",
+        "is_correct": true
       },
       {
-        "text": "Disamping konbini",
-        "img": "assets/3_img_29.jpg"
+        "text": "飲み物（のみもの）",
+        "is_correct": false
       },
       {
-        "text": "Didalam konbini",
-        "img": "assets/3_img_28.jpg"
+        "text": "洋服（ようふく）",
+        "is_correct": false
       }
     ],
     "answer": 0,
-    "score": "4/4",
-    "trans": "Wanita: Halo, sekarang kamu ada di mana?\nPria: Sekarang saya ada di depan konbini (minimarket). Saya tunggu di sini ya.\nWanita: Mengerti. Saya segera ke sana.\n\n[Pertanyaan] Di manakah posisi pria itu sekarang?",
-    "trans_rom": "Onna: Moshimoshi, ima doko ni imasu ka?\nOtoko: Ima, konbini no mae ni imasu yo. Koko de matte imasu ne.\nOnna: Wakarimashita. Sugu ikimasu.\n\n[Shitsumon] Otoko no hito wa ima doko ni imasu ka.",
-    "mnn": "Choukai",
-    "analisis": "[MNN Bab 10 - Menyimak Posisi Tempat (コンビニの前)] Pria menjelaskan posisinya di telepon: 『今、コンビニの前にいますよ』 (Sekarang ada di depan minimarket/konbini).",
     "opt_detail": [
       {
-        "kana": "Depan konbini",
-        "rom": "konbini no mae",
-        "arti": "di depan minimarket",
-        "alasan": "Tepat sekali. コンビニの前 berarti di depan konbini."
+        "kana": "食べ物 [ たべもの ]",
+        "rom": "tabemono",
+        "arti": "makanan",
+        "alasan": "Tepat sekali. Wanita menyebut oleh-oleh tersebut adalah makanan (食べ物)."
       },
       {
-        "kana": "Disamping konbini",
-        "rom": "konbini no tonari/yoko",
-        "arti": "di samping minimarket",
-        "alasan": "Salah. Bukan di samping."
+        "kana": "飲み物 [ のみもの ]",
+        "rom": "nomimono",
+        "arti": "minuman",
+        "alasan": "Salah."
       },
       {
-        "kana": "Didalam konbini",
-        "rom": "konbini no naka",
-        "arti": "di dalam minimarket",
-        "alasan": "Salah. Bukan di dalam."
+        "kana": "洋服 [ ようふく ]",
+        "rom": "youfuku",
+        "arti": "pakaian",
+        "alasan": "Salah."
       }
     ],
-    "opt_note": [
-      "Depan konbini",
-      "Disamping konbini",
-      "Didalam konbini"
-    ],
-    "kunci_id": "Depan konbini",
-    "salah": "Pilihan lain tidak cocok dengan konteks soal atau kunci jawaban resmi.",
-    "sec_no": 3,
-    "subTitle": "Di manakah posisi pria tersebut saat ini?"
+    "kunci_id": "食べ物（たべもの）",
+    "mnn": "Choukai"
   },
   {
     "no": 28,
+    "sec_no": 4,
     "section": "SESI 3 : CHOUKAI",
-    "title": "男: 今度の 花見の ピクニック、何を 持っていきますか？\n女: 私は コップと お皿を 持っていきますね。\n男: ありがとうございます。助かります。\n\n【質問】女の人は 何を 持っていきますか。",
     "img": "",
     "audio": "assets/c4.mp3",
+    "subTitle": "Saat piknik, wanita membawa barang apa saja?",
+    "title": "女: 日曜日の ピクニック 楽しみですね。\n男: そうですね。天気も 良さそうです。荷物は どうしますか？僕は テントと シートと 重いものを 持っていきます。\n女: わかりました。じゃあ 私は 食べ物や お皿、コップなどを 持っていきますね。\n男: ありがとう。助かります。\n\n【質問】女の人は 何を 持っていきますか。",
+    "trans_rom": "Onna: Nichiyoubi no pikunikku tanoshimi desu ne.\nOtoko: Sou desu ne. Tenki mo yosasou desu. Nimotsu wa dou shimasu ka? Boku wa tento to shiito to omoi mono o motte ikimasu.\nOnna: Wakarimashita. Jaa watashi wa tabemono ya osara, koppu nado o motte ikimasu ne.\nOtoko: Arigatou. Tasukarimasu.\n\n[Shitsumon] Onna no hito wa nani o motte ikimasu ka.",
+    "trans": "Wanita: Piknik hari Minggu nanti menyenangkan ya.\nPria: Benar. Cuacanya juga sepertinya bagus. Bagaimana dengan barang bawaan? Saya akan membawa tenda, tikar, dan barang-barang berat.\nWanita: Baik, mengerti. Kalau begitu saya akan membawa makanan, piring, gelas/cup, dan lain-lain ya.\nPria: Terima kasih. Sangat terbantu.\n\n[Pertanyaan] Apa yang dibawa oleh wanita saat piknik?",
+    "analisis": "[MNN Bab 10 - Menyimak Barang Bawaan (食べ物・お皿・コップ)] Pria membawa barang berat (tenda & tikar), sedangkan wanita membawa makanan, piring, dan gelas (お皿とコップ).",
     "options": [
       {
-        "text": "スプーン と おさら",
-        "img": "assets/3_img_27.png"
+        "text": "食べ物・お皿・コップ",
+        "is_correct": true
       },
       {
-        "text": "マグ とおさら",
-        "img": "assets/3_img_26.png"
+        "text": "テントとシート",
+        "is_correct": false
       },
       {
-        "text": "カップとおさら",
-        "img": "assets/3_img_25.png"
+        "text": "スプーンとフォーク",
+        "is_correct": false
       }
     ],
-    "answer": 2,
-    "score": "0/5",
-    "trans": "Pria: Untuk piknik melihat bunga (hanami) nanti, kamu mau bawa apa?\nWanita: Saya akan membawa gelas/cup dan piring ya.\nPria: Terima kasih. Sangat terbantu.\n\n[Pertanyaan] Apa yang dibawa oleh wanita tersebut?",
-    "trans_rom": "Otoko: Kondo no hanami no pikunikku, nani o motte ikimasu ka?\nOnna: Watashi wa koppu to osara o motte ikimasu ne.\nOtoko: Arigatou gozaimasu. Tasukarimasu.\n\n[Shitsumon] Onna no hito wa nani o motte ikimasu ka.",
-    "mnn": "Choukai",
-    "analisis": "[MNN Bab 6 - Menyimak Barang Bawaan Piknik (コップとお皿)] Wanita menyatakan barang yang ia bawa untuk acara Hanami: 『私はコップとお皿を持っていきますね』 (gelas/cup dan piring).",
+    "answer": 0,
     "opt_detail": [
       {
-        "kana": "スプーンとおさら",
-        "rom": "supuun to osara",
-        "arti": "sendok dan piring",
-        "alasan": "Salah. Tidak membawa sendok."
+        "kana": "食べ物・お皿・コップ",
+        "rom": "tabemono, osara, koppu",
+        "arti": "makanan, piring, dan gelas/cup",
+        "alasan": "Tepat sekali. Sesuai ucapan wanita di audio."
       },
       {
-        "kana": "マグとおさら",
-        "rom": "magu to osara",
-        "arti": "mug dan piring",
-        "alasan": "Salah. Yang dibawa adalah cup/gelas plastik (コップ/カップ), bukan mug."
+        "kana": "テントとシート",
+        "rom": "tento to shiito",
+        "arti": "tenda dan tikar",
+        "alasan": "Salah. Ini dibawa oleh pria."
       },
       {
-        "kana": "カップとおさら",
-        "rom": "kappu to osara",
-        "arti": "gelas/cup dan piring",
-        "alasan": "Tepat sekali. Sesuai ucapan wanita (コップとお皿)."
+        "kana": "スプーンとフォーク",
+        "rom": "supuun to fooku",
+        "arti": "sendok dan garpu",
+        "alasan": "Salah."
       }
     ],
-    "opt_note": [
-      "スプーン と おさら",
-      "マグ とおさら",
-      "カップとおさら"
-    ],
-    "kunci_id": "カップとおさら",
-    "salah": "Pilihan lain tidak cocok dengan konteks soal atau kunci jawaban resmi.",
-    "sec_no": 4,
-    "subTitle": "Barang apa yang dibawa oleh wanita untuk piknik melihat bunga (Hanami)?"
+    "kunci_id": "食べ物・お皿・コップ",
+    "mnn": "Choukai"
   },
   {
     "no": 29,
+    "sec_no": 5,
     "section": "SESI 3 : CHOUKAI",
-    "title": "女: 神奈川へ 行ったとき、どこへ 行きましたか？\n男: 夜、お祭りのような 公園に 行きました。とても にぎやかで 楽しかったです。\n\n【質問】男の人は 神奈川で どこへ 行きましたか。",
     "img": "",
     "audio": "assets/c5-6.mp3",
+    "subTitle": "Bagaimana cara mengembalikan buku atau CD yang dipinjam di perpustakaan?",
+    "title": "案内: こんにちは。初めて この図書館を 使う方に ルールを 説明します。本や CDを 借りるときは 必ず カウンターへ 手続きを してください。そして、使い終わったら 借りたものは 必ず 図書館の人に 戻してください。\n\n【質問】CDは どうやって 返しますか。",
+    "trans_rom": "Annai: Konnichiwa. Hajimete kono toshokan o tsukau kata ni ruuru o setsumei shimasu. Hon ya shiidii o kariru toki wa kanarazu kauntaa e tetsuzuki o shite kudasai. Soshite, tsukaiowattara karita mono wa kanarazu toshokan no hito ni modoshite kudasai.\n\n[Shitsumon] Shiidii wa douyatte kaeshimasu ka.",
+    "trans": "Petugas: Halo. Saya akan menjelaskan aturan bagi yang baru pertama kali menggunakan perpustakaan ini. Saat meminjam buku atau CD, pastikan mengurus prosedur di konter. Lalu setelah selesai digunakan, barang yang dipinjam wajib dikembalikan kepada petugas perpustakaan.\n\n[Pertanyaan] Bagaimana cara mengembalikan CD?",
+    "analisis": "[MNN Bab 14/26 - Menyimak Aturan Perpustakaan (図書館の人に戻す)] Pengumuman menyebutkan bahwa buku/CD yang sudah selesai dipakai harus dikembalikan langsung kepada petugas perpustakaan (図書館の人 / カウンター).",
     "options": [
       {
-        "text": "Stadion bola",
-        "img": "assets/3_img_24.jpg"
+        "text": "図書館の人（カウンター）に戻す",
+        "is_correct": true
       },
       {
-        "text": "Taman seperti pasar malam",
-        "img": "assets/3_img_23.jpg"
+        "text": "ポストに入れる",
+        "is_correct": false
       },
       {
-        "text": "Gunung fujisan",
-        "img": "assets/3_img_22.jpg"
+        "text": "オンラインで返す",
+        "is_correct": false
       }
     ],
-    "answer": 1,
-    "score": "0/5",
-    "trans": "Wanita: Waktu pergi ke Kanagawa, kamu pergi ke mana?\nPria: Malam harinya saya pergi ke taman yang ramai seperti pasar malam/festival. Sangat meriah dan menyenangkan.\n\n[Pertanyaan] Ke mana pria itu pergi saat di Kanagawa?",
-    "trans_rom": "Onna: Kanagawa e itta toki, doko e ikimashita ka?\nOtoko: Yoru, omatsuri no you na kouen ni ikimashita. Totemo nigiyaka de tanoshikatta desu.\n\n[Shitsumon] Otoko no hito wa Kanagawa de doko e ikimashita ka.",
-    "mnn": "Choukai",
-    "analisis": "[MNN Bab 5/8 - Menyimak Pengalaman Tempat (お祭りのような公園)] Pria bercerita pergi ke taman yang ramai seperti pasar malam/festival saat malam hari di Kanagawa.",
+    "answer": 0,
     "opt_detail": [
       {
-        "kana": "Stadion bola",
-        "rom": "sakkaa sutajiamu",
-        "arti": "stadion sepak bola",
-        "alasan": "Salah. Tidak disebutkan stadion."
+        "kana": "図書館の人に戻す",
+        "rom": "toshokan no hito ni modosu",
+        "arti": "mengembalikan ke petugas perpustakaan",
+        "alasan": "Tepat sekali. Sesuai audio: 『必ず図書館の人に戻してください』."
       },
       {
-        "kana": "Taman seperti pasar malam",
-        "rom": "omatsuri no you na kouen",
-        "arti": "taman ramai seperti festival/pasar malam",
-        "alasan": "Tepat sekali. Sesuai deskripsi pria: 『お祭りのような公園』."
+        "kana": "ポストに入れる",
+        "rom": "posuto ni ireru",
+        "arti": "memasukkan ke kotak pengembalian",
+        "alasan": "Salah."
       },
       {
-        "kana": "Gunung fujisan",
-        "rom": "Fujisan",
-        "arti": "Gunung Fuji",
-        "alasan": "Salah. Tidak pergi ke Gunung Fuji."
+        "kana": "オンラインで返す",
+        "rom": "onrain de kaesu",
+        "arti": "mengembalikan secara online",
+        "alasan": "Salah."
       }
     ],
-    "opt_note": [
-      "Stadion bola",
-      "Taman seperti pasar malam",
-      "Gunung fujisan"
-    ],
-    "kunci_id": "Taman seperti pasar malam",
-    "salah": "Pilihan lain tidak cocok dengan konteks soal atau kunci jawaban resmi.",
-    "sec_no": 5,
-    "subTitle": "Ke mana pria itu pergi saat berada di Kanagawa?"
+    "kunci_id": "図書館の人（カウンター）に戻す",
+    "mnn": "Choukai"
   },
   {
     "no": 30,
+    "sec_no": 6,
     "section": "SESI 3 : CHOUKAI",
-    "title": "男: 神奈川で どこか 観光しましたか？\n女: はい、橋の近くにある 古いお城を 見に 行きました。\n\n【質問】女の人は どこへ 行きましたか。",
     "img": "",
     "audio": "assets/c5-6.mp3",
+    "subTitle": "Apa yang boleh dilakukan di perpustakaan?",
+    "title": "案内: まず、この図書館では 喧嘩や 騒がしいこと、そして タバコは 禁止です。静かに 勉強や 本を 読んでください。また、パソコンを 持ってきて 使うことは できます。\n\n【質問】図書館で 何を することが できますか。",
+    "trans_rom": "Annai: Mazu, kono toshokan de wa kenka ya sawagashii koto, soshite tabako wa kinshi desu. Shizuka ni benkyou ya hon o yonde kudasai. Mata, pasokon o motte kite tsukau koto wa dekimasu.\n\n[Shitsumon] Toshokan de nani o suru koto ga dekimasu ka.",
+    "trans": "Petugas: Pertama-tama, di perpustakaan ini dilarang bertengkar, berisik, dan merokok. Silakan belajar atau membaca buku dengan tenang. Selain itu, Anda boleh membawa dan menggunakan laptop (PC).\n\n[Pertanyaan] Apa yang boleh dilakukan di perpustakaan?",
+    "analisis": "[MNN Bab 18 - Menyimak Izin & Larangan (使うことができます)] Di perpustakaan dilarang berisik/merokok, tetapi diperbolehkan belajar/membaca dengan tenang dan membawa serta memakai laptop (パソコンを使う).",
     "options": [
       {
-        "text": "Kastil tua dan ada jembatan",
-        "img": "assets/3_img_21.jpg"
+        "text": "静かに勉強・本を読む・パソコンを使う",
+        "is_correct": true
       },
       {
-        "text": "Pantai",
-        "img": "assets/3_img_20.jpg"
+        "text": "友達と大声で話す",
+        "is_correct": false
       },
       {
-        "text": "Kebun buah",
-        "img": "assets/3_img_19.jpg"
+        "text": "タバコを吸う",
+        "is_correct": false
       }
     ],
     "answer": 0,
-    "score": "5/5",
-    "trans": "Pria: Apakah kamu berwisata ke suatu tempat di Kanagawa?\nWanita: Ya, saya pergi melihat kastil tua yang ada di dekat jembatan.\n\n[Pertanyaan] Tempat mana yang dikunjungi oleh wanita tersebut?",
-    "trans_rom": "Otoko: Kanagawa de dokoka kankou shimashita ka?\nOnna: Hai, hashi no chikaku ni aru furui oshiro o mi ni ikimashita.\n\n[Shitsumon] Onna no hito wa doko e ikimashita ka.",
-    "mnn": "Choukai",
-    "analisis": "[MNN Bab 10 - Menyimak Lokasi Wisata (橋の近くにある古いお城)] Wanita menceritakan tempat wisatanya di Kanagawa: 『橋の近くにある古いお城を見に行きました』 (kastil tua di dekat jembatan).",
     "opt_detail": [
       {
-        "kana": "Kastil tua dan ada jembatan",
-        "rom": "hashi no chikaku no furui oshiro",
-        "arti": "kastil tua di dekat jembatan",
-        "alasan": "Tepat sekali. Sesuai dengan gambar dan narasi wanita."
+        "kana": "静かに勉強・パソコンを使う",
+        "rom": "shizuka ni benkyou / pasokon o tsukau",
+        "arti": "belajar dengan tenang dan memakai laptop",
+        "alasan": "Tepat sekali. Sesuai informasi pada pengumuman perpustakaan."
       },
       {
-        "kana": "Pantai",
-        "rom": "umi / kaigan",
-        "arti": "pantai",
-        "alasan": "Salah. Tidak disebutkan pantai."
+        "kana": "大声で話す",
+        "rom": "oogoe de hanasu",
+        "arti": "berbicara keras-keras",
+        "alasan": "Salah. Berisik (騒がしいこと) dilarang."
       },
       {
-        "kana": "Kebun buah",
-        "rom": "kudamono-en",
-        "arti": "kebun buah",
-        "alasan": "Salah. Tidak disebutkan kebun buah."
+        "kana": "タバコを吸う",
+        "rom": "tabako o suu",
+        "arti": "merokok",
+        "alasan": "Salah. Merokok dilarang."
       }
     ],
-    "opt_note": [
-      "Kastil tua dan ada jembatan",
-      "Pantai",
-      "Kebun buah"
-    ],
-    "kunci_id": "Kastil tua dan ada jembatan",
-    "salah": "Pilihan lain tidak cocok dengan konteks soal atau kunci jawaban resmi.",
-    "sec_no": 6,
-    "subTitle": "Tempat wisata mana di Kanagawa yang dikunjungi oleh wanita?"
+    "kunci_id": "静かに勉強・本を読む・パソコンを使う",
+    "mnn": "Choukai"
   },
   {
     "no": 31,
+    "sec_no": 7,
     "section": "SESI 3 : CHOUKAI",
-    "title": "客: すみません、ここの Wi-Fi の パスワードを 教えてください。\n店員: はい、パスワードは「ABC5101」です。\n客: 「ABC5101」ですね。ありがとうございます。\n\n【質問】Wi-Fi の パスワードは 何ですか。",
     "img": "",
     "audio": "assets/c7.mp3",
+    "subTitle": "Ke mana wanita ingin pergi berlibur pada hari Sabtu depan?",
+    "title": "女: 鈴木さん、すみません。ちょっと お話が あります。\n男: はい。どうしましたか？\n女: 来週の 土曜日、休みを とって 神奈川に 行っても いいですか？\n男: 神奈川？何を しに 行きますか？\n女: ディズニーランドに 行きたいんです。ずっと 行きたかったから。\n男: いいですね。楽しそう。\n\n【質問】女の人は 休みの日 どこへ 行きたいですか。",
+    "trans_rom": "Onna: Suzuki-san, sumimasen. Chotto ohanashi ga arimasu.\nOtoko: Hai. Dou shimashita ka?\nOnna: Raishuu no doyoubi, yasumi o totte Kanagawa ni itte mo ii desu ka?\nOtoko: Kanagawa? Nani o shi ni ikimasu ka?\nOnna: Dizuniirando ni ikitai n desu. Zutto ikitakatta kara.\nOtoko: Ii desu ne. Tanoshisou.\n\n[Shitsumon] Onna no hito wa yasumi no hi doko e ikitai desu ka.",
+    "trans": "Wanita: Suzuki-san, permisi. Ada yang ingin saya bicarakan sebentar.\nPria: Ya, ada apa?\nWanita: Hari Sabtu minggu depan, bolehkah saya mengambil cuti untuk pergi?\nPria: Mau melakukan apa?\nWanita: Saya ingin pergi ke Disneyland. Karena sudah lama sekali ingin ke sana.\nPria: Bagus sekali ya. Terlihat menyenangkan.\n\n[Pertanyaan] Ke mana wanita tersebut ingin pergi saat hari libur?",
+    "analisis": "[MNN Bab 13/15 - Menyimak Tujuan Perjalanan (ディズニーランドに行きたい)] Wanita meminta izin libur hari Sabtu depan karena ingin pergi ke Disneyland (ディズニーランド).",
     "options": [
       {
-        "text": "ABC5101",
-        "img": ""
+        "text": "ディズニーランド",
+        "is_correct": true
       },
       {
-        "text": "ABC4021",
-        "img": ""
+        "text": "海（うみ）",
+        "is_correct": false
       },
       {
-        "text": "ABC5050",
-        "img": ""
+        "text": "山（やま）",
+        "is_correct": false
       }
     ],
     "answer": 0,
-    "score": "0/5",
-    "trans": "Pelanggan: Permisi, tolong beritahu password Wi-Fi di sini.\nPelayan: Baik, password-nya adalah 'ABC5101'.\nPelanggan: 'ABC5101' ya. Terima kasih.\n\n[Pertanyaan] Apa password Wi-Fi-nya?",
-    "trans_rom": "Kyaku: Sumimasen, koko no Waifai no pasuwaado o oshiete kudasai.\nTen'in: Hai, pasuwaado wa 'ABC5101' desu.\nKyaku: 'ABC5101' desu ne. Arigatou gozaimasu.\n\n[Shitsumon] Waifai no pasuwaado wa nan desu ka.",
-    "mnn": "Choukai",
-    "analisis": "[MNN Bab 4 - Menyimak Kode/Angka (パスワードは「ABC5101」)] Pelayan menyebutkan password Wi-Fi dengan jelas: 『ABC5101』.",
+    "opt_detail": [
+      {
+        "kana": "ディズニーランド",
+        "rom": "Dizuniirando",
+        "arti": "Disneyland",
+        "alasan": "Tepat sekali. Wanita menyatakan ingin pergi ke Disneyland."
+      },
+      {
+        "kana": "海 [ うみ ]",
+        "rom": "umi",
+        "arti": "pantai / laut",
+        "alasan": "Salah. Pantai adalah rencana Suzuki-san (pria), bukan wanita."
+      },
+      {
+        "kana": "山 [ やま ]",
+        "rom": "yama",
+        "arti": "gunung",
+        "alasan": "Salah."
+      }
+    ],
+    "kunci_id": "ディズニーランド",
+    "mnn": "Choukai"
+  },
+  {
+    "no": 32,
+    "sec_no": 8,
+    "section": "SESI 3 : CHOUKAI",
+    "img": "",
+    "audio": "",
+    "subTitle": "Apa kata sandi (password) Wi-Fi-nya?",
+    "title": "客: すみません、ここの Wi-Fi の パスワードを 教えてください。\n店員: はい、パスワードは「ABC5101」です。\n\n【質問】Wi-Fi の パスワードは 何ですか。",
+    "trans_rom": "Kyaku: Sumimasen, koko no Waifai no pasuwaado o oshiete kudasai.\nTen'in: Hai, pasuwaado wa 'ABC5101' desu.\n\n[Shitsumon] Waifai no pasuwaado wa nan desu ka.",
+    "trans": "Pelanggan: Permisi, tolong beritahu password Wi-Fi di sini.\nPelayan: Baik, password-nya adalah 'ABC5101'.\n\n[Pertanyaan] Apa password Wi-Fi-nya?",
+    "analisis": "[MNN Bab 4 - Menyimak Kode Password (ABC5101)] Pelayan menyebutkan password Wi-Fi adalah ABC5101.",
+    "options": [
+      {
+        "text": "ABC5101",
+        "is_correct": true
+      },
+      {
+        "text": "ABC4021",
+        "is_correct": false
+      },
+      {
+        "text": "ABC5050",
+        "is_correct": false
+      }
+    ],
+    "answer": 0,
     "opt_detail": [
       {
         "kana": "ABC5101",
         "rom": "ee bii shii go ichi zero ichi",
-        "arti": "kode password ABC5101",
-        "alasan": "Tepat sekali. Sesuai dengan kode yang disebutkan pelayan."
+        "arti": "ABC5101",
+        "alasan": "Tepat sekali sesuai kunci arsip."
       },
       {
         "kana": "ABC4021",
         "rom": "ee bii shii yon zero ni ichi",
-        "arti": "pengecoh kode",
-        "alasan": "Salah. Angkanya tidak sesuai."
+        "arti": "ABC4021",
+        "alasan": "Salah."
       },
       {
         "kana": "ABC5050",
         "rom": "ee bii shii go zero go zero",
-        "arti": "pengecoh kode",
-        "alasan": "Salah. Angkanya tidak sesuai."
+        "arti": "ABC5050",
+        "alasan": "Salah."
       }
-    ],
-    "opt_note": [
-      "ABC5101",
-      "ABC4021",
-      "ABC5050"
     ],
     "kunci_id": "ABC5101",
-    "salah": "Pilihan lain tidak cocok dengan konteks soal atau kunci jawaban resmi.",
-    "sec_no": 7,
-    "subTitle": "Apa kata sandi (password) Wi-Fi-nya?"
-  },
-  {
-    "no": 32,
-    "section": "SESI 3 : CHOUKAI",
-    "title": "客: すみません、借りた CD は どうやって 返せば いいですか？\n係員: オンラインで 返却の手続きが できますよ。\n客: オンラインですね。わかりました。\n\n【質問】CD は どうやって 返しますか。",
-    "img": "",
-    "audio": "",
-    "options": [
-      {
-        "text": "Lewat online",
-        "img": "assets/3_img_18.jpg"
-      },
-      {
-        "text": "Di uketsuke memegang CD",
-        "img": "assets/3_img_17.jpg"
-      }
-    ],
-    "answer": 0,
-    "score": "0/6",
-    "trans": "Pengunjung: Permisi, CD yang dipinjam bagaimana cara mengembalikannya?\nPetugas: Prosedur pengembaliannya bisa dilakukan secara online lho.\nPengunjung: Lewat online ya. Baik, mengerti.\n\n[Pertanyaan] Bagaimana cara mengembalikan CD-nya?",
-    "trans_rom": "Kyaku: Sumimasen, karita shiidii wa douyatte kaeseba ii desu ka?\nKakariin: Onrain de henkyaku no tetsuzuki ga dekimasu yo.\nKyaku: Onrain desu ne. Wakarimashita.\n\n[Shitsumon] Shiidii wa douyatte kaeshimasu ka.",
-    "mnn": "Choukai",
-    "analisis": "[MNN Bab 14/26 - Menyimak Prosedur Pengembalian (オンラインで返却)] Petugas menjelaskan cara mengembalikan CD: 『オンラインで返却の手続きができますよ』 (melalui online).",
-    "opt_detail": [
-      {
-        "kana": "Lewat online",
-        "rom": "onrain de",
-        "arti": "secara online",
-        "alasan": "Tepat sekali. Petugas mengarahkan pengembalian via online."
-      },
-      {
-        "kana": "Di uketsuke memegang CD",
-        "rom": "uketsuke de",
-        "arti": "di meja resepsionis",
-        "alasan": "Salah. Tidak harus diserahkan langsung ke resepsionis."
-      }
-    ],
-    "opt_note": [
-      "Lewat online",
-      "Di uketsuke memegang CD"
-    ],
-    "kunci_id": "Lewat online",
-    "salah": "Pilihan lain tidak cocok dengan konteks soal atau kunci jawaban resmi.",
-    "sec_no": 8,
-    "subTitle": "Bagaimana cara mengembalikan CD tersebut?"
+    "mnn": "Choukai"
   },
   {
     "no": 33,
+    "sec_no": 9,
     "section": "SESI 3 : CHOUKAI",
-    "title": "客: すみません、スタンプは 全部で 何枚 必要ですか？\n店員: 21枚 必要ですよ。\n\n【質問】スタンプは 何枚 必要ですか。",
     "img": "",
     "audio": "assets/c9-10.mp3",
+    "subTitle": "Berapa kali sehari obat berwarna biru harus diminum?",
+    "title": "医師: こちらは 青い薬です。1日に 2回、朝と 夜に 飲んでください。\n\n【質問】青い薬は 1日に 何回 飲みますか。",
+    "trans_rom": "Ishi: Kochira wa aoi kusuri desu. Ichinichi ni nikai, asa to yoru ni nonde kudasai.\n\n[Shitsumon] Aoi kusuri wa ichinichi ni nankai nomimasu ka.",
+    "trans": "Dokter: Ini adalah obat berwarna biru. Tolong diminum 2 kali sehari, pagi dan malam hari.\n\n[Pertanyaan] Berapa kali sehari obat biru diminum?",
+    "analisis": "[MNN Bab 11 - Menyimak Dosis Obat (1日に2回)] Dokter menginstruksikan obat biru diminum 2 kali sehari (朝と夜 = pagi dan malam).",
     "options": [
       {
-        "text": "２１枚",
-        "img": ""
+        "text": "2回（朝と夜）",
+        "is_correct": true
       },
       {
-        "text": "２２枚",
-        "img": ""
+        "text": "3回（食後）",
+        "is_correct": false
       },
       {
-        "text": "２３まい",
-        "img": ""
+        "text": "1回",
+        "is_correct": false
       }
     ],
     "answer": 0,
-    "score": "0/5",
-    "trans": "Pelanggan: Permisi, stempel/perangkonya total butuh berapa lembar?\nPelayan: Butuh 21 lembar lho.\n\n[Pertanyaan] Berapa lembar stempel yang diperlukan?",
-    "trans_rom": "Kyaku: Sumimasen, sutanpu wa zenbu de nanmai hitsuyou desu ka?\nTen'in: Nijuu-ichimai hitsuyou desu yo.\n\n[Shitsumon] Sutanpu wa nanmai hitsuyou desu ka.",
-    "mnn": "Choukai",
-    "analisis": "[MNN Bab 11 - Menyimak Jumlah Lembaran (21枚 / にじゅういちまい)] Pelayan menyatakan jumlah perangko/stempel yang dibutuhkan adalah 21 lembar (21枚).",
     "opt_detail": [
       {
-        "kana": "21枚 [ にじゅういちまい ]",
-        "rom": "nijuu-ichimai",
-        "arti": "21 lembar",
-        "alasan": "Tepat sekali. Sesuai pernyataan pelayan: 『21枚必要ですよ』."
+        "kana": "2回 [ にかい ]",
+        "rom": "nikai (asa to yoru)",
+        "arti": "2 kali sehari (pagi dan malam)",
+        "alasan": "Tepat sekali. Sesuai audio: 『1日に2回、朝と夜に飲んでください』."
       },
       {
-        "kana": "22枚 [ にじゅうにまい ]",
-        "rom": "nijuu-nimai",
-        "arti": "22 lembar",
-        "alasan": "Salah. Bukan 22 lembar."
+        "kana": "3回 [ さんかい ]",
+        "rom": "sankai (shokugo)",
+        "arti": "3 kali sehari (setelah makan)",
+        "alasan": "Salah. Dosis 3 kali sehari adalah untuk obat putih."
       },
       {
-        "kana": "23枚 [ にじゅうさんまい ]",
-        "rom": "nijuu-sanmai",
-        "arti": "23 lembar",
-        "alasan": "Salah. Bukan 23 lembar."
+        "kana": "1回 [ いっかい ]",
+        "rom": "ikkai",
+        "arti": "1 kali sehari",
+        "alasan": "Salah."
       }
     ],
-    "opt_note": [
-      "２１枚",
-      "２２枚",
-      "２３まい"
-    ],
-    "kunci_id": "２１枚",
-    "salah": "Pilihan lain tidak cocok dengan konteks soal atau kunci jawaban resmi.",
-    "sec_no": 9,
-    "subTitle": "Berapa lembar perangko (スタンプ) yang diperlukan?"
+    "kunci_id": "2回（朝と夜）",
+    "mnn": "Choukai"
   },
   {
     "no": 34,
+    "sec_no": 10,
     "section": "SESI 3 : CHOUKAI",
-    "title": "男: さっき 図書館に いましたね。何を していたんですか？\n女: 試験の 勉強のために、本を 読んでいました。\n\n【質問】女の人は 図書館で 何を していましたか。",
     "img": "",
     "audio": "assets/c9-10.mp3",
+    "subTitle": "Setelah minum obat berwarna putih, tidak boleh minum apa?",
+    "title": "医師: そして 白い薬は こちらです。1日に 3回 食後に 飲んでください。ただし 白い薬を 飲んだ後は 牛乳を 飲まないでください。\n患者: わかりました。ありがとうございます。\n\n【質問】白い薬を 飲んだ後、何を 飲んでは いけませんか。",
+    "trans_rom": "Ishi: Soshite shiroi kusuri wa kochira desu. Ichinichi ni sankai shokugo ni nonde kudasai. Tadashi shiroi kusuri o nonda ato wa gyuunyuu o nomanaide kudasai.\nKanja: Wakarimashita. Arigatou gozaimasu.\n\n[Shitsumon] Shiroi kusuri o nonda ato, nani o nonde wa ikemasen ka.",
+    "trans": "Dokter: Lalu ini adalah obat putih. Tolong diminum 3 kali sehari setelah makan. Namun, setelah minum obat putih jangan minum susu.\nPasien: Baik, mengerti. Terima kasih.\n\n[Pertanyaan] Setelah minum obat warna putih, tidak boleh minum apa?",
+    "analisis": "[MNN Bab 17 - Menyimak Larangan Medis (牛乳を飲まないでください)] Dokter melarang minum susu (牛乳 / ぎゅうにゅう) setelah meminum obat putih.",
     "options": [
       {
-        "text": "Membaca buku",
-        "img": "assets/3_img_16.jpg"
+        "text": "牛乳（ぎゅうにゅう）",
+        "is_correct": true
       },
-      {
-        "text": "Meminjam buku",
-        "img": "assets/3_img_15.jpg"
-      },
-      {
-        "text": "Bermain laptop",
-        "img": "assets/3_img_14.jpg"
-      }
-    ],
-    "answer": 0,
-    "score": "0/3",
-    "trans": "Pria: Tadi kamu ada di perpustakaan ya. Sedang melakukan apa?\nWanita: Untuk belajar ujian, saya tadi sedang membaca buku.\n\n[Pertanyaan] Apa yang dilakukan wanita di perpustakaan?",
-    "trans_rom": "Otoko: Sakki toshokan ni imashita ne. Nani o shite ita n desu ka?\nOnna: Shiken no benkyou no tame ni, hon o yonde imashita.\n\n[Shitsumon] Onna no hito wa toshokan de nani o shite imashita ka.",
-    "mnn": "Choukai",
-    "analisis": "[MNN Bab 14 - Menyimak Aktivitas (本を読んでいました)] Wanita menjelaskan kegiatannya di perpustakaan: 『試験の勉強のために、本を読んでいました』 (sedang membaca buku untuk belajar ujian).",
-    "opt_detail": [
-      {
-        "kana": "Membaca buku",
-        "rom": "hon o yonde imashita",
-        "arti": "membaca buku",
-        "alasan": "Tepat sekali. Sesuai jawaban wanita."
-      },
-      {
-        "kana": "Meminjam buku",
-        "rom": "hon o karimasu",
-        "arti": "meminjam buku",
-        "alasan": "Salah. Bukan meminjam buku."
-      },
-      {
-        "kana": "Bermain laptop",
-        "rom": "pasokon o tsukau",
-        "arti": "menggunakan laptop",
-        "alasan": "Salah. Tidak disebutkan laptop."
-      }
-    ],
-    "opt_note": [
-      "Membaca buku",
-      "Meminjam buku",
-      "Bermain laptop"
-    ],
-    "kunci_id": "Membaca buku",
-    "salah": "Pilihan lain tidak cocok dengan konteks soal atau kunci jawaban resmi.",
-    "sec_no": 10,
-    "subTitle": "Apa yang dilakukan wanita di perpustakaan?"
-  },
-  {
-    "no": 35,
-    "section": "SESI 3 : CHOUKAI",
-    "title": "客: すみません、コピー機は 何時まで 使えますか？\n係員: 4時50分までなら 使えますよ。\n\n【質問】コピーは 何時まで できますか。",
-    "img": "",
-    "audio": "assets/c11-12.mp3",
-    "options": [
-      {
-        "text": "Sesudah jam 4.50",
-        "img": ""
-      },
-      {
-        "text": "Jam 5 subuh",
-        "img": ""
-      },
-      {
-        "text": "Sebelum jam 4.30",
-        "img": ""
-      }
-    ],
-    "answer": 0,
-    "score": "0/7",
-    "trans": "Pengunjung: Permisi, mesin fotokopi bisa dipakai sampai jam berapa?\nPetugas: Bisa dipakai sampai pukul 4:50 sore.\n\n[Pertanyaan] Fotokopi bisa dilakukan sampai jam berapa?",
-    "trans_rom": "Kyaku: Sumimasen, kopiiki wa nanji made tsukaemasu ka?\nKakariin: Yoji gojuppun made nara tsukaemasu yo.\n\n[Shitsumon] Kopii wa nanji made dekimasu ka.",
-    "mnn": "Choukai",
-    "analisis": "[MNN Bab 4 - Menyimak Batas Waktu Jam (4時50分まで)] Petugas memberitahu jam operasional mesin fotokopi adalah sampai pukul 4:50 sore (4時50分まで).",
-    "opt_detail": [
-      {
-        "kana": "Sesudah jam 4.50",
-        "rom": "yoji gojuppun made",
-        "arti": "hingga pukul 4:50 (sesuai pilihan arsip)",
-        "alasan": "Tepat sekali. Angka jam kunci pada arsip adalah 4.50."
-      },
-      {
-        "kana": "Jam 5 subuh",
-        "rom": "gozen goji",
-        "arti": "pukul 5 pagi",
-        "alasan": "Salah. Bukan pukul 5 subuh."
-      },
-      {
-        "kana": "Sebelum jam 4.30",
-        "rom": "yoji han mae",
-        "arti": "sebelum pukul 4:30",
-        "alasan": "Salah. Batasnya adalah 4:50, bukan 4:30."
-      }
-    ],
-    "opt_note": [
-      "Sesudah jam 4.50",
-      "Jam 5 subuh",
-      "Sebelum jam 4.30"
-    ],
-    "kunci_id": "Sesudah jam 4.50",
-    "salah": "Pilihan lain tidak cocok dengan konteks soal atau kunci jawaban resmi.",
-    "sec_no": 11,
-    "subTitle": "Layanan fotokopi buka sampai pukul berapa?"
-  },
-  {
-    "no": 36,
-    "section": "SESI 3 : CHOUKAI",
-    "title": "医師: この 白い薬を 飲んだ後は、ジュースを 飲まないでください。\n患者: わかりました。ジュースは 飲みません。\n\n【質問】白い薬を 飲んだ後、何を 飲んでは いけませんか。",
-    "img": "",
-    "audio": "assets/c11-12.mp3",
-    "options": [
       {
         "text": "ジュース",
-        "img": "assets/3_img_13.jpg"
-      },
-      {
-        "text": "ぎゅうにゅう",
-        "img": "assets/3_img_12.jpg"
+        "is_correct": false
       },
       {
         "text": "コーヒー",
-        "img": "assets/3_img_11.jpg"
+        "is_correct": false
       }
     ],
     "answer": 0,
-    "score": "4/4",
-    "trans": "Dokter: Setelah minum obat putih ini, jangan minum jus ya.\nPasien: Baik, mengerti. Saya tidak akan minum jus.\n\n[Pertanyaan] Setelah minum obat warna putih, tidak boleh minum apa?",
-    "trans_rom": "Ishi: Kono shiroi kusuri o nonda ato wa, juusu o nomanaide kudasai.\nKanja: Wakarimashita. Juusu wa nomimasen.\n\n[Shitsumon] Shiroi kusuri o nonda ato, nani o nonde wa ikemasen ka.",
-    "mnn": "Choukai",
-    "analisis": "[MNN Bab 17 - Menyimak Larangan Medis (ジュースを飲まないでください)] Dokter melarang pasien minum jus setelah minum obat putih: 『白い薬を飲んだ後は、ジュースを飲まないでください』.",
     "opt_detail": [
+      {
+        "kana": "牛乳 [ ぎゅうにゅう ]",
+        "rom": "gyuunyuu",
+        "arti": "susu sapi",
+        "alasan": "Tepat sekali. Dokter melarang minum susu setelah minum obat putih."
+      },
       {
         "kana": "ジュース",
         "rom": "juusu",
         "arti": "jus",
-        "alasan": "Tepat sekali. Dokter secara jelas melarang minum jus (ジュース)."
-      },
-      {
-        "kana": "ぎゅうにゅう [ 牛乳 ]",
-        "rom": "gyuunyuu",
-        "arti": "susu sapi",
-        "alasan": "Salah. Tidak disebutkan susu."
+        "alasan": "Salah."
       },
       {
         "kana": "コーヒー",
         "rom": "koohii",
         "arti": "kopi",
-        "alasan": "Salah. Tidak disebutkan kopi."
+        "alasan": "Salah."
       }
     ],
-    "opt_note": [
-      "ジュース",
-      "ぎゅうにゅう",
-      "コーヒー"
+    "kunci_id": "牛乳（ぎゅうにゅう）",
+    "mnn": "Choukai"
+  },
+  {
+    "no": 35,
+    "sec_no": 11,
+    "section": "SESI 3 : CHOUKAI",
+    "img": "",
+    "audio": "assets/c11-12.mp3",
+    "subTitle": "Berapa lembar yang difotokopi oleh pria?",
+    "title": "店員: いらっしゃいませ。今日は どうなさいますか？\n客: こんにちは。コピーを お願いします。22枚 お願いします。\n店員: かしこまりました。\n\n【質問】何枚 コピーしますか。",
+    "trans_rom": "Ten'in: Irasshaimase. Kyou wa dou nasaimasu ka?\nKyaku: Konnichiwa. Kopii o onegai shimasu. Nijuu-nimai onegai shimasu.\nTen'in: Kashikomarimashita.\n\n[Shitsumon] Nanmai kopii shimasu ka.",
+    "trans": "Pelayan: Selamat datang. Ada yang bisa dibantu hari ini?\nPelanggan: Halo. Saya mau fotokopi. Tolong 22 lembar ya.\nPelayan: Baik, saya mengerti.\n\n[Pertanyaan] Berapa lembar yang difotokopi?",
+    "analisis": "[MNN Bab 11 - Menyimak Jumlah Lembaran (22枚)] Pelanggan meminta fotokopi sebanyak 22 lembar (22枚 / にじゅうにまい).",
+    "options": [
+      {
+        "text": "22枚",
+        "is_correct": true
+      },
+      {
+        "text": "21枚",
+        "is_correct": false
+      },
+      {
+        "text": "23枚",
+        "is_correct": false
+      }
     ],
-    "kunci_id": "ジュース",
-    "salah": "Pilihan lain tidak cocok dengan konteks soal atau kunci jawaban resmi.",
+    "answer": 0,
+    "opt_detail": [
+      {
+        "kana": "22枚 [ にじゅうにまい ]",
+        "rom": "nijuu-nimai",
+        "arti": "22 lembar",
+        "alasan": "Tepat sekali. Sesuai permintaan pelanggan di audio: 『22枚お願いします』."
+      },
+      {
+        "kana": "21枚 [ にじゅういちまい ]",
+        "rom": "nijuu-ichimai",
+        "arti": "21 lembar",
+        "alasan": "Salah."
+      },
+      {
+        "kana": "23枚 [ にじゅうさんまい ]",
+        "rom": "nijuu-sanmai",
+        "arti": "23 lembar",
+        "alasan": "Salah."
+      }
+    ],
+    "kunci_id": "22枚",
+    "mnn": "Choukai"
+  },
+  {
+    "no": 36,
     "sec_no": 12,
-    "subTitle": "Setelah minum obat warna putih, tidak boleh minum apa?"
+    "section": "SESI 3 : CHOUKAI",
+    "img": "",
+    "audio": "assets/c11-12.mp3",
+    "subTitle": "Sampai jam berapa toko fotokopi buka?",
+    "title": "客: 何時まで お店は 開いていますか？\n店員: 4時半前まで 開いています。\n客: そうですか。ありがとうございます。\n\n【質問】お店は 何時まで 開いていますか。",
+    "trans_rom": "Kyaku: Nanji made omise wa aite imasu ka?\nTen'in: Yoji han mae made aite imasu.\nKyaku: Sou desu ka. Arigatou gozaimasu.\n\n[Shitsumon] Omise wa nanji made aite imasu ka.",
+    "trans": "Pelanggan: Toko ini buka sampai jam berapa?\nPelayan: Buka sampai sebelum pukul 4:30 sore.\nPelanggan: Begitu ya. Terima kasih.\n\n[Pertanyaan] Sampai jam berapa toko buka?",
+    "analisis": "[MNN Bab 4 - Menyimak Jam Buka Toko (4時半前まで)] Pelayan menjawab toko buka sampai sebelum pukul 4:30 sore (4時半前まで).",
+    "options": [
+      {
+        "text": "4時半前まで（4:30前）",
+        "is_correct": true
+      },
+      {
+        "text": "5時まで",
+        "is_correct": false
+      },
+      {
+        "text": "4時まで",
+        "is_correct": false
+      }
+    ],
+    "answer": 0,
+    "opt_detail": [
+      {
+        "kana": "4時半前まで",
+        "rom": "yoji han mae made",
+        "arti": "sampai sebelum jam 4:30",
+        "alasan": "Tepat sekali. Sesuai audio: 『4時半前まで開いています』."
+      },
+      {
+        "kana": "5時まで",
+        "rom": "goji made",
+        "arti": "sampai jam 5:00",
+        "alasan": "Salah."
+      },
+      {
+        "kana": "4時まで",
+        "rom": "yoji made",
+        "arti": "sampai jam 4:00",
+        "alasan": "Salah."
+      }
+    ],
+    "kunci_id": "4時半前まで（4:30前）",
+    "mnn": "Choukai"
   },
   {
     "no": 37,
-    "section": "SESI 3 : CHOUKAI",
-    "title": "医師: この 青い薬は、1日に 3回 飲んでください。\n患者: 1日に 3回ですね。\n\n【質問】青い薬は 1日に 何回 飲みますか。",
-    "img": "",
-    "audio": "assets/c11-12.mp3",
-    "options": [
-      {
-        "text": "3 Kali sehari",
-        "img": ""
-      },
-      {
-        "text": "1 kali sehari",
-        "img": ""
-      },
-      {
-        "text": "2 kali sehari",
-        "img": ""
-      }
-    ],
-    "answer": 0,
-    "score": "5/5",
-    "trans": "Dokter: Obat warna biru ini tolong diminum 3 kali sehari ya.\nPasien: 3 kali sehari ya.\n\n[Pertanyaan] Berapa kali sehari obat biru diminum?",
-    "trans_rom": "Ishi: Kono aoi kusuri wa, ichinichi ni sankai nonde kudasai.\nKanja: Ichinichi ni sankai desu ne.\n\n[Shitsumon] Aoi kusuri wa ichinichi ni nankai nomimasu ka.",
-    "mnn": "Choukai",
-    "analisis": "[MNN Bab 11 - Menyimak Frekuensi Minum Obat (1日に3回)] Dokter menginstruksikan dosis obat warna biru: 『1日に3回飲んでください』 (3 kali sehari).",
-    "opt_detail": [
-      {
-        "kana": "3 Kali sehari",
-        "rom": "ichinichi ni sankai",
-        "arti": "3 kali sehari",
-        "alasan": "Tepat sekali. Sesuai instruksi dokter (1日に3回)."
-      },
-      {
-        "kana": "1 kali sehari",
-        "rom": "ichinichi ni ikkai",
-        "arti": "1 kali sehari",
-        "alasan": "Salah. Bukan 1 kali."
-      },
-      {
-        "kana": "2 kali sehari",
-        "rom": "ichinichi ni nikai",
-        "arti": "2 kali sehari",
-        "alasan": "Salah. Bukan 2 kali."
-      }
-    ],
-    "opt_note": [
-      "3 Kali sehari",
-      "1 kali sehari",
-      "2 kali sehari"
-    ],
-    "kunci_id": "3 Kali sehari",
-    "salah": "Pilihan lain tidak cocok dengan konteks soal atau kunci jawaban resmi.",
-    "sec_no": 13,
-    "subTitle": "Berapa kali sehari obat warna biru harus diminum?"
-  },
-  {
-    "no": 38,
-    "section": "SESI 3 : CHOUKAI",
-    "title": "客: すみません、靴屋さんは 何階に ありますか？\n案内: 靴屋さんは 6階に ございます。\n\n【質問】靴屋は 何階に ありますか。",
-    "img": "",
-    "audio": "",
-    "options": [
-      {
-        "text": "6階",
-        "img": ""
-      },
-      {
-        "text": "7階",
-        "img": ""
-      },
-      {
-        "text": "5階",
-        "img": ""
-      }
-    ],
-    "answer": 0,
-    "score": "0/4",
-    "trans": "Pengunjung: Permisi, toko sepatu ada di lantai berapa?\nResepsionis: Toko sepatu berada di lantai 6.\n\n[Pertanyaan] Toko sepatu ada di lantai berapa?",
-    "trans_rom": "Kyaku: Sumimasen, kutsuya-san wa nangai ni arimasu ka?\nAnnai: Kutsuya-san wa rokkai ni gozaimasu.\n\n[Shitsumon] Kutsuya wa nangai ni arimasu ka.",
-    "mnn": "Choukai",
-    "analisis": "[MNN Bab 3 - Menyimak Lokasi Lantai Gedung (6階)] Resepsionis menginformasikan letak toko sepatu berada di lantai 6 (6階 / ろっかい).",
-    "opt_detail": [
-      {
-        "kana": "6階 [ ろっかい ]",
-        "rom": "rokkai",
-        "arti": "lantai 6",
-        "alasan": "Tepat sekali. Resepsionis menyatakan toko sepatu ada di lantai 6."
-      },
-      {
-        "kana": "7階 [ ななかい ]",
-        "rom": "nanakai",
-        "arti": "lantai 7",
-        "alasan": "Salah. Bukan lantai 7."
-      },
-      {
-        "kana": "5階 [ ごかい ]",
-        "rom": "gokai",
-        "arti": "lantai 5",
-        "alasan": "Salah. Bukan lantai 5."
-      }
-    ],
-    "opt_note": [
-      "6階",
-      "7階",
-      "5階"
-    ],
-    "kunci_id": "6階",
-    "salah": "Pilihan lain tidak cocok dengan konteks soal atau kunci jawaban resmi.",
-    "sec_no": 14,
-    "subTitle": "Toko sepatu berada di lantai berapa?"
-  },
-  {
-    "no": 39,
-    "section": "SESI 3 : CHOUKAI",
-    "title": "係員: お忘れ物の お問い合わせですね。お荷物は さくら駅に 届いていますよ。\n客: さくら駅ですね。ありがとうございます。\n\n【質問】忘れ物は どの駅に ありますか。",
-    "img": "",
-    "audio": "",
-    "options": [
-      {
-        "text": "さくら駅",
-        "img": ""
-      },
-      {
-        "text": "ひらき 駅",
-        "img": ""
-      },
-      {
-        "text": "みどり駅",
-        "img": ""
-      }
-    ],
-    "answer": 0,
-    "score": "7/7",
-    "trans": "Petugas: Menanyakan barang tertinggal ya. Barang Anda sudah sampai di Stasiun Sakura.\nPenumpang: Stasiun Sakura ya. Terima kasih.\n\n[Pertanyaan] Di stasiun mana barang yang tertinggal berada?",
-    "trans_rom": "Kakariin: Owasuremono no otoiawase desu ne. Onimotsu wa Sakura-eki ni todoite imasu yo.\nKyaku: Sakura-eki desu ne. Arigatou gozaimasu.\n\n[Shitsumon] Wasuremono wa dono eki ni arimasu ka.",
-    "mnn": "Choukai",
-    "analisis": "[MNN Bab 10 - Menyimak Lokasi Barang Tertinggal (さくら駅)] Petugas mengonfirmasi bahwa barang yang tertinggal sudah sampai di Stasiun Sakura (さくら駅).",
-    "opt_detail": [
-      {
-        "kana": "さくら駅",
-        "rom": "Sakura-eki",
-        "arti": "Stasiun Sakura",
-        "alasan": "Tepat sekali. Barang ditemukan/berada di Stasiun Sakura."
-      },
-      {
-        "kana": "ひらき駅",
-        "rom": "Hiraki-eki",
-        "arti": "Stasiun Hiraki",
-        "alasan": "Salah. Bukan di Stasiun Hiraki."
-      },
-      {
-        "kana": "みどり駅",
-        "rom": "Midori-eki",
-        "arti": "Stasiun Midori",
-        "alasan": "Salah. Bukan di Stasiun Midori."
-      }
-    ],
-    "opt_note": [
-      "さくら駅",
-      "ひらき 駅",
-      "みどり駅"
-    ],
-    "kunci_id": "さくら駅",
-    "salah": "Pilihan lain tidak cocok dengan konteks soal atau kunci jawaban resmi.",
-    "sec_no": 15,
-    "subTitle": "Di stasiun mana barang yang tertinggal dapat diambil?"
-  },
-  {
-    "no": 40,
     "section": "SESI 4 : DOKKAI",
     "title": "MAKANAN ADA DIMANA?",
     "img": "",
@@ -2204,7 +1963,7 @@
     "sec_no": 1
   },
   {
-    "no": 41,
+    "no": 38,
     "section": "SESI 4 : DOKKAI",
     "title": "Makana apa?",
     "img": "",
@@ -2259,7 +2018,7 @@
     "sec_no": 2
   },
   {
-    "no": 42,
+    "no": 39,
     "section": "SESI 4 : DOKKAI",
     "title": "BACAAN TENTANG KEGIATAN ORANG\nSEBELUM KE JEPANG BIASANYA main apa??",
     "img": "",
@@ -2314,7 +2073,7 @@
     "sec_no": 3
   },
   {
-    "no": 43,
+    "no": 40,
     "section": "SESI 4 : DOKKAI",
     "title": "MASIH SOAL DIATAS\n  KELAS TENIS 2X SEMINGGU HARI APA ?",
     "img": "",
@@ -2369,7 +2128,7 @@
     "sec_no": 4
   },
   {
-    "no": 44,
+    "no": 41,
     "section": "SESI 4 : DOKKAI",
     "title": "FESTIVAL MUSIM JAM BERAPA?",
     "img": "",
@@ -2424,7 +2183,7 @@
     "sec_no": 5
   },
   {
-    "no": 45,
+    "no": 42,
     "section": "SESI 4 : DOKKAI",
     "title": "SIAPA YG SUKA MENONTON FILM?",
     "img": "",
@@ -2479,7 +2238,7 @@
     "sec_no": 6
   },
   {
-    "no": 46,
+    "no": 43,
     "section": "SESI 4 : DOKKAI",
     "title": "BUKU TERSEBUT DIREKOMENDASIKANUNTUK SIAPA?",
     "img": "",
@@ -2534,7 +2293,7 @@
     "sec_no": 7
   },
   {
-    "no": 47,
+    "no": 44,
     "section": "SESI 4 : DOKKAI",
     "title": "BERAPA HARGA OKASHINYA?/ JAJANNYA",
     "img": "",
@@ -2589,7 +2348,7 @@
     "sec_no": 8
   },
   {
-    "no": 48,
+    "no": 45,
     "section": "SESI 4 : DOKKAI",
     "title": "BISA DIBACA DENGAN CARA APA?",
     "img": "",
@@ -2633,7 +2392,7 @@
     "sec_no": 9
   },
   {
-    "no": 49,
+    "no": 46,
     "section": "SESI 4 : DOKKAI",
     "title": "JENI ORANG MANA ?",
     "img": "",
@@ -2688,7 +2447,7 @@
     "sec_no": 10
   },
   {
-    "no": 50,
+    "no": 47,
     "section": "SESI 4 : DOKKAI",
     "title": "KUPON WARIBINI DISKON. \nJika menggunakan kupon trsb menjadi",
     "img": "assets/4_img_34.jpg",

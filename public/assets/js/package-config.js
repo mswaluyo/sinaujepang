@@ -49,7 +49,7 @@ window.PAKET_CONFIG = {
         {
           "nama": "KUROI 2612",
           "slug": "kuroi2612-quiz",
-          "total": 50,
+          "total": 47,
           "ikon": "K",
           "soalTambahan": {
             "nama": "Soal Tambahan",
