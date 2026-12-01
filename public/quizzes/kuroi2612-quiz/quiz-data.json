@@ -1385,15 +1385,18 @@
     "options": [
       {
         "text": "冷蔵庫（れいぞうこ）",
-        "is_correct": true
+        "is_correct": true,
+        "img": "assets/k3_img_18.jpg"
       },
       {
         "text": "車のトランク",
-        "is_correct": false
+        "is_correct": false,
+        "img": "assets/k3_img_17.jpg"
       },
       {
         "text": "テーブルの上",
-        "is_correct": false
+        "is_correct": false,
+        "img": "assets/k3_img_16.jpg"
       }
     ],
     "answer": 0,
@@ -1434,15 +1437,18 @@
     "options": [
       {
         "text": "食べ物（たべもの）",
-        "is_correct": true
+        "is_correct": true,
+        "img": "assets/k3_img_15.jpg"
       },
       {
         "text": "飲み物（のみもの）",
-        "is_correct": false
+        "is_correct": false,
+        "img": "assets/k3_img_14.jpg"
       },
       {
         "text": "洋服（ようふく）",
-        "is_correct": false
+        "is_correct": false,
+        "img": "assets/k3_img_13.jpg"
       }
     ],
     "answer": 0,
@@ -1483,15 +1489,18 @@
     "options": [
       {
         "text": "食べ物・お皿・コップ",
-        "is_correct": true
+        "is_correct": true,
+        "img": "assets/k3_img_12.jpg"
       },
       {
         "text": "テントとシート",
-        "is_correct": false
+        "is_correct": false,
+        "img": "assets/k3_img_11.jpg"
       },
       {
         "text": "スプーンとフォーク",
-        "is_correct": false
+        "is_correct": false,
+        "img": "assets/k3_img_10.jpg"
       }
     ],
     "answer": 0,
@@ -1532,15 +1541,18 @@
     "options": [
       {
         "text": "図書館の人（カウンター）に戻す",
-        "is_correct": true
+        "is_correct": true,
+        "img": "assets/k3_img_9.jpg"
       },
       {
         "text": "ポストに入れる",
-        "is_correct": false
+        "is_correct": false,
+        "img": "assets/k3_img_8.jpg"
       },
       {
         "text": "オンラインで返す",
-        "is_correct": false
+        "is_correct": false,
+        "img": "assets/k3_img_7.jpg"
       }
     ],
     "answer": 0,
@@ -1581,15 +1593,18 @@
     "options": [
       {
         "text": "静かに勉強・本を読む・パソコンを使う",
-        "is_correct": true
+        "is_correct": true,
+        "img": "assets/k3_img_6.jpg"
       },
       {
         "text": "友達と大声で話す",
-        "is_correct": false
+        "is_correct": false,
+        "img": "assets/k3_img_5.jpg"
       },
       {
         "text": "タバコを吸う",
-        "is_correct": false
+        "is_correct": false,
+        "img": "assets/k3_img_4.jpg"
       }
     ],
     "answer": 0,
@@ -1630,15 +1645,18 @@
     "options": [
       {
         "text": "ディズニーランド",
-        "is_correct": true
+        "is_correct": true,
+        "img": "assets/k3_img_3.jpg"
       },
       {
         "text": "海（うみ）",
-        "is_correct": false
+        "is_correct": false,
+        "img": "assets/k3_img_2.png"
       },
       {
         "text": "山（やま）",
-        "is_correct": false
+        "is_correct": false,
+        "img": "assets/k3_img_1.jpg"
       }
     ],
     "answer": 0,
