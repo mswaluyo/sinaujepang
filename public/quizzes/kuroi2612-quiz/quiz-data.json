@@ -1843,15 +1843,15 @@
     "analisis": "[MNN Bab 4 - Menyimak Jam Buka Toko (4時半前まで)] Pelayan menjawab toko buka sampai sebelum pukul 4:30 sore (4時半前まで).",
     "options": [
       {
-        "text": "Sebelum jam 02.30",
+        "text": "Sebelum jam 02.30（2時半前まで）",
         "is_correct": false
       },
       {
-        "text": "Sebelum jam 04.30",
+        "text": "Sebelum jam 04.30（4時半前まで）",
         "is_correct": true
       },
       {
-        "text": "Sesudah jam 04.30",
+        "text": "Sesudah jam 04.30（4時半後）",
         "is_correct": false
       }
     ],
@@ -1876,7 +1876,7 @@
         "alasan": "Salah."
       }
     ],
-    "kunci_id": "Sebelum jam 04.30",
+    "kunci_id": "Sebelum jam 04.30（4時半前まで）",
     "mnn": "Choukai",
     "explanation": "Tempat fotokopi buka sampai sebelum pukul 4:30 sore (4時半前まで / Sebelum jam 04.30)."
   },
