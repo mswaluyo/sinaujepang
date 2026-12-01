@@ -1,678 +1,806 @@
 [
   {
     "no": 1,
-    "title": "",
-    "subTitle": "",
-    "img": "assets/1_img_4.jpg",
+    "sec_no": 1,
+    "section": "SESI 1 : MOJIGOI",
+    "img": "assets/s1_img_7.jpg",
     "audio": "",
+    "subTitle": "1. 何の写真？",
+    "title": "何の写真？",
+    "trans_rom": "Nan no shashin?",
+    "trans": "Foto apakah ini?",
+    "analisis": "Gambar menunjukkan dompet (さいふ / saifu).",
     "options": [
       {
-        "text": "たいふ",
-        "img": ""
-      },
-      {
         "text": "さいふ",
-        "img": ""
+        "is_correct": true
       },
       {
-        "text": "らいふ",
-        "img": ""
+        "text": "さいふう",
+        "is_correct": false
+      },
+      {
+        "text": "さいぷ",
+        "is_correct": false
       }
     ],
-    "answer": 1,
-    "score": "0/4",
-    "section": "SESI 1 : MOJIGOI",
-    "trans": "Gambar menunjukkan sebuah dompet (財布 / さいふ).",
-    "trans_rom": "-",
+    "answer": 0,
+    "kunci_id": "さいふ",
     "mnn": "Mojigoi",
-    "analisis": "[MNN Bab 2 - Kosakata Benda Sehari-hari] Gambar menampilkan sebuah dompet tempat menyimpan uang dan kartu. Dalam bahasa Jepang, 'dompet' disebut さいふ (saifu - kanji: 財布). Pilihan たいふ dan らいふ merupakan kata pengecoh kemiripan pelafalan kana.",
+    "explanation": "Dompet dalam bahasa Jepang adalah さいふ (saifu).",
     "opt_detail": [
       {
-        "kana": "たいふ",
-        "rom": "taifu",
-        "arti": "bukan kata baku",
-        "alasan": "Pengecoh pelafalan huruf kana た (ta), bukan nama benda dompet."
-      },
-      {
-        "kana": "さいふ [ 財布 ]",
+        "kana": "さいふ",
         "rom": "saifu",
         "arti": "dompet",
-        "alasan": "Tepat sekali. さいふ (saifu) berarti dompet, sesuai dengan visual gambar yang disajikan."
+        "alasan": "Tepat sekali."
       },
       {
-        "kana": "らいふ",
-        "rom": "raifu",
-        "arti": "kehidupan / life",
-        "alasan": "Kata serapan serapan katakana ライフ (life), bukan nama benda dompet."
+        "kana": "さいふう",
+        "rom": "saifuu",
+        "arti": "(salah eja)",
+        "alasan": "Salah."
+      },
+      {
+        "kana": "さいぷ",
+        "rom": "saipu",
+        "arti": "(salah eja)",
+        "alasan": "Salah."
       }
-    ],
-    "kunci_id": "さいふ",
-    "salah": "Pilihan lain tidak cocok dengan gambar/bacaan dan kunci file jawaban.",
-    "opt_note": [
-      "(taifu) pengecoh",
-      "(saifu) dompet",
-      "(raifu) life / hidup"
-    ],
-    "sec_no": 1
+    ]
   },
   {
     "no": 2,
-    "title": "",
-    "subTitle": "",
-    "img": "assets/1_img_3.jpg",
+    "sec_no": 2,
+    "section": "SESI 1 : MOJIGOI",
+    "img": "assets/s1_img_6.jpg",
     "audio": "",
+    "subTitle": "2. Pilih kata katakana yang tepat sesuai gambar.",
+    "title": "これは 何ですか。",
+    "trans_rom": "Kore wa nan desu ka.",
+    "trans": "Apakah ini?",
+    "analisis": "Gambar menunjukkan sendok, dalam katakana ditulis スプーン (supuun).",
     "options": [
       {
-        "text": "はし",
-        "img": ""
-      },
-      {
         "text": "スプーン",
-        "img": ""
+        "is_correct": true
       },
       {
-        "text": "フォッグ",
-        "img": ""
+        "text": "スフーン",
+        "is_correct": false
+      },
+      {
+        "text": "スプン",
+        "is_correct": false
       }
     ],
-    "answer": 1,
-    "score": "0/4",
-    "section": "SESI 1 : MOJIGOI",
-    "trans": "Gambar menunjukkan sebuah sendok makan.",
-    "trans_rom": "-",
+    "answer": 0,
+    "kunci_id": "スプーン",
     "mnn": "Mojigoi",
-    "analisis": "[MNN Bab 7 - Alat Makan] Gambar memperlihatkan alat makan sendok. Sendok makan dalam bahasa Jepang diserap dari kata spoon menjadi katakana スプーン (supuun). はし adalah sumpit, sedangkan garpu adalah フォーク (fooku).",
+    "explanation": "Sendok dalam katakana adalah スプーン (supuun).",
     "opt_detail": [
-      {
-        "kana": "はし [ 箸 ]",
-        "rom": "hashi",
-        "arti": "sumpit",
-        "alasan": "はし (hashi) berarti sumpit makan khas Jepang, bukan sendok."
-      },
       {
         "kana": "スプーン",
         "rom": "supuun",
         "arti": "sendok",
-        "alasan": "Tepat sekali. スプーン (supuun) adalah kata serapan katakana untuk sendok makan."
+        "alasan": "Tepat sekali."
       },
       {
-        "kana": "フォッグ",
-        "rom": "foggu",
-        "arti": "kabut / fog",
-        "alasan": "フォッグ (fog) berarti kabut. Untuk garpu seharusnya フォーク (fooku)."
+        "kana": "スフーン",
+        "rom": "sufuun",
+        "arti": "(salah eja)",
+        "alasan": "Salah."
+      },
+      {
+        "kana": "スプン",
+        "rom": "supun",
+        "arti": "(salah eja)",
+        "alasan": "Salah."
       }
-    ],
-    "kunci_id": "スプーン",
-    "salah": "Pilihan lain tidak cocok dengan gambar/bacaan dan kunci file jawaban.",
-    "opt_note": [
-      "(hashi) sumpit",
-      "(supuun) sendok",
-      "(foggu) kabut"
-    ],
-    "sec_no": 2
+    ]
   },
   {
     "no": 3,
-    "title": "",
-    "subTitle": "",
-    "img": "assets/1_img_2.jpg",
+    "sec_no": 3,
+    "section": "SESI 1 : MOJIGOI",
+    "img": "assets/s1_img_5.jpg",
     "audio": "",
+    "subTitle": "3. Pilih kata yang tepat sesuai gambar.",
+    "title": "どんな 気持ちですか。",
+    "trans_rom": "Donna kimochi desu ka.",
+    "trans": "Perasaan seperti apa ini?",
+    "analisis": "Gambar menunjukkan orang yang ketakutan (怖い / kowai).",
     "options": [
       {
-        "text": "強い",
-        "img": ""
+        "text": "勇気",
+        "is_correct": false
       },
       {
-        "text": "弱い",
-        "img": ""
+        "text": "怖い",
+        "is_correct": true
       },
       {
-        "text": "怖い。こわい",
-        "img": ""
+        "text": "悲しい",
+        "is_correct": false
       }
     ],
-    "answer": 2,
-    "score": "0/4",
-    "section": "SESI 1 : MOJIGOI",
-    "trans": "Gambar menunjukkan ekspresi seseorang yang merasa ketakutan / seram.",
-    "trans_rom": "-",
+    "answer": 1,
+    "kunci_id": "怖い",
     "mnn": "Mojigoi",
-    "analisis": "[MNN Bab 12 - Kata Sifat-i (Emosi & Perasaan)] Gambar memperlihatkan raut wajah ketakutan. Kata sifat-i untuk 'takut / menyeramkan' dalam bahasa Jepang adalah 怖い / こわい (kowai). 強い (tsuyoi) berarti kuat, sedangkan 弱い (yowai) berarti lemah.",
+    "explanation": "怖い (こわい / kowai) berarti takut / menakutkan.",
     "opt_detail": [
       {
-        "kana": "強い [ つよい ]",
-        "rom": "tsuyoi",
-        "arti": "kuat",
-        "alasan": "強い (tsuyoi) berarti bertenaga/kuat fisik, tidak mewakili ekspresi takut."
-      },
-      {
-        "kana": "弱い [ よわい ]",
-        "rom": "yowai",
-        "arti": "lemah",
-        "alasan": "弱い (yowai) berarti lemah fisik atau tidak tahan banting."
+        "kana": "勇気 [ ゆうき ]",
+        "rom": "yuuki",
+        "arti": "keberanian",
+        "alasan": "Salah."
       },
       {
         "kana": "怖い [ こわい ]",
         "rom": "kowai",
-        "arti": "takut / menyeramkan",
-        "alasan": "Tepat sekali. 怖い (kowai) menggambarkan rasa takut atau perasaan ngeri."
+        "arti": "takut",
+        "alasan": "Tepat sekali. Gambar menunjukkan ekspresi ketakutan."
+      },
+      {
+        "kana": "悲しい [ かなしい ]",
+        "rom": "kanashii",
+        "arti": "sedih",
+        "alasan": "Salah."
       }
-    ],
-    "kunci_id": "怖い。こわい",
-    "salah": "Pilihan lain tidak cocok dengan gambar/bacaan dan kunci file jawaban.",
-    "opt_note": [
-      "(tsuyoi) kuat",
-      "(yowai) lemah",
-      "(kowai) takut"
-    ],
-    "sec_no": 3
+    ]
   },
   {
     "no": 4,
-    "title": "わたし は。。。。。を すいません。",
-    "subTitle": "Watashi wa ..... o suimasen.",
-    "img": "",
-    "audio": "",
-    "options": [
-      {
-        "text": "やすい",
-        "img": ""
-      },
-      {
-        "text": "たばこ",
-        "img": ""
-      },
-      {
-        "text": "くだもの",
-        "img": ""
-      }
-    ],
-    "answer": 1,
-    "score": "0/4",
+    "sec_no": 4,
     "section": "SESI 1 : MOJIGOI",
-    "trans": "Saya tidak merokok.",
-    "trans_rom": "Watashi wa tabako o suimasen.",
-    "mnn": "Mojigoi",
-    "analisis": "[MNN Bab 6 - Kolokasi Kata Benda + Kata Kerja (すいます)] Frasa standar untuk merokok dalam bahasa Jepang adalah たばこを すいます (tabako o suimasu). Bentuk negatif sopannya adalah たばこを すいません (tidak merokok). やすい adalah kata sifat (murah), dan くだもの adalah buah-buahan yang dipasangkan dengan たべます.",
-    "opt_detail": [
-      {
-        "kana": "やすい [ 安い ]",
-        "rom": "yasui",
-        "arti": "murah",
-        "alasan": "Merupakan kata sifat-i, tidak dapat menjadi objek partikel を untuk kata kerja すいます."
-      },
-      {
-        "kana": "たばこ",
-        "rom": "tabako",
-        "arti": "rokok",
-        "alasan": "Tepat sekali. Pasangan frasa baku untuk kata kerja すいます (menghisap) adalah たばこ (rokok)."
-      },
-      {
-        "kana": "くだもの [ 果物 ]",
-        "rom": "kudamono",
-        "arti": "buah-buahan",
-        "alasan": "くだもの berpasangan dengan kata kerja 食べます (たべます / makan), bukan すいます."
-      }
-    ],
-    "kunci_id": "たばこ",
-    "salah": "Pilihan lain tidak cocok dengan konteks wacana/tata bahasa.",
-    "opt_note": [
-      "(yasui) murah",
-      "(tabako) rokok",
-      "(kudamono) buah"
-    ],
-    "sec_no": 4
-  },
-  {
-    "no": 5,
-    "title": "かえる前に、電気を。。。。。。。。ください",
-    "subTitle": "Kaeru mae ni, denki o ........ kudasai",
     "img": "",
     "audio": "",
+    "subTitle": "Pilih kata sifat yang tepat untuk melengkapi kalimat.",
+    "title": "京都は ______ 町で、有名です。",
+    "trans_rom": "Kyouto wa ______ machi de, yuumei desu.",
+    "trans": "Kyoto terkenal sebagai kota yang ______.",
+    "analisis": "Kyoto terkenal sebagai kota tua/bersejarah (古い / furui).",
     "options": [
       {
-        "text": "やして",
-        "img": ""
+        "text": "A. 古い",
+        "is_correct": true
       },
       {
-        "text": "けして",
-        "img": ""
+        "text": "B. 高い",
+        "is_correct": false
       },
       {
-        "text": "あけて",
-        "img": ""
-      }
-    ],
-    "answer": 1,
-    "score": "0/4",
-    "section": "SESI 1 : MOJIGOI",
-    "trans": "Sebelum pulang, tolong matikan lampu.",
-    "trans_rom": "Kaeru mae ni, denki o keshite kudasai.",
-    "mnn": "Mojigoi",
-    "analisis": "[MNN Bab 14 - Permohonan Sopan ~てください & Kosakata Alat Listrik] Kata kerja untuk memadamkan/mematikan lampu atau api adalah 消します (けします - keshimasu). Perubahan bentuk ~te dari 消します adalah 消して (けして). Pola 電気を けして ください berarti 'tolong matikan lampu'. あけて (buka) tidak lazim untuk lampu.",
-    "opt_detail": [
-      {
-        "kana": "やして",
-        "rom": "yashite",
-        "arti": "bukan bentuk baku",
-        "alasan": "Bukan bentuk perubahan kata kerja baku untuk mematikan lampu."
-      },
-      {
-        "kana": "けして [ 消して ]",
-        "rom": "keshite",
-        "arti": "matikan / padamkan",
-        "alasan": "Tepat sekali. Bentuk ~te dari 消します (keshimasu) yang berarti mematikan lampu listrik."
-      },
-      {
-        "kana": "あけて [ 開けて ]",
-        "rom": "akete",
-        "arti": "bukalah",
-        "alasan": "あけて digunakan untuk membuka pintu (ドアを開けて) atau jendela, bukan lampu."
-      }
-    ],
-    "kunci_id": "けして",
-    "salah": "Pilihan lain tidak cocok dengan konteks wacana/tata bahasa.",
-    "opt_note": [
-      "(yashite) bukan baku",
-      "(keshite) matikan",
-      "(akete) buka"
-    ],
-    "sec_no": 5
-  },
-  {
-    "no": 6,
-    "title": "山の上から。。。。。。けしきを見ました。",
-    "subTitle": "Yama no ue kara ...... keshiki o mimashita.",
-    "img": "",
-    "audio": "",
-    "options": [
-      {
-        "text": "たかい",
-        "img": ""
-      },
-      {
-        "text": "さびしい",
-        "img": ""
-      },
-      {
-        "text": "うつくしい",
-        "img": ""
-      }
-    ],
-    "answer": 2,
-    "score": "0/4",
-    "section": "SESI 1 : MOJIGOI",
-    "trans": "Dari atas gunung saya melihat pemandangan yang indah.",
-    "trans_rom": "Yama no ue kara utsukushii keshiki o mimashita.",
-    "mnn": "Mojigoi",
-    "analisis": "[MNN Bab 8/12 - Modifikasi Kata Benda dengan Kata Sifat-i] Kata けしき (keshiki - 景色) berarti pemandangan alam. Kata sifat-i yang paling tepat dan alami untuk menerangkan pemandangan alam yang mengagumkan adalah 美しい / うつくしい (utsukushii = indah/cantik). たかい (tinggi) menerangkan gunungnya, sedangkan さびしい berarti sepi/kesepian.",
-    "opt_detail": [
-      {
-        "kana": "たかい [ 高い ]",
-        "rom": "takai",
-        "arti": "tinggi / mahal",
-        "alasan": "Menerangkan ketinggian gunung (高い山), tidak lazim menerangkan kata pemandangan (けしき)."
-      },
-      {
-        "kana": "さびしい [ 寂しい ]",
-        "rom": "sabishii",
-        "arti": "sepi / kesepian",
-        "alasan": "Menggambarkan perasaan sunyi/sedih, kurang cocok untuk pemandangan luas dari puncak gunung."
-      },
-      {
-        "kana": "うつくしい [ 美しい ]",
-        "rom": "utsukushii",
-        "arti": "indah / elok",
-        "alasan": "Tepat sekali. うつくしい けしき (pemandangan yang indah) adalah kolokasi yang sangat natural."
-      }
-    ],
-    "kunci_id": "うつくしい",
-    "salah": "Pilihan lain tidak cocok dengan konteks wacana/tata bahasa.",
-    "opt_note": [
-      "(takai) tinggi",
-      "(sabishii) sepi",
-      "(utsukushii) indah"
-    ],
-    "sec_no": 6
-  },
-  {
-    "no": 7,
-    "title": "東口へいってください。",
-    "subTitle": "Higashiguchi e itte kudasai.",
-    "img": "",
-    "audio": "",
-    "options": [
-      {
-        "text": "ひだりぐち",
-        "img": ""
-      },
-      {
-        "text": "ひがしぐち",
-        "img": ""
-      },
-      {
-        "text": "みなみぐち",
-        "img": ""
-      }
-    ],
-    "answer": 1,
-    "score": "0/4",
-    "section": "SESI 1 : MOJIGOI",
-    "trans": "Silakan pergi ke pintu gerbang timur.",
-    "trans_rom": "Higashiguchi e itte kudasai.",
-    "mnn": "Mojigoi",
-    "analisis": "[MNN Bab 10/Kanji A2 - Arah Mata Angin] Kanji 東 berarti 'timur' dibaca ひがし (higashi). Gabungan 東口 (pintu timur) dibaca ひがしぐち (higashiguchi). Pintu barat = にしぐち, pintu selatan = みなみぐち, pintu utara = きたぐち.",
-    "opt_detail": [
-      {
-        "kana": "ひだりぐち [ 左口 ]",
-        "rom": "hidariguchi",
-        "arti": "pintu kiri",
-        "alasan": "Bukan bacaan untuk kanji arah timur (東)."
-      },
-      {
-        "kana": "ひがしぐち [ 東口 ]",
-        "rom": "higashiguchi",
-        "arti": "pintu gerbang timur",
-        "alasan": "Tepat sekali. Kanji 東 dibaca ひがし (higashi) + 口 (kuch/guchi = pintu/gerbang)."
-      },
-      {
-        "kana": "みなみぐち [ 南口 ]",
-        "rom": "minamiguchi",
-        "arti": "pintu gerbang selatan",
-        "alasan": "Merupakan bacaan untuk pintu gerbang selatan (南口)."
-      }
-    ],
-    "kunci_id": "ひがしぐち",
-    "salah": "Pilihan lain tidak cocok dengan konteks wacana/tata bahasa.",
-    "opt_note": [
-      "(hidariguchi) pintu kiri",
-      "(higashiguchi) pintu timur",
-      "(minamiguchi) pintu selatan"
-    ],
-    "sec_no": 7
-  },
-  {
-    "no": 8,
-    "title": "去年",
-    "subTitle": "Kyonen",
-    "img": "",
-    "audio": "",
-    "options": [
-      {
-        "text": "きょねん",
-        "img": ""
-      },
-      {
-        "text": "きょうねん",
-        "img": ""
-      },
-      {
-        "text": "きょえねん",
-        "img": ""
+        "text": "C. 安い",
+        "is_correct": false
       }
     ],
     "answer": 0,
-    "score": "0/4",
-    "section": "SESI 1 : MOJIGOI",
-    "trans": "Tahun lalu (去年).",
-    "trans_rom": "Kyonen",
+    "kunci_id": "A. 古い",
     "mnn": "Mojigoi",
-    "analisis": "[MNN Bab 5/Kanji Dasar - Keterangan Waktu Lampau] Kanji 去年 (tahun lalu) memiliki bacaan baku きょねん (kyonen). Huruf kanji 去 dibaca きょ (pendek tanpa vokal panjang), dan 年 dibaca ねん. Opsi きょうねん memanjangkan vokal secara salah.",
+    "explanation": "古い (ふるい / furui) berarti tua/kuno.",
     "opt_detail": [
       {
-        "kana": "きょねん [ 去年 ]",
-        "rom": "kyonen",
-        "arti": "tahun lalu",
-        "alasan": "Tepat sekali. Bacaan kanji yang benar untuk 去年 adalah きょねん."
+        "kana": "古い [ ふるい ]",
+        "rom": "furui",
+        "arti": "tua / kuno",
+        "alasan": "Tepat sekali. Kyoto terkenal sebagai kota tua."
       },
-      {
-        "kana": "きょうねん",
-        "rom": "kyounen",
-        "arti": "salah bacaan",
-        "alasan": "Salah vokal panjang. Kanji 去 dibaca きょ (pendek), bukan きょう."
-      },
-      {
-        "kana": "きょえねん",
-        "rom": "kyoenen",
-        "arti": "bukan ejaan baku",
-        "alasan": "Bukan pelafalan baku dalam bahasa Jepang."
-      }
-    ],
-    "kunci_id": "きょねん",
-    "salah": "Pilihan lain tidak cocok dengan konteks wacana/tata bahasa.",
-    "opt_note": [
-      "(kyonen) tahun lalu",
-      "(kyounen) salah vokal",
-      "(kyoenen) bukan baku"
-    ],
-    "sec_no": 8
-  },
-  {
-    "no": 9,
-    "title": "親切",
-    "subTitle": "Shinsetsu",
-    "img": "",
-    "audio": "",
-    "options": [
-      {
-        "text": "しんせつ",
-        "img": ""
-      },
-      {
-        "text": "しあわせ",
-        "img": ""
-      },
-      {
-        "text": "きれい",
-        "img": ""
-      }
-    ],
-    "answer": 0,
-    "score": "0/4",
-    "section": "SESI 1 : MOJIGOI",
-    "trans": "Ramah / baik hati (親切).",
-    "trans_rom": "Shinsetsu",
-    "mnn": "Mojigoi",
-    "analisis": "[MNN Bab 8 - Kata Sifat-na & Bacaan Kanji] Kanji 親切 dibaca しんせつ (shinsetsu) yang tergolong kata sifat-na dengan arti ramah, baik hati, atau suka menolong. しあわせ berarti bahagia (幸せ), dan きれい berarti cantik/bersih (綺麗).",
-    "opt_detail": [
-      {
-        "kana": "しんせつ [ 親切 ]",
-        "rom": "shinsetsu",
-        "arti": "ramah / baik hati",
-        "alasan": "Tepat sekali. Bacaan kanji yang tepat untuk 親切 adalah しんせつ."
-      },
-      {
-        "kana": "しあわせ [ 幸せ ]",
-        "rom": "shiawase",
-        "arti": "bahagia",
-        "alasan": "Merupakan bacaan untuk kanji 幸せ (bahagia)."
-      },
-      {
-        "kana": "きれい [ 綺麗 ]",
-        "rom": "kirei",
-        "arti": "cantik / bersih",
-        "alasan": "Merupakan kata sifat-na yang berarti cantik atau bersih."
-      }
-    ],
-    "kunci_id": "しんせつ",
-    "salah": "Pilihan lain tidak cocok dengan konteks wacana/tata bahasa.",
-    "opt_note": [
-      "(shinsetsu) ramah",
-      "(shiawase) bahagia",
-      "(kirei) cantik/bersih"
-    ],
-    "sec_no": 9
-  },
-  {
-    "no": 10,
-    "title": "京都 は 。。。。。まちです",
-    "subTitle": "Kyouto wa ..... machi desu",
-    "img": "",
-    "audio": "",
-    "options": [
-      {
-        "text": "高い",
-        "img": ""
-      },
-      {
-        "text": "古い",
-        "img": ""
-      },
-      {
-        "text": "早い",
-        "img": ""
-      }
-    ],
-    "answer": 1,
-    "score": "0/4",
-    "section": "SESI 1 : MOJIGOI",
-    "trans": "Kyoto adalah kota yang kuno / bersejarah.",
-    "trans_rom": "Kyouto wa furui machi desu.",
-    "mnn": "Mojigoi",
-    "analisis": "[MNN Bab 8 - Karakteristik Tempat dengan Kata Sifat-i] Kyoto terkenal sebagai kota tua bersejarah di Jepang. Kata sifat-i yang tepat untuk menerangkan kota tua/kuno adalah 古い (ふるい - furui). 高い (takai) berarti tinggi/mahal, sedangkan 早い (hayai) berarti cepat/pagi.",
-    "opt_detail": [
       {
         "kana": "高い [ たかい ]",
         "rom": "takai",
         "arti": "tinggi / mahal",
-        "alasan": "Tidak lazim digunakan untuk menggambarkan ciri khas kota Kyoto."
+        "alasan": "Salah."
       },
       {
-        "kana": "古い [ ふるい ]",
-        "rom": "furui",
-        "arti": "kuno / tua (benda/tempat)",
-        "alasan": "Tepat sekali. 京都は古い町です (Kyoto adalah kota kuno) adalah kalimat percontohan baku di Bab 8 MNN."
-      },
-      {
-        "kana": "早い [ はやい ]",
-        "rom": "hayai",
-        "arti": "cepat / dini",
-        "alasan": "Menerangkan kecepatan waktu, bukan kondisi kota bersejarah."
+        "kana": "安い [ やすい ]",
+        "rom": "yasui",
+        "arti": "murah",
+        "alasan": "Salah."
       }
-    ],
-    "kunci_id": "古い",
-    "salah": "Pilihan lain tidak cocok dengan konteks wacana/tata bahasa.",
-    "opt_note": [
-      "(takai) tinggi",
-      "(furui) kuno/tua",
-      "(hayai) cepat"
-    ],
-    "sec_no": 10
+    ]
   },
   {
-    "no": 11,
-    "title": "図書館でよく日本のほんを。。。。。。",
-    "subTitle": "Toshokan de yoku Nihon no hon o ......",
-    "img": "",
-    "audio": "",
-    "options": [
-      {
-        "text": "聞きます",
-        "img": ""
-      },
-      {
-        "text": "借ります",
-        "img": ""
-      },
-      {
-        "text": "歩きます",
-        "img": ""
-      }
-    ],
-    "answer": 1,
-    "score": "0/4",
+    "no": 5,
+    "sec_no": 5,
     "section": "SESI 1 : MOJIGOI",
-    "trans": "Di perpustakaan saya sering meminjam buku bahasa Jepang.",
-    "trans_rom": "Toshokan de yoku Nihon no hon o karimasu.",
-    "mnn": "Mojigoi",
-    "analisis": "[MNN Bab 7 - Aktivitas di Perpustakaan (借ります)] Aktivitas meminjam buku di perpustakaan (図書館) dinyatakan dengan kata kerja 借ります (かります - karimasu). 聞きます (kikimasu) berarti mendengar/bertanya, sedangkan 歩きます (arukimasu) berarti berjalan kaki.",
-    "opt_detail": [
-      {
-        "kana": "聞きます [ ききます ]",
-        "rom": "kikimasu",
-        "arti": "mendengar / bertanya",
-        "alasan": "Digunakan untuk mendengar musik (CDを聞きます), bukan buku."
-      },
-      {
-        "kana": "借ります [ かります ]",
-        "rom": "karimasu",
-        "arti": "meminjam",
-        "alasan": "Tepat sekali. 本を借ります (hon o karimasu) adalah frasa baku untuk meminjam buku."
-      },
-      {
-        "kana": "歩きます [ あるきます ]",
-        "rom": "arukimasu",
-        "arti": "berjalan kaki",
-        "alasan": "Merupakan kata kerja perpindahan gerak jalan, bukan tindakan terhadap buku."
-      }
-    ],
-    "kunci_id": "借ります",
-    "salah": "Pilihan lain tidak cocok dengan konteks wacana/tata bahasa.",
-    "opt_note": [
-      "(kikimasu) mendengar",
-      "(karimasu) meminjam",
-      "(arukimasu) berjalan"
-    ],
-    "sec_no": 11
-  },
-  {
-    "no": 12,
-    "title": "これはおいわいのときにたべる 。。。。。。りょうりです。",
-    "subTitle": "Kore wa oiwai no toki ni taberu ...... ryouri desu.",
-    "img": "",
+    "img": "assets/s1_img_4.png",
     "audio": "",
+    "subTitle": "4. Pilih ungkapan yang tepat sesuai gambar.",
+    "title": "これは 何ですか。",
+    "trans_rom": "Kore wa nan desu ka.",
+    "trans": "Apakah ini?",
+    "analisis": "Gambar menunjukkan pemandangan alam yang indah (うつくしいけしき).",
     "options": [
       {
-        "text": "特別な",
-        "img": ""
+        "text": "A. うつくしいけしき",
+        "is_correct": true
       },
       {
-        "text": "賑やかな",
-        "img": ""
+        "text": "B. にぎやかなまつり",
+        "is_correct": false
       },
       {
-        "text": "親切な",
-        "img": ""
+        "text": "C. あぶないところ",
+        "is_correct": false
       }
     ],
     "answer": 0,
-    "score": "0/4",
-    "section": "SESI 1 : MOJIGOI",
-    "trans": "Ini adalah masakan istimewa yang dimakan saat perayaan.",
-    "trans_rom": "Kore wa oiwai no toki ni taberu tokubetsu na ryouri desu.",
+    "kunci_id": "A. うつくしいけしき",
     "mnn": "Mojigoi",
-    "analisis": "[MNN Bab 8/A2 - Kata Sifat-na Menerangkan Benda] Makanan yang disajikan pada momen perayaan (おいわいのとき) disebut masakan istimewa/khusus: 特別な料理 (とくべつなりょうり - tokubetsu na ryouri). 賑やかな (ramai) menerangkan suasana tempat, sedangkan 親切な (ramah) menerangkan sifat orang.",
+    "explanation": "うつくしいけしき (美しい景色) berarti pemandangan yang indah.",
     "opt_detail": [
       {
-        "kana": "特別な [ とくべつな ]",
-        "rom": "tokubetsu na",
-        "arti": "istimewa / spesial",
-        "alasan": "Tepat sekali. Menerangkan masakan istimewa khusus hari perayaan."
+        "kana": "うつくしいけしき",
+        "rom": "utsukushii keshiki",
+        "arti": "pemandangan yang indah",
+        "alasan": "Tepat sekali."
       },
       {
-        "kana": "賑やかな [ にぎやかな ]",
-        "rom": "nigiyaka na",
-        "arti": "ramai",
-        "alasan": "Menerangkan suasana kota atau tempat pesta (賑やかな町), bukan rasa/jenis masakan."
+        "kana": "にぎやかなまつり",
+        "rom": "nigiyaka na matsuri",
+        "arti": "festival yang ramai",
+        "alasan": "Salah."
       },
       {
-        "kana": "親切な [ しんせつな ]",
-        "rom": "shinsetsu na",
-        "arti": "ramah / baik hati",
-        "alasan": "Menerangkan kepribadian orang (親切な人), bukan hidangan."
+        "kana": "あぶないところ",
+        "rom": "abunai tokoro",
+        "arti": "tempat berbahaya",
+        "alasan": "Salah."
+      }
+    ]
+  },
+  {
+    "no": 6,
+    "sec_no": 6,
+    "section": "SESI 1 : MOJIGOI",
+    "img": "assets/s1_img_3.jpg",
+    "audio": "",
+    "subTitle": "5. Pilih cara baca kanji 親切.",
+    "title": "親切 にしてくれてありがとう。",
+    "trans_rom": "Shinsetsu ni shite kurete arigatou.",
+    "trans": "Terima kasih sudah bersikap baik/ramah.",
+    "analisis": "親切 dibaca しんせつ (shinsetsu) yang berarti baik hati / ramah.",
+    "options": [
+      {
+        "text": "A. しんせつ",
+        "is_correct": true
+      },
+      {
+        "text": "B. しんぱい",
+        "is_correct": false
+      },
+      {
+        "text": "C. しずか",
+        "is_correct": false
       }
     ],
-    "kunci_id": "特別な",
-    "salah": "Pilihan lain tidak cocok dengan konteks wacana/tata bahasa.",
-    "opt_note": [
-      "(tokubetsu na) istimewa",
-      "(nigiyaka na) ramai",
-      "(shinsetsu na) ramah"
+    "answer": 0,
+    "kunci_id": "A. しんせつ",
+    "mnn": "Mojigoi",
+    "explanation": "親切 dibaca しんせつ (shinsetsu).",
+    "opt_detail": [
+      {
+        "kana": "しんせつ",
+        "rom": "shinsetsu",
+        "arti": "baik hati / ramah",
+        "alasan": "Tepat sekali."
+      },
+      {
+        "kana": "しんぱい",
+        "rom": "shinpai",
+        "arti": "khawatir",
+        "alasan": "Salah. Kanjinya 心配."
+      },
+      {
+        "kana": "しずか",
+        "rom": "shizuka",
+        "arti": "tenang / sepi",
+        "alasan": "Salah. Kanjinya 静か."
+      }
+    ]
+  },
+  {
+    "no": 7,
+    "sec_no": 7,
+    "section": "SESI 1 : MOJIGOI",
+    "img": "",
+    "audio": "",
+    "subTitle": "6. Pilih cara baca kanji 去年.",
+    "title": "去年",
+    "trans_rom": "Kyonen",
+    "trans": "Tahun lalu",
+    "analisis": "去年 dibaca きょねん (kyonen) yang berarti tahun lalu.",
+    "options": [
+      {
+        "text": "さくねん",
+        "is_correct": false
+      },
+      {
+        "text": "きょねん",
+        "is_correct": true
+      },
+      {
+        "text": "ねんまつ",
+        "is_correct": false
+      }
     ],
-    "sec_no": 12
+    "answer": 1,
+    "kunci_id": "きょねん",
+    "mnn": "Mojigoi",
+    "explanation": "去年 dibaca きょねん (kyonen).",
+    "opt_detail": [
+      {
+        "kana": "さくねん",
+        "rom": "sakunen",
+        "arti": "tahun lalu (ragam formal 昨年)",
+        "alasan": "Salah. Kanji 去年 dibaca きょねん."
+      },
+      {
+        "kana": "きょねん",
+        "rom": "kyonen",
+        "arti": "tahun lalu",
+        "alasan": "Tepat sekali."
+      },
+      {
+        "kana": "ねんまつ",
+        "rom": "nenmatsu",
+        "arti": "akhir tahun",
+        "alasan": "Salah. Kanjinya 年末."
+      }
+    ]
+  },
+  {
+    "no": 8,
+    "sec_no": 8,
+    "section": "SESI 1 : MOJIGOI",
+    "img": "",
+    "audio": "",
+    "subTitle": "7. Pilih kata benda yang tepat dengan kata kerja 吸いません (すいません).",
+    "title": "わたし は ___ を すいません",
+    "trans_rom": "Watashi wa ___ o suimasen",
+    "trans": "Saya tidak merokok / menghisap ___.",
+    "analisis": "Kata kerja すいます/すいません (menghisap) berpasangan dengan たばこ (rokok).",
+    "options": [
+      {
+        "text": "A. たばこ",
+        "is_correct": true
+      },
+      {
+        "text": "B. みず",
+        "is_correct": false
+      },
+      {
+        "text": "C. ごはん",
+        "is_correct": false
+      }
+    ],
+    "answer": 0,
+    "kunci_id": "A. たばこ",
+    "mnn": "Mojigoi",
+    "explanation": "たばこをすいません berarti 'tidak merokok'.",
+    "opt_detail": [
+      {
+        "kana": "たばこ",
+        "rom": "tabako",
+        "arti": "rokok",
+        "alasan": "Tepat sekali. たばこを吸う = merokok."
+      },
+      {
+        "kana": "みず",
+        "rom": "mizu",
+        "arti": "air",
+        "alasan": "Salah. Air memakai 飲みます."
+      },
+      {
+        "kana": "ごはん",
+        "rom": "gohan",
+        "arti": "nasi / makanan",
+        "alasan": "Salah. Makanan memakai 食べます."
+      }
+    ]
+  },
+  {
+    "no": 9,
+    "sec_no": 9,
+    "section": "SESI 1 : MOJIGOI",
+    "img": "",
+    "audio": "",
+    "subTitle": "8. Pilih kata keterangan yang tepat.",
+    "title": "_____ うんどう する ように して います",
+    "trans_rom": "_____ undou suru you ni shite imasu",
+    "trans": "Saya berusaha untuk berolahraga _____.",
+    "analisis": "できるだけ (sebisa mungkin) cocok dengan pola ～ようにしています (berusaha melakukan).",
+    "options": [
+      {
+        "text": "A. ぜんぜん",
+        "is_correct": false
+      },
+      {
+        "text": "B. できるだけ",
+        "is_correct": true
+      },
+      {
+        "text": "C. たぶん",
+        "is_correct": false
+      }
+    ],
+    "answer": 1,
+    "kunci_id": "B. できるだけ",
+    "mnn": "Mojigoi",
+    "explanation": "できるだけ運動するようにしています berarti 'saya berusaha berolahraga sebisa mungkin'.",
+    "opt_detail": [
+      {
+        "kana": "ぜんぜん",
+        "rom": "zenzen",
+        "arti": "sama sekali (diikuti negatif)",
+        "alasan": "Salah."
+      },
+      {
+        "kana": "できるだけ",
+        "rom": "dekiru dake",
+        "arti": "sebisa mungkin",
+        "alasan": "Tepat sekali."
+      },
+      {
+        "kana": "たぶん",
+        "rom": "tabun",
+        "arti": "mungkin",
+        "alasan": "Salah."
+      }
+    ]
+  },
+  {
+    "no": 10,
+    "sec_no": 10,
+    "section": "SESI 1 : MOJIGOI",
+    "img": "",
+    "audio": "",
+    "subTitle": "9. Pilih cara baca kanji 東口.",
+    "title": "東口 のドアから出る",
+    "trans_rom": "Higashiguchi no doa kara deru",
+    "trans": "Keluar dari pintu keluar timur.",
+    "analisis": "東口 dibaca ひがしぐち (higashiguchi) yang berarti pintu keluar timur.",
+    "options": [
+      {
+        "text": "きたぐち",
+        "is_correct": false
+      },
+      {
+        "text": "にしぐち",
+        "is_correct": false
+      },
+      {
+        "text": "ひがしぐち",
+        "is_correct": true
+      }
+    ],
+    "answer": 2,
+    "kunci_id": "ひがしぐち",
+    "mnn": "Mojigoi",
+    "explanation": "東口 dibaca ひがしぐち (higashiguchi).",
+    "opt_detail": [
+      {
+        "kana": "きたぐち",
+        "rom": "kitaguchi",
+        "arti": "pintu utara (北口)",
+        "alasan": "Salah."
+      },
+      {
+        "kana": "にしぐち",
+        "rom": "nishiguchi",
+        "arti": "pintu barat (西口)",
+        "alasan": "Salah."
+      },
+      {
+        "kana": "ひがしぐち",
+        "rom": "higashiguchi",
+        "arti": "pintu timur (東口)",
+        "alasan": "Tepat sekali."
+      }
+    ]
+  },
+  {
+    "no": 11,
+    "sec_no": 11,
+    "section": "SESI 1 : MOJIGOI",
+    "img": "assets/s1_img_2.jpg",
+    "audio": "",
+    "subTitle": "10. Pilih ucapan yang tepat sesuai gambar.",
+    "title": "どんな あいさつですか。",
+    "trans_rom": "Donna aisatsu desu ka.",
+    "trans": "Salam apa yang tepat?",
+    "analisis": "Gambar menunjukkan kembang api perayaan Tahun Baru (あけましておめでとう).",
+    "options": [
+      {
+        "text": "A. おやすみなさい",
+        "is_correct": false
+      },
+      {
+        "text": "B. あけましておめでとう",
+        "is_correct": true
+      },
+      {
+        "text": "C. いただきます",
+        "is_correct": false
+      }
+    ],
+    "answer": 1,
+    "kunci_id": "B. あけましておめでとう",
+    "mnn": "Mojigoi",
+    "explanation": "あけましておめでとう adalah ucapan Selamat Tahun Baru.",
+    "opt_detail": [
+      {
+        "kana": "おやすみなさい",
+        "rom": "oyasuminasai",
+        "arti": "selamat tidur",
+        "alasan": "Salah."
+      },
+      {
+        "kana": "あけましておめでとう",
+        "rom": "akemashite omedetou",
+        "arti": "selamat tahun baru",
+        "alasan": "Tepat sekali."
+      },
+      {
+        "kana": "いただきます",
+        "rom": "itadakimasu",
+        "arti": "selamat makan",
+        "alasan": "Salah."
+      }
+    ]
+  },
+  {
+    "no": 12,
+    "sec_no": 12,
+    "section": "SESI 1 : MOJIGOI",
+    "img": "",
+    "audio": "",
+    "subTitle": "11. Pilih kata sifat-na yang tepat.",
+    "title": "お正月の料理は＿＿＿料理です",
+    "trans_rom": "Oshougatsu no ryouri wa ___ ryouri desu",
+    "trans": "Masakan Tahun Baru adalah masakan yang ___.",
+    "analisis": "Masakan Tahun Baru adalah masakan yang spesial/khusus (とくべつな / tokubetsu na).",
+    "options": [
+      {
+        "text": "A. しずかな",
+        "is_correct": false
+      },
+      {
+        "text": "B. にぎやかな",
+        "is_correct": false
+      },
+      {
+        "text": "C. とくべつな",
+        "is_correct": true
+      }
+    ],
+    "answer": 2,
+    "kunci_id": "C. とくべつな",
+    "mnn": "Mojigoi",
+    "explanation": "とくべつな (特別な) berarti spesial/istimewa.",
+    "opt_detail": [
+      {
+        "kana": "しずかな",
+        "rom": "shizuka na",
+        "arti": "tenang",
+        "alasan": "Salah."
+      },
+      {
+        "kana": "にぎやかな",
+        "rom": "nigiyaka na",
+        "arti": "ramai",
+        "alasan": "Salah."
+      },
+      {
+        "kana": "とくべつな",
+        "rom": "tokubetsu na",
+        "arti": "spesial / istimewa",
+        "alasan": "Tepat sekali."
+      }
+    ]
   },
   {
     "no": 13,
+    "sec_no": 13,
+    "section": "SESI 1 : MOJIGOI",
+    "img": "",
+    "audio": "",
+    "subTitle": "12. Pilih respons yang tepat.",
+    "title": "A: あした、学校へ行きますか。\nB: ＿＿＿＿。",
+    "trans_rom": "A: Ashita, gakkou e ikimasu ka.\nB: ____.",
+    "trans": "A: Besok pergi ke sekolah?\nB: ____.",
+    "analisis": "そうですか (begitu ya) adalah ungkapan yang paling sesuai di antara pilihan yang tersedia.",
+    "options": [
+      {
+        "text": "A. そうですか",
+        "is_correct": true
+      },
+      {
+        "text": "B. いただきます",
+        "is_correct": false
+      },
+      {
+        "text": "C. おやすみなさい",
+        "is_correct": false
+      }
+    ],
+    "answer": 0,
+    "kunci_id": "A. そうですか",
+    "mnn": "Mojigoi",
+    "explanation": "そうですか (sou desu ka) berarti 'begitu ya'.",
+    "opt_detail": [
+      {
+        "kana": "そうですか",
+        "rom": "sou desu ka",
+        "arti": "begitu ya",
+        "alasan": "Tepat sekali."
+      },
+      {
+        "kana": "いただきます",
+        "rom": "itadakimasu",
+        "arti": "selamat makan",
+        "alasan": "Salah."
+      },
+      {
+        "kana": "おやすみなさい",
+        "rom": "oyasuminasai",
+        "arti": "selamat tidur",
+        "alasan": "Salah."
+      }
+    ]
+  },
+  {
+    "no": 14,
+    "sec_no": 14,
+    "section": "SESI 1 : MOJIGOI",
+    "img": "",
+    "audio": "",
+    "subTitle": "13. Pilih bentuk kata kerja yang tepat.",
+    "title": "わがし が 自分 で ____、たのしかった",
+    "trans_rom": "Wagashi ga jibun de ____, tanoshikatta",
+    "trans": "Bisa membuat wagashi sendiri, sangat menyenangkan.",
+    "analisis": "作れて (tsukurete) adalah bentuk -te dari kata kerja potensial 作れる (bisa membuat).",
+    "options": [
+      {
+        "text": "A. 作れて（つくれて）",
+        "is_correct": true
+      },
+      {
+        "text": "B. 作ると（つくると）",
+        "is_correct": false
+      },
+      {
+        "text": "C. 作るのに（つくるのに）",
+        "is_correct": false
+      }
+    ],
+    "answer": 0,
+    "kunci_id": "A. 作れて（つくれて）",
+    "mnn": "Mojigoi",
+    "explanation": "自分で作れて (bisa membuat sendiri), lalu diikuti たのしかった (menyenangkan).",
+    "opt_detail": [
+      {
+        "kana": "作れて [ つくれて ]",
+        "rom": "tsukurete",
+        "arti": "bisa membuat (bentuk -te)",
+        "alasan": "Tepat sekali."
+      },
+      {
+        "kana": "作ると [ つくると ]",
+        "rom": "tsukuru to",
+        "arti": "kalau membuat",
+        "alasan": "Salah."
+      },
+      {
+        "kana": "作るのに [ つくるのに ]",
+        "rom": "tsukuru noni",
+        "arti": "padahal membuat",
+        "alasan": "Salah."
+      }
+    ]
+  },
+  {
+    "no": 15,
+    "sec_no": 15,
+    "section": "SESI 1 : MOJIGOI",
+    "img": "assets/s1_img_1.jpg",
+    "audio": "",
+    "subTitle": "14. Pilih kata yang tepat sesuai gambar.",
+    "title": "シャツが どうなりましたか。",
+    "trans_rom": "Shatsu ga dou narimashita ka.",
+    "trans": "Kemejanya menjadi bagaimana?",
+    "analisis": "Gambar menunjukkan kemeja putih yang terkena noda/kotor (よごれる / 汚れる).",
+    "options": [
+      {
+        "text": "よごれる 汚れる",
+        "is_correct": true
+      },
+      {
+        "text": "きれいになる",
+        "is_correct": false
+      },
+      {
+        "text": "掃除された",
+        "is_correct": false
+      }
+    ],
+    "answer": 0,
+    "kunci_id": "よごれる 汚れる",
+    "mnn": "Mojigoi",
+    "explanation": "汚れる (よごれる / yogoreru) berarti menjadi kotor.",
+    "opt_detail": [
+      {
+        "kana": "よごれる [ 汚れる ]",
+        "rom": "yogoreru",
+        "arti": "menjadi kotor",
+        "alasan": "Tepat sekali. Kemeja terkena noda."
+      },
+      {
+        "kana": "きれいになる",
+        "rom": "kirei ni naru",
+        "arti": "menjadi bersih",
+        "alasan": "Salah."
+      },
+      {
+        "kana": "掃除された",
+        "rom": "souji sareta",
+        "arti": "dibersihkan",
+        "alasan": "Salah."
+      }
+    ]
+  },
+  {
+    "no": 16,
+    "sec_no": 16,
+    "section": "SESI 1 : MOJIGOI",
+    "img": "",
+    "audio": "",
+    "subTitle": "15. Pilih kanji yang tepat untuk でんき.",
+    "title": "（ でんき ）を けしてください",
+    "trans_rom": "(Denki) o keshite kudasai",
+    "trans": "Tolong matikan lampu/listrik.",
+    "analisis": "でんき ditulis dengan kanji 電気 (listrik/lampu).",
+    "options": [
+      {
+        "text": "A. 電話",
+        "is_correct": false
+      },
+      {
+        "text": "B. 電気",
+        "is_correct": true
+      },
+      {
+        "text": "C. 電車",
+        "is_correct": false
+      }
+    ],
+    "answer": 1,
+    "kunci_id": "B. 電気",
+    "mnn": "Mojigoi",
+    "explanation": "電気 (でんき / denki) berarti listrik / lampu.",
+    "opt_detail": [
+      {
+        "kana": "電話 [ でんわ ]",
+        "rom": "denwa",
+        "arti": "telepon",
+        "alasan": "Salah."
+      },
+      {
+        "kana": "電気 [ でんき ]",
+        "rom": "denki",
+        "arti": "listrik / lampu",
+        "alasan": "Tepat sekali."
+      },
+      {
+        "kana": "電車 [ でんしゃ ]",
+        "rom": "densha",
+        "arti": "kereta listrik",
+        "alasan": "Salah."
+      }
+    ]
+  },
+  {
+    "no": 17,
     "title": "A: はじめまして、はなです。\nB: はじめまして、マリアです。オーストラリアから。。。。。。",
     "subTitle": "A: Hajimemashite, Hana desu.\nB: Hajimemashite, Maria desu. Oosutoraria kara ......",
     "img": "assets/2_img_10.jpg",
@@ -728,7 +856,7 @@
     "sec_no": 1
   },
   {
-    "no": 14,
+    "no": 18,
     "title": "A: 何を食べているんですか。\nB: ラーメンを食べています。\nA: へえ、。。。。。。。。。。 ラーメンですね。\nB: からいものがすきなんですから。\nA: そうなんですか。",
     "subTitle": "A: Nani o tabete irun desu ka.\nB: Raamen o tabete imasu.\nA: Hee, .......... raamen desu ne.\nB: Karai mono ga suki nan desu kara.\nA: Sou nan desu ka.",
     "img": "assets/2_img_9.jpg",
@@ -784,7 +912,7 @@
     "sec_no": 2
   },
   {
-    "no": 15,
+    "no": 19,
     "title": "A: 旅行はどうでしたか。\nB: わがしをつくるところへいきました。じぶんでわがしが、。。。。。。。。。。うれしかったです。\nA: それはよかったですね。",
     "subTitle": "A: Ryokou wa dou deshita ka.\nB: Wagashi o tsukuru tokoro e ikimashita. Jibun de wagashi ga .......... ureshikatta desu.\nA: Sore wa yokatta desu ne.",
     "img": "",
@@ -840,7 +968,7 @@
     "sec_no": 3
   },
   {
-    "no": 16,
+    "no": 20,
     "title": "A: きょう たんじょうびですね。\nB: はい。\nA: たんじょうびに なんか。。。。。。。。。。。。。\nB: ぼうしがほしいです。",
     "subTitle": "A: Kyou tanjoubi desu ne. B: Hai. A: Tanjoubi ni nanka ............. B: Boushi ga hoshii desu.",
     "img": "assets/2_img_8.jpg",
@@ -896,7 +1024,7 @@
     "sec_no": 4
   },
   {
-    "no": 17,
+    "no": 21,
     "title": "A: すみません。303のアリです。\nB: はい、どうしたんですか。\nA: 私のおふろのおゆが。。。。。。。。。。。。。。\nB: そうなんですか、このあと見に行きます。",
     "subTitle": "A: Sumimasen. 303 no Ari desu. B: Hai, doushitan desu ka. A: Watashi no ofuro no oyu ga .............. B: Sou nan desu ka, kono ato mi ni ikimasu.",
     "img": "",
@@ -952,7 +1080,7 @@
     "sec_no": 5
   },
   {
-    "no": 18,
+    "no": 22,
     "title": "A: コピーは できましたか。\nB: 。。。。。。。。。。。。。\nA: ああ、だいじょうぶです。",
     "subTitle": "A: Kopii wa dekimashita ka. B: ............. A: Aa, daijoubu desu.",
     "img": "",
@@ -1008,7 +1136,7 @@
     "sec_no": 6
   },
   {
-    "no": 19,
+    "no": 23,
     "title": "A: びょうきはどうですか。\nB: まだ あたまがすこし痛いです。\nA: 。。。。。。。。。。。。。。。。。。。。\nB: ありがとうございます。",
     "subTitle": "A: Byouki wa dou desu ka. B: Mada atama ga sukoshi itai desu. A: .................... B: Arigatou gozaimasu.",
     "img": "",
@@ -1064,7 +1192,7 @@
     "sec_no": 7
   },
   {
-    "no": 20,
+    "no": 24,
     "title": "A: しょうらいは なにをかんがえていますか。\nB: つうやくになりたいと思っています。休みのとき 日本人と 。。。。。。。ようにしています。\nA: それは いいですね。",
     "subTitle": "A: Shourai wa nani o kangaete imasu ka. B: Tsuuyaku ni naritai to omotte imasu. Yasumi no toki Nihonjin to ....... you ni shite imasu. A: Sore wa ii desu ne.",
     "img": "",
@@ -1120,7 +1248,7 @@
     "sec_no": 8
   },
   {
-    "no": 21,
+    "no": 25,
     "title": "きょうは つかれたから、もう ねたいです。",
     "subTitle": "Kyou wa tsukareta kara, mou netai desu.",
     "img": "",
@@ -1176,7 +1304,7 @@
     "sec_no": 9
   },
   {
-    "no": 22,
+    "no": 26,
     "title": "あの方は どなたですか。わたしの。。。。。です。",
     "subTitle": "Ano kata wa donata desu ka. Watashi no ..... desu.",
     "img": "",
@@ -1232,7 +1360,7 @@
     "sec_no": 10
   },
   {
-    "no": 23,
+    "no": 27,
     "title": "男: すみません、明日の会議の準備ですが、何を持っていけばいいですか？\n女: ああ、会議室に椅子が足りないので、椅子を持っていってください。\n男: わかりました。椅子ですね。\n\n【質問】何を持っていきますか。",
     "subTitle": "Barang apa yang harus dibawa?",
     "img": "",
@@ -1288,7 +1416,7 @@
     "sec_no": 1
   },
   {
-    "no": 24,
+    "no": 28,
     "title": "男: 椅子は いくつ 持っていけば いいですか？\n女: えーと、6つ 持ってきてください。\n男: 6つですね。わかりました。\n\n【質問】椅子は いくつ 持っていきますか。",
     "subTitle": "Berapa banyak kursi (椅子) yang disuruh bawa?",
     "img": "",
@@ -1344,7 +1472,7 @@
     "sec_no": 2
   },
   {
-    "no": 25,
+    "no": 29,
     "title": "男: 台所で 何か 手伝いましょうか？\n女: ありがとうございます。じゃあ、野菜を 切ってください。\n男: はい、野菜を 切りますね。\n\n【質問】台所で 何を 手伝いますか。",
     "subTitle": "Di dapur diminta membantu melakukan apa?",
     "img": "",
@@ -1400,7 +1528,7 @@
     "sec_no": 3
   },
   {
-    "no": 26,
+    "no": 30,
     "title": "客: すみません、東京まで 何で行くのが 便利ですか？\n係員: 車は道が混みますから、地下鉄が 一番 便利ですよ。\n客: そうですか。じゃあ 地下鉄で行きます。\n\n【質問】東京まで 何で行くのが 便利ですか。",
     "subTitle": "Transportasi apa yang paling praktis menuju Tokyo?",
     "img": "",
@@ -1456,7 +1584,7 @@
     "sec_no": 4
   },
   {
-    "no": 27,
+    "no": 31,
     "title": "女: 韓国語が 上手ですね。どうやって 勉強していますか？\n男: 毎日 テレビを見て 勉強しています。ドラマが 面白いですよ。\n女: へえ、そうなんですね。\n\n【質問】韓国語は どうやって 勉強していますか。",
     "subTitle": "Bagaimana cara dia belajar bahasa Korea?",
     "img": "",
@@ -1512,7 +1640,7 @@
     "sec_no": 5
   },
   {
-    "no": 28,
+    "no": 32,
     "title": "配達員: お荷物は いつ お届けしましょうか？\n客: 平日は 仕事で いませんので、土曜日の夜に お願いします。\n配達員: かしこまりました。土曜日の夜ですね。\n\n【質問】いつ 届けてもらいますか。",
     "subTitle": "Paket barang diminta dikirim pada hari dan waktu kapan?",
     "img": "",
@@ -1568,7 +1696,7 @@
     "sec_no": 6
   },
   {
-    "no": 29,
+    "no": 33,
     "title": "客: すみません、この 古い壺は 何に 使いますか？\n案内: これは 花を 飾るために 使います。花瓶ですよ。\n客: なるほど、花瓶なんですね。\n\n【質問】この壺は 何に 使いますか。",
     "subTitle": "Vas keramik kuno tersebut digunakan untuk apa?",
     "img": "",
@@ -1624,7 +1752,7 @@
     "sec_no": 7
   },
   {
-    "no": 30,
+    "no": 34,
     "title": "客: この花瓶は いつの時代のものですか？\n案内: 16世紀のものだと 言われています。\n客: 16世紀ですか。すごいですね。\n\n【質問】何世紀の ものですか。",
     "subTitle": "Vas bunga tersebut berasal dari abad ke berapa?",
     "img": "",
@@ -1680,7 +1808,7 @@
     "sec_no": 8
   },
   {
-    "no": 31,
+    "no": 35,
     "title": "店員: いらっしゃいませ。ただいま 冬物のコートを お安く 売っていますよ。\n客: あ、このコート 素敵ですね。見てもいいですか？\n店員: はい、どうぞ。\n\n【質問】何を 売っていますか。",
     "subTitle": "Toko tersebut sedang menjual apa?",
     "img": "",
@@ -1736,7 +1864,7 @@
     "sec_no": 9
   },
   {
-    "no": 32,
+    "no": 36,
     "title": "アナウンス: まもなく 電車が まいります。この電車は 7時30分に 到着いたします。\n\n【質問】何時に 着きますか。",
     "subTitle": "Kereta tiba pukul berapa?",
     "img": "",
@@ -1792,7 +1920,7 @@
     "sec_no": 10
   },
   {
-    "no": 33,
+    "no": 37,
     "title": "店員: お会計は 2000円になります。ポイントカードは お持ちですか？\n客: はい、あります。全部 ポイントカードで 払います。\n店員: かしこまりました。\n\n【質問】何で 払いますか。",
     "subTitle": "Pelanggan membayar tagihan menggunakan apa?",
     "img": "",
@@ -1848,7 +1976,7 @@
     "sec_no": 11
   },
   {
-    "no": 34,
+    "no": 38,
     "title": "肉が入っているのはどれですか？",
     "subTitle": "Niku ga haitte iru no wa dore desu ka.",
     "img": "assets/4_img_49.jpg",
@@ -1904,7 +2032,7 @@
     "sec_no": 1
   },
   {
-    "no": 35,
+    "no": 39,
     "title": "買うとき、何が無料ですか？",
     "subTitle": "Kau toki, nani ga muryou desu ka.",
     "img": "assets/4_img_49.jpg",
@@ -1960,7 +2088,7 @@
     "sec_no": 2
   },
   {
-    "no": 36,
+    "no": 40,
     "title": "「なすの」に乗ると、待つ所は何番線ですか？",
     "subTitle": "'Nasuno' ni noru to, matsu tokoro wa nan-bansen desu ka.",
     "img": "assets/4_img_48.jpg",
@@ -2016,7 +2144,7 @@
     "sec_no": 3
   },
   {
-    "no": 37,
+    "no": 41,
     "title": "Di mana bisa transit / ganti kereta? (Pilihlah kanji yang tepat)",
     "subTitle": "Doko de norikae dekimasu ka.",
     "img": "assets/4_img_47.jpg",
@@ -2072,7 +2200,7 @@
     "sec_no": 4
   },
   {
-    "no": 38,
+    "no": 42,
     "title": "Pemberitahuan email: Apa yang akan dilakukan oleh Yamada-san?",
     "subTitle": "Yamada-san wa nani o shimasu ka.",
     "img": "",
@@ -2128,7 +2256,7 @@
     "sec_no": 5
   },
   {
-    "no": 39,
+    "no": 43,
     "title": "Di mana kegiatan tersebut dilaksanakan?",
     "subTitle": "Doko de shimasu ka.",
     "img": "",
@@ -2184,7 +2312,7 @@
     "sec_no": 6
   },
   {
-    "no": 40,
+    "no": 44,
     "title": "Tentang rapat: Di mana rapat diadakan?",
     "subTitle": "Kaigi wa doko de okonawaremasu ka.",
     "img": "assets/4_img_42.jpg",
@@ -2240,7 +2368,7 @@
     "sec_no": 7
   },
   {
-    "no": 41,
+    "no": 45,
     "title": "Rapat diubah dari tanggal 21 menjadi tanggal berapa?",
     "subTitle": "Kaigi wa 21-nichi kara nan-nichi ni henkou saremashita ka.",
     "img": "",
@@ -2296,7 +2424,7 @@
     "sec_no": 8
   },
   {
-    "no": 42,
+    "no": 46,
     "title": "Pada tanggal 31 Desember, toko buka sampai jam berapa?",
     "subTitle": "12-gatsu 31-nichi wa nan-ji made desu ka.",
     "img": "assets/4_img_41.jpg",
@@ -2352,7 +2480,7 @@
     "sec_no": 9
   },
   {
-    "no": 43,
+    "no": 47,
     "title": "Hari libur toko jatuh pada tanggal berapa?",
     "subTitle": "Kyuumibi wa itsu desu ka.",
     "img": "",
@@ -2408,7 +2536,7 @@
     "sec_no": 10
   },
   {
-    "no": 44,
+    "no": 48,
     "title": "Siapa saja yang boleh ikut serta dalam tarian festival tersebut?",
     "subTitle": "Dare ga dansu ni sanka dekimasu ka.",
     "img": "",
@@ -2464,7 +2592,7 @@
     "sec_no": 11
   },
   {
-    "no": 45,
+    "no": 49,
     "title": "Mengapa tarian tradisional tersebut diadakan?",
     "subTitle": "Naze sono dansu wa okonawaremasu ka.",
     "img": "",
@@ -2520,7 +2648,7 @@
     "sec_no": 12
   },
   {
-    "no": 46,
+    "no": 50,
     "title": "Kereta tersebut akan berhenti di stasiun mana? (電車はどこに止まりますか？)",
     "subTitle": "Densha wa doko ni tomarimasu ka.",
     "img": "",
@@ -2576,7 +2704,7 @@
     "sec_no": 13
   },
   {
-    "no": 47,
+    "no": 51,
     "title": "Kereta nomor berapa yang akan tiba? (何番の電車が到着しますか？)",
     "subTitle": "Nan-ban no densha ga touchaku shimasu ka.",
     "img": "",
@@ -2632,7 +2760,7 @@
     "sec_no": 14
   },
   {
-    "no": 48,
+    "no": 52,
     "title": "Kapan jadwal toko libur beroperasi?",
     "subTitle": "Teikyuubi wa itsu desu ka.",
     "img": "",
