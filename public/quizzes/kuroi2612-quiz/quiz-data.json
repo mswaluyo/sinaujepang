@@ -1403,22 +1403,22 @@
     "answer": 1,
     "opt_detail": [
       {
-        "kana": "冷蔵庫 [ れいぞうこ ]",
-        "rom": "reizouko",
-        "arti": "kulkas",
-        "alasan": "Tepat sekali. Karena makanan, diminta dimasukkan ke kulkas."
-      },
-      {
         "kana": "車のトランク",
         "rom": "kuruma no toranku",
         "arti": "bagasi mobil",
-        "alasan": "Salah. Itu tempat awal sebelum dipindahkan."
+        "alasan": "Salah. Itu tempat awal sebelum dipindahkan ke kulkas."
       },
       {
-        "kana": "テーブルの上",
-        "rom": "teeburu no ue",
-        "arti": "atas meja",
-        "alasan": "Salah."
+        "kana": "冷蔵庫 [ れいぞうこ ]",
+        "rom": "reizouko",
+        "arti": "kulkas",
+        "alasan": "Tepat sekali. Karena oleh-olehnya makanan, diminta dimasukkan ke kulkas."
+      },
+      {
+        "kana": "戸棚 [ とだな ]",
+        "rom": "todana",
+        "arti": "lemari",
+        "alasan": "Salah. Tidak disebutkan disimpan di lemari."
       }
     ],
     "kunci_id": "冷蔵庫（れいぞうこ）",
@@ -1615,22 +1615,22 @@
     "answer": 1,
     "opt_detail": [
       {
-        "kana": "静かに勉強・パソコンを使う",
-        "rom": "shizuka ni benkyou / pasokon o tsukau",
-        "arti": "belajar dengan tenang dan memakai laptop",
-        "alasan": "Tepat sekali. Sesuai informasi pada pengumuman perpustakaan."
-      },
-      {
-        "kana": "大声で話す",
-        "rom": "oogoe de hanasu",
-        "arti": "berbicara keras-keras",
-        "alasan": "Salah. Berisik (騒がしいこと) dilarang."
-      },
-      {
         "kana": "タバコを吸う",
         "rom": "tabako o suu",
         "arti": "merokok",
-        "alasan": "Salah. Merokok dilarang."
+        "alasan": "Salah. Merokok dilarang di dalam perpustakaan."
+      },
+      {
+        "kana": "パソコンを使う・静かに勉強する",
+        "rom": "pasokon o tsukau / shizuka ni benkyou suru",
+        "arti": "menggunakan komputer / belajar dengan tenang",
+        "alasan": "Tepat sekali. Di perpustakaan boleh belajar, membaca buku, dan menggunakan komputer dengan tenang."
+      },
+      {
+        "kana": "運動する（ボクシング）",
+        "rom": "undou suru (bokushingu)",
+        "arti": "berolahraga (tinju)",
+        "alasan": "Salah. Berolahraga tidak dilakukan di perpustakaan."
       }
     ],
     "kunci_id": "静かに勉強・本を読む・パソコンを使う",
