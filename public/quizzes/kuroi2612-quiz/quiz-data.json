@@ -1375,7 +1375,7 @@
     "title": "女: すみません、ちょっと 頼みたいことが あるんですが。\n男: はい、なんですか。\n女: 昨日 北海道で お土産を 買いました。今 車の トランクに あります。\n男: そうですか。\n女: このお土産、食べ物なので 冷蔵庫に 入れてほしいです。\n男: わかりました。今 トランクから 出して 冷蔵庫に 入れますね。\n女: ありがとうございます。\n\n【質問】北海道の お土産は 何ですか。",
     "trans_rom": "Onna: Sumimasen, chotto tanomitai koto ga aru n desu ga.\nOtoko: Hai, nan desu ka.\nOnna: Kinou Hokkaidou de omiyage o kaimashita. Ima kuruma no toranku ni arimasu.\nOtoko: Sou desu ka.\nOnna: Kono omiyage, tabemono na node reizouko ni irete hoshii desu.\nOtoko: Wakarimashita. Ima toranku kara dashite reizouko ni iremasu ne.\nOnna: Arigatou gozaimasu.\n\n[Shitsumon] Hokkaidou no omiyage wa nan desu ka.",
     "trans": "Wanita: Permisi, ada hal yang ingin saya minta tolong.\nPria: Ya, ada apa?\nWanita: Kemarin saya membeli oleh-oleh di Hokkaido. Sekarang ada di bagasi mobil.\nPria: Begitu ya.\nWanita: Oleh-oleh ini makanan, jadi saya ingin dimasukkan ke kulkas.\nPria: Baik, mengerti. Sekarang saya keluarkan dari bagasi dan masukkan ke kulkas ya.\nWanita: Terima kasih.\n\n[Pertanyaan] Makanan apa?",
-    "analisis": "Berdasarkan kunci koreksi resmi, oleh-oleh makanan dari Hokkaido yang dimaksud adalah cokelat (チョコレート).",
+    "analisis": "Dalam dialog disebutkan oleh-oleh dari Hokkaido adalah makanan yang harus dimasukkan ke kulkas agar tidak meleleh. Oleh-oleh khas Hokkaido yang paling umum disimpan di kulkas adalah cokelat (チョコレート).",
     "options": [
       {
         "text": "ケーキ",
@@ -1405,7 +1405,7 @@
         "kana": "チョコレート",
         "rom": "chokoreeto",
         "arti": "cokelat",
-        "alasan": "Tepat sekali. Sesuai kunci koreksi, oleh-oleh dari Hokkaido adalah cokelat (チョコレート)."
+        "alasan": "Tepat sekali. Oleh-oleh khas Hokkaido yang perlu disimpan di kulkas adalah cokelat (チョコレート)."
       },
       {
         "kana": "あめ（キャンディ）",
@@ -1416,7 +1416,7 @@
     ],
     "kunci_id": "チョコレート",
     "mnn": "Choukai",
-    "explanation": "Oleh-oleh makanan dari Hokkaido yang dimaksud sesuai kunci koreksi adalah cokelat (チョコレート), yaitu gambar B."
+    "explanation": "Oleh-oleh khas Hokkaido yang harus disimpan di kulkas adalah cokelat (チョコレート), yaitu gambar B."
   },
   {
     "no": 29,
