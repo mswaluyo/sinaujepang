@@ -1843,42 +1843,42 @@
     "analisis": "[MNN Bab 4 - Menyimak Jam Buka Toko (4時半前まで)] Pelayan menjawab toko buka sampai sebelum pukul 4:30 sore (4時半前まで).",
     "options": [
       {
-        "text": "4時半前まで（4:30前）",
+        "text": "Sebelum jam 02.30",
+        "is_correct": false
+      },
+      {
+        "text": "Sebelum jam 04.30",
         "is_correct": true
       },
       {
-        "text": "5時まで",
-        "is_correct": false
-      },
-      {
-        "text": "4時まで",
+        "text": "Sesudah jam 04.30",
         "is_correct": false
       }
     ],
-    "answer": 0,
+    "answer": 1,
     "opt_detail": [
       {
-        "kana": "4時半前まで",
-        "rom": "yoji han mae made",
-        "arti": "sampai sebelum jam 4:30",
-        "alasan": "Tepat sekali. Sesuai audio: 『4時半前まで開いています』."
-      },
-      {
-        "kana": "5時まで",
-        "rom": "goji made",
-        "arti": "sampai jam 5:00",
+        "kana": "Sebelum jam 02.30",
+        "rom": "nijihan mae",
+        "arti": "Sebelum jam 02.30",
         "alasan": "Salah."
       },
       {
-        "kana": "4時まで",
-        "rom": "yoji made",
-        "arti": "sampai jam 4:00",
+        "kana": "Sebelum jam 04.30",
+        "rom": "yojihan mae",
+        "arti": "Sebelum jam 04.30",
+        "alasan": "Tepat sekali. Dalam audio disebutkan 4時半前まで開いています."
+      },
+      {
+        "kana": "Sesudah jam 04.30",
+        "rom": "yojihan ato",
+        "arti": "Sesudah jam 04.30",
         "alasan": "Salah."
       }
     ],
-    "kunci_id": "4時半前まで（4:30前）",
+    "kunci_id": "Sebelum jam 04.30",
     "mnn": "Choukai",
-    "explanation": "Tempat fotokopi buka sampai sebelum pukul 4:30 sore (4時半前まで)."
+    "explanation": "Tempat fotokopi buka sampai sebelum pukul 4:30 sore (4時半前まで / Sebelum jam 04.30)."
   },
   {
     "no": 38,
