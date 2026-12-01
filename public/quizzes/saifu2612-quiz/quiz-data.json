@@ -1016,9 +1016,9 @@
     "img": "assets/s2_img_1.png",
     "audio": "",
     "subTitle": "Apa kalimat yang tepat untuk mengisi bagian kosong?",
-    "title": "A: いえの みずの でが わるいです。\nB: そうですか。いつから ですか。\nA: きのう から、________。\nB: わかりました。いまから 見ます。",
-    "trans_rom": "A: Ie no mizu no de ga warui desu.\nB: Sou desu ka. Itsu kara desu ka.\nA: Kinou kara, ________.\nB: Wakarimashita. Ima kara mimasu.",
-    "trans": "A: Aliran air di rumah saya bermasalah.\nB: Begitu ya. Sejak kapan?\nA: Sejak kemarin, ________.\nB: Baik, saya cek sekarang.",
+    "title": "A: すみません、ちょっと いいですか。\nB: はい、どうしましたか。\nA: いえの みずの でが わるいです。\nB: そうですか。いつから ですか。\nA: きのう から、________。\nB: わかりました。いまから 見ます。\nA: おねがいします。",
+    "trans_rom": "A: Sumimasen, chotto ii desu ka.\nB: Hai, dou shimashita ka.\nA: Ie no mizu no de ga warui desu.\nB: Sou desu ka. Itsu kara desu ka.\nA: Kinou kara, ________.\nB: Wakarimashita. Ima kara mimasu.\nA: Onegaishimasu.",
+    "trans": "A: Permisi, boleh minta waktunya sebentar?\nB: Ya, ada apa?\nA: Aliran air di rumah saya bermasalah.\nB: Begitu ya. Sejak kapan?\nA: Sejak kemarin, ________.\nB: Baik, mengerti. Saya cek sekarang.\nA: Mohon bantuannya.",
     "analisis": "みずが でないかもしれません (mungkin airnya tidak keluar).",
     "options": [
       {
