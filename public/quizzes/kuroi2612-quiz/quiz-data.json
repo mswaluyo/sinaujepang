@@ -1847,9 +1847,9 @@
     "img": "",
     "audio": "assets/c11-12.mp3",
     "subTitle": "Berapa lembar yang difotokopi oleh pria?",
-    "title": "店員: いらっしゃいませ。今日は どうなさいますか？\n客: こんにちは。コピーを お願いします。22枚 お願いします。\n店員: かしこまりました。\n\n【質問】何枚 コピーしますか。",
-    "trans_rom": "Ten'in: Irasshaimase. Kyou wa dou nasaimasu ka?\nKyaku: Konnichiwa. Kopii o onegai shimasu. Nijuu-nimai onegai shimasu.\nTen'in: Kashikomarimashita.\n\n[Shitsumon] Nanmai kopii shimasu ka.",
-    "trans": "Pelayan: Selamat datang. Ada yang bisa dibantu hari ini?\nPelanggan: Halo. Saya mau fotokopi. Tolong 22 lembar ya.\nPelayan: Baik, saya mengerti.\n\n[Pertanyaan] Berapa lembar yang difotokopi?",
+    "title": "店員: いらっしゃいませ。今日は どうなさいますか？\n男: こんにちは。コピーを お願いします。22枚 お願いします。\n店員: かしこまりました。\n男: 何時まで お店は 開いていますか？\n店員: 4時半前まで 開いています。\n男: そうですか。ありがとうございます。\n\n【質問】男の人は 何枚 コピーしますか。",
+    "trans_rom": "Ten'in: Irasshaimase. Kyou wa dou nasaimasu ka?\nOtoko: Konnichiwa. Kopii o onegaishimasu. Nijuu-nimai onegaishimasu.\nTen'in: Kashikomarimashita.\nOtoko: Nanji made omise wa aite imasu ka?\nTen'in: Yojihan mae made aite imasu.\nOtoko: Sou desu ka. Arigatou gozaimasu.\n\n[Shitsumon] Otoko no hito wa nanmai kopii shimasu ka.",
+    "trans": "Pegawai: Selamat datang. Ada yang bisa saya bantu hari ini?\nPria: Halo. Saya mau minta tolong fotokopi. Tolong 22 lembar.\nPegawai: Baik, dimengerti.\nPria: Sampai jam berapa toko ini buka?\nPegawai: Buka sampai sebelum pukul 4:30.\nPria: Begitu ya. Terima kasih.\n\n[Pertanyaan] Berapa lembar pria tersebut memfotokopi?",
     "analisis": "[MNN Bab 11 - Menyimak Jumlah Lembaran (22枚)] Pelanggan meminta fotokopi sebanyak 22 lembar (22枚 / にじゅうにまい).",
     "options": [
       {
@@ -1897,9 +1897,9 @@
     "img": "",
     "audio": "assets/c11-12.mp3",
     "subTitle": "Sampai jam berapa toko fotokopi buka?",
-    "title": "客: 何時まで お店は 開いていますか？\n店員: 4時半前まで 開いています。\n客: そうですか。ありがとうございます。\n\n【質問】お店は 何時まで 開いていますか。",
-    "trans_rom": "Kyaku: Nanji made omise wa aite imasu ka?\nTen'in: Yoji han mae made aite imasu.\nKyaku: Sou desu ka. Arigatou gozaimasu.\n\n[Shitsumon] Omise wa nanji made aite imasu ka.",
-    "trans": "Pelanggan: Toko ini buka sampai jam berapa?\nPelayan: Buka sampai sebelum pukul 4:30 sore.\nPelanggan: Begitu ya. Terima kasih.\n\n[Pertanyaan] Sampai jam berapa toko buka?",
+    "title": "店員: いらっしゃいませ。今日は どうなさいますか？\n男: こんにちは。コピーを お願いします。22枚 お願いします。\n店員: かしこまりました。\n男: 何時まで お店は 開いていますか？\n店員: 4時半前まで 開いています。\n男: そうですか。ありがとうございます。\n\n【質問】お店は 何時まで 開いていますか。",
+    "trans_rom": "Ten'in: Irasshaimase. Kyou wa dou nasaimasu ka?\nOtoko: Konnichiwa. Kopii o onegaishimasu. Nijuu-nimai onegaishimasu.\nTen'in: Kashikomarimashita.\nOtoko: Nanji made omise wa aite imasu ka?\nTen'in: Yojihan mae made aite imasu.\nOtoko: Sou desu ka. Arigatou gozaimasu.\n\n[Shitsumon] Omise wa nanji made aite imasu ka.",
+    "trans": "Pegawai: Selamat datang. Ada yang bisa saya bantu hari ini?\nPria: Halo. Saya mau minta tolong fotokopi. Tolong 22 lembar.\nPegawai: Baik, dimengerti.\nPria: Sampai jam berapa toko ini buka?\nPegawai: Buka sampai sebelum pukul 4:30.\nPria: Begitu ya. Terima kasih.\n\n[Pertanyaan] Sampai jam berapa tempat fotokopinya buka?",
     "analisis": "[MNN Bab 4 - Menyimak Jam Buka Toko (4時半前まで)] Pelayan menjawab toko buka sampai sebelum pukul 4:30 sore (4時半前まで).",
     "options": [
       {
