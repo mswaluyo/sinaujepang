@@ -1516,9 +1516,9 @@
     "img": "",
     "audio": "assets/c1.mp3",
     "subTitle": "Siapa yang mengambil foto guru?",
-    "title": "1. Cokai. Ada percakapan pria dan wanita mengenai siapa yang mengambil foto guru.",
-    "trans_rom": "Choukai 1 (c1.mp3)",
-    "trans": "Percakapan pria dan wanita mengenai siapa yang mengambil foto guru.",
+    "title": "女: こんにちは。田中さん、はじめまして。私は 佐藤まいです。高校で 英語を 教えています。先生の 仕事は 楽しいですよ。\n男: こんにちは、まいさん。今日は 来てくれて ありがとう。僕は 田中けんです。よろしくお願いします。\n女: こちらこそ。田中さんは 何を していますか？\n男: 僕も 先生です。中学校で 日本語を 教えています。",
+    "trans_rom": "Onna: Konnichiwa. Tanaka-san, hajimemashite. Watashi wa Satou Mai desu. Koukou de eigo o oshiete imasu. Sensei no shigoto wa tanoshii desu yo.\nOtoko: Konnichiwa, Mai-san. Kyou wa kite kurete arigatou. Boku wa Tanaka Ken desu. Yoroshiku onegaishimasu.\nOnna: Kochira koso. Tanaka-san wa nani o shite imasu ka?\nOtoko: Boku mo sensei desu. Chuugakkou de Nihongo o oshiete imasu.",
+    "trans": "Wanita: Halo. Tanaka-san, salam kenal. Saya Mai Sato. Saya mengajar bahasa Inggris di SMA. Pekerjaan guru itu menyenangkan lho.\nPria: Halo, Mai-san. Terima kasih sudah datang hari ini. Saya Ken Tanaka. Mohon bantuannya.\nWanita: Sama-sama. Tanaka-san bekerja sebagai apa?\nPria: Saya juga guru. Saya mengajar bahasa Jepang di SMP.",
     "analisis": "Dalam percakapan, yang mengambil foto guru adalah siswa laki-laki memfoto guru laki-laki.",
     "options": [
       {
@@ -1566,9 +1566,9 @@
     "img": "assets/s3_img_11.jpg",
     "audio": "assets/c2.mp3",
     "subTitle": "Pilih nomor yang sesuai dengan posisi/instruksi pada audio.",
-    "title": "2. Perhatikan gambar dan dengarkan audio.",
-    "trans_rom": "Choukai 2 (c2.mp3)",
-    "trans": "Perhatikan gambar dan dengarkan audio.",
+    "title": "男: どこか 行った？\n女: はい、友達と 二人で ハウステンボスに 行ってきました。\n男: へえ、そう。どうだった？\n女: オランダの 街並みや 花畑が 素敵でした。\n男: よかったね。\n女: あと、夜の イルミネーションを 見ました。滝が キラキラ 光って すごく 綺麗でした。\n男: ああ、イルミネーション 綺麗だよね。\n女: でも、ショーが 見られなくて 残念でした。時間が なかったので。\n男: 泊まらなかったの？\n女: はい、日帰りでした。",
+    "trans_rom": "Otoko: Dokoka itta?\nOnna: Hai, tomodachi to futari de Hausutenbosu ni itte kimashita.\nOtoko: Hee, sou. Dou datta?\nOnna: Oranda no machinami ya hanabatake ga suteki deshita.\nOtoko: Yokatta ne.\nOnna: Ato, yoru no irumineeshon o mimashita. Taki ga kirakira hikatte sugoku kirei deshita.\nOtoko: Aa, irumineeshon kirei da yo ne.\nOnna: Demo, shoo ga mirarenakute zannen deshita. Jikan ga nakatta node.\nOtoko: Tomaranakatta no?\nOnna: Hai, higaeri deshita.",
+    "trans": "Pria: Kamu pergi ke suatu tempat?\nWanita: Ya, saya pergi berdua dengan teman ke Huis Ten Bosch.\nPria: Oh ya? Bagaimana?\nWanita: Pemandangan kota ala Belanda dan taman bunganya sangat indah.\nPria: Baguslah ya.\nWanita: Lalu, saya melihat iluminasi malam hari. Air terjunnya berkilauan sangat cantik.\nPria: Ah, iluminasinya memang cantik ya.\nWanita: Tapi, sayang sekali tidak bisa menonton pertunjukannya karena tidak ada waktu.\nPria: Tidak menginap?\nWanita: Ya, hanya pergi pulang hari (higaeri).",
     "analisis": "Sesuaikan nomor pada gambar dengan penjelasan di audio c2.mp3.",
     "options": [
       {
@@ -1616,9 +1616,9 @@
     "img": "assets/s3_img_10.jpg",
     "audio": "assets/c3.mp3",
     "subTitle": "Ke arah mana nenek diinstruksikan oleh polisi?",
-    "title": "3. Percakapan nenek dan polisi tentang petunjuk arah pada gambar.",
-    "trans_rom": "Choukai 3 (c3.mp3)",
-    "trans": "Percakapan nenek dan polisi tentang petunjuk arah.",
+    "title": "おばあさん: あの、すみません。さくら病院へ 行きたいんですが、どうやって 行ったら いいでしょうか。\n警察官: さくら病院ですね。ここから 少し 遠いですよ。いつもは どうやって 行っていますか。\nおばあさん: 近い時は 自転車で 行くんですが、今日は 雨も 降りそうだし、バスで 行こうと 思っていました。\n警察官: ああ、今日は お祭りが あって、この先の 道が とても 混んでいるんです。バスも 車も なかなか 進みませんよ。\nおばあさん: え、そうなんですか。困りましたね。じゃあ、どうしたら いいでしょうか。\n警察官: 地下鉄に 乗ってください。駅は この道を まっすぐ 行って 左側に あります。地下鉄なら 道が 混んでいても すぐ 着きますから。\nおばあさん: なるほど、地下鉄ですね。わかりました。ありがとうございます。\n\n【質問】おばあさんは 何で 病院へ 行きますか。",
+    "trans_rom": "Obaasan: Ano, sumimasen. Sakura-byouin e ikitai n desu ga, douyatte ittara ii deshou ka.\nKeisatsukan: Sakura-byouin desu ne. Koko kara sukoshi tooi desu yo. Itsumo wa douyatte itte imasu ka.\nObaasan: Chikai toki wa jitensha de iku n desu ga, kyou wa ame mo furisou dashi, basu de ikou to omotte imashita.\nKeisatsukan: Aa, kyou wa omatsuri ga atte, kono saki no michi ga totemo konde iru n desu. Basu mo kuruma mo nakanaka susumimasen yo.\nObaasan: E, sou nan desu ka. Komarimashita ne. Jaa, dou shitara ii deshou ka.\nKeisatsukan: Chikatetsu ni notte kudasai. Eki wa kono michi o massugu itte hidarigawa ni arimasu. Chikatetsu nara michi ga konde ite mo sugu tsukimasu kara.\nObaasan: Naruhodo, chikatetsu desu ne. Wakarimashita. Arigatou gozaimasu.\n\n[Shitsumon] Obaasan wa nani de byouin e ikimasu ka.",
+    "trans": "Nenek: Anu, permisi. Saya ingin pergi ke Rumah Sakit Sakura, sebaiknya naik apa ya?\nPolisi: Rumah Sakit Sakura ya. Dari sini agak jauh lho. Biasanya naik apa?\nNenek: Kalau dekat naik sepeda, tapi hari ini sepertinya mau hujan, jadi saya berencana naik bus.\nPolisi: Ah, hari ini ada festival, jadi jalan di depan sangat macet. Bus dan mobil tidak bisa jalan lancar.\nNenek: Eh, begitu ya. Repot juga ya. Lalu bagaimana sebaiknya?\nPolisi: Silakan naik kereta bawah tanah (chikatetsu). Stasiunnya lurus saja di jalan ini lalu ada di sebelah kiri. Kalau naik kereta bawah tanah, meskipun jalan macet tetap cepat sampai.\nNenek: Oh begitu, kereta bawah tanah ya. Mengerti. Terima kasih.\n\n[Pertanyaan] Nenek pergi ke rumah sakit naik apa?",
     "analisis": "Ikuti petunjuk arah yang dijelaskan polisi kepada nenek pada gambar.",
     "options": [
       {
@@ -1676,14 +1676,14 @@
     "img": "",
     "audio": "assets/c4.mp3",
     "subTitle": "Berapa kursi yang harus dibawa?",
-    "title": "4. Percakapan disuruh membawa kursi dari dalam kamar.",
-    "trans_rom": "Choukai 4 (c4.mp3)",
-    "trans": "Percakapan disuruh membawa kursi dari dalam kamar.",
+    "title": "女: すみません、ちょっと 手伝って くれませんか。\n男: はい、どうしましたか。\n女: この部屋で 会議を します。椅子が 足りないんです。\n男: そうですか。いくつ 椅子が いりますか。\n女: 6台 椅子を 取ってください。隣の 部屋に あります。\n男: わかりました。すぐ 取ってきますね。\n女: ありがとう。お願いします。",
+    "trans_rom": "Onna: Sumimasen, chotto tetsudatte kuremasen ka.\nOtoko: Hai, dou shimashita ka.\nOnna: Kono heya de kaigi o shimasu. Isu ga tarinai n desu.\nOtoko: Sou desu ka. Ikutsu isu ga irimasu ka.\nOnna: Rokudai isu o totte kudasai. Tonari no heya ni arimasu.\nOtoko: Wakarimashita. Sugu totte kimasu ne.\nOnna: Arigatou. Onegaishimasu.",
+    "trans": "Wanita: Permisi, bisa minta tolong sebentar?\nPria: Ya, ada apa?\nWanita: Di ruangan ini akan diadakan rapat. Kursinya kurang.\nPria: Begitu ya. Butuh berapa kursi?\nWanita: Tolong ambilkan 6 buah kursi. Ada di ruangan sebelah.\nPria: Baik, mengerti. Saya segera ambilkan ya.\nWanita: Terima kasih. Mohon bantuannya.",
     "analisis": "Jumlah kursi yang diminta untuk dibawa adalah 4 kursi.",
     "options": [
       {
         "text": "6 kursi",
-        "is_correct": false
+        "is_correct": true
       },
       {
         "text": "5 kursi",
@@ -1691,31 +1691,31 @@
       },
       {
         "text": "4 kursi",
-        "is_correct": true
+        "is_correct": false
       }
     ],
-    "answer": 2,
-    "kunci_id": "4 kursi",
+    "answer": 0,
+    "kunci_id": "6 kursi",
     "mnn": "Choukai",
-    "explanation": "Jumlah kursi yang dibawa adalah 4 kursi.",
+    "explanation": "Dalam audio c4.mp3 wanita meminta diambilkan 6 buah kursi (6台 椅子を 取ってください).",
     "opt_detail": [
       {
         "kana": "6 kursi",
-        "rom": "rokkyaku",
+        "rom": "rokudai",
         "arti": "6 kursi",
-        "alasan": "Salah."
+        "alasan": "Tepat sekali. Wanita meminta 6台 (6 buah) kursi."
       },
       {
         "kana": "5 kursi",
-        "rom": "gokyaku",
+        "rom": "godai",
         "arti": "5 kursi",
         "alasan": "Salah."
       },
       {
         "kana": "4 kursi",
-        "rom": "yonkyaku",
+        "rom": "yondai",
         "arti": "4 kursi",
-        "alasan": "Tepat sekali."
+        "alasan": "Salah."
       }
     ]
   },
@@ -1726,9 +1726,9 @@
     "img": "",
     "audio": "assets/c5.mp3",
     "subTitle": "Apa yang harus dilakukan pertama kali oleh pria?",
-    "title": "5. Di dapur ada percakapan pria dan wanita.",
-    "trans_rom": "Choukai 5 (c5.mp3)",
-    "trans": "Di dapur ada percakapan pria dan wanita mengenai langkah memasak.",
+    "title": "女: たかしさん、今日は 何を 作っていますか。\n男: 今日は 野菜炒めを 作っています。\n女: そうですか。初めに 何を しましたか。\n男: 最初に 野菜を 切りました。にんじんと 玉ねぎを 切りましたよ。\n女: 次は？\n男: 次に コンロの スイッチを 入れました。\n女: そして？\n男: 鍋に 油を 入れて 野菜を 炒めました。\n女: おいしそうですね。\n男: ありがとう。よかったら 食べてください。",
+    "trans_rom": "Onna: Takashi-san, kyou wa nani o tsukutte imasu ka.\nOtoko: Kyou wa yasai itame o tsukutte imasu.\nOnna: Sou desu ka. Hajime ni nani o shimashita ka.\nOtoko: Saisho ni yasai o kirimashita. Ninjin to tamanegi o kirimashita yo.\nOnna: Tsugi wa?\nOtoko: Tsugi ni konro no suitchi o iremashita.\nOnna: Soshite?\nOtoko: Nabe ni abura o irete yasai o itamemashita.\nOnna: Oishisou desu ne.\nOtoko: Arigatou. Yokattara tabete kudasai.",
+    "trans": "Wanita: Takashi-san, hari ini sedang memasak apa?\nPria: Hari ini saya membuat tumis sayur.\nWanita: Begitu ya. Pertama-tama apa yang dilakukan?\nPria: Pertama, saya memotong sayuran. Saya memotong wortel dan bawang bombay lho.\nWanita: Selanjutnya?\nPria: Selanjutnya saya menyalakan kompor.\nWanita: Lalu?\nPria: Saya memasukkan minyak ke wajan lalu menumis sayuran.\nWanita: Terlihat enak ya.\nPria: Terima kasih. Kalau mau silakan dimakan.",
     "analisis": "Langkah pertama yang dilakukan pria adalah memotong sayur.",
     "options": [
       {
@@ -1776,9 +1776,9 @@
     "img": "",
     "audio": "assets/c6.mp3",
     "subTitle": "Bagaimana cara wanita belajar bahasa Korea?",
-    "title": "6. Percakapan tentang cara belajar bahasa Korea.",
-    "trans_rom": "Choukai 6 (c6.mp3)",
-    "trans": "Wanita belajar bahasa Korea dengan cara menonton drama.",
+    "title": "女: 鈴木さんは どうして 韓国語が 上手なんですか。\n男: ありがとう。実は 学校で 勉強したことが ありません。\n女: え、そうなんですか。じゃあ、どうやって 学びましたか。\n男: ドラマを たくさん 見ました。毎日 韓国の ドラマを 見て 言葉を 覚えました。本は あまり 読みません。\n女: なるほど。楽しく 勉強しましたね。",
+    "trans_rom": "Onna: Suzuki-san wa doushite Kankokugo ga jouzu nan desu ka.\nOtoko: Arigatou. Jitsu wa gakkou de benkyou shita koto ga arimasen.\nOnna: E, sou nan desu ka. Jaa, douyatte manabimashita ka.\nOtoko: Dorama o takusan mimashita. Mainichi Kankoku no dorama o mite kotoba o oboemashita. Hon wa amari yomimasen.\nOnna: Naruhodo. Tanoshiku benkyou shimashita ne.",
+    "trans": "Wanita: Suzuki-san, kenapa bahasa Koreanya sangat mahir?\nPria: Terima kasih. Sebenarnya saya belum pernah belajar di sekolah.\nWanita: Eh, benarkah? Lalu bagaimana cara belajarnya?\nPria: Saya banyak menonton drama. Setiap hari menonton drama Korea dan menghafal kosakatanya. Saya jarang membaca buku.\nWanita: Oh begitu. Belajarnya dengan menyenangkan ya.",
     "analisis": "Wanita belajar bahasa Korea dengan cara menonton drama di TV.",
     "options": [
       {
@@ -1829,9 +1829,9 @@
     "img": "assets/s3_img_6.jpg",
     "audio": "assets/c7-8.mp3",
     "subTitle": "A. Jam berapa barang diantar?",
-    "title": "7. Percakapan melalui telepon mengenai pengiriman barang.",
-    "trans_rom": "Choukai 7 (c7-8.mp3)",
-    "trans": "Percakapan telepon mengenai waktu pengantaran barang.",
+    "title": "女: すみません、田中です。冷蔵庫と 椅子を 送りたいんですが。\n男: はい、いくつ 椅子が ありますか。\n女: 椅子は 6個 あります。冷蔵庫は 1台です。\n男: わかりました。送る日は いつが いいですか。\n女: 土曜日が いいです。\n男: すみません、土曜日の 夜は いっぱいです。\n女: じゃあ、日曜日の 午前は 大丈夫ですか。\n男: はい、大丈夫です。日曜日の 午前に お届けします。\n女: ありがとうございます。",
+    "trans_rom": "Onna: Sumimasen, Tanaka desu. Reizouko to isu o okuritai n desu ga.\nOtoko: Hai, ikutsu isu ga arimasu ka.\nOnna: Isu wa rokko arimasu. Reizouko wa ichidai desu.\nOtoko: Wakarimashita. Okuru hi wa itsu ga ii desu ka.\nOnna: Doyoubi ga ii desu.\nOtoko: Sumimasen, doyoubi no yoru wa ippai desu.\nOnna: Jaa, nichiyoubi no gozen wa daijoubu desu ka.\nOtoko: Hai, daijoubu desu. Nichiyoubi no gozen ni otodoke shimasu.\nOnna: Arigatou gozaimasu.",
+    "trans": "Wanita: Permisi, saya Tanaka. Saya ingin mengirim kulkas dan kursi.\nPria: Ya, ada berapa kursi?\nWanita: Kursinya ada 6 buah. Kulkasnya 1 unit.\nPria: Baik. Hari pengirimannya kapan yang cocok?\nWanita: Hari Sabtu bagus.\nPria: Maaf, hari Sabtu malam sudah penuh.\nWanita: Kalau begitu, Minggu pagi apakah bisa?\nPria: Ya, bisa. Akan kami antar pada hari Minggu pagi.\nWanita: Terima kasih.",
     "analisis": "Simak jam pengantaran yang disebutkan dalam audio c7-8.mp3.",
     "options": [
       {
@@ -1879,9 +1879,9 @@
     "img": "assets/s3_img_5.png",
     "audio": "assets/c7-8.mp3",
     "subTitle": "B. Berapa kursi yang diantar?",
-    "title": "8. Percakapan melalui telepon mengenai jumlah kursi yang diantar.",
-    "trans_rom": "Choukai 8 (c7-8.mp3)",
-    "trans": "Percakapan telepon mengenai jumlah kursi yang diantar.",
+    "title": "女: すみません、田中です。冷蔵庫と 椅子を 送りたいんですが。\n男: はい、いくつ 椅子が ありますか。\n女: 椅子は 6個 あります。冷蔵庫は 1台です。\n男: わかりました。送る日は いつが いいですか。\n女: 土曜日が いいです。\n男: すみません、土曜日の 夜は いっぱいです。\n女: じゃあ、日曜日の 午前は 大丈夫ですか。\n男: はい、大丈夫です。日曜日の 午前に お届けします。\n女: ありがとうございます。",
+    "trans_rom": "Onna: Sumimasen, Tanaka desu. Reizouko to isu o okuritai n desu ga.\nOtoko: Hai, ikutsu isu ga arimasu ka.\nOnna: Isu wa rokko arimasu. Reizouko wa ichidai desu.\nOtoko: Wakarimashita. Okuru hi wa itsu ga ii desu ka.\nOnna: Doyoubi ga ii desu.\nOtoko: Sumimasen, doyoubi no yoru wa ippai desu.\nOnna: Jaa, nichiyoubi no gozen wa daijoubu desu ka.\nOtoko: Hai, daijoubu desu. Nichiyoubi no gozen ni otodoke shimasu.\nOnna: Arigatou gozaimasu.",
+    "trans": "Wanita: Permisi, saya Tanaka. Saya ingin mengirim kulkas dan kursi.\nPria: Ya, ada berapa kursi?\nWanita: Kursinya ada 6 buah. Kulkasnya 1 unit.\nPria: Baik. Hari pengirimannya kapan yang cocok?\nWanita: Hari Sabtu bagus.\nPria: Maaf, hari Sabtu malam sudah penuh.\nWanita: Kalau begitu, Minggu pagi apakah bisa?\nPria: Ya, bisa. Akan kami antar pada hari Minggu pagi.\nWanita: Terima kasih.",
     "analisis": "Simak jumlah kursi yang disebutkan dalam audio c7-8.mp3.",
     "options": [
       {
@@ -1929,9 +1929,9 @@
     "img": "assets/s3_img_4.jpg",
     "audio": "assets/c9-10.mp3",
     "subTitle": "A. Vas bunga berasal dari mana?",
-    "title": "9. Percakapan mengenai asal vas bunga.",
-    "trans_rom": "Choukai 9 (c9-10.mp3)",
-    "trans": "Percakapan mengenai asal vas bunga.",
+    "title": "女: わあ、とても 綺麗な 花瓶ですね。昔から 日本に あるものですか。\n男: いえ、これは もともと 中国で 作られた ものですよ。16世紀に 日本へ 持ってこられた そうです。\n女: へえ、16世紀ですか。ずいぶん 古いんですね。14世紀頃の ものかと 思いました。\n男: そう 見えますよね。しかも、昔は 花を 飾るために 使われて いなかったんですよ。\n女: え、そうなんですか。じゃあ、お茶を 入れるために 使っていたんですか。\n男: いえ、16世紀の 頃は お酒を 入れておくために 使われて いたんですよ。今は こうして 花瓶として 飾られていますけどね。\n女: なるほど、お酒を 入れていたんですね。知らなかったです。\n\n【質問1】この 花瓶は 何世紀に 日本へ 持ってこられましたか。",
+    "trans_rom": "Onna: Waa, totemo kirei na kabin desu ne. Mukashi kara Nihon ni aru mono desu ka.\nOtoko: Ie, kore wa motomoto Chuugoku de tsukurareta mono desu yo. Juuroku-seiki ni Nihon e motte korareta sou desu.\nOnna: Hee, juuroku-seiki desu ka. Zuibun furui n desu ne. Juuyon-seiki goro no mono ka to omoimashita.\nOtoko: Sou miemasu yo ne. Shikamo, mukashi wa hana o kazaru tame ni tsukawarete inakatta n desu yo.\nOnna: E, sou nan desu ka. Jaa, ocha o ireru tame ni tsukatte ita n desu ka.\nOtoko: Ie, juuroku-seiki no koro wa osake o irete oku tame ni tsukawarete ita n desu yo. Ima wa koushite kabin to shite kazararete imasu kedo ne.\nOnna: Naruhodo, osake o irete ita n desu ne. Shiranakatta desu.\n\n[Shitsumon 1] Kono kabin wa nanseiki ni Nihon e motte koraremashita ka.",
+    "trans": "Wanita: Wah, vas bunga yang sangat cantik ya. Apakah barang ini sudah ada di Jepang sejak dulu?\nPria: Tidak, ini awalnya dibuat di Tiongkok lho. Katanya dibawa ke Jepang pada abad ke-16.\nWanita: Oh, abad ke-16 ya. Cukup tua juga ya. Saya kira dari sekitar abad ke-14.\nPria: Memang terlihat begitu ya. Lagipula, dulu ini tidak digunakan untuk memajang bunga lho.\nWanita: Eh, benarkah? Kalau begitu, apakah dulu dipakai untuk menyeduh teh?\nPria: Tidak, pada abad ke-16 dulu dipakai untuk menyimpan sake/minuman keras. Sekarang dipajang sebagai vas bunga seperti ini.\nWanita: Oh begitu, dulu dipakai untuk menyimpan sake ya. Saya baru tahu.\n\n[Pertanyaan 1] Vas bunga ini dibawa ke Jepang pada abad keberapa?",
     "analisis": "Simak asal vas bunga pada audio c9-10.mp3.",
     "options": [
       {
@@ -1989,9 +1989,9 @@
     "img": "assets/s3_img_3.jpg",
     "audio": "assets/c9-10.mp3",
     "subTitle": "B. Pertanyaan lanjutan dari percakapan vas bunga.",
-    "title": "10. Pertanyaan lanjutan percakapan c9-10.",
-    "trans_rom": "Choukai 10 (c9-10.mp3)",
-    "trans": "Pertanyaan lanjutan dari percakapan c9-10.",
+    "title": "女: わあ、とても 綺麗な 花瓶ですね。昔から 日本に あるものですか。\n男: いえ、これは もともと 中国で 作られた ものですよ。16世紀に 日本へ 持ってこられた そうです。\n女: へえ、16世紀ですか。ずいぶん 古いんですね。14世紀頃の ものかと 思いました。\n男: そう 見えますよね。しかも、昔は 花を 飾るために 使われて いなかったんですよ。\n女: え、そうなんですか。じゃあ、お茶を 入れるために 使っていたんですか。\n男: いえ、16世紀の 頃は お酒を 入れておくために 使われて いたんですよ。今は こうして 花瓶として 飾られていますけどね。\n女: なるほど、お酒を 入れていたんですね。知らなかったです。\n\n【質問2】この 花瓶は 16世紀に 何に 使われて いましたか。",
+    "trans_rom": "Onna: Waa, totemo kirei na kabin desu ne. Mukashi kara Nihon ni aru mono desu ka.\nOtoko: Ie, kore wa motomoto Chuugoku de tsukurareta mono desu yo. Juuroku-seiki ni Nihon e motte korareta sou desu.\nOnna: Hee, juuroku-seiki desu ka. Zuibun furui n desu ne. Juuyon-seiki goro no mono ka to omoimashita.\nOtoko: Sou miemasu yo ne. Shikamo, mukashi wa hana o kazaru tame ni tsukawarete inakatta n desu yo.\nOnna: E, sou nan desu ka. Jaa, ocha o ireru tame ni tsukatte ita n desu ka.\nOtoko: Ie, juuroku-seiki no koro wa osake o irete oku tame ni tsukawarete ita n desu yo. Ima wa koushite kabin to shite kazararete imasu kedo ne.\nOnna: Naruhodo, osake o irete ita n desu ne. Shiranakatta desu.\n\n[Shitsumon 2] Kono kabin wa juuroku-seiki ni nani ni tsukawarete imashita ka.",
+    "trans": "Wanita: Wah, vas bunga yang sangat cantik ya. Apakah barang ini sudah ada di Jepang sejak dulu?\nPria: Tidak, ini awalnya dibuat di Tiongkok lho. Katanya dibawa ke Jepang pada abad ke-16.\nWanita: Oh, abad ke-16 ya. Cukup tua juga ya. Saya kira dari sekitar abad ke-14.\nPria: Memang terlihat begitu ya. Lagipula, dulu ini tidak digunakan untuk memajang bunga lho.\nWanita: Eh, benarkah? Kalau begitu, apakah dulu dipakai untuk menyeduh teh?\nPria: Tidak, pada abad ke-16 dulu dipakai untuk menyimpan sake/minuman keras. Sekarang dipajang sebagai vas bunga seperti ini.\nWanita: Oh begitu, dulu dipakai untuk menyimpan sake ya. Saya baru tahu.\n\n[Pertanyaan 2] Pada abad ke-16, vas bunga ini digunakan untuk apa?",
     "analisis": "Simak detail lanjutan pada audio c9-10.mp3.",
     "options": [
       {
@@ -2049,9 +2049,9 @@
     "img": "assets/s3_img_2.jpg",
     "audio": "assets/c11-12.mp3",
     "subTitle": "A. Event winter di mall lantai berapa?",
-    "title": "11. Pengumuman di mall tentang event winter di lantai 4.",
-    "trans_rom": "Choukai 11 (c11-12.mp3)",
-    "trans": "Pengumuman di mall mengenai event winter.",
+    "title": "案内: いらっしゃいませ。本日は さくらモールへ お越しいただき ありがとうございます。\nただいま クリスマス・ウィンターフェアを 行っています。\n1階では お菓子や お酒、2階と 3階では 普段の 服や 靴を 安く 売っています。\n1階から 3階までの 売り場は 夜 8時まで 開いています。\nまた、4階の イベント会場では 冬の 上着フェアを 開いています。暖かい コートや ジャケットなどの 上着を たくさん 用意して いますので、ぜひ ご覧ください。\nなお、4階の 他の 店と レストランは 夜 9時までですが、4階の ウィンターイベントは 夜 7時半に 終わります。\n\n【質問1】4階の イベントでは 何を 売っていますか。",
+    "trans_rom": "Annai: Irasshaimase. Honjitsu wa Sakura Mooru e okoshi itadaki arigatou gozaimasu.\nTadaima Kurisumasu Wintaa Fea o okonatte imasu.\nIkkai dewa okashi ya osake, nikai to sankai dewa fudan no fuku ya kutsu o yasuku utte imasu.\nIkkai kara sankai made no uriba wa yoru hachiji made aite imasu.\nMata, yonkai no ibento kaijou dewa fuyu no uwagi fea o hiraite imasu. Atatakai kooto ya jaketto nado no uwagi o takusan youi shite imasu node, zehi goran kudasai.\nNao, yonkai no hoka no mise to resutoran wa yoru kuji made desu ga, yonkai no wintaa ibento wa yoru shichiji han ni owarimasu.\n\n[Shitsumon 1] Yonkai no ibento dewa nani o utte imasu ka.",
+    "trans": "Pengumuman: Selamat datang. Terima kasih telah berkunjung ke Sakura Mall hari ini.\nSaat ini sedang diadakan Christmas Winter Fair.\nDi lantai 1 dijual kue dan minuman keras, di lantai 2 dan 3 dijual pakaian sehari-hari dan sepatu dengan harga murah.\nArea penjualan lantai 1 sampai 3 buka hingga pukul 8 malam.\nSelain itu, di area acara lantai 4 diadakan pameran pakaian luar (jaket/mantel) musim dingin. Kami menyediakan banyak mantel hangat dan jaket, silakan dilihat.\nSebagai informasi, toko lain dan restoran di lantai 4 buka hingga pukul 9 malam, tetapi acara musim dingin di lantai 4 berakhir pukul 7:30 malam.\n\n[Pertanyaan 1] Di acara lantai 4 menjual apa?",
     "analisis": "Simak informasi event winter di mall pada audio c11-12.mp3.",
     "options": [
       {
@@ -2109,9 +2109,9 @@
     "img": "assets/s3_img_1.jpg",
     "audio": "assets/c11-12.mp3",
     "subTitle": "B. Pertanyaan lanjutan pengumuman event winter di mall.",
-    "title": "12. Pertanyaan lanjutan pengumuman di mall.",
-    "trans_rom": "Choukai 12 (c11-12.mp3)",
-    "trans": "Pertanyaan lanjutan pengumuman event winter di mall.",
+    "title": "案内: いらっしゃいませ。本日は さくらモールへ お越しいただき ありがとうございます。\nただいま クリスマス・ウィンターフェアを 行っています。\n1階では お菓子や お酒、2階と 3階では 普段の 服や 靴を 安く 売っています。\n1階から 3階までの 売り場は 夜 8時まで 開いています。\nまた、4階の イベント会場では 冬の 上着フェアを 開いています。暖かい コートや ジャケットなどの 上着を たくさん 用意して いますので、ぜひ ご覧ください。\nなお、4階の 他の 店と レストランは 夜 9時までですが、4階の ウィンターイベントは 夜 7時半に 終わります。\n\n【質問2】4階の イベントは 何時までですか。",
+    "trans_rom": "Annai: Irasshaimase. Honjitsu wa Sakura Mooru e okoshi itadaki arigatou gozaimasu.\nTadaima Kurisumasu Wintaa Fea o okonatte imasu.\nIkkai dewa okashi ya osake, nikai to sankai dewa fudan no fuku ya kutsu o yasuku utte imasu.\nIkkai kara sankai made no uriba wa yoru hachiji made aite imasu.\nMata, yonkai no ibento kaijou dewa fuyu no uwagi fea o hiraite imasu. Atatakai kooto ya jaketto nado no uwagi o takusan youi shite imasu node, zehi goran kudasai.\nNao, yonkai no hoka no mise to resutoran wa yoru kuji made desu ga, yonkai no wintaa ibento wa yoru shichiji han ni owarimasu.\n\n[Shitsumon 2] Yonkai no ibento wa nanji made desu ka.",
+    "trans": "Pengumuman: Selamat datang. Terima kasih telah berkunjung ke Sakura Mall hari ini.\nSaat ini sedang diadakan Christmas Winter Fair.\nDi lantai 1 dijual kue dan minuman keras, di lantai 2 dan 3 dijual pakaian sehari-hari dan sepatu dengan harga murah.\nArea penjualan lantai 1 sampai 3 buka hingga pukul 8 malam.\nSelain itu, di area acara lantai 4 diadakan pameran pakaian luar (jaket/mantel) musim dingin. Kami menyediakan banyak mantel hangat dan jaket, silakan dilihat.\nSebagai informasi, toko lain dan restoran di lantai 4 buka hingga pukul 9 malam, tetapi acara musim dingin di lantai 4 berakhir pukul 7:30 malam.\n\n[Pertanyaan 2] Acara di lantai 4 sampai jam berapa?",
     "analisis": "Simak detail lanjutan pada audio c11-12.mp3.",
     "options": [
       {
@@ -2169,9 +2169,9 @@
     "img": "",
     "audio": "assets/c13-14.mp3",
     "subTitle": "Acara Festival Natal sampai jam berapa?",
-    "title": "13. Pengumuman acara Festival Natal.",
-    "trans_rom": "Choukai 13 (c13-14.mp3)",
-    "trans": "Pengumuman jam selesai acara Festival Natal.",
+    "title": "女: 田中さん、クリスマスの フェスティバルに 行きますか。\n男: ええ、もちろん。楽しみに しています。\n女: フェスティバルは 何時に 始まりますか。\n男: 午後 7時30分に 始まります。\n女: どこで チケットを 買いますか。\n男: チケットは 前に 買っておかないと いけません。その チケットを 持って 中に 入ります。\n女: わかりました。じゃあ、チケットを 買っておきます。",
+    "trans_rom": "Onna: Tanaka-san, Kurisumasu no fesutibaru ni ikimasu ka.\nOtoko: Ee, mochiron. Tanoshimi ni shite imasu.\nOnna: Fesutibaru wa nanji ni hajimarimasu ka.\nOtoko: Gogo shichiji sanjuppun ni hajimarimasu.\nOnna: Doko de chiketto o kaimasu ka.\nOtoko: Chiketto wa mae ni katte okanai to ikemasen. Sono chiketto o motte naka ni hairimasu.\nOnna: Wakarimashita. Jaa, chiketto o katte okimasu.",
+    "trans": "Wanita: Tanaka-san, apakah pergi ke festival Natal?\nPria: Ya, tentu saja. Saya sangat menantikannya.\nWanita: Festivalnya mulai jam berapa?\nPria: Mulai pukul 7:30 malam.\nWanita: Di mana membeli tiketnya?\nPria: Tiketnya harus dibeli sebelumnya. Masuk ke dalam dengan membawa tiket itu.\nWanita: Mengerti. Kalau begitu, saya akan beli tiketnya terlebih dahulu.",
     "analisis": "Simak jam selesai acara Festival Natal pada audio c13-14.mp3.",
     "options": [
       {
@@ -2219,40 +2219,40 @@
     "img": "",
     "audio": "assets/c13-14.mp3",
     "subTitle": "Untuk membayarnya pakai apa?",
-    "title": "14. Cara pembayaran pada acara Festival Natal.",
-    "trans_rom": "Choukai 14 (c13-14.mp3)",
-    "trans": "Cara pembayaran pada acara Festival Natal.",
+    "title": "女: 田中さん、クリスマスの フェスティバルに 行きますか。\n男: ええ、もちろん。楽しみに しています。\n女: フェスティバルは 何時に 始まりますか。\n男: 午後 7時30分に 始まります。\n女: どこで チケットを 買いますか。\n男: チケットは 前に 買っておかないと いけません。その チケットを 持って 中に 入ります。\n女: わかりました。じゃあ、チケットを 買っておきます。",
+    "trans_rom": "Onna: Tanaka-san, Kurisumasu no fesutibaru ni ikimasu ka.\nOtoko: Ee, mochiron. Tanoshimi ni shite imasu.\nOnna: Fesutibaru wa nanji ni hajimarimasu ka.\nOtoko: Gogo shichiji sanjuppun ni hajimarimasu.\nOnna: Doko de chiketto o kaimasu ka.\nOtoko: Chiketto wa mae ni katte okanai to ikemasen. Sono chiketto o motte naka ni hairimasu.\nOnna: Wakarimashita. Jaa, chiketto o katte okimasu.",
+    "trans": "Wanita: Tanaka-san, apakah pergi ke festival Natal?\nPria: Ya, tentu saja. Saya sangat menantikannya.\nWanita: Festivalnya mulai jam berapa?\nPria: Mulai pukul 7:30 malam.\nWanita: Di mana membeli tiketnya?\nPria: Tiketnya harus dibeli sebelumnya. Masuk ke dalam dengan membawa tiket itu.\nWanita: Mengerti. Kalau begitu, saya akan beli tiketnya terlebih dahulu.",
     "analisis": "Simak cara pembayaran yang disebutkan pada audio c13-14.mp3.",
     "options": [
       {
         "text": "Tiket",
-        "is_correct": false
+        "is_correct": true
       },
       {
         "text": "Uang tunai",
-        "is_correct": true
+        "is_correct": false
       },
       {
         "text": "Kartu ATM",
         "is_correct": false
       }
     ],
-    "answer": 1,
-    "kunci_id": "Uang tunai",
+    "answer": 0,
+    "kunci_id": "Tiket",
     "mnn": "Choukai",
-    "explanation": "Pembayaran dilakukan menggunakan uang tunai.",
+    "explanation": "Dalam audio c13-14.mp3 disebutkan harus membeli tiket terlebih dahulu dan masuk membawa tiket tersebut.",
     "opt_detail": [
       {
         "kana": "Tiket",
         "rom": "chiketto",
         "arti": "Tiket",
-        "alasan": "Salah."
+        "alasan": "Tepat sekali. Masuk membawa tiket yang sudah dibeli."
       },
       {
         "kana": "Uang tunai",
         "rom": "genkin",
         "arti": "Uang tunai",
-        "alasan": "Tepat sekali."
+        "alasan": "Salah."
       },
       {
         "kana": "Kartu ATM",
