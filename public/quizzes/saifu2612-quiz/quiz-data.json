@@ -1622,50 +1622,50 @@
     "analisis": "Ikuti petunjuk arah yang dijelaskan polisi kepada nenek pada gambar.",
     "options": [
       {
-        "text": "1",
+        "text": "1. 自転車（Sepeda）",
+        "is_correct": false
+      },
+      {
+        "text": "2. 電車・地下鉄（Kereta bawah tanah）",
         "is_correct": true
       },
       {
-        "text": "2",
+        "text": "3. バス（Bus）",
         "is_correct": false
       },
       {
-        "text": "3",
-        "is_correct": false
-      },
-      {
-        "text": "4",
+        "text": "4. 車（Mobil）",
         "is_correct": false
       }
     ],
-    "answer": 0,
-    "kunci_id": "1",
+    "answer": 1,
+    "kunci_id": "2. 電車・地下鉄（Kereta bawah tanah）",
     "mnn": "Choukai",
-    "explanation": "Jawaban yang tepat adalah nomor 1.",
+    "explanation": "Polisi menyarankan naik kereta bawah tanah (地下鉄に 乗ってください) karena jalan macet akibat festival, yaitu gambar nomor 2.",
     "opt_detail": [
       {
-        "kana": "1",
-        "rom": "ichi",
-        "arti": "1",
-        "alasan": "Tepat sekali."
+        "kana": "1. 自転車 [ じてんしゃ ]",
+        "rom": "jitensha",
+        "arti": "sepeda",
+        "alasan": "Salah. Sepeda hanya dipakai kalau jaraknya dekat."
       },
       {
-        "kana": "2",
-        "rom": "ni",
-        "arti": "2",
-        "alasan": "Salah."
+        "kana": "2. 電車・地下鉄 [ でんしゃ・ちかてつ ]",
+        "rom": "densha / chikatetsu",
+        "arti": "kereta / kereta bawah tanah",
+        "alasan": "Tepat sekali. Polisi menyarankan naik kereta bawah tanah (地下鉄)."
       },
       {
-        "kana": "3",
-        "rom": "san",
-        "arti": "3",
-        "alasan": "Salah."
+        "kana": "3. バス",
+        "rom": "basu",
+        "arti": "bus",
+        "alasan": "Salah. Jalan macet sehingga bus tidak bisa lancar."
       },
       {
-        "kana": "4",
-        "rom": "yon",
-        "arti": "4",
-        "alasan": "Salah."
+        "kana": "4. 車 [ くるま ]",
+        "rom": "kuruma",
+        "arti": "mobil",
+        "alasan": "Salah. Jalan macet."
       }
     ]
   },
@@ -1835,39 +1835,39 @@
     "analisis": "Simak jam pengantaran yang disebutkan dalam audio c7-8.mp3.",
     "options": [
       {
-        "text": "A",
+        "text": "A. 日曜日 午後12時",
         "is_correct": true
       },
       {
-        "text": "B",
+        "text": "B. 日曜日 正午12時",
         "is_correct": false
       },
       {
-        "text": "C",
+        "text": "C. 日曜日 午前12時",
         "is_correct": false
       }
     ],
     "answer": 0,
-    "kunci_id": "A",
+    "kunci_id": "A. 日曜日 午後12時",
     "mnn": "Choukai",
-    "explanation": "Sesuai audio c7-8.mp3, jawabannya adalah A.",
+    "explanation": "Pengiriman dijadwalkan pada hari Minggu pagi/siang (日曜日の午前).",
     "opt_detail": [
       {
-        "kana": "A",
-        "rom": "-",
-        "arti": "Pilihan A",
+        "kana": "A. 日曜日 午後12時",
+        "rom": "nichiyoubi gogo juuniji",
+        "arti": "Minggu 12:00 siang",
         "alasan": "Tepat sekali."
       },
       {
-        "kana": "B",
-        "rom": "-",
-        "arti": "Pilihan B",
+        "kana": "B. 日曜日 正午12時",
+        "rom": "nichiyoubi shougo juuniji",
+        "arti": "Minggu tepat tengah hari 12:00",
         "alasan": "Salah."
       },
       {
-        "kana": "C",
-        "rom": "-",
-        "arti": "Pilihan C",
+        "kana": "C. 日曜日 午前12時",
+        "rom": "nichiyoubi gozen juuniji",
+        "arti": "Minggu 12:00 malam",
         "alasan": "Salah."
       }
     ]
@@ -1885,39 +1885,39 @@
     "analisis": "Simak jumlah kursi yang disebutkan dalam audio c7-8.mp3.",
     "options": [
       {
-        "text": "A",
+        "text": "A. 4つのいす（4 kursi）",
+        "is_correct": false
+      },
+      {
+        "text": "B. 6つのいす（6 kursi）",
         "is_correct": true
       },
       {
-        "text": "B",
-        "is_correct": false
-      },
-      {
-        "text": "C",
+        "text": "C. 8つのいす（8 kursi）",
         "is_correct": false
       }
     ],
-    "answer": 0,
-    "kunci_id": "A",
+    "answer": 1,
+    "kunci_id": "B. 6つのいす（6 kursi）",
     "mnn": "Choukai",
-    "explanation": "Sesuai audio c7-8.mp3, jawabannya adalah A.",
+    "explanation": "Dalam audio c7-8.mp3 disebutkan jumlah kursinya ada 6 buah (椅子は 6個 あります), yaitu gambar B.",
     "opt_detail": [
       {
-        "kana": "A",
-        "rom": "-",
-        "arti": "Pilihan A",
-        "alasan": "Tepat sekali."
-      },
-      {
-        "kana": "B",
-        "rom": "-",
-        "arti": "Pilihan B",
+        "kana": "A. 4つのいす",
+        "rom": "yottsu no isu",
+        "arti": "4 kursi",
         "alasan": "Salah."
       },
       {
-        "kana": "C",
-        "rom": "-",
-        "arti": "Pilihan C",
+        "kana": "B. 6つのいす",
+        "rom": "muttsu no isu",
+        "arti": "6 kursi",
+        "alasan": "Tepat sekali. Wanita menyebut 椅子は 6個 あります."
+      },
+      {
+        "kana": "C. 8つのいす",
+        "rom": "yattsu no isu",
+        "arti": "8 kursi",
         "alasan": "Salah."
       }
     ]
@@ -1935,49 +1935,49 @@
     "analisis": "Simak asal vas bunga pada audio c9-10.mp3.",
     "options": [
       {
-        "text": "A",
+        "text": "A. 16世紀（Abad 16）",
         "is_correct": true
       },
       {
-        "text": "B",
+        "text": "B. 14世紀（Abad 14）",
         "is_correct": false
       },
       {
-        "text": "C",
+        "text": "C. 18世紀（Abad 18）",
         "is_correct": false
       },
       {
-        "text": "D",
+        "text": "D. 12世紀（Abad 12）",
         "is_correct": false
       }
     ],
     "answer": 0,
-    "kunci_id": "A",
+    "kunci_id": "A. 16世紀（Abad 16）",
     "mnn": "Choukai",
-    "explanation": "Sesuai audio c9-10.mp3, jawabannya adalah A.",
+    "explanation": "Dalam audio c9-10.mp3 disebutkan vas bunga dibawa ke Jepang pada abad ke-16 (16世紀に 日本へ 持ってこられた).",
     "opt_detail": [
       {
-        "kana": "A",
-        "rom": "-",
-        "arti": "Pilihan A",
+        "kana": "A. 16世紀 [ じゅうろくせいき ]",
+        "rom": "juuroku-seiki",
+        "arti": "Abad 16",
         "alasan": "Tepat sekali."
       },
       {
-        "kana": "B",
-        "rom": "-",
-        "arti": "Pilihan B",
+        "kana": "B. 14世紀 [ じゅうよんせいき ]",
+        "rom": "juuyon-seiki",
+        "arti": "Abad 14",
         "alasan": "Salah."
       },
       {
-        "kana": "C",
-        "rom": "-",
-        "arti": "Pilihan C",
+        "kana": "C. 18世紀 [ じゅうはっせいき ]",
+        "rom": "juuhasseiki",
+        "arti": "Abad 18",
         "alasan": "Salah."
       },
       {
-        "kana": "D",
-        "rom": "-",
-        "arti": "Pilihan D",
+        "kana": "D. 12世紀 [ じゅうにせいき ]",
+        "rom": "juuni-seiki",
+        "arti": "Abad 12",
         "alasan": "Salah."
       }
     ]
