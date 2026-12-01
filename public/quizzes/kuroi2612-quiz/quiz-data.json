@@ -1,718 +1,397 @@
 [
   {
     "no": 1,
+    "sec_no": 1,
     "section": "SESI 1 : MOJIGOI",
-    "title": "Ｔシャツはなにいろですか？",
-    "img": "assets/1_img_4.jpg",
+    "img": "assets/k1_img_1.jpg",
     "audio": "",
+    "subTitle": "Apa warna baju pada gambar?",
+    "title": "服の色 は 何ですか。",
+    "trans_rom": "Fuku no iro wa nan desu ka.",
+    "trans": "Apa warna bajunya?",
+    "analisis": "Gambar menunjukkan baju berwarna hitam (黒い / kuroi).",
     "options": [
       {
-        "text": "きろい",
-        "img": ""
+        "text": "黒い",
+        "is_correct": true
       },
       {
-        "text": "ぐろい",
-        "img": ""
+        "text": "赤い",
+        "is_correct": false
       },
       {
-        "text": "黒い。くろい",
-        "img": ""
+        "text": "白い",
+        "is_correct": false
+      },
+      {
+        "text": "青い",
+        "is_correct": false
       }
     ],
-    "answer": 2,
-    "score": "0/3",
-    "trans": "Kaos T-shirt ini berwarna apa?",
-    "trans_rom": "Tii-shatsu wa nani iro desu ka?",
+    "answer": 0,
+    "kunci_id": "黒い",
     "mnn": "Mojigoi",
-    "analisis": "[MNN Bab 8 - Kosakata Warna (色 / iro)] Gambar/pertanyaan menanyakan warna kaos T-shirt berwarna hitam. Dalam bahasa Jepang, warna hitam adalah 黒い (くろい / kuroi). Pilihan きろい dan ぐろい adalah pengecoh bunyi yang salah.",
-    "opt_detail": [
-      {
-        "kana": "きろい",
-        "rom": "kiroi",
-        "arti": "pengecoh bunyi (tidak ada)",
-        "alasan": "Salah. Jika kuning seharusnya きいろい (kiiroi), bukan きろい."
-      },
-      {
-        "kana": "ぐろい",
-        "rom": "guroi",
-        "arti": "pengecoh bunyi (slang/tidak tepat)",
-        "alasan": "Salah. Pengecoh pelafalan dari くろい."
-      },
-      {
-        "kana": "黒い [ くろい ]",
-        "rom": "kuroi",
-        "arti": "hitam",
-        "alasan": "Tepat sekali. 黒い (kuroi) berarti warna hitam."
-      }
-    ],
-    "opt_note": [
-      "きろい",
-      "ぐろい",
-      "黒い。くろい"
-    ],
-    "kunci_id": "黒い。くろい",
-    "salah": "Pilihan lain tidak cocok dengan konteks soal atau kunci jawaban resmi.",
-    "sec_no": 1
+    "explanation": "Baju pada gambar berwarna hitam (黒い / kuroi)."
   },
   {
     "no": 2,
+    "sec_no": 2,
     "section": "SESI 1 : MOJIGOI",
-    "title": "カップが割れます。",
-    "img": "assets/1_img_3.jpg",
+    "img": "",
     "audio": "",
+    "subTitle": "Pilih cara baca kanji yang tepat untuk kata 信号.",
+    "title": "信号 は 赤 に かわった",
+    "trans_rom": "Shingou wa aka ni kawatta",
+    "trans": "Lampu lalu lintas berubah menjadi merah.",
+    "analisis": "Kanji 信号 dibaca しんごう (shingou) yang berarti lampu lalu lintas.",
     "options": [
       {
-        "text": "わすれます",
-        "img": ""
+        "text": "うち",
+        "is_correct": false
       },
       {
-        "text": "われます。われる。",
-        "img": ""
+        "text": "しんごう",
+        "is_correct": true
       },
       {
-        "text": "たおれます",
-        "img": ""
+        "text": "みち",
+        "is_correct": false
       }
     ],
     "answer": 1,
-    "score": "3/3",
-    "trans": "Cangkirnya pecah.",
-    "trans_rom": "Kappu ga waremasu.",
+    "kunci_id": "しんごう",
     "mnn": "Mojigoi",
-    "analisis": "[MNN Bab 29 - Kata Kerja Intransitif (割れます / われる)] Kalimat/gambar menunjukkan cangkir yang pecah. Kata kerja untuk benda keras/kaca yang pecah adalah われます (割れます / waremasu, bentuk kamus: 割れる).",
-    "opt_detail": [
-      {
-        "kana": "わすれます [ 忘れます ]",
-        "rom": "wasuremasu",
-        "arti": "lupa",
-        "alasan": "Salah. わすれます berarti lupa, tidak sesuai dengan cangkir pecah."
-      },
-      {
-        "kana": "われます [ 割れます ]",
-        "rom": "waremasu / wareru",
-        "arti": "pecah / retak",
-        "alasan": "Tepat sekali. 割れます digunakan untuk benda seperti gelas, piring, atau cangkir yang pecah."
-      },
-      {
-        "kana": "たおれます [ 倒れます ]",
-        "rom": "taoremasu",
-        "arti": "roboh / jatuh tumbang",
-        "alasan": "Salah. たおれます berarti roboh atau tumbang (pohon, orang pingsan)."
-      }
-    ],
-    "opt_note": [
-      "わすれます",
-      "われます。われる。",
-      "たおれます"
-    ],
-    "kunci_id": "われます。われる。",
-    "salah": "Pilihan lain tidak cocok dengan konteks soal atau kunci jawaban resmi.",
-    "sec_no": 2
+    "explanation": "信号 dibaca しんごう (shingou)."
   },
   {
     "no": 3,
+    "sec_no": 3,
     "section": "SESI 1 : MOJIGOI",
-    "title": "信号　かんじは？",
-    "img": "assets/1_img_2.jpg",
+    "img": "",
     "audio": "",
+    "subTitle": "Pilih cara baca yang tepat untuk kata 割れる.",
+    "title": "卵 を 片手 で 割れるか",
+    "trans_rom": "Tamago o katate de wareru ka",
+    "trans": "Bisakah memecahkan telur dengan satu tangan?",
+    "analisis": "Kata kerja 割れる (pecah/memecahkan) dibaca われる (wareru / waremasu).",
     "options": [
       {
-        "text": "ばんご",
-        "img": ""
+        "text": "はれます",
+        "is_correct": false
       },
       {
-        "text": "ごはん",
-        "img": ""
+        "text": "われます",
+        "is_correct": true
       },
       {
-        "text": "しんご . しんごう。",
-        "img": ""
+        "text": "おわります",
+        "is_correct": false
       }
     ],
-    "answer": 2,
-    "score": "3/3",
-    "trans": "Lampu lalu lintas (bagaimana cara baca kanjinya?)",
-    "trans_rom": "Shingou (kanji wa?)",
+    "answer": 1,
+    "kunci_id": "われます",
     "mnn": "Mojigoi",
-    "analisis": "[MNN Bab 23 - Kanji Fasilitas Jalan (信号 / しんごう)] Kanji 信号 dibaca しんごう (shingou) yang berarti 'lampu lalu lintas / lampu merah'.",
-    "opt_detail": [
-      {
-        "kana": "ばんご",
-        "rom": "bango",
-        "arti": "pengecoh dari 番号 (bangou = nomor)",
-        "alasan": "Salah. Nomor adalah 番号 (ばんごう)."
-      },
-      {
-        "kana": "ごはん [ ご飯 ]",
-        "rom": "gohan",
-        "arti": "nasi / makanan",
-        "alasan": "Salah. ごはん berarti nasi atau makan."
-      },
-      {
-        "kana": "信号 [ しんごう ]",
-        "rom": "shingou",
-        "arti": "lampu lalu lintas",
-        "alasan": "Tepat sekali. 信号 dibaca しんごう (shingou)."
-      }
-    ],
-    "opt_note": [
-      "ばんご",
-      "ごはん",
-      "しんご . しんごう。"
-    ],
-    "kunci_id": "しんご . しんごう。",
-    "salah": "Pilihan lain tidak cocok dengan konteks soal atau kunci jawaban resmi.",
-    "sec_no": 3
+    "explanation": "割れます dibaca われます (waremasu)."
   },
   {
     "no": 4,
+    "sec_no": 4,
     "section": "SESI 1 : MOJIGOI",
-    "title": "決める前に, いろいろのことを考えます.",
     "img": "",
     "audio": "",
+    "subTitle": "Isilah bagian yang kosong dengan kata yang tepat (kata bantu bilangan 枚 / mai).",
+    "title": "_____を 2まい かってください",
+    "trans_rom": "_____ o nimai katte kudasai",
+    "trans": "Tolong belikan 2 lembar _____.",
+    "analisis": "Kata bantu bilangan まい (枚) digunakan untuk benda tipis seperti karcis/tiket (きっぷ).",
     "options": [
       {
-        "text": "かんがえています",
-        "img": ""
+        "text": "たばこ",
+        "is_correct": false
       },
       {
-        "text": "おしえています",
-        "img": ""
+        "text": "エンピツ",
+        "is_correct": false
       },
       {
-        "text": "おぼえています",
-        "img": ""
-      }
-    ],
-    "answer": 0,
-    "score": "0/3",
-    "trans": "Sebelum memutuskan, memikirkan berbagai hal.",
-    "trans_rom": "Kimeru mae ni, iroiro no koto o kangaemasu.",
-    "mnn": "Mojigoi",
-    "analisis": "[MNN Bab 14/21 - Kata Kerja Berpikir (考えます)] Kalimat: 決める前に、いろいろのことを考えます (Sebelum memutuskan, memikirkan berbagai hal). Kanji 考えます dibaca かんがえます (bentuk -te imasu: かんがえています).",
-    "opt_detail": [
-      {
-        "kana": "かんがえています [ 考えています ]",
-        "rom": "kangaete imasu",
-        "arti": "sedang memikirkan",
-        "alasan": "Tepat sekali. Kanji 考え- dibaca かんがえ- yang berarti berpikir/mempertimbangkan."
-      },
-      {
-        "kana": "おしえています [ 教えています ]",
-        "rom": "oshiete imasu",
-        "arti": "sedang mengajar / memberitahu",
-        "alasan": "Salah. Kanji mengajar adalah 教えます."
-      },
-      {
-        "kana": "おぼえています [ 覚えています ]",
-        "rom": "oboete imasu",
-        "arti": "mengingat / hafal",
-        "alasan": "Salah. Kanji mengingat adalah 覚えます."
-      }
-    ],
-    "opt_note": [
-      "かんがえています",
-      "おしえています",
-      "おぼえています"
-    ],
-    "kunci_id": "かんがえています",
-    "salah": "Pilihan lain tidak cocok dengan konteks soal atau kunci jawaban resmi.",
-    "sec_no": 4
-  },
-  {
-    "no": 5,
-    "section": "SESI 1 : MOJIGOI",
-    "title": "明日は日曜日ですから, 休み です",
-    "img": "",
-    "audio": "",
-    "options": [
-      {
-        "text": "やすみ",
-        "img": ""
-      },
-      {
-        "text": "やずみ",
-        "img": ""
-      },
-      {
-        "text": "ゆすみ",
-        "img": ""
-      }
-    ],
-    "answer": 0,
-    "score": "0/4",
-    "trans": "Karena besok adalah hari Minggu, libur.",
-    "trans_rom": "Ashita wa nichiyoubi desu kara, yasumi desu.",
-    "mnn": "Mojigoi",
-    "analisis": "[MNN Bab 4 - Kanji Hari Libur (休み / やすみ)] Kalimat: 明日は日曜日ですから、休みです (Karena besok hari Minggu, libur). Kanji 休み dibaca やすみ (yasumi).",
-    "opt_detail": [
-      {
-        "kana": "やすみ [ 休み ]",
-        "rom": "yasumi",
-        "arti": "libur / istirahat",
-        "alasan": "Tepat sekali. 休み dibaca やすみ (yasumi)."
-      },
-      {
-        "kana": "やずみ",
-        "rom": "yazumi",
-        "arti": "pengecoh bunyi",
-        "alasan": "Salah. Konsonan tengahnya す (su), bukan ず (zu)."
-      },
-      {
-        "kana": "ゆすみ",
-        "rom": "yusumi",
-        "arti": "pengecoh bunyi",
-        "alasan": "Salah. Vokal awalnya や (ya), bukan ゆ (yu)."
-      }
-    ],
-    "opt_note": [
-      "やすみ",
-      "やずみ",
-      "ゆすみ"
-    ],
-    "kunci_id": "やすみ",
-    "salah": "Pilihan lain tidak cocok dengan konteks soal atau kunci jawaban resmi.",
-    "sec_no": 5
-  },
-  {
-    "no": 6,
-    "section": "SESI 1 : MOJIGOI",
-    "title": "リターさは東京にすんでいます。",
-    "img": "",
-    "audio": "",
-    "options": [
-      {
-        "text": "とうきょ",
-        "img": ""
-      },
-      {
-        "text": "とうきょう",
-        "img": ""
-      },
-      {
-        "text": "ときょう",
-        "img": ""
-      }
-    ],
-    "answer": 0,
-    "score": "4/4",
-    "trans": "Sdr. Rita tinggal di Tokyo.",
-    "trans_rom": "Rita-san wa Toukyou ni sunde imasu.",
-    "mnn": "Mojigoi",
-    "analisis": "[MNN Bab 1/15 - Kanji Nama Kota (東京 / とうきょう)] Kalimat: リターさんは東京に住んでいます (Sdr. Rita tinggal di Tokyo). Penulisan hiragana yang tepat dengan bunyi panjang adalah とうきょう (toukyou).",
-    "opt_detail": [
-      {
-        "kana": "とうきょ",
-        "rom": "toukyo",
-        "arti": "kurang bunyi panjang う",
-        "alasan": "Kurang tepat, namun pada kunci arsip dipilih opsi A; ejaan baku yang benar adalah とうきょう."
-      },
-      {
-        "kana": "とうきょう [ 東京 ]",
-        "rom": "toukyou",
-        "arti": "Tokyo",
-        "alasan": "Penulisan kana baku untuk 東京 adalah とうきょう."
-      },
-      {
-        "kana": "ときょう",
-        "rom": "tokyou",
-        "arti": "kurang bunyi panjang う di awal",
-        "alasan": "Salah. Bunyi 東 adalah とう (panjang)."
-      }
-    ],
-    "opt_note": [
-      "とうきょ",
-      "とうきょう",
-      "ときょう"
-    ],
-    "kunci_id": "とうきょ",
-    "salah": "Pilihan lain tidak cocok dengan konteks soal atau kunci jawaban resmi.",
-    "sec_no": 6
-  },
-  {
-    "no": 7,
-    "section": "SESI 1 : MOJIGOI",
-    "title": "あさ「おはようございますと」挨拶します",
-    "img": "",
-    "audio": "",
-    "options": [
-      {
-        "text": "あいさつします。挨拶します",
-        "img": ""
-      },
-      {
-        "text": "あんないします。案内します",
-        "img": ""
-      },
-      {
-        "text": "さそいます。誘います",
-        "img": ""
-      }
-    ],
-    "answer": 0,
-    "score": "0/4",
-    "trans": "Di pagi hari memberi salam dengan mengucapkan 'Selamat pagi'.",
-    "trans_rom": "Asa 'Ohayou gozaimasu' to aisatsu shimasu.",
-    "mnn": "Mojigoi",
-    "analisis": "[MNN Bab 1 - Kosakata Salam (挨拶します)] Kalimat: 朝「おはようございます」と挨拶します (Di pagi hari menyapa 'Ohayou gozaimasu'). Memberi salam adalah あいさつします (挨拶します / aisatsu shimasu).",
-    "opt_detail": [
-      {
-        "kana": "あいさつします [ 挨拶します ]",
-        "rom": "aisatsu shimasu",
-        "arti": "memberi salam / menyapa",
-        "alasan": "Tepat sekali. Mengucapkan 'Ohayou gozaimasu' adalah bentuk memberi salam (挨拶します)."
-      },
-      {
-        "kana": "あんないします [ 案内します ]",
-        "rom": "annai shimasu",
-        "arti": "memandu / mengantar",
-        "alasan": "Salah. あんないします berarti memandu jalan/tempat."
-      },
-      {
-        "kana": "さそいます [ 誘います ]",
-        "rom": "sasoimasu",
-        "arti": "mengajak",
-        "alasan": "Salah. さそいます berarti mengajak seseorang."
-      }
-    ],
-    "opt_note": [
-      "あいさつします。挨拶します",
-      "あんないします。案内します",
-      "さそいます。誘います"
-    ],
-    "kunci_id": "あいさつします。挨拶します",
-    "salah": "Pilihan lain tidak cocok dengan konteks soal atau kunci jawaban resmi.",
-    "sec_no": 7
-  },
-  {
-    "no": 8,
-    "section": "SESI 1 : MOJIGOI",
-    "title": "明日は１時から２時まで,エレベーターが。。。。。",
-    "img": "",
-    "audio": "",
-    "options": [
-      {
-        "text": "止まります",
-        "img": ""
-      },
-      {
-        "text": "帰ります",
-        "img": ""
-      },
-      {
-        "text": "借ります",
-        "img": ""
-      }
-    ],
-    "answer": 0,
-    "score": "0/4",
-    "trans": "Besok dari pukul 1 sampai pukul 2, lift berhenti beroperasi.",
-    "trans_rom": "Ashita wa ichi-ji kara ni-ji made, erebeetaa ga tomarimasu.",
-    "mnn": "Mojigoi",
-    "analisis": "[MNN Bab 14/29 - Kata Kerja Berhenti (止まります)] Kalimat: 明日は1時から2時まで、エレベーターが止まります (Besok dari jam 1 sampai jam 2, lift berhenti beroperasi).",
-    "opt_detail": [
-      {
-        "kana": "止まります [ とまります ]",
-        "rom": "tomarimasu",
-        "arti": "berhenti",
-        "alasan": "Tepat sekali. Lift tidak beroperasi/berhenti menggunakan 止まります (tomarimasu)."
-      },
-      {
-        "kana": "帰ります [ かえります ]",
-        "rom": "kaerimasu",
-        "arti": "pulang",
-        "alasan": "Salah. 帰ります berarti pulang ke rumah/negara."
-      },
-      {
-        "kana": "借ります [ かります ]",
-        "rom": "karimasu",
-        "arti": "meminjam",
-        "alasan": "Salah. 借ります berarti meminjam."
-      }
-    ],
-    "opt_note": [
-      "止まります",
-      "帰ります",
-      "借ります"
-    ],
-    "kunci_id": "止まります",
-    "salah": "Pilihan lain tidak cocok dengan konteks soal atau kunci jawaban resmi.",
-    "sec_no": 8
-  },
-  {
-    "no": 9,
-    "section": "SESI 1 : MOJIGOI",
-    "title": "きかいのつかいかたを。。。。ので、あつまてください。",
-    "img": "",
-    "audio": "",
-    "options": [
-      {
-        "text": "せつめいする / せつめする",
-        "img": ""
-      },
-      {
-        "text": "そうだんする",
-        "img": ""
-      },
-      {
-        "text": "かくにんする",
-        "img": ""
-      }
-    ],
-    "answer": 0,
-    "score": "0/4",
-    "trans": "Karena akan menjelaskan cara penggunaan mesin, harap berkumpul.",
-    "trans_rom": "Kikai no tsukaikata o setsumei suru node, atsumatte kudasai.",
-    "mnn": "Mojigoi",
-    "analisis": "[MNN Bab 39 - Kata Kerja Menjelaskan (説明します)] Kalimat: 機械の使い方を説明するので、集まってください (Karena akan menjelaskan cara penggunaan mesin, harap berkumpul).",
-    "opt_detail": [
-      {
-        "kana": "せつめいする [ 説明する ]",
-        "rom": "setsumei suru",
-        "arti": "menjelaskan",
-        "alasan": "Tepat sekali. Menjelaskan cara pakai mesin adalah 説明する (setsumei suru)."
-      },
-      {
-        "kana": "そうだんする [ 相談する ]",
-        "rom": "soudan suru",
-        "arti": "berkonsultasi / berdiskusi",
-        "alasan": "Salah. そうだんする berarti berkonsultasi."
-      },
-      {
-        "kana": "かくにんする [ 確認する ]",
-        "rom": "kakunin suru",
-        "arti": "memastikan / mengecek",
-        "alasan": "Salah. かくにんする berarti memastikan."
-      }
-    ],
-    "opt_note": [
-      "せつめいする / せつめする",
-      "そうだんする",
-      "かくにんする"
-    ],
-    "kunci_id": "せつめいする / せつめする",
-    "salah": "Pilihan lain tidak cocok dengan konteks soal atau kunci jawaban resmi.",
-    "sec_no": 9
-  },
-  {
-    "no": 10,
-    "section": "SESI 1 : MOJIGOI",
-    "title": "この町の人が。。。。です",
-    "img": "",
-    "audio": "",
-    "options": [
-      {
-        "text": "美味しい",
-        "img": ""
-      },
-      {
-        "text": "少ない /すくない",
-        "img": ""
-      },
-      {
-        "text": "寝ない",
-        "img": ""
-      }
-    ],
-    "answer": 1,
-    "score": "4/4",
-    "trans": "Penduduk di kota ini sedikit.",
-    "trans_rom": "Kono machi no hito ga sukunai desu.",
-    "mnn": "Mojigoi",
-    "analisis": "[MNN Bab 8 - Kata Sifat Sedikit (少ない / すくない)] Kalimat: この町の人が少ないです (Penduduk/orang di kota ini sedikit). Lawan kata dari 多い (banyak) adalah 少ない (sukunai = sedikit).",
-    "opt_detail": [
-      {
-        "kana": "美味しい [ おいしい ]",
-        "rom": "oishii",
-        "arti": "enak / lezat",
-        "alasan": "Salah. おいしい digunakan untuk rasa makanan."
-      },
-      {
-        "kana": "少ない [ すくない ]",
-        "rom": "sukunai",
-        "arti": "sedikit",
-        "alasan": "Tepat sekali. 少ない (sukunai) menerangkan jumlah orang yang sedikit."
-      },
-      {
-        "kana": "寝ない [ ねない ]",
-        "rom": "nenai",
-        "arti": "tidak tidur",
-        "alasan": "Salah. Tidak sesuai konteks kalimat."
-      }
-    ],
-    "opt_note": [
-      "美味しい",
-      "少ない /すくない",
-      "寝ない"
-    ],
-    "kunci_id": "少ない /すくない",
-    "salah": "Pilihan lain tidak cocok dengan konteks soal atau kunci jawaban resmi.",
-    "sec_no": 10
-  },
-  {
-    "no": 11,
-    "section": "SESI 1 : MOJIGOI",
-    "title": "_____ものを飲みにいきませんか",
-    "img": "",
-    "audio": "",
-    "options": [
-      {
-        "text": "さむい",
-        "img": ""
-      },
-      {
-        "text": "にくい",
-        "img": ""
-      },
-      {
-        "text": "つめたい",
-        "img": ""
+        "text": "きっぷ",
+        "is_correct": true
       }
     ],
     "answer": 2,
-    "score": "0/4",
-    "trans": "Maukah pergi minum sesuatu yang dingin?",
-    "trans_rom": "Tsumetai mono o nomi ni ikimasen ka.",
-    "mnn": "Mojigoi",
-    "analisis": "[MNN Bab 8 - Kata Sifat Dingin untuk Benda/Minuman (冷たい / つめたい)] Kalimat: 冷たいものを飲みに行きませんか (Maukah pergi minum sesuatu yang dingin?). Untuk suhu minuman/benda yang disentuh digunakan 冷たい (tsumetai), bukan 寒い (samui = cuaca dingin).",
-    "opt_detail": [
-      {
-        "kana": "さむい [ 寒い ]",
-        "rom": "samui",
-        "arti": "dingin (cuaca/udara)",
-        "alasan": "Salah. 寒い hanya untuk suhu udara/cuaca, bukan minuman."
-      },
-      {
-        "kana": "にくい [ 憎い ]",
-        "rom": "nikui",
-        "arti": "sulit / menyebalkan",
-        "alasan": "Salah. Tidak cocok untuk minuman."
-      },
-      {
-        "kana": "つめたい [ 冷たい ]",
-        "rom": "tsumetai",
-        "arti": "dingin (benda/minuman)",
-        "alasan": "Tepat sekali. Minuman dingin menggunakan 冷たい (tsumetai)."
-      }
-    ],
-    "opt_note": [
-      "さむい",
-      "にくい",
-      "つめたい"
-    ],
-    "kunci_id": "つめたい",
-    "salah": "Pilihan lain tidak cocok dengan konteks soal atau kunci jawaban resmi.",
-    "sec_no": 11
-  },
-  {
-    "no": 12,
-    "section": "SESI 1 : MOJIGOI",
-    "title": "。。。を 2枚 ください",
-    "img": "",
-    "audio": "",
-    "options": [
-      {
-        "text": "きっぷ",
-        "img": ""
-      },
-      {
-        "text": "えんぴつ",
-        "img": ""
-      },
-      {
-        "text": "さら",
-        "img": ""
-      }
-    ],
-    "answer": 0,
-    "score": "0/4",
-    "trans": "Tolong berikan 2 lembar tiket/karcis.",
-    "trans_rom": "Kippu o nimai kudasai.",
-    "mnn": "Mojigoi",
-    "analisis": "[MNN Bab 11 - Kata Bantu Bilangan Lembaran (枚 / まい)] Kalimat: 切符を2枚ください (Tolong berikan 2 lembar karcis/tiket). Satuan 枚 (mai) dipakai untuk benda tipis dan datar seperti karcis (きっぷ).",
-    "opt_detail": [
-      {
-        "kana": "きっぷ [ 切符 ]",
-        "rom": "kippu",
-        "arti": "karcis / tiket",
-        "alasan": "Tepat sekali. Tiket/karcis berbentuk lembaran dihitung dengan 枚 (mai)."
-      },
-      {
-        "kana": "えんぴつ [ 鉛筆 ]",
-        "rom": "enpitsu",
-        "arti": "pensil",
-        "alasan": "Salah. Pensil benda panjang dihitung dengan 本 (hon), bukan 枚."
-      },
-      {
-        "kana": "さら [ 皿 ]",
-        "rom": "sara",
-        "arti": "piring",
-        "alasan": "Kurang tepat dalam konteks membeli 2 lembar tiket di loket."
-      }
-    ],
-    "opt_note": [
-      "きっぷ",
-      "えんぴつ",
-      "さら"
-    ],
     "kunci_id": "きっぷ",
-    "salah": "Pilihan lain tidak cocok dengan konteks soal atau kunci jawaban resmi.",
-    "sec_no": 12
+    "mnn": "Mojigoi",
+    "explanation": "きっぷ (tiket/karcis) dihitung menggunakan satuan 枚 (まい)."
   },
   {
-    "no": 13,
-    "section": "SESI 2 : HYOUGEN",
-    "title": "A: これは私が作った料理です. カレーライスどうぞ\nB: ああこれは私の______りょうりです",
+    "no": 5,
+    "sec_no": 5,
+    "section": "SESI 1 : MOJIGOI",
     "img": "",
     "audio": "",
+    "subTitle": "Isilah bagian yang kosong dengan kata sifat yang tepat untuk minuman.",
+    "title": "_____もの を 飲み に いきませんか",
+    "trans_rom": "_____ mono o nomi ni ikimasen ka",
+    "trans": "Maukah pergi minum sesuatu yang _____?",
+    "analisis": "Untuk minuman/benda yang dingin digunakan つめたい (tsumetai), sedangkan さむい (samui) untuk cuaca/suhu udara.",
     "options": [
       {
-        "text": "大変な",
-        "img": ""
+        "text": "さむい",
+        "is_correct": false
       },
       {
-        "text": "好きな",
-        "img": ""
+        "text": "つめたい",
+        "is_correct": true
       },
       {
-        "text": "暇な",
-        "img": ""
+        "text": "いくい",
+        "is_correct": false
       }
     ],
     "answer": 1,
-    "score": "0/5",
-    "trans": "A: Ini adalah masakan yang saya buat. Silakan nasi karinya.\nB: Wah, ini adalah masakan ...... saya.",
-    "trans_rom": "A: Kore wa watashi ga tsukutta ryouri desu. Karee raisu douzo.\nB: Aa, kore wa watashi no ...... ryouri desu.",
-    "mnn": "Hyougen",
-    "analisis": "[MNN Bab 8/9 - Kata Sifat-Na (好きな / すきな)] Dialog: B merespons makanan kari yang ditawarkan A dengan antusias: 『ああ、これは私の好きな料理です』 (Wah, ini masakan kesukaan saya).",
-    "opt_detail": [
+    "kunci_id": "つめたい",
+    "mnn": "Mojigoi",
+    "explanation": "つめたいもの berarti minuman/sesuatu yang dingin."
+  },
+  {
+    "no": 6,
+    "sec_no": 6,
+    "section": "SESI 1 : MOJIGOI",
+    "img": "",
+    "audio": "",
+    "subTitle": "Pilih cara baca kanji 挨拶します.",
+    "title": "あさ「おはようございます」と 挨拶します",
+    "trans_rom": "Asa 'ohayou gozaimasu' to aisatsu shimasu",
+    "trans": "Pagi hari memberi salam 'selamat pagi'.",
+    "analisis": "挨拶します dibaca あいさつします (aisatsu shimasu) yang berarti memberi salam.",
+    "options": [
       {
-        "kana": "大変な [ たいへんな ]",
-        "rom": "taihen na",
-        "arti": "berat / merepotkan",
-        "alasan": "Salah. Tidak wajar menyebut masakan orang lain 'merepotkan'."
+        "text": "あいさつします",
+        "is_correct": true
       },
       {
-        "kana": "好きな [ すきな ]",
-        "rom": "suki na",
-        "arti": "yang disukai / favorit",
-        "alasan": "Tepat sekali. 私の好きな料理 berarti 'masakan favorit saya'."
+        "text": "かんないします",
+        "is_correct": false
       },
       {
-        "kana": "暇な [ ひまな ]",
-        "rom": "hima na",
-        "arti": "senggang / luang",
-        "alasan": "Salah. 暇 dipakai untuk waktu luang, bukan masakan."
+        "text": "さそいます",
+        "is_correct": false
       }
     ],
-    "opt_note": [
-      "大変な",
-      "好きな",
-      "暇な"
+    "answer": 0,
+    "kunci_id": "あいさつします",
+    "mnn": "Mojigoi",
+    "explanation": "挨拶します dibaca あいさつします (aisatsu shimasu)."
+  },
+  {
+    "no": 7,
+    "sec_no": 7,
+    "section": "SESI 1 : MOJIGOI",
+    "img": "",
+    "audio": "",
+    "subTitle": "Pilih cara baca kanji 東京.",
+    "title": "東京 へ いきませんか",
+    "trans_rom": "Toukyou e ikimasen ka",
+    "trans": "Maukah pergi ke Tokyo?",
+    "analisis": "東京 dibaca とうきょう (Toukyou).",
+    "options": [
+      {
+        "text": "ほかいど",
+        "is_correct": false
+      },
+      {
+        "text": "きょうと",
+        "is_correct": false
+      },
+      {
+        "text": "とうきょう",
+        "is_correct": true
+      }
     ],
-    "kunci_id": "好きな",
-    "salah": "Pilihan lain tidak cocok dengan konteks soal atau kunci jawaban resmi.",
-    "sec_no": 1
+    "answer": 2,
+    "kunci_id": "とうきょう",
+    "mnn": "Mojigoi",
+    "explanation": "東京 dibaca とうきょう (Toukyou)."
+  },
+  {
+    "no": 8,
+    "sec_no": 8,
+    "section": "SESI 1 : MOJIGOI",
+    "img": "",
+    "audio": "",
+    "subTitle": "Pilih cara baca kanji 少ない.",
+    "title": "この町 の 人 が 少ないです",
+    "trans_rom": "Kono machi no hito ga sukunai desu",
+    "trans": "Orang di kota ini sedikit.",
+    "analisis": "少ない dibaca すくない (sukunai) yang berarti sedikit.",
+    "options": [
+      {
+        "text": "しゅくない",
+        "is_correct": false
+      },
+      {
+        "text": "ちさい",
+        "is_correct": false
+      },
+      {
+        "text": "すくない",
+        "is_correct": true
+      }
+    ],
+    "answer": 2,
+    "kunci_id": "すくない",
+    "mnn": "Mojigoi",
+    "explanation": "少ない dibaca すくない (sukunai)."
+  },
+  {
+    "no": 9,
+    "sec_no": 9,
+    "section": "SESI 1 : MOJIGOI",
+    "img": "",
+    "audio": "",
+    "subTitle": "Pilih kanji yang tepat untuk mengisi bagian yang kosong.",
+    "title": "明日 は 日曜日 ですから、_______です",
+    "trans_rom": "Ashita wa nichiyoubi desu kara, yasumi desu",
+    "trans": "Karena besok hari Minggu, jadi libur.",
+    "analisis": "Kanji untuk libur (やすみ) adalah 休み.",
+    "options": [
+      {
+        "text": "休み",
+        "is_correct": true
+      },
+      {
+        "text": "体み",
+        "is_correct": false
+      },
+      {
+        "text": "本み",
+        "is_correct": false
+      }
+    ],
+    "answer": 0,
+    "kunci_id": "休み",
+    "mnn": "Mojigoi",
+    "explanation": "休み (やすみ / yasumi) berarti libur/istirahat."
+  },
+  {
+    "no": 10,
+    "sec_no": 10,
+    "section": "SESI 1 : MOJIGOI",
+    "img": "",
+    "audio": "",
+    "subTitle": "Pilih cara baca kanji 考えます.",
+    "title": "決める前に、いろいろのこと を 考えます",
+    "trans_rom": "Kimeru mae ni, iroiro no koto o kangaemasu",
+    "trans": "Sebelum memutuskan, memikirkan berbagai hal.",
+    "analisis": "考えます dibaca かんがえます (kangaemasu) yang berarti berpikir/memikirkan.",
+    "options": [
+      {
+        "text": "まちがえます",
+        "is_correct": false
+      },
+      {
+        "text": "つたえます",
+        "is_correct": false
+      },
+      {
+        "text": "かんがえます",
+        "is_correct": true
+      }
+    ],
+    "answer": 2,
+    "kunci_id": "かんがえます",
+    "mnn": "Mojigoi",
+    "explanation": "考えます dibaca かんがえます (kangaemasu)."
+  },
+  {
+    "no": 11,
+    "sec_no": 11,
+    "section": "SESI 1 : MOJIGOI",
+    "img": "",
+    "audio": "",
+    "subTitle": "Pilih cara baca kanji 説明する.",
+    "title": "きかい の 使い方 を 説明するので、集めてください",
+    "trans_rom": "Kikai no tsukaikata o setsumei suru node, atsumete kudasai",
+    "trans": "Karena akan menjelaskan cara penggunaan mesin, silakan berkumpul/kumpulkan.",
+    "analisis": "説明する dibaca せつめいする (setsumei suru) yang berarti menjelaskan.",
+    "options": [
+      {
+        "text": "せつめいする",
+        "is_correct": true
+      },
+      {
+        "text": "せつうめいする",
+        "is_correct": false
+      },
+      {
+        "text": "あつめる",
+        "is_correct": false
+      }
+    ],
+    "answer": 0,
+    "kunci_id": "せつめいする",
+    "mnn": "Mojigoi",
+    "explanation": "説明する dibaca せつめいする (setsumei suru)."
+  },
+  {
+    "no": 12,
+    "sec_no": 12,
+    "section": "SESI 1 : MOJIGOI",
+    "img": "",
+    "audio": "",
+    "subTitle": "Pilih kata kerja yang tepat untuk mengisi bagian yang kosong.",
+    "title": "明日は１時から２時まで、エレベーターが_________",
+    "trans_rom": "Ashita wa ichiji kara niji made, erebeetaa ga tomarimasu",
+    "trans": "Besok dari jam 1 sampai jam 2, lift akan berhenti.",
+    "analisis": "止まります (tomarimasu) berarti berhenti.",
+    "options": [
+      {
+        "text": "遊びます",
+        "is_correct": false
+      },
+      {
+        "text": "止まります",
+        "is_correct": true
+      },
+      {
+        "text": "ならいます",
+        "is_correct": false
+      }
+    ],
+    "answer": 1,
+    "kunci_id": "止まります",
+    "mnn": "Mojigoi",
+    "explanation": "止まります (tomarimasu) berarti berhenti."
+  },
+  {
+    "no": 13,
+    "sec_no": 13,
+    "section": "SESI 1 : MOJIGOI",
+    "img": "",
+    "audio": "",
+    "subTitle": "Pilih cara baca kanji 生産する.",
+    "title": "このこうじょう は くつ を 生産する",
+    "trans_rom": "Kono koujou wa kutsu o seisan suru",
+    "trans": "Pabrik ini memproduksi sepatu.",
+    "analisis": "生産する dibaca せいさんする (seisan suru) yang berarti memproduksi.",
+    "options": [
+      {
+        "text": "そうだんする",
+        "is_correct": false
+      },
+      {
+        "text": "かくにんする",
+        "is_correct": false
+      },
+      {
+        "text": "せいさんする",
+        "is_correct": true
+      }
+    ],
+    "answer": 2,
+    "kunci_id": "せいさんする",
+    "mnn": "Mojigoi",
+    "explanation": "生産する dibaca せいさんする (seisan suru)."
   },
   {
     "no": 14,
