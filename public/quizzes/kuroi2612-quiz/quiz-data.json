@@ -1332,20 +1332,29 @@
     "analisis": "[MNN Bab 10 - Menyimak Lokasi Saat Ini (今はコンビニにいます)] Pria menjawab pertanyaan wanita tentang posisinya sekarang: 『今はコンビニにいますよ』 (Sekarang ada di minimarket).",
     "options": [
       {
+        "text": "病院（びょういん）",
+        "img": "assets/k3_img_1.jpg",
+        "is_correct": false
+      },
+      {
         "text": "コンビニ",
+        "img": "assets/k3_img_2.png",
         "is_correct": true
       },
       {
         "text": "えいがかん（映画館）",
-        "is_correct": false
-      },
-      {
-        "text": "びょういん（病院）",
+        "img": "assets/k3_img_3.jpg",
         "is_correct": false
       }
     ],
-    "answer": 0,
+    "answer": 1,
     "opt_detail": [
+      {
+        "kana": "病院 [ びょういん ]",
+        "rom": "byouin",
+        "arti": "rumah sakit",
+        "alasan": "Salah. Rumah sakit adalah tujuan berikutnya (これから)."
+      },
       {
         "kana": "コンビニ",
         "rom": "konbini",
@@ -1357,12 +1366,6 @@
         "rom": "eigakan",
         "arti": "bioskop",
         "alasan": "Salah. Bioskop adalah tempat yang dikunjungi sebelumnya (さっき)."
-      },
-      {
-        "kana": "病院 [ びょういん ]",
-        "rom": "byouin",
-        "arti": "rumah sakit",
-        "alasan": "Salah. Rumah sakit adalah tujuan berikutnya (これから)."
       }
     ],
     "kunci_id": "コンビニ",
