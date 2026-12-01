@@ -1643,42 +1643,42 @@
     "analisis": "[MNN Bab 4 - Menyimak Kode Password (ABC5101)] Pelayan menyebutkan password Wi-Fi adalah ABC5101.",
     "options": [
       {
+        "text": "ABC5301",
+        "is_correct": false
+      },
+      {
         "text": "ABC5101",
         "is_correct": true
       },
       {
-        "text": "ABC4021",
-        "is_correct": false
-      },
-      {
-        "text": "ABC5050",
+        "text": "ABC5201",
         "is_correct": false
       }
     ],
-    "answer": 0,
+    "answer": 1,
     "opt_detail": [
       {
-        "kana": "ABC5101",
-        "rom": "ee bii shii go ichi zero ichi",
-        "arti": "ABC5101",
-        "alasan": "Tepat sekali sesuai kunci arsip."
-      },
-      {
-        "kana": "ABC4021",
-        "rom": "ee bii shii yon zero ni ichi",
-        "arti": "ABC4021",
+        "kana": "ABC5301",
+        "rom": "ABC5301",
+        "arti": "ABC5301",
         "alasan": "Salah."
       },
       {
-        "kana": "ABC5050",
-        "rom": "ee bii shii go zero go zero",
-        "arti": "ABC5050",
+        "kana": "ABC5101",
+        "rom": "ABC5101",
+        "arti": "ABC5101",
+        "alasan": "Tepat sekali. Password Wi-Fi yang disebutkan adalah ABC5101."
+      },
+      {
+        "kana": "ABC5201",
+        "rom": "ABC5201",
+        "arti": "ABC5201",
         "alasan": "Salah."
       }
     ],
     "kunci_id": "ABC5101",
     "mnn": "Choukai",
-    "explanation": "Password Wi-Fi yang disebutkan dalam audio adalah ABC5101 (pilihan A)."
+    "explanation": "Password Wi-Fi yang disebutkan dalam audio adalah ABC5101 (pilihan B)."
   },
   {
     "no": 34,
