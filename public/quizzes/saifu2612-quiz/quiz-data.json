@@ -30,7 +30,7 @@
     "explanation": "Dompet dalam bahasa Jepang adalah さいふ (saifu).",
     "opt_detail": [
       {
-        "kana": "さいふ",
+        "kana": "さいふ - 財布",
         "rom": "saifu",
         "arti": "dompet",
         "alasan": "Tepat sekali."
@@ -230,19 +230,19 @@
     "explanation": "うつくしいけしき (美しい景色) berarti pemandangan yang indah.",
     "opt_detail": [
       {
-        "kana": "うつくしいけしき",
+        "kana": "うつくしいけしき - 美しい景色",
         "rom": "utsukushii keshiki",
         "arti": "pemandangan yang indah",
         "alasan": "Tepat sekali."
       },
       {
-        "kana": "にぎやかなまつり",
+        "kana": "にぎやかなまつり - 賑やかな祭り",
         "rom": "nigiyaka na matsuri",
         "arti": "festival yang ramai",
         "alasan": "Salah."
       },
       {
-        "kana": "あぶないところ",
+        "kana": "あぶないところ - 危ない所",
         "rom": "abunai tokoro",
         "arti": "tempat berbahaya",
         "alasan": "Salah."
@@ -280,19 +280,19 @@
     "explanation": "親切 dibaca しんせつ (shinsetsu).",
     "opt_detail": [
       {
-        "kana": "しんせつ",
+        "kana": "しんせつ - 親切",
         "rom": "shinsetsu",
         "arti": "baik hati / ramah",
         "alasan": "Tepat sekali."
       },
       {
-        "kana": "しんぱい",
+        "kana": "しんぱい - 心配",
         "rom": "shinpai",
         "arti": "khawatir",
         "alasan": "Salah. Kanjinya 心配."
       },
       {
-        "kana": "しずか",
+        "kana": "しずか - 静か",
         "rom": "shizuka",
         "arti": "tenang / sepi",
         "alasan": "Salah. Kanjinya 静か."
@@ -330,19 +330,19 @@
     "explanation": "去年 dibaca きょねん (kyonen).",
     "opt_detail": [
       {
-        "kana": "さくねん",
+        "kana": "さくねん - 昨年",
         "rom": "sakunen",
         "arti": "tahun lalu (ragam formal 昨年)",
         "alasan": "Salah. Kanji 去年 dibaca きょねん."
       },
       {
-        "kana": "きょねん",
+        "kana": "きょねん - 去年",
         "rom": "kyonen",
         "arti": "tahun lalu",
         "alasan": "Tepat sekali."
       },
       {
-        "kana": "ねんまつ",
+        "kana": "ねんまつ - 年末",
         "rom": "nenmatsu",
         "arti": "akhir tahun",
         "alasan": "Salah. Kanjinya 年末."
@@ -380,19 +380,19 @@
     "explanation": "たばこをすいません berarti 'tidak merokok'.",
     "opt_detail": [
       {
-        "kana": "たばこ",
+        "kana": "たばこ - 煙草",
         "rom": "tabako",
         "arti": "rokok",
         "alasan": "Tepat sekali. たばこを吸う = merokok."
       },
       {
-        "kana": "みず",
+        "kana": "みず - 水",
         "rom": "mizu",
         "arti": "air",
         "alasan": "Salah. Air memakai 飲みます."
       },
       {
-        "kana": "ごはん",
+        "kana": "ごはん - ご飯",
         "rom": "gohan",
         "arti": "nasi / makanan",
         "alasan": "Salah. Makanan memakai 食べます."
@@ -430,19 +430,19 @@
     "explanation": "できるだけ運動するようにしています berarti 'saya berusaha berolahraga sebisa mungkin'.",
     "opt_detail": [
       {
-        "kana": "ぜんぜん",
+        "kana": "ぜんぜん - 全然",
         "rom": "zenzen",
         "arti": "sama sekali (diikuti negatif)",
         "alasan": "Salah."
       },
       {
-        "kana": "できるだけ",
+        "kana": "できるだけ - 出来るだけ",
         "rom": "dekiru dake",
         "arti": "sebisa mungkin",
         "alasan": "Tepat sekali."
       },
       {
-        "kana": "たぶん",
+        "kana": "たぶん - 多分",
         "rom": "tabun",
         "arti": "mungkin",
         "alasan": "Salah."
@@ -480,19 +480,19 @@
     "explanation": "東口 dibaca ひがしぐち (higashiguchi).",
     "opt_detail": [
       {
-        "kana": "きたぐち",
+        "kana": "きたぐち - 北口",
         "rom": "kitaguchi",
         "arti": "pintu utara (北口)",
         "alasan": "Salah."
       },
       {
-        "kana": "にしぐち",
+        "kana": "にしぐち - 西口",
         "rom": "nishiguchi",
         "arti": "pintu barat (西口)",
         "alasan": "Salah."
       },
       {
-        "kana": "ひがしぐち",
+        "kana": "ひがしぐち - 東口",
         "rom": "higashiguchi",
         "arti": "pintu timur (東口)",
         "alasan": "Tepat sekali."
@@ -530,19 +530,19 @@
     "explanation": "あけましておめでとう adalah ucapan Selamat Tahun Baru.",
     "opt_detail": [
       {
-        "kana": "おやすみなさい",
+        "kana": "おやすみなさい - お休みなさい",
         "rom": "oyasuminasai",
         "arti": "selamat tidur",
         "alasan": "Salah."
       },
       {
-        "kana": "あけましておめでとう",
+        "kana": "あけましておめでとう - 明けましておめでとう",
         "rom": "akemashite omedetou",
         "arti": "selamat tahun baru",
         "alasan": "Tepat sekali."
       },
       {
-        "kana": "いただきます",
+        "kana": "いただきます - 頂きます",
         "rom": "itadakimasu",
         "arti": "selamat makan",
         "alasan": "Salah."
@@ -580,19 +580,19 @@
     "explanation": "とくべつな (特別な) berarti spesial/istimewa.",
     "opt_detail": [
       {
-        "kana": "しずかな",
+        "kana": "しずかな - 静かな",
         "rom": "shizuka na",
         "arti": "tenang",
         "alasan": "Salah."
       },
       {
-        "kana": "にぎやかな",
+        "kana": "にぎやかな - 賑やかな",
         "rom": "nigiyaka na",
         "arti": "ramai",
         "alasan": "Salah."
       },
       {
-        "kana": "とくべつな",
+        "kana": "とくべつな - 特別な",
         "rom": "tokubetsu na",
         "arti": "spesial / istimewa",
         "alasan": "Tepat sekali."
@@ -630,19 +630,19 @@
     "explanation": "そうですか (sou desu ka) berarti 'begitu ya'.",
     "opt_detail": [
       {
-        "kana": "そうですか",
+        "kana": "そうですか - 左様ですか",
         "rom": "sou desu ka",
         "arti": "begitu ya",
         "alasan": "Tepat sekali."
       },
       {
-        "kana": "いただきます",
+        "kana": "いただきます - 頂きます",
         "rom": "itadakimasu",
         "arti": "selamat makan",
         "alasan": "Salah."
       },
       {
-        "kana": "おやすみなさい",
+        "kana": "おやすみなさい - お休みなさい",
         "rom": "oyasuminasai",
         "arti": "selamat tidur",
         "alasan": "Salah."
@@ -880,19 +880,19 @@
     "explanation": "オーストラリアからきました berarti 'datang/berasal dari Australia'.",
     "opt_detail": [
       {
-        "kana": "からいきました",
+        "kana": "からいきました - から行きました",
         "rom": "kara ikimashita",
         "arti": "pergi dari",
         "alasan": "Salah."
       },
       {
-        "kana": "からきました",
+        "kana": "からきました - から来ました",
         "rom": "kara kimashita",
         "arti": "datang dari",
         "alasan": "Tepat sekali."
       },
       {
-        "kana": "からかえりました",
+        "kana": "からかえりました - から帰りました",
         "rom": "kara kaerimashita",
         "arti": "pulang dari",
         "alasan": "Salah."
@@ -930,19 +930,19 @@
     "explanation": "あけましておめでとう adalah ucapan Selamat Tahun Baru.",
     "opt_detail": [
       {
-        "kana": "あけまして",
+        "kana": "あけまして - 明けまして",
         "rom": "akemashite",
         "arti": "Selamat Tahun Baru",
         "alasan": "Tepat sekali."
       },
       {
-        "kana": "おたんじょうび",
+        "kana": "おたんじょうび - お誕生日",
         "rom": "otanjoubi",
         "arti": "ulang tahun",
         "alasan": "Salah."
       },
       {
-        "kana": "けっこん",
+        "kana": "けっこん - 結婚",
         "rom": "kekkon",
         "arti": "pernikahan",
         "alasan": "Salah."
@@ -1040,19 +1040,19 @@
     "explanation": "Kalimat yang sesuai dengan keluhan air bermasalah adalah みずがでないかもしれません。",
     "opt_detail": [
       {
-        "kana": "みずが でないかもしれません。",
+        "kana": "みずが でないかもしれません。 - 水が出ないかもしれません。",
         "rom": "mizu ga denai kamo shiremasen.",
         "arti": "mungkin airnya tidak keluar.",
         "alasan": "Tepat sekali."
       },
       {
-        "kana": "みずが とても おいしいです。",
+        "kana": "みずが とても おいしいです。 - 水がとても美味しいです。",
         "rom": "mizu ga totemo oishii desu.",
         "arti": "airnya sangat enak.",
         "alasan": "Salah."
       },
       {
-        "kana": "みずを たくさん のみました。",
+        "kana": "みずを たくさん のみました。 - 水をたくさん飲みました。",
         "rom": "mizu o takusan nomimashita.",
         "arti": "minum banyak air.",
         "alasan": "Salah."
@@ -1090,19 +1090,19 @@
     "explanation": "これはなんですか berarti 'ini apa?'.",
     "opt_detail": [
       {
-        "kana": "だれ",
+        "kana": "だれ - 誰",
         "rom": "dare",
         "arti": "siapa",
         "alasan": "Salah."
       },
       {
-        "kana": "なん",
+        "kana": "なん - 何",
         "rom": "nan",
         "arti": "apa",
         "alasan": "Tepat sekali."
       },
       {
-        "kana": "どこ",
+        "kana": "どこ - 何処",
         "rom": "doko",
         "arti": "di mana",
         "alasan": "Salah."
@@ -1140,19 +1140,19 @@
     "explanation": "はやくかえってください berarti 'pulanglah cepat / lebih awal'.",
     "opt_detail": [
       {
-        "kana": "はやく",
+        "kana": "はやく - 早く",
         "rom": "hayaku",
         "arti": "dengan cepat / lebih awal",
         "alasan": "Tepat sekali."
       },
       {
-        "kana": "はやい",
+        "kana": "はやい - 早い",
         "rom": "hayai",
         "arti": "cepat (bentuk kamus)",
         "alasan": "Salah."
       },
       {
-        "kana": "やすい",
+        "kana": "やすい - 安い",
         "rom": "yasui",
         "arti": "murah",
         "alasan": "Salah."
@@ -1190,19 +1190,19 @@
     "explanation": "よんでみます (mencoba membaca).",
     "opt_detail": [
       {
-        "kana": "のんで",
+        "kana": "のんで - 飲んで",
         "rom": "nonde",
         "arti": "minum",
         "alasan": "Salah."
       },
       {
-        "kana": "よんで",
+        "kana": "よんで - 読んで",
         "rom": "yonde",
         "arti": "membaca",
         "alasan": "Tepat sekali."
       },
       {
-        "kana": "もって",
+        "kana": "もって - 持って",
         "rom": "motte",
         "arti": "membawa",
         "alasan": "Salah."
@@ -1240,19 +1240,19 @@
     "explanation": "ケーキをつくるといいとおもいます berarti 'saya rasa bagus kalau membuat kue'.",
     "opt_detail": [
       {
-        "kana": "つくった",
+        "kana": "つくった - 作った",
         "rom": "tsukutta",
         "arti": "sudah membuat",
         "alasan": "Salah."
       },
       {
-        "kana": "つくると",
+        "kana": "つくると - 作ると",
         "rom": "tsukuru to",
         "arti": "kalau membuat",
         "alasan": "Tepat sekali."
       },
       {
-        "kana": "つくる",
+        "kana": "つくる - 作る",
         "rom": "tsukuru",
         "arti": "membuat",
         "alasan": "Salah."
@@ -1290,19 +1290,19 @@
     "explanation": "これでいいですか berarti 'apakah begini sudah cukup/baik?'.",
     "opt_detail": [
       {
-        "kana": "いい",
+        "kana": "いい - 良い",
         "rom": "ii",
         "arti": "baik / cukup",
         "alasan": "Tepat sekali."
       },
       {
-        "kana": "わるい",
+        "kana": "わるい - 悪い",
         "rom": "warui",
         "arti": "buruk",
         "alasan": "Salah."
       },
       {
-        "kana": "まるい",
+        "kana": "まるい - 丸い",
         "rom": "marui",
         "arti": "bulat",
         "alasan": "Salah."
@@ -1340,19 +1340,19 @@
     "explanation": "できるだけ berarti 'sebisa mungkin / semampunya'.",
     "opt_detail": [
       {
-        "kana": "できるだけ",
+        "kana": "できるだけ - 出来るだけ",
         "rom": "dekiru dake",
         "arti": "sebisa mungkin",
         "alasan": "Tepat sekali."
       },
       {
-        "kana": "できる",
+        "kana": "できる - 出来る",
         "rom": "dekiru",
         "arti": "bisa",
         "alasan": "Salah."
       },
       {
-        "kana": "できない",
+        "kana": "できない - 出来ない",
         "rom": "dekinai",
         "arti": "tidak bisa",
         "alasan": "Salah."
@@ -1390,7 +1390,7 @@
     "explanation": "ヨガをするようにしています berarti 'berusaha membiasakan diri melakukan yoga'.",
     "opt_detail": [
       {
-        "kana": "ことができます。",
+        "kana": "ことができます。 - 事が出来ます。",
         "rom": "koto ga dekimasu.",
         "arti": "bisa",
         "alasan": "Salah."
@@ -1402,7 +1402,7 @@
         "alasan": "Salah."
       },
       {
-        "kana": "ようにしています",
+        "kana": "ようにしています - 様にしています",
         "rom": "you ni shite imasu",
         "arti": "berusaha / membiasakan",
         "alasan": "Tepat sekali."
