@@ -1942,574 +1942,302 @@
   },
   {
     "no": 37,
+    "sec_no": 1,
     "section": "SESI 4 : DOKKAI",
-    "title": "MAKANAN ADA DIMANA?",
-    "img": "",
+    "img": "assets/k4_img_5.jpg",
     "audio": "",
+    "subTitle": "1. Olahraga apa yang pernah dilakukan sebelum ke Jepang?",
+    "title": "アリさんはスポーツが好きです。日本に行く前、よくバドミントンをしていました。サッカーも好きで、テレビで試合を見るのが楽しいです。最近、アリさんは日本でテニスを始めました。毎週水曜日と土曜日にテニスコートで練習しています。",
+    "trans_rom": "Ari-san wa supootsu ga suki desu. Nihon ni iku mae, yoku badominton o shite imashita. Sakkaa mo suki de, terebi de shiai o miru no ga tanoshii desu. Saikin, Ari-san wa Nihon de tenisu o hajimemashita. Maishuu suiyoubi to doyoubi ni tenisu kooto de renshuu shite imasu.",
+    "trans": "Ari suka olahraga. Sebelum pergi ke Jepang, dia sering bermain bulu tangkis (badminton). Dia juga suka sepak bola, dan senang menonton pertandingannya di TV. Akhir-akhir ini, Ari mulai bermain tenis di Jepang. Setiap minggu hari Rabu dan Sabtu dia berlatih di lapangan tenis.",
+    "analisis": "Sebelum pergi ke Jepang (日本に行く前), Ari sering bermain bulu tangkis (バドミントン).",
     "options": [
       {
-        "text": "冷蔵庫  /  れいぞうこ",
-        "img": "assets/4_img_45.jpg"
+        "text": "バドミントン",
+        "is_correct": true
       },
       {
-        "text": "戸棚  /  とだな",
-        "img": "assets/4_img_44.jpg"
+        "text": "テニス",
+        "is_correct": false
       },
       {
-        "text": "だいどころ",
-        "img": "assets/4_img_43.jpg"
+        "text": "サッカー",
+        "is_correct": false
       }
     ],
     "answer": 0,
-    "score": "6/6",
-    "trans": "Makanan berada di dalam kulkas.",
-    "trans_rom": "Tabemono wa reizouko ni arimasu.",
+    "kunci_id": "バドミントン",
     "mnn": "Dokkai",
-    "analisis": "[MNN Bab 10 - Dokkai Lokasi Benda (冷蔵庫 / れいぞうこ)] Dalam bacaan pesan singkat mengenai makanan yang disimpan, dijelaskan bahwa makanan diletakkan di dalam kulkas (冷蔵庫 / れいぞうこ).",
-    "opt_detail": [
-      {
-        "kana": "冷蔵庫 [ れいぞうこ ]",
-        "rom": "reizouko",
-        "arti": "kulkas / lemari es",
-        "alasan": "Tepat sekali. Makanan disimpan di dalam kulkas."
-      },
-      {
-        "kana": "戸棚 [ とだな ]",
-        "rom": "todana",
-        "arti": "lemari dapur / rak",
-        "alasan": "Salah. Bukan di lemari rak."
-      },
-      {
-        "kana": "だいどころ [ 台所 ]",
-        "rom": "daidokoro",
-        "arti": "dapur",
-        "alasan": "Salah. Lokasi spesifiknya adalah kulkas, bukan sekadar dapur."
-      }
-    ],
-    "opt_note": [
-      "冷蔵庫  /  れいぞうこ",
-      "戸棚  /  とだな",
-      "だいどころ"
-    ],
-    "kunci_id": "冷蔵庫  /  れいぞうこ",
-    "salah": "Pilihan lain tidak cocok dengan konteks soal atau kunci jawaban resmi.",
-    "sec_no": 1
+    "explanation": "Dalam teks tertulis: 日本に行く前、よくバドミントンをしていました (Sebelum ke Jepang, sering bermain badminton)."
   },
   {
     "no": 38,
+    "sec_no": 2,
     "section": "SESI 4 : DOKKAI",
-    "title": "Makana apa?",
-    "img": "",
+    "img": "assets/k4_img_5.jpg",
     "audio": "",
+    "subTitle": "2. Seminggu berapa kali bermain tenis?",
+    "title": "アリさんはスポーツが好きです。日本に行く前、よくバドミントンをしていました。サッカーも好きで、テレビで試合を見るのが楽しいです。最近、アリさんは日本でテニスを始めました。毎週水曜日と土曜日にテニスコートで練習しています。",
+    "trans_rom": "Ari-san wa supootsu ga suki desu. Nihon ni iku mae, yoku badominton o shite imashita. Sakkaa mo suki de, terebi de shiai o miru no ga tanoshii desu. Saikin, Ari-san wa Nihon de tenisu o hajimemashita. Maishuu suiyoubi to doyoubi ni tenisu kooto de renshuu shite imasu.",
+    "trans": "Ari suka olahraga. Sebelum pergi ke Jepang, dia sering bermain bulu tangkis (badminton). Dia juga suka sepak bola, dan senang menonton pertandingannya di TV. Akhir-akhir ini, Ari mulai bermain tenis di Jepang. Setiap minggu hari Rabu dan Sabtu dia berlatih di lapangan tenis.",
+    "analisis": "Ari berlatih tenis setiap hari Rabu dan Sabtu (毎週水曜日と土曜日), yaitu 2 kali seminggu.",
     "options": [
       {
-        "text": "チョコレート",
-        "img": "assets/4_img_42.jpg"
+        "text": "週に2回（水曜日と土曜日）",
+        "is_correct": true
       },
       {
-        "text": "エスクリーム",
-        "img": "assets/4_img_41.jpg"
+        "text": "週に1回（日曜日）",
+        "is_correct": false
       },
       {
-        "text": "くだもの",
-        "img": "assets/4_img_40.jpg"
+        "text": "毎日",
+        "is_correct": false
       }
     ],
     "answer": 0,
-    "score": "7/7",
-    "trans": "Di dalam kulkas ada cokelat.",
-    "trans_rom": "Reizouko ni chokoreeto ga arimasu.",
+    "kunci_id": "週に2回（水曜日と土曜日）",
     "mnn": "Dokkai",
-    "analisis": "[MNN Bab 8/Dokkai - Jenis Makanan di Kulkas (チョコレート)] Bacaan menyebutkan makanan yang tersedia untuk dimakan adalah cokelat (チョコレート).",
-    "opt_detail": [
-      {
-        "kana": "チョコレート",
-        "rom": "chokoreeto",
-        "arti": "cokelat",
-        "alasan": "Tepat sekali. Makanan yang dimaksud dalam bacaan adalah cokelat."
-      },
-      {
-        "kana": "アイスクリーム",
-        "rom": "aisukuriimu",
-        "arti": "es krim",
-        "alasan": "Salah. Bukan es krim."
-      },
-      {
-        "kana": "くだもの [ 果物 ]",
-        "rom": "kudamono",
-        "arti": "buah-buahan",
-        "alasan": "Salah. Bukan buah-buahan."
-      }
-    ],
-    "opt_note": [
-      "チョコレート",
-      "エスクリーム",
-      "くだもの"
-    ],
-    "kunci_id": "チョコレート",
-    "salah": "Pilihan lain tidak cocok dengan konteks soal atau kunci jawaban resmi.",
-    "sec_no": 2
+    "explanation": "Dalam teks tertulis: 毎週水曜日と土曜日にテニスコートで練習しています (2 kali seminggu)."
   },
   {
     "no": 39,
+    "sec_no": 3,
     "section": "SESI 4 : DOKKAI",
-    "title": "BACAAN TENTANG KEGIATAN ORANG\nSEBELUM KE JEPANG BIASANYA main apa??",
-    "img": "",
+    "img": "assets/k4_img_4.png",
     "audio": "",
+    "subTitle": "3. Buku/karangan tersebut direkomendasikan untuk siapa?",
+    "title": "わたしはインドネシアじんです。いま、にほんごをべんきょうしています。らいねん、ほっかいどうにいきたいです。ほっかいどうはにほんのきたにあります。ふゆはとてもさむいですが、ゆきがたくさんふります。わたしはゆきをみたことがありません。だから、ほっかいどうでゆきをみたいです。そして、ラーメンやすしをたべたいです。にほんのせいかつをたいけんしたいです。",
+    "trans_rom": "Watashi wa Indoneshia-jin desu. Ima, Nihongo o benkyou shite imasu. Rainen, Hokkaidou ni ikitai desu. Hokkaidou wa Nihon no kita ni arimasu. Fuyu wa totemo samui desu ga, yuki ga takusan furimasu. Watashi wa yuki o mita koto ga arimasen. Dakara, Hokkaidou de yuki o mitai desu. Soshite, raamen ya sushi o tabetai desu. Nihon no seikatsu o taiken shitai desu.",
+    "trans": "Saya orang Indonesia. Sekarang saya sedang belajar bahasa Jepang. Tahun depan saya ingin pergi ke Hokkaido. Hokkaido ada di sebelah utara Jepang. Musim dinginnya sangat dingin, tetapi saljunya turun banyak. Saya belum pernah melihat salju. Karena itu, saya ingin melihat salju di Hokkaido. Lalu, saya ingin makan ramen dan sushi. Saya ingin merasakan kehidupan di Jepang.",
+    "analisis": "Karangan bertema ingin pergi ke Hokkaido ini ditulis oleh pelajar bahasa Jepang asal Indonesia.",
     "options": [
       {
-        "text": "からて",
-        "img": "assets/4_img_39.jpg"
+        "text": "日本語を勉強している人・インドネシア人",
+        "is_correct": true
       },
       {
-        "text": "フットボール",
-        "img": "assets/4_img_38.jpg"
+        "text": "日本の先生",
+        "is_correct": false
       },
       {
-        "text": "バドミントン",
-        "img": "assets/4_img_37.jpg"
+        "text": "北海道の人",
+        "is_correct": false
       }
     ],
     "answer": 0,
-    "score": "0/5",
-    "trans": "Sebelum datang ke Jepang, saya biasa berlatih karate.",
-    "trans_rom": "Nihon e kuru mae ni, karate o shite imashita.",
+    "kunci_id": "日本語を勉強している人・インドネシア人",
     "mnn": "Dokkai",
-    "analisis": "[MNN Bab 18 - Dokkai Hobi Sebelum ke Jepang (からて / 空手)] Teks menceritakan aktivitas olahraga yang biasa dilakukan sebelum datang ke Jepang, yaitu karate (からて).",
-    "opt_detail": [
-      {
-        "kana": "からて [ 空手 ]",
-        "rom": "karate",
-        "arti": "karate",
-        "alasan": "Tepat sekali. Sesuai isi bacaan mengenai kegiatan sebelum ke Jepang."
-      },
-      {
-        "kana": "フットボール",
-        "rom": "futtobooru",
-        "arti": "sepak bola",
-        "alasan": "Salah. Bukan sepak bola."
-      },
-      {
-        "kana": "バドミントン",
-        "rom": "badominton",
-        "arti": "bulutangkis",
-        "alasan": "Salah. Bukan bulutangkis."
-      }
-    ],
-    "opt_note": [
-      "からて",
-      "フットボール",
-      "バドミントン"
-    ],
-    "kunci_id": "からて",
-    "salah": "Pilihan lain tidak cocok dengan konteks soal atau kunci jawaban resmi.",
-    "sec_no": 3
+    "explanation": "Karangan ditulis dengan huruf hiragana sederhana untuk pelajar bahasa Jepang."
   },
   {
     "no": 40,
+    "sec_no": 4,
     "section": "SESI 4 : DOKKAI",
-    "title": "MASIH SOAL DIATAS\n  KELAS TENIS 2X SEMINGGU HARI APA ?",
-    "img": "",
+    "img": "assets/k4_img_4.png",
     "audio": "",
+    "subTitle": "4. Buku bisa dibaca dengan cara apa?",
+    "title": "わたしはインドネシアじんです。いま、にほんごをべんきょうしています。らいねん、ほっかいどうにいきたいです。ほっかいどうはにほんのきたにあります。ふゆはとてもさむいですが、ゆきがたくさんふります。わたしはゆきをみたことがありません。だから、ほっかいどうでゆきをみたいです。そして、ラーメンやすしをたべたいです。にほんのせいかつをたいけんしたいです。",
+    "trans_rom": "Watashi wa Indoneshia-jin desu. Ima, Nihongo o benkyou shite imasu. Rainen, Hokkaidou ni ikitai desu. Hokkaidou wa Nihon no kita ni arimasu. Fuyu wa totemo samui desu ga, yuki ga takusan furimasu. Watashi wa yuki o mita koto ga arimasen. Dakara, Hokkaidou de yuki o mitai desu. Soshite, raamen ya sushi o tabetai desu. Nihon no seikatsu o taiken shitai desu.",
+    "trans": "Saya orang Indonesia. Sekarang saya sedang belajar bahasa Jepang. Tahun depan saya ingin pergi ke Hokkaido. Hokkaido ada di sebelah utara Jepang. Musim dinginnya sangat dingin, tetapi saljunya turun banyak. Saya belum pernah melihat salju. Karena itu, saya ingin melihat salju di Hokkaido. Lalu, saya ingin makan ramen dan sushi. Saya ingin merasakan kehidupan di Jepang.",
+    "analisis": "Teks ditulis menggunakan hiragana sederhana sehingga mudah dibaca.",
     "options": [
       {
-        "text": "水曜日と土曜日",
-        "img": ""
+        "text": "ひらがな・やさしい日本語",
+        "is_correct": true
       },
       {
-        "text": "水曜日と日曜日",
-        "img": ""
+        "text": "難しい漢字だけ",
+        "is_correct": false
       },
       {
-        "text": "木曜日地日曜日",
-        "img": ""
+        "text": "英語だけ",
+        "is_correct": false
       }
     ],
     "answer": 0,
-    "score": "6/6",
-    "trans": "Kelas tenis diadakan setiap hari Rabu dan Sabtu.",
-    "trans_rom": "Tenisu kyoushitsu wa suiyoubi to doyoubi desu.",
+    "kunci_id": "ひらがな・やさしい日本語",
     "mnn": "Dokkai",
-    "analisis": "[MNN Bab 4 - Dokkai Jadwal Hari (水曜日と土曜日)] Pada jadwal kelas tenis yang diadakan 2 kali seminggu, hari yang tertera adalah Rabu dan Sabtu (水曜日と土曜日).",
-    "opt_detail": [
-      {
-        "kana": "水曜日と土曜日",
-        "rom": "suiyoubi to doyoubi",
-        "arti": "hari Rabu dan Sabtu",
-        "alasan": "Tepat sekali. Kelas tenis berlangsung setiap Rabu dan Sabtu."
-      },
-      {
-        "kana": "水曜日と日曜日",
-        "rom": "suiyoubi to nichiyoubi",
-        "arti": "hari Rabu dan Minggu",
-        "alasan": "Salah. Bukan hari Minggu."
-      },
-      {
-        "kana": "木曜日と日曜日",
-        "rom": "mokuyoubi to nichiyoubi",
-        "arti": "hari Kamis dan Minggu",
-        "alasan": "Salah. Bukan Kamis dan Minggu."
-      }
-    ],
-    "opt_note": [
-      "水曜日と土曜日",
-      "水曜日と日曜日",
-      "木曜日地日曜日"
-    ],
-    "kunci_id": "水曜日と土曜日",
-    "salah": "Pilihan lain tidak cocok dengan konteks soal atau kunci jawaban resmi.",
-    "sec_no": 4
+    "explanation": "Teks seluruhnya menggunakan hiragana/katakana sederhana."
   },
   {
     "no": 41,
+    "sec_no": 5,
     "section": "SESI 4 : DOKKAI",
-    "title": "FESTIVAL MUSIM JAM BERAPA?",
-    "img": "",
+    "img": "assets/k4_img_3.jpg",
     "audio": "",
+    "subTitle": "5. Untuk diskon 300円 kalau menggunakan kupon harus bagaimana?",
+    "title": "このクーポンを使うと、300円の割引になります。買い物がやすくなります。レジでこのクーポンを見せてください。※このクーポンは一人一回だけ使えます。でも、3000円以上買わなければなりません。",
+    "trans_rom": "Kono kuupon o tsukau to, sanbyaku-en no waribiki ni narimasu. Kaimono ga yasuku narimasu. Reji de kono kuupon o misete kudasai. *Kono kuupon wa hitori ikkai dake tsukaemasu. Demo, sanzen-en ijou kawanakereba narimasen.",
+    "trans": "Jika menggunakan kupon ini, akan mendapat diskon 300 yen. Belanjaan menjadi lebih murah. Tunjukkan kupon ini di kasir. *Kupon ini hanya bisa digunakan 1 kali per orang. Namun, harus berbelanja minimal 3000 yen.",
+    "analisis": "Untuk mendapat diskon 300 yen, harus berbelanja minimal 3000 yen (3000円以上) dan menunjukkan kupon di kasir.",
     "options": [
       {
-        "text": "JAM 17.30",
-        "img": ""
+        "text": "3000円以上買ってレジで見せる",
+        "is_correct": true
       },
       {
-        "text": "JAM18.00",
-        "img": ""
+        "text": "1000円以上買う",
+        "is_correct": false
       },
       {
-        "text": "JAM18.30",
-        "img": ""
+        "text": "何度でも使える",
+        "is_correct": false
       }
     ],
     "answer": 0,
-    "score": "5/5",
-    "trans": "Festival dimulai dari pukul 17:30.",
-    "trans_rom": "Matsuri wa gogo go-ji han (17:30) kara desu.",
+    "kunci_id": "3000円以上買ってレジで見せる",
     "mnn": "Dokkai",
-    "analisis": "[MNN Bab 4 - Dokkai Jam Acara (17.30)] Pengumuman festival musim panas/musim gugur mencantumkan waktu mulai acara pukul 17:30.",
-    "opt_detail": [
-      {
-        "kana": "JAM 17.30",
-        "rom": "juushichiji sanjuppun",
-        "arti": "pukul 17:30",
-        "alasan": "Tepat sekali. Waktu pelaksanaan festival adalah jam 17.30."
-      },
-      {
-        "kana": "JAM 18.00",
-        "rom": "juuhachiji",
-        "arti": "pukul 18:00",
-        "alasan": "Salah. Bukan jam 18.00."
-      },
-      {
-        "kana": "JAM 18.30",
-        "rom": "juuhachiji sanjuppun",
-        "arti": "pukul 18:30",
-        "alasan": "Salah. Bukan jam 18.30."
-      }
-    ],
-    "opt_note": [
-      "JAM 17.30",
-      "JAM18.00",
-      "JAM18.30"
-    ],
-    "kunci_id": "JAM 17.30",
-    "salah": "Pilihan lain tidak cocok dengan konteks soal atau kunci jawaban resmi.",
-    "sec_no": 5
+    "explanation": "Tertulis: 3000円以上買わなければなりません。レジでこのクーポンを見せてください。"
   },
   {
     "no": 42,
+    "sec_no": 6,
     "section": "SESI 4 : DOKKAI",
-    "title": "SIAPA YG SUKA MENONTON FILM?",
-    "img": "",
+    "img": "assets/k4_img_3.jpg",
     "audio": "",
+    "subTitle": "6. Kapan / berapa kali kupon tersebut bisa digunakan?",
+    "title": "このクーポンを使うと、300円の割引になります。買い物がやすくなります。レジでこのクーポンを見せてください。※このクーポンは一人一回だけ使えます。でも、3000円以上買わなければなりません。",
+    "trans_rom": "Kono kuupon o tsukau to, sanbyaku-en no waribiki ni narimasu. Kaimono ga yasuku narimasu. Reji de kono kuupon o misete kudasai. *Kono kuupon wa hitori ikkai dake tsukaemasu. Demo, sanzen-en ijou kawanakereba narimasen.",
+    "trans": "Jika menggunakan kupon ini, akan mendapat diskon 300 yen. Belanjaan menjadi lebih murah. Tunjukkan kupon ini di kasir. *Kupon ini hanya bisa digunakan 1 kali per orang. Namun, harus berbelanja minimal 3000 yen.",
+    "analisis": "Kupon hanya bisa digunakan satu kali per orang (一人一回だけ).",
     "options": [
       {
-        "text": "山田さん",
-        "img": ""
+        "text": "一人一回だけ（レジで会計の時）",
+        "is_correct": true
       },
       {
-        "text": "さとうさん",
-        "img": ""
+        "text": "毎日何回でも",
+        "is_correct": false
       },
       {
-        "text": "なかまさん",
-        "img": ""
+        "text": "週に2回",
+        "is_correct": false
       }
     ],
     "answer": 0,
-    "score": "0/5",
-    "trans": "Sdr. Yamada suka menonton film.",
-    "trans_rom": "Yamada-san wa eiga o miru no ga suki desu.",
+    "kunci_id": "一人一回だけ（レジで会計の時）",
     "mnn": "Dokkai",
-    "analisis": "[MNN Bab 9 - Dokkai Identifikasi Orang (山田さん)] Dalam teks perkenalan/profil hobi beberapa orang, tokoh yang gemar menonton film adalah Sdr. Yamada (山田さん).",
-    "opt_detail": [
-      {
-        "kana": "山田さん [ やまださん ]",
-        "rom": "Yamada-san",
-        "arti": "Sdr. Yamada",
-        "alasan": "Tepat sekali. Yamada-san yang menyukai menonton film."
-      },
-      {
-        "kana": "さとうさん [ 佐藤さん ]",
-        "rom": "Satou-san",
-        "arti": "Sdr. Satou",
-        "alasan": "Salah. Satou-san memiliki hobi lain."
-      },
-      {
-        "kana": "なかまさん",
-        "rom": "Nakama-san",
-        "arti": "Sdr. Nakama",
-        "alasan": "Salah. Bukan Nakama-san."
-      }
-    ],
-    "opt_note": [
-      "山田さん",
-      "さとうさん",
-      "なかまさん"
-    ],
-    "kunci_id": "山田さん",
-    "salah": "Pilihan lain tidak cocok dengan konteks soal atau kunci jawaban resmi.",
-    "sec_no": 6
+    "explanation": "Tertulis: ※このクーポンは一人一回だけ使えます。"
   },
   {
     "no": 43,
+    "sec_no": 7,
     "section": "SESI 4 : DOKKAI",
-    "title": "BUKU TERSEBUT DIREKOMENDASIKANUNTUK SIAPA?",
-    "img": "",
+    "img": "assets/k4_img_2.jpg",
     "audio": "",
+    "subTitle": "7. Jenis film orang/negara mana yang paling disukai?",
+    "title": "さとうさんのしゅみはえいがを見ることです。いろいろな国のえいがを見ますが、フィリピンのえいがが一番好きです。ストーリーがたのしくて、おんがくもきれいです。さとうさんは週に2回、えいがを見ます。ときどき映画館に行きますが、家で見ることもあります。",
+    "trans_rom": "Satou-san no shumi wa eiga o miru koto desu. Iroiro na kuni no eiga o mimasu ga, Firipin no eiga ga ichiban suki desu. Sutoorii ga tanoshikute, ongaku mo kirei desu. Satou-san wa shuu ni nikai, eiga o mimasu. Tokidoki eigakan ni ikimasu ga, ie de miru koto mo arimasu.",
+    "trans": "Hobi Sato adalah menonton film. Dia menonton film dari berbagai negara, tetapi paling suka film Filipina. Ceritanya menyenangkan, dan musiknya juga indah. Sato menonton film 2 kali seminggu. Terkadang dia pergi ke bioskop, tetapi ada kalanya juga menonton di rumah.",
+    "analisis": "Sato-san paling menyukai film Filipina (フィリピンの映画).",
     "options": [
       {
-        "text": "休んでいる人々のために",
-        "img": ""
+        "text": "フィリピンの映画",
+        "is_correct": true
       },
       {
-        "text": "読書が好きな人にとっては",
-        "img": ""
+        "text": "日本の映画",
+        "is_correct": false
       },
       {
-        "text": "読むのがめんどくさい人へ",
-        "img": ""
+        "text": "アメリカの映画",
+        "is_correct": false
       }
     ],
     "answer": 0,
-    "score": "6/6",
-    "trans": "Buku ini direkomendasikan untuk orang-orang yang sedang beristirahat.",
-    "trans_rom": "Kono hon wa yasunde iru hitobito no tame ni osusume desu.",
+    "kunci_id": "フィリピンの映画",
     "mnn": "Dokkai",
-    "analisis": "[MNN Bab 25/Dokkai - Sasaran Rekomendasi Buku (休んでいる人々のために)] Teks ulasan buku menjelaskan bahwa buku ini direkomendasikan untuk orang-orang yang sedang beristirahat / mengambil cuti (休んでいる人々).",
-    "opt_detail": [
-      {
-        "kana": "休んでいる人々のために",
-        "rom": "yasunde iru hitobito no tame ni",
-        "arti": "untuk orang-orang yang sedang beristirahat",
-        "alasan": "Tepat sekali. Sesuai dengan target pembaca yang tercantum di ulasan buku."
-      },
-      {
-        "kana": "読書が好きな人にとっては",
-        "rom": "dokusho ga suki na hito ni totte wa",
-        "arti": "bagi orang yang suka membaca",
-        "alasan": "Salah. Tidak sesuai sasaran utama buku."
-      },
-      {
-        "kana": "読むのがめんどくさい人へ",
-        "rom": "yomu no ga mendokusai hito e",
-        "arti": "untuk orang yang malas membaca",
-        "alasan": "Salah. Bukan untuk orang yang malas membaca."
-      }
-    ],
-    "opt_note": [
-      "休んでいる人々のために",
-      "読書が好きな人にとっては",
-      "読むのがめんどくさい人へ"
-    ],
-    "kunci_id": "休んでいる人々のために",
-    "salah": "Pilihan lain tidak cocok dengan konteks soal atau kunci jawaban resmi.",
-    "sec_no": 7
+    "explanation": "Tertulis: フィリピンのえいがが一番好きです。"
   },
   {
     "no": 44,
+    "sec_no": 8,
     "section": "SESI 4 : DOKKAI",
-    "title": "BERAPA HARGA OKASHINYA?/ JAJANNYA",
-    "img": "",
+    "img": "assets/k4_img_2.jpg",
     "audio": "",
+    "subTitle": "8. Siapa yang suka menonton film?",
+    "title": "さとうさんのしゅみはえいがを見ることです。いろいろな国のえいがを見ますが、フィリピンのえいがが一番好きです。ストーリーがたのしくて、おんがくもきれいです。さとうさんは週に2回、えいがを見ます。ときどき映画館に行きますが、家で見ることもあります。",
+    "trans_rom": "Satou-san no shumi wa eiga o miru koto desu. Iroiro na kuni no eiga o mimasu ga, Firipin no eiga ga ichiban suki desu. Sutoorii ga tanoshikute, ongaku mo kirei desu. Satou-san wa shuu ni nikai, eiga o mimasu. Tokidoki eigakan ni ikimasu ga, ie de miru koto mo arimasu.",
+    "trans": "Hobi Sato adalah menonton film. Dia menonton film dari berbagai negara, tetapi paling suka film Filipina. Ceritanya menyenangkan, dan musiknya juga indah. Sato menonton film 2 kali seminggu. Terkadang dia pergi ke bioskop, tetapi ada kalanya juga menonton di rumah.",
+    "analisis": "Hobi Sato-san (さとうさん) adalah menonton film.",
     "options": [
       {
-        "text": "２５０円",
-        "img": ""
+        "text": "さとうさん",
+        "is_correct": true
       },
       {
-        "text": "２００円",
-        "img": ""
+        "text": "アリさん",
+        "is_correct": false
       },
       {
-        "text": "３００円",
-        "img": ""
+        "text": "鈴木さん",
+        "is_correct": false
       }
     ],
     "answer": 0,
-    "score": "5/5",
-    "trans": "Harga jajanan/cemilan tersebut adalah 250 yen.",
-    "trans_rom": "Okashi no nedan wa nihyaku gojuu-en desu.",
+    "kunci_id": "さとうさん",
     "mnn": "Dokkai",
-    "analisis": "[MNN Bab 3 - Dokkai Harga Barang (250円)] Pada daftar harga jajanan/cemilan (お菓子), harga yang tertera adalah 250 yen (250円).",
-    "opt_detail": [
-      {
-        "kana": "250円 [ にひゃくごじゅうえん ]",
-        "rom": "nihyaku gojuu-en",
-        "arti": "250 yen",
-        "alasan": "Tepat sekali. Harga okashi pada pamflet adalah 250 yen."
-      },
-      {
-        "kana": "200円 [ にひゃくえん ]",
-        "rom": "nihyaku-en",
-        "arti": "200 yen",
-        "alasan": "Salah. Bukan 200 yen."
-      },
-      {
-        "kana": "300円 [ さんびゃくえん ]",
-        "rom": "sanbyaku-en",
-        "arti": "300 yen",
-        "alasan": "Salah. Bukan 300 yen."
-      }
-    ],
-    "opt_note": [
-      "２５０円",
-      "２００円",
-      "３００円"
-    ],
-    "kunci_id": "２５０円",
-    "salah": "Pilihan lain tidak cocok dengan konteks soal atau kunci jawaban resmi.",
-    "sec_no": 8
+    "explanation": "Tertulis: さとうさんのしゅみはえいがを見ることです。"
   },
   {
     "no": 45,
+    "sec_no": 9,
     "section": "SESI 4 : DOKKAI",
-    "title": "BISA DIBACA DENGAN CARA APA?",
-    "img": "",
+    "img": "assets/k4_img_1.jpg",
     "audio": "",
+    "subTitle": "9. Berapa harga satu jajanannya?",
+    "title": "音楽フェスティバルは午後6時から始まります。いろいろな食べものもあります。たとえば、カレーやラーメンなどです。食べものは1つ1200円です。",
+    "trans_rom": "Ongaku fesutibaru wa gogo rokuji kara hajimarimasu. Iroiro na tabemono mo arimasu. Tatoeba, karee ya raamen nado desu. Tabemono wa hitotsu sen-nihyaku-en desu.",
+    "trans": "Festival musik dimulai dari pukul 6 sore. Ada berbagai macam makanan juga. Misalnya, kari dan ramen. Harga makanannya 1 buah 1200 yen.",
+    "analisis": "Harga makanan/jajanan per buah adalah 1200 yen (1つ1200円).",
     "options": [
       {
-        "text": "辞書。じしょ",
-        "img": "assets/4_img_36.jpg"
+        "text": "1200円",
+        "is_correct": true
       },
       {
-        "text": "漫画。まんが",
-        "img": "assets/4_img_35.jpg"
+        "text": "300円",
+        "is_correct": false
+      },
+      {
+        "text": "3000円",
+        "is_correct": false
       }
     ],
     "answer": 0,
-    "score": "0/5",
-    "trans": "Dapat dibaca dengan menggunakan kamus.",
-    "trans_rom": "Jisho o tsukatte yomu koto ga dekimasu.",
+    "kunci_id": "1200円",
     "mnn": "Dokkai",
-    "analisis": "[MNN Bab 26 - Dokkai Cara Membaca (辞書 / じしょ)] Bacaan menjelaskan bahwa teks/kanji sulit tersebut dapat dibaca dengan bantuan kamus (辞書 / じしょ).",
-    "opt_detail": [
-      {
-        "kana": "辞書 [ じしょ ]",
-        "rom": "jisho",
-        "arti": "kamus",
-        "alasan": "Tepat sekali. Dapat dibaca dengan menggunakan kamus (辞書)."
-      },
-      {
-        "kana": "漫画 [ まんが ]",
-        "rom": "manga",
-        "arti": "komik",
-        "alasan": "Salah. Manga adalah komik, bukan alat bantu membaca."
-      }
-    ],
-    "opt_note": [
-      "辞書。じしょ",
-      "漫画。まんが"
-    ],
-    "kunci_id": "辞書。じしょ",
-    "salah": "Pilihan lain tidak cocok dengan konteks soal atau kunci jawaban resmi.",
-    "sec_no": 9
+    "explanation": "Tertulis: 食べものは1つ1200円です。"
   },
   {
     "no": 46,
+    "sec_no": 10,
     "section": "SESI 4 : DOKKAI",
-    "title": "JENI ORANG MANA ?",
-    "img": "",
+    "img": "assets/k4_img_1.jpg",
     "audio": "",
+    "subTitle": "10. Festival musiknya jam berapa?",
+    "title": "音楽フェスティバルは午後6時から始まります。いろいろな食べものもあります。たとえば、カレーやラーメンなどです。食べものは1つ1200円です。",
+    "trans_rom": "Ongaku fesutibaru wa gogo rokuji kara hajimarimasu. Iroiro na tabemono mo arimasu. Tatoeba, karee ya raamen nado desu. Tabemono wa hitotsu sen-nihyaku-en desu.",
+    "trans": "Festival musik dimulai dari pukul 6 sore. Ada berbagai macam makanan juga. Misalnya, kari dan ramen. Harga makanannya 1 buah 1200 yen.",
+    "analisis": "Festival musik dimulai dari pukul 6 sore (午後6時).",
     "options": [
       {
-        "text": "インドネシア",
-        "img": ""
+        "text": "午後6時",
+        "is_correct": true
       },
       {
-        "text": "ベトナム",
-        "img": ""
+        "text": "午前6時",
+        "is_correct": false
       },
       {
-        "text": "フィリピン",
-        "img": ""
+        "text": "午後3時",
+        "is_correct": false
       }
     ],
     "answer": 0,
-    "score": "8/8",
-    "trans": "Sdr. Jeni adalah orang Indonesia.",
-    "trans_rom": "Jeni-san wa Indoneshia-jin desu.",
+    "kunci_id": "午後6時",
     "mnn": "Dokkai",
-    "analisis": "[MNN Bab 1 - Dokkai Kewarganegaraan (インドネシア)] Teks profil memperkenalkan tokoh bernama Jeni yang berasal dari Indonesia (インドネシア).",
-    "opt_detail": [
-      {
-        "kana": "インドネシア",
-        "rom": "Indoneshia",
-        "arti": "Indonesia",
-        "alasan": "Tepat sekali. Jeni berasal dari Indonesia."
-      },
-      {
-        "kana": "ベトナム",
-        "rom": "Betonamu",
-        "arti": "Vietnam",
-        "alasan": "Salah. Bukan dari Vietnam."
-      },
-      {
-        "kana": "フィリピン",
-        "rom": "Firipin",
-        "arti": "Filipina",
-        "alasan": "Salah. Bukan dari Filipina."
-      }
-    ],
-    "opt_note": [
-      "インドネシア",
-      "ベトナム",
-      "フィリピン"
-    ],
-    "kunci_id": "インドネシア",
-    "salah": "Pilihan lain tidak cocok dengan konteks soal atau kunci jawaban resmi.",
-    "sec_no": 10
-  },
-  {
-    "no": 47,
-    "section": "SESI 4 : DOKKAI",
-    "title": "KUPON WARIBINI DISKON. \nJika menggunakan kupon trsb menjadi",
-    "img": "assets/4_img_34.jpg",
-    "audio": "",
-    "options": [
-      {
-        "text": "かいもの が やすくなる",
-        "img": ""
-      }
-    ],
-    "answer": 0,
-    "score": "6/6",
-    "trans": "Jika menggunakan kupon diskon tersebut, belanja menjadi lebih murah.",
-    "trans_rom": "Waribiki kuupon o tsukau to, kaimono ga yasuku narimasu.",
-    "mnn": "Dokkai",
-    "analisis": "[MNN Bab 19/23 - Dokkai Fungsi Kupon Diskon (かいものがやすくなる)] Pada kupon potongan harga (割引券), penggunaan kupon membuat belanja menjadi lebih murah (買い物が安くなる).",
-    "opt_detail": [
-      {
-        "kana": "かいものがやすくなる [ 買い物が安くなる ]",
-        "rom": "kaimono ga yasuku naru",
-        "arti": "belanja menjadi lebih murah",
-        "alasan": "Tepat sekali. Fungsi kupon diskon adalah membuat harga belanjaan lebih murah."
-      }
-    ],
-    "opt_note": [
-      "かいもの が やすくなる"
-    ],
-    "kunci_id": "かいもの が やすくなる",
-    "salah": "Pilihan lain tidak cocok dengan konteks soal atau kunci jawaban resmi.",
-    "sec_no": 11
+    "explanation": "Tertulis: 音楽フェスティバルは午後6時から始まります。"
   }
 ]
