@@ -1782,23 +1782,23 @@
     "analisis": "Wanita belajar bahasa Korea dengan cara menonton drama di TV.",
     "options": [
       {
-        "text": "Menonton TV / drama",
+        "text": "テレビでドラマを見る",
         "is_correct": true,
         "img": "assets/s3_img_9.jpg"
       },
       {
-        "text": "Belajar di kelas",
+        "text": "クラスで勉強する",
         "is_correct": false,
         "img": "assets/s3_img_8.jpg"
       },
       {
-        "text": "Membaca buku",
+        "text": "本を読む",
         "is_correct": false,
         "img": "assets/s3_img_7.jpg"
       }
     ],
     "answer": 0,
-    "kunci_id": "Menonton TV / drama",
+    "kunci_id": "テレビでドラマを見る",
     "mnn": "Choukai",
     "explanation": "Wanita belajar bahasa Korea dengan menonton drama di TV (gambar A).",
     "opt_detail": [
