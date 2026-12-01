@@ -1456,25 +1456,25 @@
     "answer": 0,
     "opt_detail": [
       {
-        "kana": "食べ物 [ たべもの ]",
-        "rom": "tabemono",
-        "arti": "makanan",
-        "alasan": "Tepat sekali. Wanita menyebut oleh-oleh tersebut adalah makanan (食べ物)."
+        "kana": "ケーキ",
+        "rom": "keeki",
+        "arti": "kue (cake)",
+        "alasan": "Tepat sekali. Oleh-oleh makanan dari Hokkaido yang dibahas adalah kue (ケーキ)."
       },
       {
-        "kana": "飲み物 [ のみもの ]",
-        "rom": "nomimono",
-        "arti": "minuman",
+        "kana": "チョコレート",
+        "rom": "chokoreeto",
+        "arti": "cokelat",
         "alasan": "Salah."
       },
       {
-        "kana": "洋服 [ ようふく ]",
-        "rom": "youfuku",
-        "arti": "pakaian",
+        "kana": "あめ（キャンディ）",
+        "rom": "ame (kyandi)",
+        "arti": "permen",
         "alasan": "Salah."
       }
     ],
-    "kunci_id": "食べ物（たべもの）",
+    "kunci_id": "ケーキ",
     "mnn": "Choukai",
     "explanation": "Oleh-oleh makanan dari Hokkaido yang dibahas adalah kue/cake (ケーキ), yaitu gambar A."
   },
