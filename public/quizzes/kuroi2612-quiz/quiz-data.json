@@ -1644,51 +1644,51 @@
     "img": "",
     "audio": "assets/c7.mp3",
     "subTitle": "Ke mana wanita ingin pergi berlibur pada hari Sabtu depan?",
-    "title": "女: 鈴木さん、すみません。ちょっと お話が あります。\n男: はい。どうしましたか？\n女: 来週の 土曜日、休みを とって 神奈川に 行っても いいですか？\n男: 神奈川？何を しに 行きますか？\n女: ディズニーランドに 行きたいんです。ずっと 行きたかったから。\n男: いいですね。楽しそう。\n\n【質問】女の人は 休みの日 どこへ 行きたいですか。",
-    "trans_rom": "Onna: Suzuki-san, sumimasen. Chotto ohanashi ga arimasu.\nOtoko: Hai. Dou shimashita ka?\nOnna: Raishuu no doyoubi, yasumi o totte Kanagawa ni itte mo ii desu ka?\nOtoko: Kanagawa? Nani o shi ni ikimasu ka?\nOnna: Dizuniirando ni ikitai n desu. Zutto ikitakatta kara.\nOtoko: Ii desu ne. Tanoshisou.\n\n[Shitsumon] Onna no hito wa yasumi no hi doko e ikitai desu ka.",
-    "trans": "Wanita: Suzuki-san, permisi. Ada yang ingin saya bicarakan sebentar.\nPria: Ya, ada apa?\nWanita: Hari Sabtu minggu depan, bolehkah saya mengambil cuti untuk pergi?\nPria: Mau melakukan apa?\nWanita: Saya ingin pergi ke Disneyland. Karena sudah lama sekali ingin ke sana.\nPria: Bagus sekali ya. Terlihat menyenangkan.\n\n[Pertanyaan] Ke mana wanita tersebut ingin pergi saat hari libur?",
+    "title": "女: 鈴木さん、すみません。ちょっと お話が あります。\n男: はい。どうしましたか？\n女: 来週の 土曜日、休みを とって 神奈川に 行っても いいですか？\n男: 神奈川？何を しに 行きますか？\n女: ディズニーランドに 行きたいんです。ずっと 行きたかったから。\n男: いいですね。楽しそう。\n女: ありがとうございます。ところで、鈴木さんは 休みの予定 ありますか？\n男: はい。僕は 友達と 一緒に 海に 行って、ピクニックを します。\n女: いいですね。明日の 天気も 良さそうですし。\n男: はい、楽しみに しています。\n\n【質問】女の人は 休みの日 どこへ 行きたいですか。",
+    "trans_rom": "Onna: Suzuki-san, sumimasen. Chotto ohanashi ga arimasu.\nOtoko: Hai. Dou shimashita ka?\nOnna: Raishuu no doyoubi, yasumi o totte Kanagawa ni itte mo ii desu ka?\nOtoko: Kanagawa? Nani o shi ni ikimasu ka?\nOnna: Dizuniirando ni ikitai n desu. Zutto ikitakatta kara.\nOtoko: Ii desu ne. Tanoshisou.\nOnna: Arigatou gozaimasu. Tokoro de, Suzuki-san wa yasumi no yotei arimasu ka?\nOtoko: Hai. Boku wa tomodachi to issho ni umi ni itte, pikunikku o shimasu.\nOnna: Ii desu ne. Ashita no tenki mo yosasou desu shi.\nOtoko: Hai, tanoshimi ni shite imasu.\n\n[Shitsumon] Onna no hito wa yasumi no hi doko e ikitai desu ka.",
+    "trans": "Wanita: Suzuki-san, permisi. Ada yang ingin saya bicarakan sebentar.\nPria: Ya, ada apa?\nWanita: Hari Sabtu minggu depan, bolehkah saya mengambil cuti untuk pergi ke Kanagawa?\nPria: Kanagawa? Mau melakukan apa ke sana?\nWanita: Saya ingin pergi ke Disneyland. Karena sudah lama sekali ingin ke sana.\nPria: Bagus sekali ya. Terlihat menyenangkan.\nWanita: Terima kasih. Ngomong-ngomong, apakah Suzuki-san punya rencana di hari libur?\nPria: Ya. Saya akan pergi ke pantai bersama teman-teman untuk piknik.\nWanita: Bagus sekali ya. Cuaca besok juga sepertinya akan cerah.\nPria: Ya, saya sangat menantikannya.\n\n[Pertanyaan] Ke mana wanita tersebut ingin pergi saat hari libur?",
     "analisis": "[MNN Bab 13/15 - Menyimak Tujuan Perjalanan (ディズニーランドに行きたい)] Wanita meminta izin libur hari Sabtu depan karena ingin pergi ke Disneyland (ディズニーランド).",
     "options": [
       {
-        "text": "ディズニーランド",
-        "is_correct": true,
+        "text": "魚屋（さかなや）",
+        "is_correct": false,
         "img": "assets/k3_img_3.jpg"
       },
       {
-        "text": "海（うみ）",
+        "text": "ピクニック",
         "is_correct": false,
         "img": "assets/k3_img_2.png"
       },
       {
-        "text": "山（やま）",
-        "is_correct": false,
+        "text": "ディズニーランド",
+        "is_correct": true,
         "img": "assets/k3_img_1.jpg"
       }
     ],
-    "answer": 0,
+    "answer": 2,
     "opt_detail": [
+      {
+        "kana": "魚屋 [ さかなや ]",
+        "rom": "sakanaya",
+        "arti": "toko/pasar ikan",
+        "alasan": "Salah. Tidak disebutkan dalam percakapan."
+      },
+      {
+        "kana": "ピクニック",
+        "rom": "pikunikku",
+        "arti": "piknik",
+        "alasan": "Salah. Piknik ke pantai adalah rencana Suzuki-san (pria), bukan wanita."
+      },
       {
         "kana": "ディズニーランド",
         "rom": "Dizuniirando",
         "arti": "Disneyland",
         "alasan": "Tepat sekali. Wanita menyatakan ingin pergi ke Disneyland."
-      },
-      {
-        "kana": "海 [ うみ ]",
-        "rom": "umi",
-        "arti": "pantai / laut",
-        "alasan": "Salah. Pantai adalah rencana Suzuki-san (pria), bukan wanita."
-      },
-      {
-        "kana": "山 [ やま ]",
-        "rom": "yama",
-        "arti": "gunung",
-        "alasan": "Salah."
       }
     ],
     "kunci_id": "ディズニーランド",
     "mnn": "Choukai",
-    "explanation": "Tujuan jalan-jalan ke Kanagawa yang disebutkan dalam audio adalah taman hiburan/kastil (gambar A)."
+    "explanation": "Tujuan jalan-jalan wanita ke Kanagawa adalah Disneyland (gambar C), sedangkan piknik ke pantai (gambar B) adalah rencana Suzuki-san."
   },
   {
     "no": 32,
