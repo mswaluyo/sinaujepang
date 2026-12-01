@@ -962,49 +962,49 @@
     "analisis": "シャワーの調子が悪いです / 調子を悪くしています (kondisi showernya bermasalah/rusak).",
     "options": [
       {
-        "text": "Opsi 1",
+        "text": "調子を知りません（Opsi 1）",
         "is_correct": false
       },
       {
-        "text": "Opsi 2",
+        "text": "調子がいいです（Opsi 2）",
         "is_correct": false
       },
       {
-        "text": "Opsi 3",
+        "text": "調子が悪いです（Opsi 3）",
         "is_correct": true
       },
       {
-        "text": "Opsi 4",
+        "text": "場所が分かりません（Opsi 4）",
         "is_correct": false
       }
     ],
     "answer": 2,
-    "kunci_id": "Opsi 3",
+    "kunci_id": "調子が悪いです（Opsi 3）",
     "mnn": "Hyougen",
-    "explanation": "Sesuai gambar soal, jawaban yang benar adalah Opsi 3.",
+    "explanation": "シャワーの調子が悪いです (kondisi shower-nya bermasalah/rusak), sesuai dengan Opsi 3.",
     "opt_detail": [
       {
-        "kana": "Opsi 1",
-        "rom": "-",
-        "arti": "Opsi 1",
+        "kana": "調子を知りません [ ちょうしをしりません ]",
+        "rom": "choushi o shirimasen",
+        "arti": "tidak tahu kondisinya",
         "alasan": "Salah."
       },
       {
-        "kana": "Opsi 2",
-        "rom": "-",
-        "arti": "Opsi 2",
-        "alasan": "Salah."
+        "kana": "調子がいいです [ ちょうしがいいです ]",
+        "rom": "choushi ga ii desu",
+        "arti": "kondisinya bagus",
+        "alasan": "Salah. Air shower tidak keluar."
       },
       {
-        "kana": "Opsi 3",
-        "rom": "-",
-        "arti": "Opsi 3",
-        "alasan": "Tepat sekali. Sesuai tanda jawaban pada gambar."
+        "kana": "調子が悪いです [ ちょうしがわるいです ]",
+        "rom": "choushi ga warui desu",
+        "arti": "kondisinya bermasalah / rusak",
+        "alasan": "Tepat sekali. Sesuai Opsi 3."
       },
       {
-        "kana": "Opsi 4",
-        "rom": "-",
-        "arti": "Opsi 4",
+        "kana": "場所が分かりません [ ばしょがわかりません ]",
+        "rom": "basho ga wakarimasen",
+        "arti": "tidak tahu tempatnya",
         "alasan": "Salah."
       }
     ]
