@@ -2612,9 +2612,9 @@
     "img": "assets/s4_img_5.png",
     "audio": "",
     "subTitle": "Peron kereta nomor berapa yang ditunggu? (何番の電車を待っていますか)",
-    "title": "何番の 電車を 待っていますか。",
-    "trans_rom": "Nanban no densha o matte imasu ka.",
-    "trans": "Menunggu kereta nomor berapa?",
+    "title": "列車のご案内\nお知らせ：本日、埼玉から大阪方面の一部の列車で、発車時刻とのりばが変更になっています。ご利用の際は、下の表でご確認ください。\n・3号（のりば3）10:05発 大阪行き（通常運転）\n・5号（のりば4）10:20発 大阪行き（一部区間で遅れあり）\n・7号（のりば7）10:30発 大阪行き（のりば変更）\n・8号（のりば8）10:45発 京都行き（大阪には行きません）",
+    "trans_rom": "Ressha no goannai.\nOshirase: Honjitsu, Saitama kara Oosaka houmen no ichibu no ressha de, hassha jikoku to noriba ga henkou ni natte imasu. Goriyou no sai wa, shita no hyou de gokakunin kudasai.\n- 3-gou (Noriba 3) 10:05-hatsu Oosaka-yuki (Tsuujou unten)\n- 5-gou (Noriba 4) 10:20-hatsu Oosaka-yuki (Ichibu kukan de okure ari)\n- 7-gou (Noriba 7) 10:30-hatsu Oosaka-yuki (Noriba henkou)\n- 8-gou (Noriba 8) 10:45-hatsu Kyouto-yuki (Oosaka ni wa ikimasen)",
+    "trans": "Informasi Kereta.\nPemberitahuan: Hari ini, pada sebagian kereta arah Saitama ke Osaka, jam keberangkatan dan peron mengalami perubahan. Saat menggunakan, silakan periksa tabel di bawah ini.\n- Kereta No. 3 (Peron 3) berangkat 10:05 tujuan Osaka (Beroperasi normal)\n- Kereta No. 5 (Peron 4) berangkat 10:20 tujuan Osaka (Ada keterlambatan di sebagian rute)\n- Kereta No. 7 (Peron 7) berangkat 10:30 tujuan Osaka (Perubahan peron)\n- Kereta No. 8 (Peron 8) berangkat 10:45 tujuan Kyoto (Tidak pergi ke Osaka)",
     "analisis": "Kereta yang ditunggu berada di peron nomor 3.",
     "options": [
       {
@@ -2633,7 +2633,7 @@
     "answer": 1,
     "kunci_id": "3",
     "mnn": "Dokkai",
-    "explanation": "Peron kereta yang ditunggu adalah nomor 3.",
+    "explanation": "Pada tabel di gambar s4_img_5.png, kereta menuju Osaka yang beroperasi normal (通常運転, 3号) berangkat dari peron nomor 3 (のりば 3).",
     "opt_detail": [
       {
         "kana": "7",
