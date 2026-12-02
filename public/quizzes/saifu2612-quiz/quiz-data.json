@@ -2511,7 +2511,7 @@
     "section": "SESI 4 : DOKKAI",
     "img": "assets/s4_img_6.png",
     "audio": "",
-    "subTitle": "4. Pilih kata yang tepat sesuai gambar.",
+    "subTitle": "何を書かなければなりませんか。(Apa yang harus ditulis?)",
     "title": "七夕祭り。七夕祭りに 来る人は みんな 色とりどりの 紙を 持ってきます。誰もが 好きなように リクエストを 書くことが できます。個人的な 願望から 始まり、健康と 幸福への 祈りまで 書きます。年に 一度の イベントなので、誰もが 希望を 書かなければなりません。誰もが 自分の 願いを 自由に 書くことが できます。",
     "trans_rom": "Tanabata Matsuri. Tanabata Matsuri ni kuru hito wa minna irotoridori no kami o motte kimasu. Daremo ga suki na you ni rikuesuto o kaku koto ga dekimasu. Kojinteki na ganbou kara hajimari, kenkou to koufuku e no inori made kakimasu. Nen ni ichido no ibento na node, daremo ga kibou o kakanakereba narimasen. Daremo ga jibun no negai o jiyuu ni kaku koto ga dekimasu.",
     "trans": "Festival Tanabata. Semua orang yang datang ke Festival Tanabata membawa kertas warna-warni. Siapa saja bisa menulis permintaan sesuka hati. Mulai dari harapan pribadi hingga doa untuk kesehatan dan kebahagiaan. Karena ini acara setahun sekali, semua orang harus menulis harapan. Siapa saja bebas menulis keinginannya sendiri.",
@@ -2519,7 +2519,7 @@
     "options": [
       {
         "text": "希望",
-        "is_correct": false
+        "is_correct": true
       },
       {
         "text": "紙",
@@ -2527,11 +2527,11 @@
       },
       {
         "text": "七夕祭り",
-        "is_correct": true
+        "is_correct": false
       }
     ],
-    "answer": 2,
-    "kunci_id": "七夕祭り",
+    "answer": 0,
+    "kunci_id": "希望",
     "mnn": "Dokkai",
     "explanation": "Pada gambar s4_img_6.png tertulis: 年に一度のイベントなので、誰もが希望を書かなければなりません (harus menulis harapan / 希望).",
     "opt_detail": [
@@ -2539,19 +2539,19 @@
         "kana": "希望 [ きぼう ]",
         "rom": "kibou",
         "arti": "harapan",
-        "alasan": "Salah."
+        "alasan": "Tepat sekali. Tertulis: 誰もが希望を書かなければなりません."
       },
       {
         "kana": "紙 [ かみ ]",
         "rom": "kami",
         "arti": "kertas",
-        "alasan": "Salah."
+        "alasan": "Salah. Kertas hanya media untuk menulis."
       },
       {
         "kana": "七夕祭り [ たなばたまつり ]",
         "rom": "tanabata matsuri",
         "arti": "Festival Tanabata",
-        "alasan": "Tepat sekali."
+        "alasan": "Salah. Itu nama acaranya."
       }
     ]
   },
