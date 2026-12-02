@@ -2048,57 +2048,57 @@
     "section": "SESI 3 : CHOUKAI",
     "img": "assets/s3_img_2.jpg",
     "audio": "assets/c11-12.mp3",
-    "subTitle": "A. Event winter di mall lantai berapa?",
+    "subTitle": "Pada event di lantai 4, barang apa yang dijual?",
     "title": "案内: いらっしゃいませ。本日は さくらモールへ お越しいただき ありがとうございます。\nただいま クリスマス・ウィンターフェアを 行っています。\n1階では お菓子や お酒、2階と 3階では 普段の 服や 靴を 安く 売っています。\n1階から 3階までの 売り場は 夜 8時まで 開いています。\nまた、4階の イベント会場では 冬の 上着フェアを 開いています。暖かい コートや ジャケットなどの 上着を たくさん 用意して いますので、ぜひ ご覧ください。\nなお、4階の 他の 店と レストランは 夜 9時までですが、4階の ウィンターイベントは 夜 7時半に 終わります。\n\n【質問1】4階の イベントでは 何を 売っていますか。",
     "trans_rom": "Annai: Irasshaimase. Honjitsu wa Sakura Mooru e okoshi itadaki arigatou gozaimasu.\nTadaima Kurisumasu Wintaa Fea o okonatte imasu.\nIkkai dewa okashi ya osake, nikai to sankai dewa fudan no fuku ya kutsu o yasuku utte imasu.\nIkkai kara sankai made no uriba wa yoru hachiji made aite imasu.\nMata, yonkai no ibento kaijou dewa fuyu no uwagi fea o hiraite imasu. Atatakai kooto ya jaketto nado no uwagi o takusan youi shite imasu node, zehi goran kudasai.\nNao, yonkai no hoka no mise to resutoran wa yoru kuji made desu ga, yonkai no wintaa ibento wa yoru shichiji han ni owarimasu.\n\n[Shitsumon 1] Yonkai no ibento dewa nani o utte imasu ka.",
     "trans": "Pengumuman: Selamat datang. Terima kasih telah berkunjung ke Sakura Mall hari ini.\nSaat ini sedang diadakan Christmas Winter Fair.\nDi lantai 1 dijual kue dan minuman keras, di lantai 2 dan 3 dijual pakaian sehari-hari dan sepatu dengan harga murah.\nArea penjualan lantai 1 sampai 3 buka hingga pukul 8 malam.\nSelain itu, di area acara lantai 4 diadakan pameran pakaian luar (jaket/mantel) musim dingin. Kami menyediakan banyak mantel hangat dan jaket, silakan dilihat.\nSebagai informasi, toko lain dan restoran di lantai 4 buka hingga pukul 9 malam, tetapi acara musim dingin di lantai 4 berakhir pukul 7:30 malam.\n\n[Pertanyaan 1] Di acara lantai 4 menjual apa?",
     "analisis": "Simak informasi event winter di mall pada audio c11-12.mp3.",
     "options": [
       {
-        "text": "A",
+        "text": "A. コート・ジャケット（上着）",
         "is_correct": true
       },
       {
-        "text": "B",
+        "text": "B. お菓子・お酒",
         "is_correct": false
       },
       {
-        "text": "C",
+        "text": "C. 普段の服",
         "is_correct": false
       },
       {
-        "text": "D",
+        "text": "D. くつ・かばん",
         "is_correct": false
       }
     ],
     "answer": 0,
-    "kunci_id": "A",
+    "kunci_id": "A. コート・ジャケット（上着）",
     "mnn": "Choukai",
-    "explanation": "Sesuai audio c11-12.mp3, jawabannya adalah A.",
+    "explanation": "Di event lantai 4 dijual pakaian luar musim dingin seperti mantel dan jaket (暖かいコートやジャケットなどの上着), yaitu pilihan A.",
     "opt_detail": [
       {
-        "kana": "A",
-        "rom": "-",
-        "arti": "Pilihan A",
-        "alasan": "Tepat sekali."
+        "kana": "A. コート・ジャケット（上着）",
+        "rom": "kooto / jaketto (uwagi)",
+        "arti": "Mantel, jaket, dll (pakaian luar)",
+        "alasan": "Tepat sekali. Dijual di pameran lantai 4."
       },
       {
-        "kana": "B",
-        "rom": "-",
-        "arti": "Pilihan B",
-        "alasan": "Salah."
+        "kana": "B. お菓子・お酒",
+        "rom": "okashi / osake",
+        "arti": "Kue & minuman keras",
+        "alasan": "Salah. Dijual di lantai 1."
       },
       {
-        "kana": "C",
-        "rom": "-",
-        "arti": "Pilihan C",
-        "alasan": "Salah."
+        "kana": "C. 普段の服",
+        "rom": "fudan no fuku",
+        "arti": "Pakaian sehari-hari",
+        "alasan": "Salah. Dijual di lantai 2 dan 3."
       },
       {
-        "kana": "D",
-        "rom": "-",
-        "arti": "Pilihan D",
-        "alasan": "Salah."
+        "kana": "D. くつ・かばん",
+        "rom": "kutsu / kaban",
+        "arti": "Sepatu & tas",
+        "alasan": "Salah. Sepatu dijual di lantai 2 dan 3."
       }
     ]
   },
@@ -2108,57 +2108,57 @@
     "section": "SESI 3 : CHOUKAI",
     "img": "assets/s3_img_1.jpg",
     "audio": "assets/c11-12.mp3",
-    "subTitle": "B. Pertanyaan lanjutan pengumuman event winter di mall.",
+    "subTitle": "Sampai jam berapa event di lantai 4 berlangsung?",
     "title": "案内: いらっしゃいませ。本日は さくらモールへ お越しいただき ありがとうございます。\nただいま クリスマス・ウィンターフェアを 行っています。\n1階では お菓子や お酒、2階と 3階では 普段の 服や 靴を 安く 売っています。\n1階から 3階までの 売り場は 夜 8時まで 開いています。\nまた、4階の イベント会場では 冬の 上着フェアを 開いています。暖かい コートや ジャケットなどの 上着を たくさん 用意して いますので、ぜひ ご覧ください。\nなお、4階の 他の 店と レストランは 夜 9時までですが、4階の ウィンターイベントは 夜 7時半に 終わります。\n\n【質問2】4階の イベントは 何時までですか。",
     "trans_rom": "Annai: Irasshaimase. Honjitsu wa Sakura Mooru e okoshi itadaki arigatou gozaimasu.\nTadaima Kurisumasu Wintaa Fea o okonatte imasu.\nIkkai dewa okashi ya osake, nikai to sankai dewa fudan no fuku ya kutsu o yasuku utte imasu.\nIkkai kara sankai made no uriba wa yoru hachiji made aite imasu.\nMata, yonkai no ibento kaijou dewa fuyu no uwagi fea o hiraite imasu. Atatakai kooto ya jaketto nado no uwagi o takusan youi shite imasu node, zehi goran kudasai.\nNao, yonkai no hoka no mise to resutoran wa yoru kuji made desu ga, yonkai no wintaa ibento wa yoru shichiji han ni owarimasu.\n\n[Shitsumon 2] Yonkai no ibento wa nanji made desu ka.",
     "trans": "Pengumuman: Selamat datang. Terima kasih telah berkunjung ke Sakura Mall hari ini.\nSaat ini sedang diadakan Christmas Winter Fair.\nDi lantai 1 dijual kue dan minuman keras, di lantai 2 dan 3 dijual pakaian sehari-hari dan sepatu dengan harga murah.\nArea penjualan lantai 1 sampai 3 buka hingga pukul 8 malam.\nSelain itu, di area acara lantai 4 diadakan pameran pakaian luar (jaket/mantel) musim dingin. Kami menyediakan banyak mantel hangat dan jaket, silakan dilihat.\nSebagai informasi, toko lain dan restoran di lantai 4 buka hingga pukul 9 malam, tetapi acara musim dingin di lantai 4 berakhir pukul 7:30 malam.\n\n[Pertanyaan 2] Acara di lantai 4 sampai jam berapa?",
     "analisis": "Simak detail lanjutan pada audio c11-12.mp3.",
     "options": [
       {
-        "text": "A",
+        "text": "A. 夜7時（19:00）",
+        "is_correct": false
+      },
+      {
+        "text": "B. 夜7時半（19:30）",
         "is_correct": true
       },
       {
-        "text": "B",
+        "text": "C. 夜8時（20:00）",
         "is_correct": false
       },
       {
-        "text": "C",
-        "is_correct": false
-      },
-      {
-        "text": "D",
+        "text": "D. 夜9時（21:00）",
         "is_correct": false
       }
     ],
-    "answer": 0,
-    "kunci_id": "A",
+    "answer": 1,
+    "kunci_id": "B. 夜7時半（19:30）",
     "mnn": "Choukai",
-    "explanation": "Sesuai audio c11-12.mp3, jawabannya adalah A.",
+    "explanation": "Dalam audio c11-12.mp3 disebutkan acara musim dingin di lantai 4 berakhir pukul 7:30 malam (夜7時半に終わります), yaitu pilihan B.",
     "opt_detail": [
       {
-        "kana": "A",
-        "rom": "-",
-        "arti": "Pilihan A",
-        "alasan": "Tepat sekali."
-      },
-      {
-        "kana": "B",
-        "rom": "-",
-        "arti": "Pilihan B",
+        "kana": "A. 夜7時",
+        "rom": "yoru shichiji",
+        "arti": "Jam 7.00 malam (19:00)",
         "alasan": "Salah."
       },
       {
-        "kana": "C",
-        "rom": "-",
-        "arti": "Pilihan C",
-        "alasan": "Salah."
+        "kana": "B. 夜7時半",
+        "rom": "yoru shichijihan",
+        "arti": "Jam 7.30 malam (19:30)",
+        "alasan": "Tepat sekali. Acara lantai 4 berakhir pukul 7:30 malam."
       },
       {
-        "kana": "D",
-        "rom": "-",
-        "arti": "Pilihan D",
-        "alasan": "Salah."
+        "kana": "C. 夜8時",
+        "rom": "yoru hachiji",
+        "arti": "Jam 8.00 malam (20:00)",
+        "alasan": "Salah. Itu jam tutup lantai 1 sampai 3."
+      },
+      {
+        "kana": "D. 夜9時",
+        "rom": "yoru kuji",
+        "arti": "Jam 9.00 malam (21:00)",
+        "alasan": "Salah. Itu jam tutup toko lain dan restoran di lantai 4."
       }
     ]
   },
