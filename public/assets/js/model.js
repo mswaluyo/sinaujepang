@@ -47,7 +47,7 @@ var QuizRepository = (function () {
     return warnings;
   }
 
-  var GITHUB_CDN = "https://cdn.jsdelivr.net/gh/mswaluyo/sinaujepang@main/public";
+  var GITHUB_CDN = "https://raw.githubusercontent.com/mswaluyo/sinaujepang/main/public";
 
   function assetUrl(p) {
     // Resolve URLs for assets referenced in quiz JSON.
