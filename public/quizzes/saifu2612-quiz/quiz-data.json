@@ -2276,15 +2276,18 @@
     "options": [
       {
         "text": "豚",
-        "is_correct": false
+        "is_correct": false,
+        "img": "assets/s4_img_11.jpg"
       },
       {
         "text": "TAMAGO",
-        "is_correct": false
+        "is_correct": false,
+        "img": "assets/s4_img_10.jpg"
       },
       {
         "text": "SAKANA",
-        "is_correct": true
+        "is_correct": true,
+        "img": "assets/s4_img_9.jpg"
       }
     ],
     "answer": 2,
@@ -2316,49 +2319,49 @@
     "no": 46,
     "sec_no": 2,
     "section": "SESI 4 : DOKKAI",
-    "img": "assets/s4_img_5.png",
+    "img": "assets/s4_img_8.png",
     "audio": "",
-    "subTitle": "Pilih jawaban yang tepat berdasarkan bacaan pada gambar.",
-    "title": "2. Perhatikan bacaan pada gambar.",
-    "trans_rom": "Dokkai 2",
-    "trans": "Perhatikan bacaan pada gambar.",
+    "subTitle": "食べ物を注文したら、何がもらえますか。",
+    "title": "この日は 公園で お祭りが あります。\n公園に 来る人は 動物の 持ち込みを 禁止します。ゴミ箱に ゴミを 捨てることは 禁止されています。\n肉を 焼く人は 火を 止めなければなりません。東の 公園で 肉を 焼きます。\n食べ物を 注文した人 全員に 無料の ドリンクが 与えられます。\n\n【質問】食べ物を 注文したら、何が もらえますか。",
+    "trans_rom": "Kono hi wa kouen de omatsuri ga arimasu.\nKouen ni kuru hito wa doubutsu no mochikomi o kinshi shimasu. Gomibako ni gomi o suteru koto wa kinshi sarete imasu.\nNiku o yaku hito wa hi o tomenakereba narimasen. Higashi no kouen de niku o yakimasu.\nTabemono o chuumon shita hito zen'in ni muryou no dorinku ga ataeraremasu.\n\n[Shitsumon] Tabemono o chuumon shitara, nani ga moraemasu ka.",
+    "trans": "Pada hari ini ada festival di taman.\nOrang yang datang ke taman dilarang membawa hewan. Membuang sampah ke tempat sampah dilarang.\nOrang yang memanggang daging harus mematikan api. Daging dipanggang di taman sebelah timur.\nSemua orang yang memesan makanan akan diberikan minuman gratis.\n\n[Pertanyaan] Jika memesan makanan, apa yang akan didapatkan?",
     "analisis": "Sesuaikan dengan informasi pada gambar s4_img_5.png.",
     "options": [
       {
-        "text": "Opsi 1",
+        "text": "のみもの",
         "is_correct": true
       },
       {
-        "text": "Opsi 2",
+        "text": "無料の肉",
         "is_correct": false
       },
       {
-        "text": "Opsi 3",
+        "text": "動物",
         "is_correct": false
       }
     ],
     "answer": 0,
-    "kunci_id": "Opsi 1",
+    "kunci_id": "のみもの",
     "mnn": "Dokkai",
-    "explanation": "Sesuai bacaan pada gambar s4_img_5.png.",
+    "explanation": "Tertulis: 食べ物を注文した人全員に無料のドリンクが与えられます (yang memesan makanan mendapat minuman/のみもの gratis).",
     "opt_detail": [
       {
-        "kana": "Opsi 1",
-        "rom": "-",
-        "arti": "Opsi 1",
-        "alasan": "Tepat sekali."
+        "kana": "のみもの - 飲み物",
+        "rom": "nomimono",
+        "arti": "minuman",
+        "alasan": "Tepat sekali. Mendapat minuman gratis (無料のドリンク)."
       },
       {
-        "kana": "Opsi 2",
-        "rom": "-",
-        "arti": "Opsi 2",
+        "kana": "無料の肉",
+        "rom": "muryou no niku",
+        "arti": "daging gratis",
         "alasan": "Salah."
       },
       {
-        "kana": "Opsi 3",
-        "rom": "-",
-        "arti": "Opsi 3",
-        "alasan": "Salah."
+        "kana": "動物",
+        "rom": "doubutsu",
+        "arti": "hewan",
+        "alasan": "Salah. Membawa hewan dilarang."
       }
     ]
   },
@@ -2366,7 +2369,7 @@
     "no": 47,
     "sec_no": 3,
     "section": "SESI 4 : DOKKAI",
-    "img": "assets/s4_img_5.png",
+    "img": "assets/s4_img_8.png",
     "audio": "",
     "subTitle": "Di mana memanggang daging? (どこで肉を焼くか)",
     "title": "どこで 肉を 焼くか。",
@@ -2416,7 +2419,7 @@
     "no": 48,
     "sec_no": 4,
     "section": "SESI 4 : DOKKAI",
-    "img": "",
+    "img": "assets/s4_img_7.png",
     "audio": "",
     "subTitle": "3. Pilih jawaban yang tepat.",
     "title": "3. Pilih jawaban yang tepat.",
@@ -2476,7 +2479,7 @@
     "no": 49,
     "sec_no": 5,
     "section": "SESI 4 : DOKKAI",
-    "img": "",
+    "img": "assets/s4_img_7.png",
     "audio": "",
     "subTitle": "Di mana Rina-san? (りなさんはどこですか)",
     "title": "りなさんは どこですか。",
@@ -2516,7 +2519,7 @@
     "no": 50,
     "sec_no": 6,
     "section": "SESI 4 : DOKKAI",
-    "img": "assets/s4_img_3.png",
+    "img": "assets/s4_img_6.png",
     "audio": "",
     "subTitle": "4. Pilih kata yang tepat sesuai gambar.",
     "title": "4. Perhatikan gambar pengumuman.",
@@ -2566,7 +2569,7 @@
     "no": 51,
     "sec_no": 7,
     "section": "SESI 4 : DOKKAI",
-    "img": "assets/s4_img_3.png",
+    "img": "assets/s4_img_6.png",
     "audio": "",
     "subTitle": "Apa yang bisa dilakukan di acara tersebut? (イベントでは何ができますか)",
     "title": "イベントでは 何が できますか。",
@@ -2616,7 +2619,7 @@
     "no": 52,
     "sec_no": 8,
     "section": "SESI 4 : DOKKAI",
-    "img": "",
+    "img": "assets/s4_img_5.png",
     "audio": "",
     "subTitle": "Peron kereta nomor berapa yang ditunggu? (何番の電車を待っていますか)",
     "title": "何番の 電車を 待っていますか。",
@@ -2716,7 +2719,7 @@
     "no": 54,
     "sec_no": 10,
     "section": "SESI 4 : DOKKAI",
-    "img": "",
+    "img": "assets/s4_img_3.png",
     "audio": "",
     "subTitle": "Kegiatan apakah yang bisa diikuti semua orang pada saat itu?",
     "title": "みんなが 参加できる ことは 何ですか。",
@@ -2766,7 +2769,7 @@
     "no": 55,
     "sec_no": 11,
     "section": "SESI 4 : DOKKAI",
-    "img": "",
+    "img": "assets/s4_img_3.png",
     "audio": "",
     "subTitle": "Siapa yang boleh menari?",
     "title": "だれが 踊っても いいですか。",
@@ -2816,7 +2819,7 @@
     "no": 56,
     "sec_no": 12,
     "section": "SESI 4 : DOKKAI",
-    "img": "",
+    "img": "assets/s4_img_2.png",
     "audio": "",
     "subTitle": "Tanggal berapakah rapat diubah?",
     "title": "会議は 何日に 変更されましたか。",
@@ -2866,7 +2869,7 @@
     "no": 57,
     "sec_no": 13,
     "section": "SESI 4 : DOKKAI",
-    "img": "",
+    "img": "assets/s4_img_2.png",
     "audio": "",
     "subTitle": "Di manakah diadakan rapat?",
     "title": "会議は どこで 行われますか。",
