@@ -2421,57 +2421,47 @@
     "section": "SESI 4 : DOKKAI",
     "img": "assets/s4_img_7.png",
     "audio": "",
-    "subTitle": "3. Pilih jawaban yang tepat.",
-    "title": "3. Pilih jawaban yang tepat.",
-    "trans_rom": "Dokkai 4",
-    "trans": "Pilih jawaban yang tepat.",
+    "subTitle": "週末は何をしましたか。(Apa yang dilakukan di akhir pekan?)",
+    "title": "りなさん。毎週末、おばあちゃんは いつも 家に来ます。スーパーで 買った 私の 好物を 持ってきました。そして 日曜日には 決して 運動しません。そして 家で 本を 読んで リラックスしました。",
+    "trans_rom": "Rina-san. Maishuumatsu, obaachan wa itsumo ie ni kimasu. Suupaa de katta watashi no koubutsu o motte kimashita. Soshite nichiyoubi ni wa kesshite undou shimasen. Soshite ie de hon o yonde rirakkusu shimashita.",
+    "trans": "Rina-san. Setiap akhir pekan, nenek selalu datang ke rumah. Nenek membawa makanan kesukaan saya yang dibeli di supermarket. Lalu pada hari Minggu saya sama sekali tidak berolahraga. Saya membaca buku di rumah dan bersantai.",
     "analisis": "Sesuai bacaan pada soal nomor 3.",
     "options": [
       {
-        "text": "Opsi 1",
+        "text": "本を読む",
         "is_correct": true
       },
       {
-        "text": "Opsi 2",
+        "text": "スーパーでのおばあちゃんの買い物に同行する",
         "is_correct": false
       },
       {
-        "text": "Opsi 3",
-        "is_correct": false
-      },
-      {
-        "text": "Opsi 4",
+        "text": "スーパーで買い物をする",
         "is_correct": false
       }
     ],
     "answer": 0,
-    "kunci_id": "Opsi 1",
+    "kunci_id": "本を読む",
     "mnn": "Dokkai",
-    "explanation": "Sesuai bacaan pada soal.",
+    "explanation": "Pada gambar s4_img_7.png tertulis: そして家で本を読んでリラックスしました (membaca buku di rumah dan bersantai).",
     "opt_detail": [
       {
-        "kana": "Opsi 1",
-        "rom": "-",
-        "arti": "Opsi 1",
-        "alasan": "Tepat sekali."
+        "kana": "本を読む [ ほんをよむ ]",
+        "rom": "hon o yomu",
+        "arti": "membaca buku",
+        "alasan": "Tepat sekali. Tertulis 家で本を読んでリラックスしました."
       },
       {
-        "kana": "Opsi 2",
+        "kana": "スーパーでのおばあちゃんの買い物に同行する",
         "rom": "-",
-        "arti": "Opsi 2",
-        "alasan": "Salah."
+        "arti": "menemani nenek belanja di supermarket",
+        "alasan": "Salah. Nenek yang berbelanja sendiri lalu membawakannya ke rumah."
       },
       {
-        "kana": "Opsi 3",
-        "rom": "-",
-        "arti": "Opsi 3",
-        "alasan": "Salah."
-      },
-      {
-        "kana": "Opsi 4",
-        "rom": "-",
-        "arti": "Opsi 4",
-        "alasan": "Salah."
+        "kana": "スーパーで買い物をする",
+        "rom": "suupaa de kaimono o suru",
+        "arti": "berbelanja di supermarket",
+        "alasan": "Salah. Rina-san hanya bersantai di rumah."
       }
     ]
   },
@@ -2482,36 +2472,36 @@
     "img": "assets/s4_img_7.png",
     "audio": "",
     "subTitle": "Di mana Rina-san? (りなさんはどこですか)",
-    "title": "りなさんは どこですか。",
-    "trans_rom": "Rina-san wa doko desu ka.",
-    "trans": "Di mana Rina-san?",
+    "title": "りなさん。毎週末、おばあちゃんは いつも 家に来ます。スーパーで 買った 私の 好物を 持ってきました。そして 日曜日には 決して 運動しません。そして 家で 本を 読んで リラックスしました。",
+    "trans_rom": "Rina-san. Maishuumatsu, obaachan wa itsumo ie ni kimasu. Suupaa de katta watashi no koubutsu o motte kimashita. Soshite nichiyoubi ni wa kesshite undou shimasen. Soshite ie de hon o yonde rirakkusu shimashita.",
+    "trans": "Rina-san. Setiap akhir pekan, nenek selalu datang ke rumah. Nenek membawa makanan kesukaan saya yang dibeli di supermarket. Lalu pada hari Minggu saya sama sekali tidak berolahraga. Saya membaca buku di rumah dan bersantai.",
     "analisis": "Rina-san sedang berada di supermarket (スーパー).",
     "options": [
       {
         "text": "スーパー",
-        "is_correct": true
+        "is_correct": false
       },
       {
         "text": "家",
-        "is_correct": false
+        "is_correct": true
       }
     ],
-    "answer": 0,
-    "kunci_id": "スーパー",
+    "answer": 1,
+    "kunci_id": "家",
     "mnn": "Dokkai",
-    "explanation": "Rina-san berada di supermarket (スーパー).",
+    "explanation": "Pada gambar s4_img_7.png tertulis: 家で本を読んでリラックスしました (Rina-san berada di rumah / 家).",
     "opt_detail": [
       {
         "kana": "スーパー",
         "rom": "suupaa",
         "arti": "supermarket",
-        "alasan": "Tepat sekali."
+        "alasan": "Salah. Supermarket adalah tempat nenek membeli makanan."
       },
       {
         "kana": "家 [ いえ ]",
         "rom": "ie",
         "arti": "rumah",
-        "alasan": "Salah."
+        "alasan": "Tepat sekali. Rina-san bersantai dan membaca buku di rumah."
       }
     ]
   },
@@ -2522,9 +2512,9 @@
     "img": "assets/s4_img_6.png",
     "audio": "",
     "subTitle": "4. Pilih kata yang tepat sesuai gambar.",
-    "title": "4. Perhatikan gambar pengumuman.",
-    "trans_rom": "Dokkai 6",
-    "trans": "Perhatikan gambar pengumuman.",
+    "title": "七夕祭り。七夕祭りに 来る人は みんな 色とりどりの 紙を 持ってきます。誰もが 好きなように リクエストを 書くことが できます。個人的な 願望から 始まり、健康と 幸福への 祈りまで 書きます。年に 一度の イベントなので、誰もが 希望を 書かなければなりません。誰もが 自分の 願いを 自由に 書くことが できます。",
+    "trans_rom": "Tanabata Matsuri. Tanabata Matsuri ni kuru hito wa minna irotoridori no kami o motte kimasu. Daremo ga suki na you ni rikuesuto o kaku koto ga dekimasu. Kojinteki na ganbou kara hajimari, kenkou to koufuku e no inori made kakimasu. Nen ni ichido no ibento na node, daremo ga kibou o kakanakereba narimasen. Daremo ga jibun no negai o jiyuu ni kaku koto ga dekimasu.",
+    "trans": "Festival Tanabata. Semua orang yang datang ke Festival Tanabata membawa kertas warna-warni. Siapa saja bisa menulis permintaan sesuka hati. Mulai dari harapan pribadi hingga doa untuk kesehatan dan kebahagiaan. Karena ini acara setahun sekali, semua orang harus menulis harapan. Siapa saja bebas menulis keinginannya sendiri.",
     "analisis": "Pengumuman berkaitan dengan festival Tanabata (七夕祭り).",
     "options": [
       {
@@ -2543,7 +2533,7 @@
     "answer": 2,
     "kunci_id": "七夕祭り",
     "mnn": "Dokkai",
-    "explanation": "Acara yang dimaksud adalah 七夕祭り (Festival Tanabata).",
+    "explanation": "Pada gambar s4_img_6.png tertulis: 年に一度のイベントなので、誰もが希望を書かなければなりません (harus menulis harapan / 希望).",
     "opt_detail": [
       {
         "kana": "希望 [ きぼう ]",
@@ -2572,9 +2562,9 @@
     "img": "assets/s4_img_6.png",
     "audio": "",
     "subTitle": "Apa yang bisa dilakukan di acara tersebut? (イベントでは何ができますか)",
-    "title": "イベントでは 何が できますか。",
-    "trans_rom": "Ibento dewa nani ga dekimasu ka.",
-    "trans": "Apa yang bisa dilakukan di acara tersebut?",
+    "title": "七夕祭り。七夕祭りに 来る人は みんな 色とりどりの 紙を 持ってきます。誰もが 好きなように リクエストを 書くことが できます。個人的な 願望から 始まり、健康と 幸福への 祈りまで 書きます。年に 一度の イベントなので、誰もが 希望を 書かなければなりません。誰もが 自分の 願いを 自由に 書くことが できます。",
+    "trans_rom": "Tanabata Matsuri. Tanabata Matsuri ni kuru hito wa minna irotoridori no kami o motte kimasu. Daremo ga suki na you ni rikuesuto o kaku koto ga dekimasu. Kojinteki na ganbou kara hajimari, kenkou to koufuku e no inori made kakimasu. Nen ni ichido no ibento na node, daremo ga kibou o kakanakereba narimasen. Daremo ga jibun no negai o jiyuu ni kaku koto ga dekimasu.",
+    "trans": "Festival Tanabata. Semua orang yang datang ke Festival Tanabata membawa kertas warna-warni. Siapa saja bisa menulis permintaan sesuka hati. Mulai dari harapan pribadi hingga doa untuk kesehatan dan kebahagiaan. Karena ini acara setahun sekali, semua orang harus menulis harapan. Siapa saja bebas menulis keinginannya sendiri.",
     "analisis": "Semua orang dapat menuliskan harapannya masing-masing dengan bebas (誰もが自分の願いを自由に書く).",
     "options": [
       {
@@ -2593,7 +2583,7 @@
     "answer": 2,
     "kunci_id": "誰もが自分の願いを自由に書く",
     "mnn": "Dokkai",
-    "explanation": "誰もが自分の願いを自由に書く (siapa saja bisa menulis harapannya sendiri dengan bebas).",
+    "explanation": "Pada gambar s4_img_6.png tertulis: 誰もが自分の願いを自由に書くことができます (siapa saja bebas menulis harapannya sendiri).",
     "opt_detail": [
       {
         "kana": "誰もが好きなようにリクエスト",
@@ -2722,9 +2712,9 @@
     "img": "assets/s4_img_3.png",
     "audio": "",
     "subTitle": "Kegiatan apakah yang bisa diikuti semua orang pada saat itu?",
-    "title": "みんなが 参加できる ことは 何ですか。",
-    "trans_rom": "Minna ga sanka dekiru koto wa nan desu ka.",
-    "trans": "Kegiatan apa yang bisa diikuti semua orang?",
+    "title": "みんなでダンスをしましょう！来週の日曜日、町の公園でお祭りがあります。午後3時から、みんなでダンスをします。ダンスはとても簡単です。子どもも大人も、お年寄りも参加できます。ダンスが初めての人も大丈夫です。先生が踊り方を教えます。みんなで楽しく踊りましょう！",
+    "trans_rom": "Minna de dansu o shimashou! Raishuu no nichiyoubi, machi no kouen de omatsuri ga arimasu. Gogo sanji kara, minna de dansu o shimasu. Dansu wa totemo kantan desu. Kodomo mo otona mo, otoshiyori mo sanka dekimasu. Dansu ga hajimete no hito mo daijoubu desu. Sensei ga odorikata o oshiemasu. Minna de tanoshiku odorimashou!",
+    "trans": "Mari menari bersama! Minggu depan, ada festival di taman kota. Mulai pukul 3 sore, semua orang menari bersama. Tariannya sangat mudah. Anak-anak, orang dewasa, maupun lansia bisa ikut serta. Bagi yang baru pertama kali menari juga tidak masalah. Guru akan mengajarkan cara menarinya. Mari menari bersama dengan gembira!",
     "analisis": "Kegiatan yang bisa diikuti semua orang adalah menari (踊る / Menari).",
     "options": [
       {
@@ -2743,7 +2733,7 @@
     "answer": 0,
     "kunci_id": "Menari",
     "mnn": "Dokkai",
-    "explanation": "Semua orang bisa ikut menari.",
+    "explanation": "Pada gambar s4_img_3.png tertulis: みんなでダンスをしましょう！ (Mari menari bersama!).",
     "opt_detail": [
       {
         "kana": "Menari",
@@ -2772,9 +2762,9 @@
     "img": "assets/s4_img_3.png",
     "audio": "",
     "subTitle": "Siapa yang boleh menari?",
-    "title": "だれが 踊っても いいですか。",
-    "trans_rom": "Dare ga odotte mo ii desu ka.",
-    "trans": "Siapa yang boleh menari?",
+    "title": "みんなでダンスをしましょう！来週の日曜日、町の公園でお祭りがあります。午後3時から、みんなでダンスをします。ダンスはとても簡単です。子どもも大人も、お年寄りも参加できます。ダンスが初めての人も大丈夫です。先生が踊り方を教えます。みんなで楽しく踊りましょう！",
+    "trans_rom": "Minna de dansu o shimashou! Raishuu no nichiyoubi, machi no kouen de omatsuri ga arimasu. Gogo sanji kara, minna de dansu o shimasu. Dansu wa totemo kantan desu. Kodomo mo otona mo, otoshiyori mo sanka dekimasu. Dansu ga hajimete no hito mo daijoubu desu. Sensei ga odorikata o oshiemasu. Minna de tanoshiku odorimashou!",
+    "trans": "Mari menari bersama! Minggu depan, ada festival di taman kota. Mulai pukul 3 sore, semua orang menari bersama. Tariannya sangat mudah. Anak-anak, orang dewasa, maupun lansia bisa ikut serta. Bagi yang baru pertama kali menari juga tidak masalah. Guru akan mengajarkan cara menarinya. Mari menari bersama dengan gembira!",
     "analisis": "Semua orang boleh ikut menari.",
     "options": [
       {
@@ -2793,7 +2783,7 @@
     "answer": 0,
     "kunci_id": "semua orang bisa ikut menari",
     "mnn": "Dokkai",
-    "explanation": "Semua orang bisa ikut menari.",
+    "explanation": "Pada gambar s4_img_3.png tertulis: 子どもも大人も、お年寄りも参加できます (anak-anak, orang dewasa, dan lansia semua bisa ikut menari).",
     "opt_detail": [
       {
         "kana": "semua orang bisa ikut menari",
@@ -2822,9 +2812,9 @@
     "img": "assets/s4_img_2.png",
     "audio": "",
     "subTitle": "Tanggal berapakah rapat diubah?",
-    "title": "会議は 何日に 変更されましたか。",
-    "trans_rom": "Kaigi wa nannichi ni henkou saremashita ka.",
-    "trans": "Rapat diubah menjadi tanggal berapa?",
+    "title": "会議の日程変更のお知らせ。みなさんへ。21日は別の事務所との会議があるため、予定していた会議は変更になりました。新しい会議の日は、21日から22日になります。会議の時間は、午後2時から午後4時までです。会議は、会社の会議室で行われます。参加する人は、当日までに資料を準備してください。",
+    "trans_rom": "Kaigi no nittei henkou no oshirase. Minasan e. Nijuu-ichinichi wa betsu no jimusho to no kaigi ga aru tame, yotei shite ita kaigi wa henkou ni narimashita. Atarashii kaigi no hi wa, nijuu-ichinichi kara nijuu-ninichi ni narimasu. Kaigi no jikan wa, gogo niji kara gogo yoji made desu. Kaigi wa, kaisha no kaigishitsu de okonawaremasu. Sanka suru hito wa, toujitsu made ni shiryou o junbi shite kudasai.",
+    "trans": "Pemberitahuan perubahan jadwal rapat. Kepada semuanya. Karena tanggal 21 ada rapat dengan kantor lain, rapat yang telah dijadwalkan mengalami perubahan. Hari rapat yang baru diubah dari tanggal 21 menjadi tanggal 22. Waktu rapat dari pukul 2 siang hingga pukul 4 sore. Rapat diadakan di ruang rapat perusahaan. Bagi peserta, harap menyiapkan dokumen sebelum hari H.",
     "analisis": "Tanggal rapat diubah dari tanggal 21 menjadi tanggal 22.",
     "options": [
       {
@@ -2843,7 +2833,7 @@
     "answer": 0,
     "kunci_id": "21 menjadi 22",
     "mnn": "Dokkai",
-    "explanation": "Rapat diubah dari tanggal 21 menjadi tanggal 22.",
+    "explanation": "Pada gambar s4_img_2.png tertulis: 新しい会議の日は、21日から22日になります (diubah dari tanggal 21 menjadi 22).",
     "opt_detail": [
       {
         "kana": "21 menjadi 22",
@@ -2872,9 +2862,9 @@
     "img": "assets/s4_img_2.png",
     "audio": "",
     "subTitle": "Di manakah diadakan rapat?",
-    "title": "会議は どこで 行われますか。",
-    "trans_rom": "Kaigi wa doko de okonawaremasu ka.",
-    "trans": "Di mana rapat diadakan?",
+    "title": "会議の日程変更のお知らせ。みなさんへ。21日は別の事務所との会議があるため、予定していた会議は変更になりました。新しい会議の日は、21日から22日になります。会議の時間は、午後2時から午後4時までです。会議は、会社の会議室で行われます。参加する人は、当日までに資料を準備してください。",
+    "trans_rom": "Kaigi no nittei henkou no oshirase. Minasan e. Nijuu-ichinichi wa betsu no jimusho to no kaigi ga aru tame, yotei shite ita kaigi wa henkou ni narimashita. Atarashii kaigi no hi wa, nijuu-ichinichi kara nijuu-ninichi ni narimasu. Kaigi no jikan wa, gogo niji kara gogo yoji made desu. Kaigi wa, kaisha no kaigishitsu de okonawaremasu. Sanka suru hito wa, toujitsu made ni shiryou o junbi shite kudasai.",
+    "trans": "Pemberitahuan perubahan jadwal rapat. Kepada semuanya. Karena tanggal 21 ada rapat dengan kantor lain, rapat yang telah dijadwalkan mengalami perubahan. Hari rapat yang baru diubah dari tanggal 21 menjadi tanggal 22. Waktu rapat dari pukul 2 siang hingga pukul 4 sore. Rapat diadakan di ruang rapat perusahaan. Bagi peserta, harap menyiapkan dokumen sebelum hari H.",
     "analisis": "Rapat diadakan di ruang rapat (会議室 / kaigishitsu).",
     "options": [
       {
@@ -2889,7 +2879,7 @@
     "answer": 0,
     "kunci_id": "会議室",
     "mnn": "Dokkai",
-    "explanation": "会議室 (kaigishitsu) berarti ruang rapat.",
+    "explanation": "Pada gambar s4_img_2.png tertulis: 会議は、会社の会議室で行われます (rapat diadakan di ruang rapat perusahaan / 会議室).",
     "opt_detail": [
       {
         "kana": "会議室 [ かいぎしつ ]",
@@ -2912,14 +2902,14 @@
     "img": "assets/s4_img_1.png",
     "audio": "",
     "subTitle": "Kapan hari libur toko ini? (この店の定休日はいつですか)",
-    "title": "この店の 定休日は いつですか。",
-    "trans_rom": "Kono mise no teikyuubi wa itsu desu ka.",
-    "trans": "Kapan hari libur tetap toko ini?",
+    "title": "店のスケジュール。お知らせ：下の表は、ある店の今月の営業予定です。ご来店の前に、営業日と時間をご確認ください。営業時間：9:00〜21:00。定休日：金曜日。今月の営業カレンダー：5日休み、12日休み、19日休み、26日休み。",
+    "trans_rom": "Mise no sukejuuru. Oshirase: Shita no hyou wa, aru mise no kongetsu no eigyou yotei desu. Goraiten no mae ni, eigyoubi to jikan o gokakunin kudasai. Eigyou jikan: 9:00 ~ 21:00. Teikyuubi: Kinyoubi. Kongetsu no eigyou karendaa: itsuka yasumi, juuninichi yasumi, juukunichi yasumi, nijuurokunichi yasumi.",
+    "trans": "Jadwal Toko. Pemberitahuan: Tabel di bawah ini adalah jadwal buka toko bulan ini. Sebelum berkunjung, silakan cek hari buka dan jamnya. Jam buka: 9:00 ~ 21:00. Hari libur tetap: Jumat. Kalender bulan ini: tanggal 5 libur, 12 libur, 19 libur, 26 libur.",
     "analisis": "Berdasarkan pengumuman toko pada gambar s4_img_1.png, hari libur toko adalah hari Senin (月曜日).",
     "options": [
       {
         "text": "月曜日（げつようび）",
-        "is_correct": true
+        "is_correct": false
       },
       {
         "text": "火曜日（かようび）",
@@ -2927,19 +2917,19 @@
       },
       {
         "text": "金曜日（きんようび）",
-        "is_correct": false
+        "is_correct": true
       }
     ],
-    "answer": 0,
-    "kunci_id": "月曜日（げつようび）",
+    "answer": 2,
+    "kunci_id": "金曜日（きんようび）",
     "mnn": "Dokkai",
-    "explanation": "Hari libur tetap (定休日) toko adalah hari Senin (月曜日).",
+    "explanation": "Pada gambar s4_img_1.png tertulis: 定休日：金曜日 (Hari libur tetap adalah hari Jumat).",
     "opt_detail": [
       {
         "kana": "月曜日 [ げつようび ]",
         "rom": "getsuyoubi",
         "arti": "Senin",
-        "alasan": "Tepat sekali."
+        "alasan": "Salah."
       },
       {
         "kana": "火曜日 [ かようび ]",
@@ -2951,7 +2941,7 @@
         "kana": "金曜日 [ きんようび ]",
         "rom": "kinyoubi",
         "arti": "Jumat",
-        "alasan": "Salah."
+        "alasan": "Tepat sekali. Tertulis 定休日：金曜日."
       }
     ]
   },
@@ -2962,9 +2952,9 @@
     "img": "assets/s4_img_1.png",
     "audio": "",
     "subTitle": "Jam berapa toko ini tutup? (この店は、何時に閉まりますか)",
-    "title": "この店は、何時に 閉まりますか。",
-    "trans_rom": "Kono mise wa, nanji ni shimarimasu ka.",
-    "trans": "Jam berapa toko ini tutup?",
+    "title": "店のスケジュール。お知らせ：下の表は、ある店の今月の営業予定です。ご来店の前に、営業日と時間をご確認ください。営業時間：9:00〜21:00。定休日：金曜日。今月の営業カレンダー：5日休み、12日休み、19日休み、26日休み。",
+    "trans_rom": "Mise no sukejuuru. Oshirase: Shita no hyou wa, aru mise no kongetsu no eigyou yotei desu. Goraiten no mae ni, eigyoubi to jikan o gokakunin kudasai. Eigyou jikan: 9:00 ~ 21:00. Teikyuubi: Kinyoubi. Kongetsu no eigyou karendaa: itsuka yasumi, juuninichi yasumi, juukunichi yasumi, nijuurokunichi yasumi.",
+    "trans": "Jadwal Toko. Pemberitahuan: Tabel di bawah ini adalah jadwal buka toko bulan ini. Sebelum berkunjung, silakan cek hari buka dan jamnya. Jam buka: 9:00 ~ 21:00. Hari libur tetap: Jumat. Kalender bulan ini: tanggal 5 libur, 12 libur, 19 libur, 26 libur.",
     "analisis": "Toko tutup pada pukul 20:00 (20時).",
     "options": [
       {
@@ -2973,35 +2963,35 @@
       },
       {
         "text": "20時",
-        "is_correct": true
+        "is_correct": false
       },
       {
         "text": "21時",
-        "is_correct": false
+        "is_correct": true
       }
     ],
-    "answer": 1,
-    "kunci_id": "20時",
+    "answer": 2,
+    "kunci_id": "21時",
     "mnn": "Dokkai",
-    "explanation": "Toko tutup pada pukul 20:00 (20時).",
+    "explanation": "Pada gambar s4_img_1.png tertulis: 営業時間 9:00〜21:00 (toko tutup pukul 21:00).",
     "opt_detail": [
       {
         "kana": "9時 [ くじ ]",
         "rom": "kuji",
         "arti": "jam 9",
-        "alasan": "Salah."
+        "alasan": "Salah. Jam 9 adalah jam buka."
       },
       {
         "kana": "20時 [ にじゅうじ ]",
         "rom": "nijuuji",
-        "arti": "jam 20:00 (8 malam)",
-        "alasan": "Tepat sekali."
+        "arti": "jam 20:00",
+        "alasan": "Salah."
       },
       {
         "kana": "21時 [ にじゅういちじ ]",
         "rom": "nijuuichiji",
-        "arti": "jam 21:00 (9 malam)",
-        "alasan": "Salah."
+        "arti": "jam 21:00",
+        "alasan": "Tepat sekali. Tertulis 9:00〜21:00."
       }
     ]
   },
@@ -3012,9 +3002,9 @@
     "img": "assets/s4_img_1.png",
     "audio": "",
     "subTitle": "Bulan ini ada berapa hari toko libur? (今月、店が休みの日は何日ありますか)",
-    "title": "今月、店が 休みの日は 何日 ありますか。",
-    "trans_rom": "Kongetsu, mise ga yasumi no hi wa nannichi arimasu ka.",
-    "trans": "Bulan ini, ada berapa hari toko libur?",
+    "title": "店のスケジュール。お知らせ：下の表は、ある店の今月の営業予定です。ご来店の前に、営業日と時間をご確認ください。営業時間：9:00〜21:00。定休日：金曜日。今月の営業カレンダー：5日休み、12日休み、19日休み、26日休み。",
+    "trans_rom": "Mise no sukejuuru. Oshirase: Shita no hyou wa, aru mise no kongetsu no eigyou yotei desu. Goraiten no mae ni, eigyoubi to jikan o gokakunin kudasai. Eigyou jikan: 9:00 ~ 21:00. Teikyuubi: Kinyoubi. Kongetsu no eigyou karendaa: itsuka yasumi, juuninichi yasumi, juukunichi yasumi, nijuurokunichi yasumi.",
+    "trans": "Jadwal Toko. Pemberitahuan: Tabel di bawah ini adalah jadwal buka toko bulan ini. Sebelum berkunjung, silakan cek hari buka dan jamnya. Jam buka: 9:00 ~ 21:00. Hari libur tetap: Jumat. Kalender bulan ini: tanggal 5 libur, 12 libur, 19 libur, 26 libur.",
     "analisis": "Dalam bulan ini toko libur sebanyak 4 hari (4日).",
     "options": [
       {
@@ -3033,7 +3023,7 @@
     "answer": 2,
     "kunci_id": "4日",
     "mnn": "Dokkai",
-    "explanation": "Jumlah hari libur toko bulan ini adalah 4 hari (4日).",
+    "explanation": "Pada kalender di gambar s4_img_1.png terdapat 4 hari libur (休み): tanggal 5, 12, 19, dan 26 (total 4 hari / 4日).",
     "opt_detail": [
       {
         "kana": "2日 [ ふつか ]",
