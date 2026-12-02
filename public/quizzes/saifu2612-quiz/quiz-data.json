@@ -2619,33 +2619,33 @@
     "options": [
       {
         "text": "7",
-        "is_correct": false
+        "is_correct": true
       },
       {
         "text": "3",
-        "is_correct": true
+        "is_correct": false
       },
       {
         "text": "4",
         "is_correct": false
       }
     ],
-    "answer": 1,
-    "kunci_id": "3",
+    "answer": 0,
+    "kunci_id": "7",
     "mnn": "Dokkai",
-    "explanation": "Pada tabel di gambar s4_img_5.png, kereta menuju Osaka yang beroperasi normal (通常運転, 3号) berangkat dari peron nomor 3 (のりば 3).",
+    "explanation": "Pada tabel di gambar s4_img_5.png, kereta nomor 7 (7号) mengalami perubahan peron dan berangkat dari peron nomor 7 (のりば 7).",
     "opt_detail": [
       {
         "kana": "7",
         "rom": "nanaban",
         "arti": "nomor 7",
-        "alasan": "Salah."
+        "alasan": "Tepat sekali. Kereta 7号 (のりば 7) mengalami perubahan peron (のりば変更)."
       },
       {
         "kana": "3",
         "rom": "sanban",
         "arti": "nomor 3",
-        "alasan": "Tepat sekali."
+        "alasan": "Salah."
       },
       {
         "kana": "4",
