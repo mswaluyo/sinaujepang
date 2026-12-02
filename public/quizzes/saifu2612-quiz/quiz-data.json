@@ -2264,842 +2264,502 @@
   },
   {
     "no": 45,
-    "title": "肉が入っているのはどれですか？",
-    "subTitle": "Niku ga haitte iru no wa dore desu ka.",
-    "img": "assets/4_img_49.jpg",
+    "sec_no": 1,
+    "section": "SESI 4 : DOKKAI",
+    "img": "assets/s4_img_5.png",
     "audio": "",
+    "subTitle": "1. Olahraga apa yang pernah dilakukan sebelum ke Jepang?",
+    "title": "私は 日本に来る前、よく バドミントンを していました。友達と いっしょに 体育館へ 行って、週末に 練習していました。バドミントンを することが 好きで、試合にも 参加したことが あります。\n日本に 来てからは、テニスを 始めました。毎週 水曜日と 土曜日に テニスを しています。水曜日は 仕事のあとで、土曜日は 午前中に 友達と 練習します。\nテニスは まだ 上手ではありませんが、体を 動かすことが できるので、とても 楽しいです。これからも 続けたいと 思っています。",
+    "trans_rom": "Watashi wa Nihon ni kuru mae, yoku badominton o shite imashita. Tomodachi to issho ni taiikukan e itte, shuumatsu ni renshuu shite imashita. Badominton o suru koto ga suki de, shiai ni mo sanka shita koto ga arimasu.\nNihon ni kite kara wa, tenisu o hajimemashita. Maishuu suiyoubi to doyoubi ni tenisu o shite imasu. Suiyoubi wa shigoto no ato de, doyoubi wa gozenchuu ni tomodachi to renshuu shimasu.\nTenisu wa mada jouzu dewa arimasen ga, karada o ugokasu koto ga dekiru node, totemo tanoshii desu. Korekara mo tsuzuketai to omotte imasu.",
+    "trans": "Sebelum datang ke Jepang, saya sering bermain bulu tangkis (badminton). Saya pergi ke gedung olahraga bersama teman-teman dan berlatih di akhir pekan. Karena suka bermain badminton, saya juga pernah ikut pertandingan.\nSetelah datang ke Jepang, saya mulai bermain tenis. Setiap minggu hari Rabu dan Sabtu saya bermain tenis. Hari Rabu setelah kerja, dan hari Sabtu pagi saya berlatih bersama teman.\nSaya belum terlalu mahir bermain tenis, tetapi karena bisa menggerakkan tubuh, rasanya sangat menyenangkan. Ke depannya saya ingin terus melanjutkannya.",
+    "analisis": "Sebelum pergi ke Jepang (日本に行く前), Ari sering bermain bulu tangkis (バドミントン).",
     "options": [
       {
-        "text": "ハンバーガー",
-        "img": ""
+        "text": "サッカー",
+        "is_correct": false
       },
       {
-        "text": "ランチセット",
-        "img": ""
+        "text": "バドミントン",
+        "is_correct": true
       },
       {
-        "text": "海鮮ちらし",
-        "img": ""
+        "text": "テニス",
+        "is_correct": false
       }
     ],
-    "answer": 0,
-    "score": "0/4",
-    "section": "SESI 4 : DOKKAI",
-    "trans": "Menu yang berisi daging adalah hamburger (ハンバーガー).",
-    "trans_rom": "Niku ga haitte iru no wa hanbaagaa desu.",
+    "answer": 1,
+    "kunci_id": "バドミントン",
     "mnn": "Dokkai",
-    "analisis": "[JFT Dokkai - Membaca Menu Restoran] Dari daftar menu pada selebaran, hidangan berbahan dasar olahan daging (肉) adalah burger daging sapi/ayam: ハンバーガー (hanbaagaa). 海鮮ちらし adalah hidangan aneka seafood laut.",
+    "explanation": "Dalam teks tertulis: 私は日本に来る前、よくバドミントンをしていました (Sebelum datang ke Jepang, sering bermain badminton).",
     "opt_detail": [
       {
-        "kana": "ハンバーガー",
-        "rom": "hanbaagaa",
-        "arti": "hamburger",
-        "alasan": "Tepat sekali. Tertera jelas memiliki komposisi daging (牛肉/肉)."
+        "kana": "サッカー",
+        "rom": "sakkaa",
+        "arti": "sepak bola",
+        "alasan": "Salah. Tidak disebutkan dalam bacaan."
       },
       {
-        "kana": "ランチセット",
-        "rom": "ranchi setto",
-        "arti": "paket makan siang umum",
-        "alasan": "Merupakan kategori set umum, bukan menu spesifik olahan daging."
+        "kana": "バドミントン",
+        "rom": "badominton",
+        "arti": "bulu tangkis",
+        "alasan": "Tepat sekali. Tertulis 私は日本に来る前、よくバドミントンをしていました."
       },
       {
-        "kana": "海鮮ちらし [ かいせんちらし ]",
-        "rom": "kaisen chirashi",
-        "arti": "nasi tabur seafood mentah",
-        "alasan": "Bahan utamanya adalah aneka ikan dan sari laut (海鮮), bukan daging hewani darat (肉)."
+        "kana": "テニス",
+        "rom": "tenisu",
+        "arti": "tenis",
+        "alasan": "Salah. Tenis baru dimulai setelah datang ke Jepang."
       }
-    ],
-    "kunci_id": "ハンバーガー",
-    "salah": "Pilihan menu lain tidak tepat komposisi bahannya.",
-    "opt_note": [
-      "(hanbaagaa) hamburger",
-      "(ranchi setto) paket makan siang",
-      "(kaisen) seafood"
-    ],
-    "sec_no": 1
+    ]
   },
   {
     "no": 46,
-    "title": "買うとき、何が無料ですか？",
-    "subTitle": "Kau toki, nani ga muryou desu ka.",
-    "img": "assets/4_img_49.jpg",
+    "sec_no": 2,
+    "section": "SESI 4 : DOKKAI",
+    "img": "assets/s4_img_5.png",
     "audio": "",
+    "subTitle": "2. Seminggu berapa kali bermain tenis?",
+    "title": "私は 日本に来る前、よく バドミントンを していました。友達と いっしょに 体育館へ 行って、週末に 練習していました。バドミントンを することが 好きで、試合にも 参加したことが あります。\n日本に 来てからは、テニスを 始めました。毎週 水曜日と 土曜日に テニスを しています。水曜日は 仕事のあとで、土曜日は 午前中に 友達と 練習します。\nテニスは まだ 上手ではありませんが、体を 動かすことが できるので、とても 楽しいです。これからも 続けたいと 思っています。",
+    "trans_rom": "Watashi wa Nihon ni kuru mae, yoku badominton o shite imashita. Tomodachi to issho ni taiikukan e itte, shuumatsu ni renshuu shite imashita. Badominton o suru koto ga suki de, shiai ni mo sanka shita koto ga arimasu.\nNihon ni kite kara wa, tenisu o hajimemashita. Maishuu suiyoubi to doyoubi ni tenisu o shite imasu. Suiyoubi wa shigoto no ato de, doyoubi wa gozenchuu ni tomodachi to renshuu shimasu.\nTenisu wa mada jouzu dewa arimasen ga, karada o ugokasu koto ga dekiru node, totemo tanoshii desu. Korekara mo tsuzuketai to omotte imasu.",
+    "trans": "Sebelum datang ke Jepang, saya sering bermain bulu tangkis (badminton). Saya pergi ke gedung olahraga bersama teman-teman dan berlatih di akhir pekan. Karena suka bermain badminton, saya juga pernah ikut pertandingan.\nSetelah datang ke Jepang, saya mulai bermain tenis. Setiap minggu hari Rabu dan Sabtu saya bermain tenis. Hari Rabu setelah kerja, dan hari Sabtu pagi saya berlatih bersama teman.\nSaya belum terlalu mahir bermain tenis, tetapi karena bisa menggerakkan tubuh, rasanya sangat menyenangkan. Ke depannya saya ingin terus melanjutkannya.",
+    "analisis": "Ari berlatih tenis setiap hari Rabu dan Sabtu (毎週水曜日と土曜日), yaitu 2 kali seminggu.",
     "options": [
       {
-        "text": "クーポン",
-        "img": ""
+        "text": "２回水曜日と土曜日",
+        "is_correct": true
       },
       {
-        "text": "のみもの",
-        "img": ""
+        "text": "３回月曜日と金曜日と日曜日",
+        "is_correct": false
       },
       {
-        "text": "たまご",
-        "img": ""
+        "text": "１回火曜日",
+        "is_correct": false
       }
     ],
-    "answer": 1,
-    "score": "0/4",
-    "section": "SESI 4 : DOKKAI",
-    "trans": "Saat membeli menu tersebut, yang diberikan secara gratis adalah minuman (のみもの).",
-    "trans_rom": "Kau toki, nomimono ga muryou desu.",
+    "answer": 0,
+    "kunci_id": "２回水曜日と土曜日",
     "mnn": "Dokkai",
-    "analisis": "[JFT Dokkai - Promosi Layanan Gratis (無料)] Pada catatan promosi tertulis bahwa pembeli berhak mendapatkan layanan minuman gratis (お飲み物無料 / のみもの むりょう).",
+    "explanation": "Dalam teks tertulis: 毎週水曜日と土曜日にテニスをしています (2 kali seminggu, hari Rabu dan Sabtu).",
     "opt_detail": [
       {
-        "kana": "クーポン",
-        "rom": "kuupon",
-        "arti": "kupon",
-        "alasan": "Kupon adalah voucher syaratnya, bukan produk yang didapatkan gratis."
+        "kana": "２回水曜日と土曜日",
+        "rom": "nikai suiyoubi to doyoubi",
+        "arti": "2 kali (Rabu dan Sabtu)",
+        "alasan": "Tepat sekali."
       },
       {
-        "kana": "のみもの [ 飲み物 ]",
-        "rom": "nomimono",
-        "arti": "minuman",
-        "alasan": "Tepat sekali. Tertera jelas pada keterangan bonus gratis (無料: お飲み物)."
+        "kana": "３回月曜日と金曜日と日曜日",
+        "rom": "sankai getsuyoubi to kinyoubi to nichiyoubi",
+        "arti": "3 kali (Senin, Jumat, Minggu)",
+        "alasan": "Salah."
       },
       {
-        "kana": "たまご [ 卵 ]",
-        "rom": "tamago",
-        "arti": "telur",
-        "alasan": "Telur dikenakan biaya tambahan bila ingin menambah topping."
+        "kana": "１回火曜日",
+        "rom": "ikkai kayoubi",
+        "arti": "1 kali (Selasa)",
+        "alasan": "Salah."
       }
-    ],
-    "kunci_id": "のみもの",
-    "salah": "Pilihan barang lain tidak dinyatakan gratis pada selebaran.",
-    "opt_note": [
-      "(kuupon) kupon",
-      "(nomimono) minuman",
-      "(tamago) telur"
-    ],
-    "sec_no": 2
+    ]
   },
   {
     "no": 47,
-    "title": "「なすの」に乗ると、待つ所は何番線ですか？",
-    "subTitle": "'Nasuno' ni noru to, matsu tokoro wa nan-bansen desu ka.",
-    "img": "assets/4_img_48.jpg",
+    "sec_no": 3,
+    "section": "SESI 4 : DOKKAI",
+    "img": "assets/s4_img_4.png",
     "audio": "",
+    "subTitle": "3. Buku bisa dibaca dengan cara apa?",
+    "title": "わたしはインドネシアじんです。いま、にほんごをべんきょうしています。らいねん、ほっかいどうにいきたいです。ほっかいどうはにほんのきたにあります。ふゆはとてもさむいですが、ゆきがたくさんふります。わたしはゆきをみたことがありません。だから、ほっかいどうでゆきをみたいです。そして、ラーメンやすしをたべたいです。にほんのせいかつをたいけんしたいです。",
+    "trans_rom": "Watashi wa Indoneshia-jin desu. Ima, Nihongo o benkyou shite imasu. Rainen, Hokkaidou ni ikitai desu. Hokkaidou wa Nihon no kita ni arimasu. Fuyu wa totemo samui desu ga, yuki ga takusan furimasu. Watashi wa yuki o mita koto ga arimasen. Dakara, Hokkaidou de yuki o mitai desu. Soshite, raamen ya sushi o tabetai desu. Nihon no seikatsu o taiken shitai desu.",
+    "trans": "Saya orang Indonesia. Sekarang saya sedang belajar bahasa Jepang. Tahun depan saya ingin pergi ke Hokkaido. Hokkaido ada di sebelah utara Jepang. Musim dinginnya sangat dingin, tetapi saljunya turun banyak. Saya belum pernah melihat salju. Karena itu, saya ingin melihat salju di Hokkaido. Lalu, saya ingin makan ramen dan sushi. Saya ingin merasakan kehidupan di Jepang.",
+    "analisis": "Karangan bertema ingin pergi ke Hokkaido ini ditulis oleh pelajar bahasa Jepang asal Indonesia.",
     "options": [
       {
-        "text": "7",
-        "img": ""
+        "text": "Dengan kamus",
+        "is_correct": true
       },
       {
-        "text": "8",
-        "img": ""
+        "text": "Dengan Laptop",
+        "is_correct": false
       },
       {
-        "text": "6",
-        "img": ""
+        "text": "Dengan Hp",
+        "is_correct": false
       }
     ],
     "answer": 0,
-    "score": "0/4",
-    "section": "SESI 4 : DOKKAI",
-    "trans": "Jika naik shinkansen 'Nasuno', peron tempat menunggu adalah jalur nomor 7 (7番線).",
-    "trans_rom": "'Nasuno' wa 7-bansen desu.",
+    "kunci_id": "Dengan kamus",
     "mnn": "Dokkai",
-    "analisis": "[JFT Dokkai - Papan Informasi Kereta (何番線)] Pada baris jadwal kereta Shinkansen 'Nasuno' (なすの), kolom peron/jalur keberangkatan (番線) menunjukkan angka 7 (7番線 - nana-bansen).",
+    "explanation": "Sesuai kunci pada Google Form asli: Dengan kamus.",
     "opt_detail": [
       {
-        "kana": "7",
-        "rom": "nana",
-        "arti": "jalur nomor 7",
-        "alasan": "Tepat sekali. Angka peron yang tertera sejajar di baris nama kereta Nasuno."
+        "kana": "Dengan kamus",
+        "rom": "-",
+        "arti": "Dengan kamus",
+        "alasan": "Tepat sekali."
       },
       {
-        "kana": "8",
-        "rom": "hachi",
-        "arti": "jalur nomor 8",
-        "alasan": "Jalur untuk jadwal kereta jurusan lain."
+        "kana": "Dengan Laptop",
+        "rom": "-",
+        "arti": "Dengan Laptop",
+        "alasan": "Salah."
       },
       {
-        "kana": "6",
-        "rom": "roku",
-        "arti": "jalur nomor 6",
-        "alasan": "Salah baris informasi jalur."
+        "kana": "Dengan Hp",
+        "rom": "-",
+        "arti": "Dengan HP",
+        "alasan": "Salah."
       }
-    ],
-    "kunci_id": "7",
-    "salah": "Pilihan nomor peron lain tidak cocok dengan tabel jadwal.",
-    "opt_note": [
-      "(7) jalur 7",
-      "(8) jalur 8",
-      "(6) jalur 6"
-    ],
-    "sec_no": 3
+    ]
   },
   {
     "no": 48,
-    "title": "Di mana bisa transit / ganti kereta? (Pilihlah kanji yang tepat)",
-    "subTitle": "Doko de norikae dekimasu ka.",
-    "img": "assets/4_img_47.jpg",
+    "sec_no": 4,
+    "section": "SESI 4 : DOKKAI",
+    "img": "assets/s4_img_4.png",
     "audio": "",
+    "subTitle": "4. Buku tersebut direkomendasikan untuk siapa?",
+    "title": "わたしはインドネシアじんです。いま、にほんごをべんきょうしています。らいねん、ほっかいどうにいきたいです。ほっかいどうはにほんのきたにあります。ふゆはとてもさむいですが、ゆきがたくさんふります。わたしはゆきをみたことがありません。だから、ほっかいどうでゆきをみたいです。そして、ラーメンやすしをたべたいです。にほんのせいかつをたいけんしたいです。",
+    "trans_rom": "Watashi wa Indoneshia-jin desu. Ima, Nihongo o benkyou shite imasu. Rainen, Hokkaidou ni ikitai desu. Hokkaidou wa Nihon no kita ni arimasu. Fuyu wa totemo samui desu ga, yuki ga takusan furimasu. Watashi wa yuki o mita koto ga arimasen. Dakara, Hokkaidou de yuki o mitai desu. Soshite, raamen ya sushi o tabetai desu. Nihon no seikatsu o taiken shitai desu.",
+    "trans": "Saya orang Indonesia. Sekarang saya sedang belajar bahasa Jepang. Tahun depan saya ingin pergi ke Hokkaido. Hokkaido ada di sebelah utara Jepang. Musim dinginnya sangat dingin, tetapi saljunya turun banyak. Saya belum pernah melihat salju. Karena itu, saya ingin melihat salju di Hokkaido. Lalu, saya ingin makan ramen dan sushi. Saya ingin merasakan kehidupan di Jepang.",
+    "analisis": "Teks ditulis menggunakan hiragana sederhana sehingga mudah dibaca.",
     "options": [
       {
-        "text": "乗り換える",
-        "img": ""
+        "text": "Untuk orang yang sedang bekerja",
+        "is_correct": false
       },
       {
-        "text": "飲み無",
-        "img": ""
+        "text": "Untuk orang YANG MINAT PERGI KE HOKAAIDO",
+        "is_correct": true
       },
       {
-        "text": "考える",
-        "img": ""
+        "text": "Untuk orang yang sedang bersantai",
+        "is_correct": false
       }
     ],
-    "answer": 0,
-    "score": "0/4",
-    "section": "SESI 4 : DOKKAI",
-    "trans": "Kanji untuk transit / pindah berganti kereta adalah 乗り換える (のりかえる).",
-    "trans_rom": "Norikaeru",
+    "answer": 1,
+    "kunci_id": "Untuk orang YANG MINAT PERGI KE HOKAAIDO",
     "mnn": "Dokkai",
-    "analisis": "[MNN Bab 16/Kanji Transportasi - Transit (乗り換える)] Kata kerja khusus untuk berpindah dari satu kereta/bus ke moda transportasi lainnya adalah 乗り換えます / 乗り換える (norikaeru). 考える (kangaeru) berarti berpikir.",
+    "explanation": "Karangan bertema ほっかいどうにいきたいです ditujukan untuk orang yang berminat pergi ke Hokkaido.",
     "opt_detail": [
       {
-        "kana": "乗り換える [ のりかえる ]",
-        "rom": "norikaeru",
-        "arti": "transit / pindah kendaraan",
-        "alasan": "Tepat sekali. Istilah baku peron dan stasiun untuk berganti kereta (transfer/transit)."
+        "kana": "Untuk orang yang sedang bekerja",
+        "rom": "-",
+        "arti": "Untuk orang yang sedang bekerja",
+        "alasan": "Salah."
       },
       {
-        "kana": "飲み無",
-        "rom": "nomimu",
-        "arti": "bukan kata baku",
-        "alasan": "Bukan gabungan kanji yang memiliki arti logis."
+        "kana": "Untuk orang YANG MINAT PERGI KE HOKAAIDO",
+        "rom": "-",
+        "arti": "Untuk orang yang minat pergi ke Hokkaido",
+        "alasan": "Tepat sekali."
       },
       {
-        "kana": "考える [ かんがえる ]",
-        "rom": "kangaeru",
-        "arti": "memikirkan",
-        "alasan": "Berarti proses berpikir, tidak berhubungan dengan sistem kereta."
+        "kana": "Untuk orang yang sedang bersantai",
+        "rom": "-",
+        "arti": "Untuk orang yang sedang bersantai",
+        "alasan": "Salah."
       }
-    ],
-    "kunci_id": "乗り換える",
-    "salah": "Pilihan kanji lain salah makna.",
-    "opt_note": [
-      "(norikaeru) transit/ganti kereta",
-      "(nomimu) bukan baku",
-      "(kangaeru) berpikir"
-    ],
-    "sec_no": 4
+    ]
   },
   {
     "no": 49,
-    "title": "Pemberitahuan email: Apa yang akan dilakukan oleh Yamada-san?",
-    "subTitle": "Yamada-san wa nani o shimasu ka.",
-    "img": "",
+    "sec_no": 5,
+    "section": "SESI 4 : DOKKAI",
+    "img": "assets/s4_img_3.png",
     "audio": "",
+    "subTitle": "5. Untuk diskon 300円 kalau menggunakan kupon harus bagaimana?",
+    "title": "このクーポンを使うと、300円の割引になります。買い物がやすくなります。レジでこのクーポンを見せてください。※このクーポンは一人一回だけ使えます。でも、3000円以上買わなければなりません。",
+    "trans_rom": "Kono kuupon o tsukau to, sanbyaku-en no waribiki ni narimasu. Kaimono ga yasuku narimasu. Reji de kono kuupon o misete kudasai. *Kono kuupon wa hitori ikkai dake tsukaemasu. Demo, sanzen-en ijou kawanakereba narimasen.",
+    "trans": "Jika menggunakan kupon ini, akan mendapat diskon 300 yen. Belanjaan menjadi lebih murah. Tunjukkan kupon ini di kasir. *Kupon ini hanya bisa digunakan 1 kali per orang. Namun, harus berbelanja minimal 3000 yen.",
+    "analisis": "Untuk mendapat diskon 300 yen, harus berbelanja minimal 3000 yen (3000円以上) dan menunjukkan kupon di kasir.",
     "options": [
       {
-        "text": "やまださんからでんわがある",
-        "img": ""
+        "text": "かいものがすきです",
+        "is_correct": false
       },
       {
-        "text": "Membaca buku di perpustakaan",
-        "img": ""
+        "text": "かいものがたかくなる",
+        "is_correct": false
       },
       {
-        "text": "Menulis surat balasan",
-        "img": ""
+        "text": "かいものがやすくなる",
+        "is_correct": true
       }
     ],
-    "answer": 0,
-    "score": "0/4",
-    "section": "SESI 4 : DOKKAI",
-    "trans": "Yang akan dilakukan oleh Yamada-san adalah menelepon balik (やまださんから電話がある).",
-    "trans_rom": "Yamada-san kara denwa ga arimasu.",
+    "answer": 2,
+    "kunci_id": "かいものがやすくなる",
     "mnn": "Dokkai",
-    "analisis": "[JFT Dokkai - Membaca Pesan Memo / Email Kantor] Dalam teks memo email tertulis bahwa Yamada-san yang akan menghubungi kembali lewat telepon nanti (後で山田さんからお電話があります).",
+    "explanation": "Dengan kupon diskon 300 yen, belanja menjadi lebih murah (買い物がやすくなります).",
     "opt_detail": [
       {
-        "kana": "やまださんからでんわがある",
-        "rom": "Yamada-san kara denwa ga aru",
-        "arti": "akan ada telepon dari Yamada-san",
-        "alasan": "Tepat sekali. Sesuai pernyataan isi memo pemberitahuan email."
+        "kana": "かいものがすきです",
+        "rom": "kaimono ga suki desu",
+        "arti": "suka belanja",
+        "alasan": "Salah."
       },
       {
-        "kana": "Membaca buku di perpustakaan",
-        "rom": "-",
-        "arti": "membaca buku",
-        "alasan": "Bukan tindakan yang tertera pada pesan kantor."
+        "kana": "かいものがたかくなる",
+        "rom": "kaimono ga takaku naru",
+        "arti": "belanja jadi mahal",
+        "alasan": "Salah."
       },
       {
-        "kana": "Menulis surat balasan",
-        "rom": "-",
-        "arti": "menulis surat",
-        "alasan": "Tidak dinyatakan dalam memo."
+        "kana": "かいものがやすくなる",
+        "rom": "kaimono ga yasuku naru",
+        "arti": "belanja jadi murah",
+        "alasan": "Tepat sekali."
       }
-    ],
-    "kunci_id": "やまださんからでんわがある",
-    "salah": "Pilihan lain tidak sesuai dengan arahan tindakan pada email.",
-    "opt_note": [
-      "(denwa ga aru) ada telepon",
-      "(membaca) pengecoh",
-      "(menulis) pengecoh"
-    ],
-    "sec_no": 5
+    ]
   },
   {
     "no": 50,
-    "title": "Di mana kegiatan tersebut dilaksanakan?",
-    "subTitle": "Doko de shimasu ka.",
-    "img": "",
+    "sec_no": 6,
+    "section": "SESI 4 : DOKKAI",
+    "img": "assets/s4_img_3.png",
     "audio": "",
+    "subTitle": "6. Kapan / berapa kali kupon tersebut bisa digunakan?",
+    "title": "このクーポンを使うと、300円の割引になります。買い物がやすくなります。レジでこのクーポンを見せてください。※このクーポンは一人一回だけ使えます。でも、3000円以上買わなければなりません。",
+    "trans_rom": "Kono kuupon o tsukau to, sanbyaku-en no waribiki ni narimasu. Kaimono ga yasuku narimasu. Reji de kono kuupon o misete kudasai. *Kono kuupon wa hitori ikkai dake tsukaemasu. Demo, sanzen-en ijou kawanakereba narimasen.",
+    "trans": "Jika menggunakan kupon ini, akan mendapat diskon 300 yen. Belanjaan menjadi lebih murah. Tunjukkan kupon ini di kasir. *Kupon ini hanya bisa digunakan 1 kali per orang. Namun, harus berbelanja minimal 3000 yen.",
+    "analisis": "Kupon hanya bisa digunakan satu kali per orang (一人一回だけ).",
     "options": [
       {
-        "text": "公園",
-        "img": ""
+        "text": "雨がふるまえに",
+        "is_correct": false
       },
       {
-        "text": "うち",
-        "img": ""
+        "text": "寝たあとで",
+        "is_correct": false
       },
       {
-        "text": "学校",
-        "img": ""
+        "text": "3000円以上買いをすること安いです",
+        "is_correct": true
       }
     ],
-    "answer": 1,
-    "score": "0/4",
-    "section": "SESI 4 : DOKKAI",
-    "trans": "Kegiatan tersebut diadakan di rumah (うち / 家).",
-    "trans_rom": "Uchi de shimasu.",
+    "answer": 2,
+    "kunci_id": "3000円以上買いをすること安いです",
     "mnn": "Dokkai",
-    "analisis": "[JFT Dokkai - Menemukan Lokasi Tempat (場所)] Lokasi penyelenggaraan yang disebutkan dalam teks adalah di kediaman / rumah sendiri (うち - uchi). 公園 adalah taman dan 学校 adalah sekolah.",
+    "explanation": "Kupon bisa digunakan jika berbelanja minimal 3000 yen (3000円以上買わなければなりません).",
     "opt_detail": [
       {
-        "kana": "公園 [ こうえん ]",
-        "rom": "kouen",
-        "arti": "taman umum",
-        "alasan": "Bukan tempat yang ditentukan pada teks."
+        "kana": "雨がふるまえに",
+        "rom": "ame ga furu mae ni",
+        "arti": "sebelum hujan turun",
+        "alasan": "Salah."
       },
       {
-        "kana": "うち [ 家 ]",
-        "rom": "uchi",
-        "arti": "rumah sendiri",
-        "alasan": "Tepat sekali. Lokasi yang dicantumkan secara jelas pada teks undangan."
+        "kana": "寝たあとで",
+        "rom": "neta ato de",
+        "arti": "setelah tidur",
+        "alasan": "Salah."
       },
       {
-        "kana": "学校 [ がっこう ]",
-        "rom": "gakkou",
-        "arti": "sekolah",
-        "alasan": "Tidak diadakan di gedung sekolah."
+        "kana": "3000円以上買いをすること安いです",
+        "rom": "sanzen-en ijou kai o suru koto yasui desu",
+        "arti": "belanja minimal 3000 yen jadi murah",
+        "alasan": "Tepat sekali."
       }
-    ],
-    "kunci_id": "うち",
-    "salah": "Pilihan tempat lain tidak sesuai teks bacaan.",
-    "opt_note": [
-      "(kouen) taman",
-      "(uchi) rumah",
-      "(gakkou) sekolah"
-    ],
-    "sec_no": 6
+    ]
   },
   {
     "no": 51,
-    "title": "Tentang rapat: Di mana rapat diadakan?",
-    "subTitle": "Kaigi wa doko de okonawaremasu ka.",
-    "img": "assets/4_img_42.jpg",
+    "sec_no": 7,
+    "section": "SESI 4 : DOKKAI",
+    "img": "assets/s4_img_2.png",
     "audio": "",
+    "subTitle": "7. Jenis film orang/negara mana yang paling disukai?",
+    "title": "さとうさんのしゅみはえいがを見ることです。いろいろな国のえいがを見ますが、フィリピンのえいがが一番好きです。ストーリーがたのしくて、おんがくもきれいです。さとうさんは週に2回、えいがを見ます。ときどき映画館に行きますが、家で見ることもあります。",
+    "trans_rom": "Satou-san no shumi wa eiga o miru koto desu. Iroiro na kuni no eiga o mimasu ga, Firipin no eiga ga ichiban suki desu. Sutoorii ga tanoshikute, ongaku mo kirei desu. Satou-san wa shuu ni nikai, eiga o mimasu. Tokidoki eigakan ni ikimasu ga, ie de miru koto mo arimasu.",
+    "trans": "Hobi Sato adalah menonton film. Dia menonton film dari berbagai negara, tetapi paling suka film Filipina. Ceritanya menyenangkan, dan musiknya juga indah. Sato menonton film 2 kali seminggu. Terkadang dia pergi ke bioskop, tetapi ada kalanya juga menonton di rumah.",
+    "analisis": "Sato-san paling menyukai film Filipina (フィリピンの映画).",
     "options": [
       {
-        "text": "会議室. かいぎしつ （ ２)",
-        "img": ""
+        "text": "Filiphina",
+        "is_correct": true
       },
       {
-        "text": "かいぎしつ ( 1 )",
-        "img": ""
+        "text": "Amerika",
+        "is_correct": false
       },
       {
-        "text": "じむしょ",
-        "img": ""
+        "text": "India",
+        "is_correct": false
       }
     ],
     "answer": 0,
-    "score": "0/4",
-    "section": "SESI 4 : DOKKAI",
-    "trans": "Rapat diadakan di Ruang Rapat 2 (会議室 2 / かいぎしつ 2).",
-    "trans_rom": "Kaigishitsu ni (2) de okonawaremasu.",
+    "kunci_id": "Filiphina",
     "mnn": "Dokkai",
-    "analisis": "[JFT Dokkai - Informasi Ruangan Rapat (会議室)] Memo agenda rapat kantor mengumumkan lokasi rapat bertempat di Ruang Rapat 2 (会議室 2 / かいぎしつ 2). じむしょ adalah kantor kantor operasional biasa.",
+    "explanation": "Tertulis: フィリピンのえいがが一番好きです (paling suka film Filipina).",
     "opt_detail": [
       {
-        "kana": "会議室（2） [ かいぎしつ 2 ]",
-        "rom": "kaigishitsu ni",
-        "arti": "ruang rapat 2",
-        "alasan": "Tepat sekali. Lokasi ruangan yang dicantumkan pada memo rapat."
+        "kana": "Filiphina",
+        "rom": "Firipin",
+        "arti": "Filipina",
+        "alasan": "Tepat sekali."
       },
       {
-        "kana": "かいぎしつ ( 1 )",
-        "rom": "kaigishitsu ichi",
-        "arti": "ruang rapat 1",
-        "alasan": "Bukan ruangan yang tertera pada pengumuman."
+        "kana": "Amerika",
+        "rom": "Amerika",
+        "arti": "Amerika",
+        "alasan": "Salah."
       },
       {
-        "kana": "じむしょ [ 事務所 ]",
-        "rom": "jimusho",
-        "arti": "ruang kantor umum",
-        "alasan": "Salah tempat pertemuan."
+        "kana": "India",
+        "rom": "Indo",
+        "arti": "India",
+        "alasan": "Salah."
       }
-    ],
-    "kunci_id": "会議室. かいぎしつ （ ２)",
-    "salah": "Pilihan ruangan lain tidak sesuai dengan pengumuman kantor.",
-    "opt_note": [
-      "(kaigishitsu 2) ruang rapat 2",
-      "(kaigishitsu 1) ruang rapat 1",
-      "(jimusho) kantor"
-    ],
-    "sec_no": 7
+    ]
   },
   {
     "no": 52,
-    "title": "Rapat diubah dari tanggal 21 menjadi tanggal berapa?",
-    "subTitle": "Kaigi wa 21-nichi kara nan-nichi ni henkou saremashita ka.",
-    "img": "",
+    "sec_no": 8,
+    "section": "SESI 4 : DOKKAI",
+    "img": "assets/s4_img_2.png",
     "audio": "",
+    "subTitle": "8. Siapa yang suka menonton film?",
+    "title": "さとうさんのしゅみはえいがを見ることです。いろいろな国のえいがを見ますが、フィリピンのえいがが一番好きです。ストーリーがたのしくて、おんがくもきれいです。さとうさんは週に2回、えいがを見ます。ときどき映画館に行きますが、家で見ることもあります。",
+    "trans_rom": "Satou-san no shumi wa eiga o miru koto desu. Iroiro na kuni no eiga o mimasu ga, Firipin no eiga ga ichiban suki desu. Sutoorii ga tanoshikute, ongaku mo kirei desu. Satou-san wa shuu ni nikai, eiga o mimasu. Tokidoki eigakan ni ikimasu ga, ie de miru koto mo arimasu.",
+    "trans": "Hobi Sato adalah menonton film. Dia menonton film dari berbagai negara, tetapi paling suka film Filipina. Ceritanya menyenangkan, dan musiknya juga indah. Sato menonton film 2 kali seminggu. Terkadang dia pergi ke bioskop, tetapi ada kalanya juga menonton di rumah.",
+    "analisis": "Hobi Sato-san (さとうさん) adalah menonton film.",
     "options": [
       {
-        "text": "7月2日",
-        "img": ""
+        "text": "やまださん",
+        "is_correct": false
       },
       {
-        "text": "7月9日",
-        "img": ""
+        "text": "たなかさん",
+        "is_correct": false
       },
       {
-        "text": "7月22日",
-        "img": ""
+        "text": "さとうさん",
+        "is_correct": true
       }
     ],
     "answer": 2,
-    "score": "0/4",
-    "section": "SESI 4 : DOKKAI",
-    "trans": "Jadwal rapat diundur / diubah dari tanggal 21 Juli menjadi tanggal 22 Juli (7月22日).",
-    "trans_rom": "7-gatsu 22-nichi ni henkou saremashita.",
+    "kunci_id": "さとうさん",
     "mnn": "Dokkai",
-    "analisis": "[JFT Dokkai - Perubahan Tanggal Pertemuan (日付の変更)] Pengumuman revisi jadwal menyatakan bahwa rapat yang semula tanggal 21 diubah maju/geser menjadi tanggal 22 Juli (7月22日 - shichi-gatsu nijuuni-nichi).",
+    "explanation": "Tertulis: さとうさんのしゅみはえいがを見ることです (Hobi Sato-san adalah menonton film).",
     "opt_detail": [
       {
-        "kana": "7月2日",
-        "rom": "shichi-gatsu futsuka",
-        "arti": "2 Juli",
-        "alasan": "Bukan tanggal perubahan yang dimaksud."
+        "kana": "やまださん",
+        "rom": "Yamada-san",
+        "arti": "Yamada-san",
+        "alasan": "Salah."
       },
       {
-        "kana": "7月9日",
-        "rom": "shichi-gatsu kokonoka",
-        "arti": "9 Juli",
-        "alasan": "Salah pembacaan tanggal."
+        "kana": "たなかさん",
+        "rom": "Tanaka-san",
+        "arti": "Tanaka-san",
+        "alasan": "Salah."
       },
       {
-        "kana": "7月22日",
-        "rom": "shichi-gatsu nijuuni-nichi",
-        "arti": "22 Juli",
-        "alasan": "Tepat sekali. Tanggal pengganti resmi yang disepakati."
+        "kana": "さとうさん",
+        "rom": "Satou-san",
+        "arti": "Sato-san",
+        "alasan": "Tepat sekali."
       }
-    ],
-    "kunci_id": "7月22日",
-    "salah": "Pilihan tanggal lain salah membaca kalender memo.",
-    "opt_note": [
-      "(7/2) 2 juli",
-      "(7/9) 9 juli",
-      "(7/22) 22 juli"
-    ],
-    "sec_no": 8
+    ]
   },
   {
     "no": 53,
-    "title": "Pada tanggal 31 Desember, toko buka sampai jam berapa?",
-    "subTitle": "12-gatsu 31-nichi wa nan-ji made desu ka.",
-    "img": "assets/4_img_41.jpg",
+    "sec_no": 9,
+    "section": "SESI 4 : DOKKAI",
+    "img": "assets/s4_img_1.png",
     "audio": "",
+    "subTitle": "9. Berapa harga satu jajanannya?",
+    "title": "来週の土曜日、駅前の広場で「さくらフェスティバル」があります。会場では、たこやき、やきそば、かきごおりなど、いろいろな食べ物を楽しむことができます。食べ物の値段は、1つ200円からです。\nまた、夕方からはステージで音楽のフェスティバルがあります。音楽のフェスティバルは、18:00から始まります。バンドの演奏や、歌のステージなどがあり、だれでも無料で見ることができます。\nみなさんも、ぜひ行ってみてください。",
+    "trans_rom": "Raishuu no doyoubi, ekimae no hiroba de 'Sakura Fesutibaru' ga arimasu. Kaijou dewa, takoyaki, yakisoba, kakigoori nado, iroiro na tabemono o tanoshimu koto ga dekimasu. Tabemono no nedan wa, hitotsu nihyaku-en kara desu.\nMata, yuugata kara wa suteeji de ongaku no fesutibaru ga arimasu. Ongaku no fesutibaru wa, juuhachi-ji (18:00) kara hajimarimasu. Bando no ensou ya, uta no suteeji nado ga ari, dare demo muryou de miru koto ga dekimasu.\nMinasan mo, zehi itte mite kudasai.",
+    "trans": "Sabtu minggu depan, di lapangan depan stasiun ada 'Festival Sakura'. Di lokasi acara, Anda bisa menikmati berbagai makanan seperti takoyaki, yakisoba, es serut (kakigoori), dan lain-lain. Harga makanannya mulai dari 200 yen per buah.\nSelain itu, mulai sore hari ada festival musik di panggung. Festival musik dimulai pukul 18:00. Ada penampilan band, panggung nyanyi, dan lain-lain, yang bisa ditonton siapa saja secara gratis.\nAnda semua juga, silakan coba datang berkunjung.",
+    "analisis": "Harga makanan pada Festival Sakura mulai dari 200 yen per buah (1つ200円から).",
     "options": [
       {
-        "text": "08.00",
-        "img": ""
+        "text": "３００円",
+        "is_correct": false
       },
       {
-        "text": "19.00",
-        "img": ""
+        "text": "２００円",
+        "is_correct": true
       },
       {
-        "text": "21.00",
-        "img": ""
+        "text": "５００円",
+        "is_correct": false
       }
     ],
-    "answer": 2,
-    "score": "0/4",
-    "section": "SESI 4 : DOKKAI",
-    "trans": "Pada tanggal 31 Desember (malam tahun baru), jam operasional buka sampai pukul 21.00.",
-    "trans_rom": "12-gatsu 31-nichi wa 21-ji made desu.",
+    "answer": 1,
+    "kunci_id": "２００円",
     "mnn": "Dokkai",
-    "analisis": "[JFT Dokkai - Jam Operasional Libur Akhir Tahun (営業時間)] Pada tabel jam operasional akhir tahun, baris tanggal 31 Desember mencantumkan jam tutup hingga pukul 21.00 (9 malam).",
+    "explanation": "Tertulis: 食べ物の値段は、1つ200円からです (Harga makanan mulai dari 200 yen).",
     "opt_detail": [
       {
-        "kana": "08.00",
-        "rom": "hachi-ji",
-        "arti": "jam 8 pagi",
-        "alasan": "Jam buka pagi, bukan jam tutup akhir."
+        "kana": "３００円",
+        "rom": "sanbyaku-en",
+        "arti": "300 yen",
+        "alasan": "Salah."
       },
       {
-        "kana": "19.00",
-        "rom": "juukyuu-ji",
-        "arti": "jam 7 malam",
-        "alasan": "Bukan jam tutup untuk tanggal 31."
+        "kana": "２００円",
+        "rom": "nihyaku-en",
+        "arti": "200 yen",
+        "alasan": "Tepat sekali. Tertulis 1つ200円からです."
       },
       {
-        "kana": "21.00",
-        "rom": "nijuuichi-ji",
-        "arti": "jam 9 malam (21.00)",
-        "alasan": "Tepat sekali. Jam tutup yang tertera jelas pada tanggal 31 Desember."
+        "kana": "５００円",
+        "rom": "gohyaku-en",
+        "arti": "500 yen",
+        "alasan": "Salah."
       }
-    ],
-    "kunci_id": "21.00",
-    "salah": "Pilihan jam lain tidak sesuai dengan baris tanggal 31.",
-    "opt_note": [
-      "(08.00) jam 8",
-      "(19.00) jam 19",
-      "(21.00) jam 21"
-    ],
-    "sec_no": 9
+    ]
   },
   {
     "no": 54,
-    "title": "Hari libur toko jatuh pada tanggal berapa?",
-    "subTitle": "Kyuumibi wa itsu desu ka.",
-    "img": "",
+    "sec_no": 10,
+    "section": "SESI 4 : DOKKAI",
+    "img": "assets/s4_img_1.png",
     "audio": "",
+    "subTitle": "10. Festival musiknya jam berapa?",
+    "title": "来週の土曜日、駅前の広場で「さくらフェスティバル」があります。会場では、たこやき、やきそば、かきごおりなど、いろいろな食べ物を楽しむことができます。食べ物の値段は、1つ200円からです。\nまた、夕方からはステージで音楽のフェスティバルがあります。音楽のフェスティバルは、18:00から始まります。バンドの演奏や、歌のステージなどがあり、だれでも無料で見ることができます。\nみなさんも、ぜひ行ってみてください。",
+    "trans_rom": "Raishuu no doyoubi, ekimae no hiroba de 'Sakura Fesutibaru' ga arimasu. Kaijou dewa, takoyaki, yakisoba, kakigoori nado, iroiro na tabemono o tanoshimu koto ga dekimasu. Tabemono no nedan wa, hitotsu nihyaku-en kara desu.\nMata, yuugata kara wa suteeji de ongaku no fesutibaru ga arimasu. Ongaku no fesutibaru wa, juuhachi-ji (18:00) kara hajimarimasu. Bando no ensou ya, uta no suteeji nado ga ari, dare demo muryou de miru koto ga dekimasu.\nMinasan mo, zehi itte mite kudasai.",
+    "trans": "Sabtu minggu depan, di lapangan depan stasiun ada 'Festival Sakura'. Di lokasi acara, Anda bisa menikmati berbagai makanan seperti takoyaki, yakisoba, es serut (kakigoori), dan lain-lain. Harga makanannya mulai dari 200 yen per buah.\nSelain itu, mulai sore hari ada festival musik di panggung. Festival musik dimulai pukul 18:00. Ada penampilan band, panggung nyanyi, dan lain-lain, yang bisa ditonton siapa saja secara gratis.\nAnda semua juga, silakan coba datang berkunjung.",
+    "analisis": "Festival musik dimulai dari pukul 6 sore (午後6時).",
     "options": [
       {
-        "text": "12月31日",
-        "img": ""
+        "text": "１６:００",
+        "is_correct": false
       },
       {
-        "text": "1月1日",
-        "img": ""
+        "text": "１８:００",
+        "is_correct": true
       },
       {
-        "text": "1月4日",
-        "img": ""
+        "text": "１９:００",
+        "is_correct": false
       }
     ],
     "answer": 1,
-    "score": "0/4",
-    "section": "SESI 4 : DOKKAI",
-    "trans": "Hari libur toko (tutup) adalah tanggal 1 Januari (1月1日 / 元日).",
-    "trans_rom": "Yasumi wa 1-gatsu 1-nichi desu.",
+    "kunci_id": "１８:００",
     "mnn": "Dokkai",
-    "analisis": "[JFT Dokkai - Hari Libur Toko (休業日)] Pada kalender libur tahun baru di Jepang, toko meliburkan layanannya pada tanggal 1 Januari (1月1日 - ichi-gatsu tsuitachi / Tahun Baru). Tanggal 31 Desember dan 4 Januari tetap beroperasi.",
+    "explanation": "Tertulis: 音楽フェスティバルは午後6時から始まります (pukul 6 sore = 18:00).",
     "opt_detail": [
       {
-        "kana": "12月31日",
-        "rom": "juuni-gatsu sanjuuichi-nichi",
-        "arti": "31 Desember",
-        "alasan": "Toko tetap buka melayani belanja akhir tahun."
+        "kana": "１６:００",
+        "rom": "16:00",
+        "arti": "pukul 16:00",
+        "alasan": "Salah."
       },
       {
-        "kana": "1月1日",
-        "rom": "ichi-gatsu tsuitachi",
-        "arti": "1 Januari",
-        "alasan": "Tepat sekali. Dinyatakan sebagai hari libur tutup toko (休業)."
+        "kana": "１８:００",
+        "rom": "18:00",
+        "arti": "pukul 18:00 (6 sore)",
+        "alasan": "Tepat sekali."
       },
       {
-        "kana": "1月4日",
-        "rom": "ichi-gatsu yokka",
-        "arti": "4 Januari",
-        "alasan": "Toko sudah kembali beroperasi normal."
+        "kana": "１９:００",
+        "rom": "19:00",
+        "arti": "pukul 19:00",
+        "alasan": "Salah."
       }
-    ],
-    "kunci_id": "1月1日",
-    "salah": "Pilihan tanggal lain toko masih tetap beroperasi buka.",
-    "opt_note": [
-      "(12/31) 31 des",
-      "(1/1) 1 jan (libur)",
-      "(1/4) 4 jan"
-    ],
-    "sec_no": 10
-  },
-  {
-    "no": 55,
-    "title": "Siapa saja yang boleh ikut serta dalam tarian festival tersebut?",
-    "subTitle": "Dare ga dansu ni sanka dekimasu ka.",
-    "img": "",
-    "audio": "",
-    "options": [
-      {
-        "text": "誰もダンスに参加できます",
-        "img": ""
-      },
-      {
-        "text": "子どもだけ参加できます",
-        "img": ""
-      },
-      {
-        "text": "大人だけ参加できます",
-        "img": ""
-      }
-    ],
-    "answer": 0,
-    "score": "0/4",
-    "section": "SESI 4 : DOKKAI",
-    "trans": "Siapa saja / semua orang boleh ikut serta dalam tarian tersebut (誰もダンスに参加できます).",
-    "trans_rom": "Dare demo dansu ni sanka dekimasu.",
-    "mnn": "Dokkai",
-    "analisis": "[JFT Dokkai - Syarat Peserta Kegiatan (参加資格)] Pengumuman festival menegaskan bahwa acara tari terbuka gratis untuk umum dan siapapun tanpa batasan usia boleh berpartisipasi (誰も参加できます / どなたでも参加できます).",
-    "opt_detail": [
-      {
-        "kana": "誰もダンスに参加できます",
-        "rom": "dare demo dansu ni sanka dekimasu",
-        "arti": "siapa saja boleh ikut menari",
-        "alasan": "Tepat sekali. Acara terbuka untuk semua kalangan masyarakat."
-      },
-      {
-        "kana": "子どもだけ参加できます",
-        "rom": "kodomo dake",
-        "arti": "hanya anak-anak saja",
-        "alasan": "Tidak ada pembatasan hanya untuk anak-anak."
-      },
-      {
-        "kana": "大人だけ参加できます",
-        "rom": "otona dake",
-        "arti": "hanya orang dewasa saja",
-        "alasan": "Tidak ada pembatasan khusus dewasa."
-      }
-    ],
-    "kunci_id": "誰もダンスに参加できます",
-    "salah": "Pilihan lain membatasi peserta secara tidak benar.",
-    "opt_note": [
-      "(dare demo) siapa saja",
-      "(kodomo dake) hanya anak",
-      "(otona dake) hanya dewasa"
-    ],
-    "sec_no": 11
-  },
-  {
-    "no": 56,
-    "title": "Mengapa tarian tradisional tersebut diadakan?",
-    "subTitle": "Naze sono dansu wa okonawaremasu ka.",
-    "img": "",
-    "audio": "",
-    "options": [
-      {
-        "text": "病気にならずに健康でいられるように",
-        "img": ""
-      },
-      {
-        "text": "新しい年を祝うために",
-        "img": ""
-      },
-      {
-        "text": "友達を作るために",
-        "img": ""
-      }
-    ],
-    "answer": 0,
-    "score": "0/4",
-    "section": "SESI 4 : DOKKAI",
-    "trans": "Tarian tersebut diadakan dengan doa agar masyarakat terhindar dari penyakit dan senantiasa sehat (病気にならずに健康でいられるように).",
-    "trans_rom": "Byouki ni narazu ni kenkou de irareru you ni.",
-    "mnn": "Dokkai",
-    "analisis": "[JFT Dokkai - Tujuan Festival Budaya (~ように)] Teks sejarah festival menjelaskan makna doa tarian tersebut diselenggarakan, yaitu memohon agar terbebas dari wabah penyakit dan selalu diberikan kesehatan (病気にならずに健康でいられるように).",
-    "opt_detail": [
-      {
-        "kana": "病気にならずに健康でいられるように",
-        "rom": "byouki ni narazu ni kenkou de",
-        "arti": "agar tetap sehat tanpa terkena sakit",
-        "alasan": "Tepat sekali. Filosofi dan tujuan ritual tarian yang tertulis pada teks."
-      },
-      {
-        "kana": "新しい年を祝うために",
-        "rom": "atarashii toshi o iwau tame ni",
-        "arti": "untuk merayakan tahun baru",
-        "alasan": "Bukan festival perayaan tahun baru."
-      },
-      {
-        "kana": "友達を作るために",
-        "rom": "tomodachi o tsukuru tame ni",
-        "arti": "untuk mencari teman",
-        "alasan": "Bukan tujuan utama tradisi leluhur tersebut."
-      }
-    ],
-    "kunci_id": "病気にならずに健康でいられるように",
-    "salah": "Pilihan alasan lain tidak sesuai dengan teks narasi festival.",
-    "opt_note": [
-      "(kenkou de irareru you ni) agar sehat",
-      "(iwau) merayakan",
-      "(tomodachi) mencari teman"
-    ],
-    "sec_no": 12
-  },
-  {
-    "no": 57,
-    "title": "Kereta tersebut akan berhenti di stasiun mana? (電車はどこに止まりますか？)",
-    "subTitle": "Densha wa doko ni tomarimasu ka.",
-    "img": "",
-    "audio": "",
-    "options": [
-      {
-        "text": "さくら 駅",
-        "img": ""
-      },
-      {
-        "text": "はな 駅",
-        "img": ""
-      },
-      {
-        "text": "みみ 駅",
-        "img": ""
-      }
-    ],
-    "answer": 0,
-    "score": "0/4",
-    "section": "SESI 4 : DOKKAI",
-    "trans": "Kereta akan berhenti di Stasiun Sakura (さくら駅 / さくらえき).",
-    "trans_rom": "Densha wa Sakura-eki ni tomarimasu.",
-    "mnn": "Dokkai",
-    "analisis": "[JFT Dokkai - Pemberhentian Stasiun Kereta (停車駅)] Informasi rute perjalanan menyebutkan stasiun pemberhentian berikutnya adalah Stasiun Sakura (さくら駅 - Sakura-eki).",
-    "opt_detail": [
-      {
-        "kana": "さくら 駅 [ さくらえき ]",
-        "rom": "Sakura-eki",
-        "arti": "Stasiun Sakura",
-        "alasan": "Tepat sekali. Nama stasiun pemberhentian yang tertera pada panduan rute."
-      },
-      {
-        "kana": "はな 駅",
-        "rom": "Hana-eki",
-        "arti": "Stasiun Hana",
-        "alasan": "Bukan stasiun pemberhentian yang diumumkan."
-      },
-      {
-        "kana": "みみ 駅",
-        "rom": "Mimi-eki",
-        "arti": "Stasiun Mimi",
-        "alasan": "Salah nama stasiun."
-      }
-    ],
-    "kunci_id": "さくら 駅",
-    "salah": "Pilihan nama stasiun lain tidak cocok dengan rute kereta.",
-    "opt_note": [
-      "(Sakura-eki) stasiun sakura",
-      "(Hana-eki) stasiun hana",
-      "(Mimi-eki) stasiun mimi"
-    ],
-    "sec_no": 13
-  },
-  {
-    "no": 58,
-    "title": "Kereta nomor berapa yang akan tiba? (何番の電車が到着しますか？)",
-    "subTitle": "Nan-ban no densha ga touchaku shimasu ka.",
-    "img": "",
-    "audio": "",
-    "options": [
-      {
-        "text": "5",
-        "img": ""
-      },
-      {
-        "text": "7",
-        "img": ""
-      },
-      {
-        "text": "6",
-        "img": ""
-      }
-    ],
-    "answer": 1,
-    "score": "0/4",
-    "section": "SESI 4 : DOKKAI",
-    "trans": "Kereta yang akan tiba di peron adalah kereta nomor 7 (7番の電車).",
-    "trans_rom": "7-ban no densha ga touchaku shimasu.",
-    "mnn": "Dokkai",
-    "analisis": "[JFT Dokkai - Nomor Kereta yang Tiba (到着する電車)] Pada teks display informasi stasiun, kereta yang segera masuk dan tiba (到着 - touchaku) adalah kereta nomor 7 (7番 - nana-ban).",
-    "opt_detail": [
-      {
-        "kana": "5",
-        "rom": "go",
-        "arti": "nomor 5",
-        "alasan": "Bukan nomor kereta yang tiba."
-      },
-      {
-        "kana": "7",
-        "rom": "nana",
-        "arti": "nomor 7",
-        "alasan": "Tepat sekali. Angka nomor kedatangan kereta yang tercantum pada display."
-      },
-      {
-        "kana": "6",
-        "rom": "roku",
-        "arti": "nomor 6",
-        "alasan": "Salah nomor kereta."
-      }
-    ],
-    "kunci_id": "7",
-    "salah": "Pilihan angka lain salah membaca papan kedatangan kereta.",
-    "opt_note": [
-      "(5) nomor 5",
-      "(7) nomor 7",
-      "(6) nomor 6"
-    ],
-    "sec_no": 14
-  },
-  {
-    "no": 59,
-    "title": "Kapan jadwal toko libur beroperasi?",
-    "subTitle": "Teikyuubi wa itsu desu ka.",
-    "img": "",
-    "audio": "",
-    "options": [
-      {
-        "text": "LIAT BLOK 🔴 PADA TABEL YA.",
-        "img": ""
-      },
-      {
-        "text": "Senin dan Kamis",
-        "img": ""
-      },
-      {
-        "text": "Setiap hari Minggu",
-        "img": ""
-      }
-    ],
-    "answer": 0,
-    "score": "0/4",
-    "section": "SESI 4 : DOKKAI",
-    "trans": "Jadwal libur toko ditandai dengan blok lingkaran merah (🔴) pada tabel kalender kerja.",
-    "trans_rom": "Karenda no aka-maru ga teikyuubi desu.",
-    "mnn": "Dokkai",
-    "analisis": "[JFT Dokkai - Membaca Simbol Tabel Kalender Kerja (定休日)] Legenda tabel kalender toko memberikan keterangan bahwa hari libur operasional (定休日 / ていきゅうび) ditandai dengan tanda blok merah 🔴.",
-    "opt_detail": [
-      {
-        "kana": "LIAT BLOK 🔴 PADA TABEL YA.",
-        "rom": "aka-maru o mite kudasai",
-        "arti": "lihat blok merah 🔴 pada tabel",
-        "alasan": "Tepat sekali. Simbol penanda resmi hari libur toko pada kalender."
-      },
-      {
-        "kana": "Senin dan Kamis",
-        "rom": "getsuyoubi to mokuyoubi",
-        "arti": "Senin & Kamis",
-        "alasan": "Bukan hari libur tetap toko."
-      },
-      {
-        "kana": "Setiap hari Minggu",
-        "rom": "nichiyoubi",
-        "arti": "setiap hari Minggu",
-        "alasan": "Toko tetap buka pada hari Minggu."
-      }
-    ],
-    "kunci_id": "LIAT BLOK 🔴 PADA TABEL YA.",
-    "salah": "Pilihan lain tidak sesuai dengan simbol keterangan tabel.",
-    "opt_note": [
-      "(blok merah) tanda libur",
-      "(senin kamis) hari biasa",
-      "(minggu) buka"
-    ],
-    "sec_no": 15
+    ]
   }
 ]
