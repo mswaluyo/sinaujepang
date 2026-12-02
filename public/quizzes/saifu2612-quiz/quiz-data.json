@@ -1836,7 +1836,7 @@
     "options": [
       {
         "text": "A. 日曜日 午後12時",
-        "is_correct": true
+        "is_correct": false
       },
       {
         "text": "B. 日曜日 正午12時",
@@ -1844,31 +1844,31 @@
       },
       {
         "text": "C. 日曜日 午前12時",
-        "is_correct": false
+        "is_correct": true
       }
     ],
-    "answer": 0,
-    "kunci_id": "A. 日曜日 午後12時",
+    "answer": 2,
+    "kunci_id": "C. 日曜日 午前12時",
     "mnn": "Choukai",
-    "explanation": "Pengiriman dijadwalkan pada hari Minggu pagi/siang (日曜日の午前).",
+    "explanation": "Dalam audio c7-8.mp3 disebutkan pengiriman dilakukan pada Minggu pagi/gozen (日曜日の午前に お届けします), sehingga pilihan yang memuat 午前 adalah C (日曜日 午前12時).",
     "opt_detail": [
       {
         "kana": "A. 日曜日 午後12時",
         "rom": "nichiyoubi gogo juuniji",
-        "arti": "Minggu 12:00 siang",
-        "alasan": "Tepat sekali."
+        "arti": "Minggu siang/sore (午後)",
+        "alasan": "Salah. Audio menyebut 午前 (gozen), bukan 午後 (gogo)."
       },
       {
         "kana": "B. 日曜日 正午12時",
         "rom": "nichiyoubi shougo juuniji",
-        "arti": "Minggu tepat tengah hari 12:00",
+        "arti": "Minggu tepat tengah hari",
         "alasan": "Salah."
       },
       {
         "kana": "C. 日曜日 午前12時",
         "rom": "nichiyoubi gozen juuniji",
-        "arti": "Minggu 12:00 malam",
-        "alasan": "Salah."
+        "arti": "Minggu pagi (午前)",
+        "alasan": "Tepat sekali. Sesuai audio 日曜日の午前に お届けします (Minggu gozen)."
       }
     ]
   },
