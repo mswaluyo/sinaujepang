@@ -2275,23 +2275,23 @@
     "analisis": "Dalam teks disebutkan masakan/menu yang dipesan dan disukai.",
     "options": [
       {
-        "text": "豚",
+        "text": "豚（ぶた）",
         "is_correct": false,
         "img": "assets/s4_img_11.jpg"
       },
       {
-        "text": "TAMAGO",
+        "text": "卵（たまご）",
         "is_correct": false,
         "img": "assets/s4_img_10.jpg"
       },
       {
-        "text": "SAKANA",
+        "text": "魚（さかな）",
         "is_correct": true,
         "img": "assets/s4_img_9.jpg"
       }
     ],
     "answer": 2,
-    "kunci_id": "SAKANA",
+    "kunci_id": "魚（さかな）",
     "mnn": "Dokkai",
     "explanation": "Sashimi (さしみ) berbahan dasar ikan (SAKANA).",
     "opt_detail": [
