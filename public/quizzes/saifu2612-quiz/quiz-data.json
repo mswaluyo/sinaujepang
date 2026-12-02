@@ -2272,11 +2272,11 @@
     "title": "よく みんなが 注文するのは さしみ定食です。一番 好きな 料理は うどんで、美味しい 定食なら、牛ラーメンです。",
     "trans_rom": "Yoku minna ga chuumon suru no wa sashimi teishoku desu. Ichiban suki na ryouri wa udon de, oishii teishoku nara, gyuu raamen desu.",
     "trans": "Yang sering dipesan semua orang adalah paket sashimi. Masakan yang paling disukai adalah udon, dan kalau paket yang enak adalah ramen daging sapi.",
-    "analisis": "Dalam teks disebutkan masakan/menu yang dipesan dan disukai.",
+    "analisis": "Dalam teks tertulis: 美味しい定食なら、牛ラーメンです (Kalau menu paket yang enak adalah ramen daging). Gambar A menampilkan ramen daging.",
     "options": [
       {
         "text": "豚（ぶた）",
-        "is_correct": false,
+        "is_correct": true,
         "img": "assets/s4_img_11.jpg"
       },
       {
@@ -2286,32 +2286,32 @@
       },
       {
         "text": "魚（さかな）",
-        "is_correct": true,
+        "is_correct": false,
         "img": "assets/s4_img_9.jpg"
       }
     ],
-    "answer": 2,
-    "kunci_id": "魚（さかな）",
+    "answer": 0,
+    "kunci_id": "豚（ぶた）",
     "mnn": "Dokkai",
-    "explanation": "Sashimi (さしみ) berbahan dasar ikan (SAKANA).",
+    "explanation": "Menu yang enak (美味しい定食) adalah ramen daging (牛ラーメン), yang ditunjukkan pada gambar A (豚).",
     "opt_detail": [
       {
         "kana": "豚 [ ぶた ]",
-        "rom": "buta",
-        "arti": "daging babi",
-        "alasan": "Salah."
+        "rom": "buta (daging / ramen daging)",
+        "arti": "daging (ramen daging pada gambar A)",
+        "alasan": "Tepat sekali. Sesuai kalimat 美味しい定食なら、牛ラーメンです dan kunci pada gambar A."
       },
       {
-        "kana": "TAMAGO [ 卵 ]",
+        "kana": "卵 [ たまご ]",
         "rom": "tamago",
         "arti": "telur",
         "alasan": "Salah."
       },
       {
-        "kana": "SAKANA [ 魚 ]",
+        "kana": "魚 [ さかな ]",
         "rom": "sakana",
-        "arti": "ikan (sashimi)",
-        "alasan": "Tepat sekali."
+        "arti": "ikan / sashimi",
+        "alasan": "Salah. Sashimi adalah menu yang sering dipesan (よくみんなが注文する), bukan yang ditanyakan sebagai menu yang enak."
       }
     ]
   },
