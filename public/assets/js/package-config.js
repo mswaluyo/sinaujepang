@@ -1,6 +1,6 @@
 window.PAKET_CONFIG = {
   "totalPaket": 33,
-  "totalSoal": 1522,
+  "totalSoal": 1523,
   "kategori": [
     {
       "nama": "DESEMBER JANUARI",
@@ -10,7 +10,7 @@ window.PAKET_CONFIG = {
         {
           "nama": "JITENSHA 2612",
           "slug": "jitensha2612-quiz",
-          "total": 50,
+          "total": 51,
           "ikon": "J",
           "soalTambahan": {
             "nama": "Soal Tambahan",

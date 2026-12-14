@@ -727,6 +727,36 @@
   },
   {
     "no": 14,
+    "sec_no": 14,
+    "section": "SESI 1 : MOJIGOI",
+    "image": "assets/q14_sesi1.png",
+    "audio": "",
+    "title": "",
+    "question": "Pilih jawaban yang sesuai dengan gambar.",
+    "trans": "Pilih jawaban yang sesuai dengan gambar.",
+    "trans_rom": "-",
+    "analisis": "Soal gambar tambahan dari Sesi 1 (1 poin).",
+    "options": [
+      {
+        "text": "Opsi 1",
+        "is_correct": true
+      },
+      {
+        "text": "Opsi 2",
+        "is_correct": false
+      },
+      {
+        "text": "Opsi 3",
+        "is_correct": false
+      }
+    ],
+    "answer": 0,
+    "opt_detail": [],
+    "kunci_id": "Opsi 1",
+    "img": ""
+  },
+  {
+    "no": 15,
     "section": "SESI 2 : HYOUGEN",
     "title": "A :この料理はなんの料理ですか\nB :バナナの＿＿＿",
     "img": "",
@@ -781,7 +811,7 @@
     "sec_no": 1
   },
   {
-    "no": 15,
+    "no": 16,
     "section": "SESI 2 : HYOUGEN",
     "title": "昨日のイベントはあまり。。。",
     "img": "",
@@ -836,7 +866,7 @@
     "sec_no": 2
   },
   {
-    "no": 16,
+    "no": 17,
     "section": "SESI 2 : HYOUGEN",
     "title": "A: 金曜日の午後___________銀行にいきたいんですか\nB: そうですか、はい大丈夫です",
     "img": "",
@@ -891,7 +921,7 @@
     "sec_no": 3
   },
   {
-    "no": 17,
+    "no": 18,
     "section": "SESI 2 : HYOUGEN",
     "title": "車が。。。から、道がこんでいます。",
     "img": "assets/2_img_8.jpg",
@@ -946,7 +976,7 @@
     "sec_no": 4
   },
   {
-    "no": 18,
+    "no": 19,
     "section": "SESI 2 : HYOUGEN",
     "title": "A：めりさん、いべんとのよていがかわったことをしっていますか？\nB：へえ、かわったんですか？ーーしりませんでした。\nA：じゃあ、よていのほかのひとに。。。ために。\nこのメッセージをつたえてください。\nB：はい、わかりました。",
     "img": "",
@@ -1001,7 +1031,7 @@
     "sec_no": 5
   },
   {
-    "no": 19,
+    "no": 20,
     "section": "SESI 2 : HYOUGEN",
     "title": ". A: ネットを見て、びっくりしました\nB: どうしたんですか\nA: 私の国の有名なサッカー先週が\n日本人の歌手と___________\nA: すごいですね\nB: 好きな歌手ですから、嬉いいです",
     "img": "",
@@ -1056,7 +1086,7 @@
     "sec_no": 6
   },
   {
-    "no": 20,
+    "no": 21,
     "section": "SESI 2 : HYOUGEN",
     "title": "A : すみません、ここは。。。？\nB : とうきょうです。",
     "img": "",
@@ -1111,7 +1141,7 @@
     "sec_no": 7
   },
   {
-    "no": 21,
+    "no": 22,
     "section": "SESI 2 : HYOUGEN",
     "title": "あ：なにをちゅうもんしたのですか？\nえ：ジュース　。。。",
     "img": "",
@@ -1166,7 +1196,7 @@
     "sec_no": 8
   },
   {
-    "no": 22,
+    "no": 23,
     "section": "SESI 2 : HYOUGEN",
     "title": "A : 山田さんは趣味は何ですか？\nB : どくしょです、。。。れきしのほんがすきです\nA：ええ、すごいですね。",
     "img": "",
@@ -1221,7 +1251,7 @@
     "sec_no": 9
   },
   {
-    "no": 23,
+    "no": 24,
     "section": "SESI 2 : HYOUGEN",
     "title": "あ：これから、。。。？\nえ：これからいっしょにいきましょう",
     "img": "",
@@ -1276,7 +1306,7 @@
     "sec_no": 10
   },
   {
-    "no": 24,
+    "no": 25,
     "section": "SESI 2 : HYOUGEN",
     "title": "Lupa soal bunpou.",
     "img": "",
@@ -1309,7 +1339,7 @@
     "sec_no": 11
   },
   {
-    "no": 25,
+    "no": 26,
     "section": "SESI 2 : HYOUGEN",
     "title": "あ。さいふ が ありません、コンビ二  に いるとき あとに。\nB。。。。。",
     "img": "",
@@ -1364,7 +1394,7 @@
     "sec_no": 12
   },
   {
-    "no": 26,
+    "no": 27,
     "section": "SESI 3 : CHOUKAI",
     "title": "男: 休みの日は いつも 何を していますか。\n女: 私は 掃除を したり、プールで 泳いだり しています。あなたは？\n男: 私は 友達と よく サッカーを します。\n\n【質問】男の人は 休みの日に 何を しますか。",
     "img": "",
@@ -1424,7 +1454,7 @@
     "image": null
   },
   {
-    "no": 27,
+    "no": 28,
     "sec_no": 2,
     "section": "SESI 3 : CHOUKAI",
     "img": "assets/g3_img_25.png",
@@ -1477,7 +1507,7 @@
     "mnn": "Choukai"
   },
   {
-    "no": 28,
+    "no": 29,
     "section": "SESI 3 : CHOUKAI",
     "title": "女: 沖縄の 旅行は どうでしたか。\n男: とても 楽しかったです。きれいな 海で ダイビングを しました。\n女: いいですね。\n\n【質問】男の人は 沖縄で 何を しましたか。",
     "img": "",
@@ -1537,7 +1567,7 @@
     "image": null
   },
   {
-    "no": 29,
+    "no": 30,
     "section": "SESI 3 : CHOUKAI",
     "title": "女: すみません、大人 1枚 お願いします。\n係員: はい、250円です。\n女: はい、どうぞ。\n\n【質問】チケットは いくらですか。",
     "img": "",
@@ -1597,7 +1627,7 @@
     "image": null
   },
   {
-    "no": 30,
+    "no": 31,
     "section": "SESI 3 : CHOUKAI",
     "title": "男: すみません、日本語の 会話教室は 何曜日ですか。\n女: 毎週 土曜日ですよ。\n男: 土曜日ですね。ありがとうございます。\n\n【質問】会話教室は 何曜日ですか。",
     "img": "",
@@ -1657,7 +1687,7 @@
     "image": null
   },
   {
-    "no": 31,
+    "no": 32,
     "section": "SESI 3 : CHOUKAI",
     "title": "女: 古い 冷蔵庫を 捨てる前に、何を すれば いいですか。\n男: まず、コンセントを 抜いてください。\n\n【質問】男の人は 古い冷蔵庫について 何を しなければ なりませんか。",
     "img": "",
@@ -1717,7 +1747,7 @@
     "image": null
   },
   {
-    "no": 32,
+    "no": 33,
     "section": "SESI 3 : CHOUKAI",
     "title": "女: 洗った お皿は どこに 置きますか。\n男: コップの 隣に 置いてください。\n\n【質問】お皿は どこに 置きますか。",
     "img": "",
@@ -1766,7 +1796,7 @@
     "image": null
   },
   {
-    "no": 33,
+    "no": 34,
     "section": "SESI 3 : CHOUKAI",
     "title": "女: お箸は どこに 入れますか。\n男: その 木の箱の 中に 入れてください。\n\n【質問】お箸は どこに 置きますか。",
     "img": "",
@@ -1826,7 +1856,7 @@
     "image": null
   },
   {
-    "no": 34,
+    "no": 35,
     "section": "SESI 3 : CHOUKAI",
     "title": "患者: 先生、果物を 食べても いいですか。\n医師: そうですね。バナナなら 食べても いいですよ。\n\n【質問】どの果物を 食べても いいですか。",
     "img": "",
@@ -1886,7 +1916,7 @@
     "image": null
   },
   {
-    "no": 35,
+    "no": 36,
     "section": "SESI 3 : CHOUKAI",
     "title": "医師: 朝は 白い薬を 1つと 赤い薬を 2つ 飲んでください。\n患者: はい、白が 1つと 赤が 2つですね。\n\n【質問】朝は どの薬を 飲みますか。",
     "img": "",
@@ -1946,7 +1976,7 @@
     "image": null
   },
   {
-    "no": 36,
+    "no": 37,
     "section": "SESI 3 : CHOUKAI",
     "title": "上司: みなさん、10時に 受付の 前に 集まってください。\n\n【質問】10時に 何を しますか。",
     "img": "",
@@ -2006,7 +2036,7 @@
     "image": null
   },
   {
-    "no": 37,
+    "no": 38,
     "section": "SESI 3 : CHOUKAI",
     "title": "上司: お弁当は 食堂で 食べてください。\n\n【質問】お弁当は どこで 食べますか。",
     "img": "",
@@ -2066,7 +2096,7 @@
     "image": null
   },
   {
-    "no": 38,
+    "no": 39,
     "section": "SESI 4 : DOKKAI",
     "title": "ADA GAMBAR PESAN.おたんじょうびおめでとう......。SEDANG MELAKUKAN APA?",
     "img": "",
@@ -2121,7 +2151,7 @@
     "sec_no": 1
   },
   {
-    "no": 39,
+    "no": 40,
     "section": "SESI 4 : DOKKAI",
     "title": "Gambar sedang pesta",
     "img": "",
@@ -2154,7 +2184,7 @@
     "sec_no": 2
   },
   {
-    "no": 40,
+    "no": 41,
     "section": "SESI 4 : DOKKAI",
     "title": "ADA GAMBA EMAIL DARI SI(A) UNTUK SI (B)\nMEMBERITAU SOAL APA?",
     "img": "",
@@ -2209,7 +2239,7 @@
     "sec_no": 3
   },
   {
-    "no": 41,
+    "no": 42,
     "section": "SESI 4 : DOKKAI",
     "title": "MASIH EMAIL SI A&B\nSI(B) DISURUH PERGI KEMANA?",
     "img": "",
@@ -2264,7 +2294,7 @@
     "sec_no": 4
   },
   {
-    "no": 42,
+    "no": 43,
     "section": "SESI 4 : DOKKAI",
     "title": "Ada dokkai tentang apa yg dilakukan di WAIWAI CAFE",
     "img": "",
@@ -2319,7 +2349,7 @@
     "sec_no": 5
   },
   {
-    "no": 43,
+    "no": 44,
     "section": "SESI 4 : DOKKAI",
     "title": "ORANG YG PERTAMA DATANG JAM BERAPA?",
     "img": "",
@@ -2374,7 +2404,7 @@
     "sec_no": 6
   },
   {
-    "no": 44,
+    "no": 45,
     "section": "SESI 4 : DOKKAI",
     "title": "PERCAKAPAN TENTANG CUSTOMER DAN PENJAGA MALL\nYANG JUAL TAS (バッグ) LANTAI BERAPA?",
     "img": "",
@@ -2429,7 +2459,7 @@
     "sec_no": 7
   },
   {
-    "no": 45,
+    "no": 46,
     "section": "SESI 4 : DOKKAI",
     "title": "MASIH SOAL PERCAKAPAN DI MALL.\nLANTAI 3F SAMPAI JAM BERAPA?",
     "img": "",
@@ -2484,7 +2514,7 @@
     "sec_no": 8
   },
   {
-    "no": 46,
+    "no": 47,
     "section": "SESI 4 : DOKKAI",
     "title": "PAMFLET ARAHAN BENCANA ALAM（地震を時）\nPERSIAPAN BUAH-BUAHAN UNTUKBERAPA LAMA",
     "img": "",
@@ -2539,7 +2569,7 @@
     "sec_no": 9
   },
   {
-    "no": 47,
+    "no": 48,
     "section": "SESI 4 : DOKKAI",
     "title": "KETIKA JINSHIN APA YG HARUS DILAKUKAN DILAKUKAN JIKA TINGGAL DEKAT UMI.",
     "img": "",
@@ -2572,7 +2602,7 @@
     "sec_no": 10
   },
   {
-    "no": 48,
+    "no": 49,
     "section": "SESI 4 : DOKKAI",
     "title": "PERCAKAPAN TENTANG (SOUJIKI) VACUM CLEANER DAPAT RECOMEN DARI TEMAN.\nKENAPA BELI VACUM CLEANER?",
     "img": "",
@@ -2627,7 +2657,7 @@
     "sec_no": 11
   },
   {
-    "no": 49,
+    "no": 50,
     "section": "SESI 4 : DOKKAI",
     "title": "APA YANG DIA SESALI SETELAH MEMBELI VACUM CLEANER ITU?",
     "img": "",
@@ -2682,7 +2712,7 @@
     "sec_no": 12
   },
   {
-    "no": 50,
+    "no": 51,
     "section": "SESI 4 : DOKKAI",
     "title": "MASIH TENTANG PAMFLET BENCANA ALAM.\nSAAT GEMPA HARUS BAWA APA?",
     "img": "",
