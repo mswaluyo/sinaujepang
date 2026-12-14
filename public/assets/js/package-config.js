@@ -1,23 +1,12 @@
 window.PAKET_CONFIG = {
   "totalPaket": 33,
-  "totalSoal": 1517,
+  "totalSoal": 1521,
   "kategori": [
     {
       "nama": "DESEMBER JANUARI",
       "warna": "amber",
       "badgeGradien": "from-amber-500 to-orange-600",
       "paket": [
-        {
-          "nama": "SAIFU 2612",
-          "slug": "saifu2612-quiz",
-          "total": 48,
-          "ikon": "S",
-          "soalTambahan": {
-            "nama": "Soal Tambahan",
-            "slug": "saifu2612-tambahan-quiz",
-            "total": 2
-          }
-        },
         {
           "nama": "JITENSHA 2612",
           "slug": "jitensha2612-quiz",
@@ -32,19 +21,13 @@ window.PAKET_CONFIG = {
         {
           "nama": "KUDAMONO 2612",
           "slug": "kudamono2612-quiz",
-          "total": 53,
+          "total": 55,
           "ikon": "K",
           "soalTambahan": {
             "nama": "Soal Tambahan",
             "slug": "kudamono2612-tambahan-quiz",
             "total": 9
           }
-        },
-        {
-          "nama": "OKIMASU 2612",
-          "slug": "okimasu2612-quiz",
-          "total": 56,
-          "ikon": "O"
         },
         {
           "nama": "KUROI 2612",
@@ -62,6 +45,23 @@ window.PAKET_CONFIG = {
           "slug": "kutsushita2612-quiz",
           "total": 46,
           "ikon": "K"
+        },
+        {
+          "nama": "OKIMASU 2612",
+          "slug": "okimasu2612-quiz",
+          "total": 56,
+          "ikon": "O"
+        },
+        {
+          "nama": "SAIFU 2612",
+          "slug": "saifu2612-quiz",
+          "total": 48,
+          "ikon": "S",
+          "soalTambahan": {
+            "nama": "Soal Tambahan",
+            "slug": "saifu2612-tambahan-quiz",
+            "total": 2
+          }
         }
       ]
     },
@@ -70,23 +70,6 @@ window.PAKET_CONFIG = {
       "warna": "emerald",
       "badgeGradien": "from-emerald-500 to-teal-600",
       "paket": [
-        {
-          "nama": "ORIMASU 2",
-          "slug": "orimasu2-quiz",
-          "total": 44,
-          "ikon": "O2",
-          "soalTambahan": {
-            "nama": "Soal Tambahan",
-            "slug": "orimasu-tambahan-quiz",
-            "total": 17
-          }
-        },
-        {
-          "nama": "SHIMEMASU 2",
-          "slug": "shimemasu2-quiz",
-          "total": 52,
-          "ikon": "S2"
-        },
         {
           "nama": "GAKUSEI 2",
           "slug": "gakusei2-quiz",
@@ -136,6 +119,23 @@ window.PAKET_CONFIG = {
             "slug": "magarimasu-tambahan-quiz",
             "total": 51
           }
+        },
+        {
+          "nama": "ORIMASU 2",
+          "slug": "orimasu2-quiz",
+          "total": 44,
+          "ikon": "O2",
+          "soalTambahan": {
+            "nama": "Soal Tambahan",
+            "slug": "orimasu-tambahan-quiz",
+            "total": 17
+          }
+        },
+        {
+          "nama": "SHIMEMASU 2",
+          "slug": "shimemasu2-quiz",
+          "total": 52,
+          "ikon": "S2"
         }
       ]
     },
@@ -157,6 +157,12 @@ window.PAKET_CONFIG = {
           "ikon": "H"
         },
         {
+          "nama": "KONPYUUTAA",
+          "slug": "konpyuutaa-quiz",
+          "total": 63,
+          "ikon": "K"
+        },
+        {
           "nama": "MAGARIMASU",
           "slug": "magarimasu-quiz",
           "total": 52,
@@ -167,12 +173,6 @@ window.PAKET_CONFIG = {
           "slug": "tomemasu-quiz",
           "total": 55,
           "ikon": "T"
-        },
-        {
-          "nama": "KONPYUUTAA",
-          "slug": "konpyuutaa-quiz",
-          "total": 63,
-          "ikon": "K"
         }
       ]
     },
