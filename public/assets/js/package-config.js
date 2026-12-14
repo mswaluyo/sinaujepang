@@ -1,6 +1,6 @@
 window.PAKET_CONFIG = {
   "totalPaket": 33,
-  "totalSoal": 1524,
+  "totalSoal": 1525,
   "kategori": [
     {
       "nama": "DESEMBER JANUARI",
@@ -49,7 +49,7 @@ window.PAKET_CONFIG = {
         {
           "nama": "OKIMASU 2612",
           "slug": "okimasu2612-quiz",
-          "total": 56,
+          "total": 57,
           "ikon": "O"
         },
         {

@@ -826,6 +826,36 @@
   },
   {
     "no": 16,
+    "sec_no": 16,
+    "section": "SESI 1 : MOJIGOI",
+    "image": "assets/q16_sesi1.png",
+    "audio": "",
+    "title": "",
+    "question": "Pilih jawaban yang sesuai dengan gambar.",
+    "trans": "Pilih jawaban yang sesuai dengan gambar.",
+    "trans_rom": "-",
+    "analisis": "Soal gambar tambahan dari Sesi 1 (1 poin).",
+    "options": [
+      {
+        "text": "Opsi 1",
+        "is_correct": true
+      },
+      {
+        "text": "Opsi 2",
+        "is_correct": false
+      },
+      {
+        "text": "Opsi 3",
+        "is_correct": false
+      }
+    ],
+    "answer": 0,
+    "opt_detail": [],
+    "kunci_id": "Opsi 1",
+    "img": ""
+  },
+  {
+    "no": 17,
     "section": "SESI 2 : HYOUGEN",
     "title": "A : ペン は どこ に 。。。。。\nB: はこの なか です",
     "img": "",
@@ -880,7 +910,7 @@
     "sec_no": 1
   },
   {
-    "no": 17,
+    "no": 18,
     "section": "SESI 2 : HYOUGEN",
     "title": "A : 今日の試験はどうですか?.. \nB : ::よく。。。。。。ぜんぜんだめでした\nC ：そうですか",
     "img": "",
@@ -935,7 +965,7 @@
     "sec_no": 2
   },
   {
-    "no": 18,
+    "no": 19,
     "section": "SESI 2 : HYOUGEN",
     "title": "A : 明日何時にしますか\nB : 7時はどうですか\nA : ちょっと早いです。8時でもいいですか\nB : ＿＿＿＿",
     "img": "",
@@ -990,7 +1020,7 @@
     "sec_no": 3
   },
   {
-    "no": 19,
+    "no": 20,
     "section": "SESI 2 : HYOUGEN",
     "title": "",
     "img": "assets/2_img_11.jpg",
@@ -1045,7 +1075,7 @@
     "sec_no": 4
   },
   {
-    "no": 20,
+    "no": 21,
     "section": "SESI 2 : HYOUGEN",
     "title": "かた  がいた  とき",
     "img": "",
@@ -1100,7 +1130,7 @@
     "sec_no": 5
   },
   {
-    "no": 21,
+    "no": 22,
     "section": "SESI 2 : HYOUGEN",
     "title": "A : 富士山 の 絵 きれいですね\nB : そうですね、私はとくに富士山の絵。。。。\nA : そうですね",
     "img": "",
@@ -1155,7 +1185,7 @@
     "sec_no": 6
   },
   {
-    "no": 22,
+    "no": 23,
     "section": "SESI 2 : HYOUGEN",
     "title": "社長 に 。。。。。",
     "img": "",
@@ -1210,7 +1240,7 @@
     "sec_no": 7
   },
   {
-    "no": 23,
+    "no": 24,
     "section": "SESI 2 : HYOUGEN",
     "title": "A : タイ語。。。。人はさがしているんですが. おしえていただけませんか.\nB : タイ語ですね。さがしてみます\nA : ありがとうございます.  よろしくお願いします。",
     "img": "",
@@ -1265,7 +1295,7 @@
     "sec_no": 8
   },
   {
-    "no": 24,
+    "no": 25,
     "section": "SESI 2 : HYOUGEN",
     "title": "A : おべんと買って、温かくしてますか\nB : いいえ、。。。。",
     "img": "",
@@ -1320,7 +1350,7 @@
     "sec_no": 9
   },
   {
-    "no": 25,
+    "no": 26,
     "section": "SESI 2 : HYOUGEN",
     "title": "A : すみません、ちょっとてつだってもらいませんか。\nB :__________________。",
     "img": "",
@@ -1386,7 +1416,7 @@
     "sec_no": 10
   },
   {
-    "no": 26,
+    "no": 27,
     "section": "SESI 2 : HYOUGEN",
     "title": "",
     "img": "assets/2_img_10.jpg",
@@ -1441,7 +1471,7 @@
     "sec_no": 11
   },
   {
-    "no": 27,
+    "no": 28,
     "section": "SESI 2 : HYOUGEN",
     "title": "",
     "img": "assets/2_img_9.jpg",
@@ -1496,7 +1526,7 @@
     "sec_no": 12
   },
   {
-    "no": 28,
+    "no": 29,
     "section": "SESI 2 : HYOUGEN",
     "title": "",
     "img": "assets/2_img_8.jpg",
@@ -1551,7 +1581,7 @@
     "sec_no": 13
   },
   {
-    "no": 29,
+    "no": 30,
     "section": "SESI 2 : HYOUGEN",
     "title": "A : ..... あやかです。よろしくね\nB :　やまぐちです。よろしく",
     "img": "",
@@ -1606,7 +1636,7 @@
     "sec_no": 14
   },
   {
-    "no": 30,
+    "no": 31,
     "section": "SESI 2 : HYOUGEN",
     "title": "A : 明日何時にしますか\nB : 7時はどうですか\nA : ちょっと早いです。8時でもいいですか\nB : ＿＿＿＿",
     "img": "",
@@ -1672,7 +1702,7 @@
     "sec_no": 15
   },
   {
-    "no": 31,
+    "no": 32,
     "section": "SESI 2 : HYOUGEN",
     "title": "A: 昨日 から ねつ が あります。。。。。。。今日 は  1 にち 休み たいんですか。\n\nB：わかりました。お大事に(おだいじに)",
     "img": "",
@@ -1727,7 +1757,7 @@
     "sec_no": 16
   },
   {
-    "no": 32,
+    "no": 33,
     "section": "SESI 3 : CHOUKAI",
     "title": "TENTANG HOBII TANAKA APA? \n\nあなたの趣味は何ですか..",
     "img": "",
@@ -1771,7 +1801,7 @@
     "sec_no": 1
   },
   {
-    "no": 33,
+    "no": 34,
     "section": "SESI 3 : CHOUKAI",
     "title": "TENTANG BULAN  APA YG PALING DINGIN ? \nDi percakapan ada bulan 12 sangat panas, bulan 1 dan 2 sangat dingin.. NAH NANTI JWBNYA ADA DIGAMBAR BULAN APA?",
     "img": "",
@@ -1826,7 +1856,7 @@
     "sec_no": 2
   },
   {
-    "no": 34,
+    "no": 35,
     "section": "SESI 3 : CHOUKAI",
     "title": "PERCAKAPAN BAIKNYA MEMBERI HADIAH APA SAMA NADA? , jawabannya gambar.",
     "img": "",
@@ -1881,7 +1911,7 @@
     "sec_no": 3
   },
   {
-    "no": 35,
+    "no": 36,
     "section": "SESI 3 : CHOUKAI",
     "title": "MEMBELI JAS YANG MANA?  👔",
     "img": "",
@@ -1936,7 +1966,7 @@
     "sec_no": 4
   },
   {
-    "no": 36,
+    "no": 37,
     "section": "SESI 3 : CHOUKAI",
     "title": "PERCAKAPAN TENTANG  PELAYANAN TOKO DANおきやくさん, bertanya harga obat berpa?",
     "img": "",
@@ -1991,7 +2021,7 @@
     "sec_no": 5
   },
   {
-    "no": 37,
+    "no": 38,
     "section": "SESI 3 : CHOUKAI",
     "title": "NAIK BUS YG MANA DAN JAWABANYA ADA KANJI APA?",
     "img": "",
@@ -2035,7 +2065,7 @@
     "sec_no": 6
   },
   {
-    "no": 38,
+    "no": 39,
     "section": "SESI 3 : CHOUKAI",
     "title": "JADWAL BELAJAR BAHASA JEPANG JAM BERAPA WAK?",
     "img": "",
@@ -2090,7 +2120,7 @@
     "sec_no": 7
   },
   {
-    "no": 39,
+    "no": 40,
     "section": "SESI 3 : CHOUKAI",
     "title": "JADWAL BELAJAR KAIWA DILANTAI BERPA",
     "img": "",
@@ -2145,7 +2175,7 @@
     "sec_no": 8
   },
   {
-    "no": 40,
+    "no": 41,
     "section": "SESI 3 : CHOUKAI",
     "title": "MEMBUANG SAMPAH DIMANA YAH ( isinya gambar)",
     "img": "",
@@ -2200,7 +2230,7 @@
     "sec_no": 9
   },
   {
-    "no": 41,
+    "no": 42,
     "section": "SESI 3 : CHOUKAI",
     "title": "MSH TENTANG SOAL DIATAS..ACARA KERJA BAKTI SAMPAH SAMPAI JAM BERPA( nanti dengerin lagi aja)",
     "img": "",
@@ -2255,7 +2285,7 @@
     "sec_no": 10
   },
   {
-    "no": 42,
+    "no": 43,
     "section": "SESI 3 : CHOUKAI",
     "title": "TENTANG SUHU AC BERPA YG DIPENCET.",
     "img": "",
@@ -2310,7 +2340,7 @@
     "sec_no": 11
   },
   {
-    "no": 43,
+    "no": 44,
     "section": "SESI 3 : CHOUKAI",
     "title": "SUHU AC YG DIPENCET TOMBOL KOTAK WARNA APA?",
     "img": "",
@@ -2365,7 +2395,7 @@
     "sec_no": 12
   },
   {
-    "no": 44,
+    "no": 45,
     "section": "SESI 3 : CHOUKAI",
     "title": "TENTANG MINUMAN YANG DIBELI UKURAN APA DAN HARGA NYA BERPA?",
     "img": "",
@@ -2420,7 +2450,7 @@
     "sec_no": 13
   },
   {
-    "no": 45,
+    "no": 46,
     "section": "SESI 4 : DOKKAI",
     "title": "あなたの趣味は何ですか",
     "img": "",
@@ -2475,7 +2505,7 @@
     "sec_no": 1
   },
   {
-    "no": 46,
+    "no": 47,
     "section": "SESI 4 : DOKKAI",
     "title": "PEKERJAAN DILAKUKAN OLEH SIAPA",
     "img": "",
@@ -2530,7 +2560,7 @@
     "sec_no": 2
   },
   {
-    "no": 47,
+    "no": 48,
     "section": "SESI 4 : DOKKAI",
     "title": "MELAKUKAN APA 😭😭",
     "img": "",
@@ -2585,7 +2615,7 @@
     "sec_no": 3
   },
   {
-    "no": 48,
+    "no": 49,
     "section": "SESI 4 : DOKKAI",
     "title": "SETELAH KELAS MELAKUKAN APA??",
     "img": "",
@@ -2618,7 +2648,7 @@
     "sec_no": 4
   },
   {
-    "no": 49,
+    "no": 50,
     "section": "SESI 4 : DOKKAI",
     "title": "JAWABAN YG BENAR ADALAH.",
     "img": "",
@@ -2651,7 +2681,7 @@
     "sec_no": 5
   },
   {
-    "no": 50,
+    "no": 51,
     "section": "SESI 4 : DOKKAI",
     "title": "たなかさんはホアさんになにを れんらくしますか?。",
     "img": "",
@@ -2684,7 +2714,7 @@
     "sec_no": 6
   },
   {
-    "no": 51,
+    "no": 52,
     "section": "SESI 4 : DOKKAI",
     "title": "Percakapan tentang tanaka dan dan haosan tentang apa. \nJawabannya gambar wak.",
     "img": "",
@@ -2739,7 +2769,7 @@
     "sec_no": 7
   },
   {
-    "no": 52,
+    "no": 53,
     "section": "SESI 4 : DOKKAI",
     "title": "Keretanya kenapa?  おくれて perubahan bentuk て",
     "img": "",
@@ -2772,7 +2802,7 @@
     "sec_no": 8
   },
   {
-    "no": 53,
+    "no": 54,
     "section": "SESI 4 : DOKKAI",
     "title": "APA YG BISA DIPILIH ?",
     "img": "",
@@ -2805,7 +2835,7 @@
     "sec_no": 9
   },
   {
-    "no": 54,
+    "no": 55,
     "section": "SESI 4 : DOKKAI",
     "title": "ADA FAMLET / TABEL HARGA  (NAH BUAT YG DEWASA いくら ですか・\n#not tabel hanya buat contoh. 🙂",
     "img": "assets/4_img_37.jpg",
@@ -2838,7 +2868,7 @@
     "sec_no": 10
   },
   {
-    "no": 55,
+    "no": 56,
     "section": "SESI 4 : DOKKAI",
     "title": "YG PALING MURAH.",
     "img": "",
@@ -2871,7 +2901,7 @@
     "sec_no": 11
   },
   {
-    "no": 56,
+    "no": 57,
     "section": "SESI 4 : DOKKAI",
     "title": "APA YG BISA DILAKUKAN 🥲",
     "img": "",
