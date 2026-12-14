@@ -1,6 +1,6 @@
 window.PAKET_CONFIG = {
   "totalPaket": 33,
-  "totalSoal": 1525,
+  "totalSoal": 1539,
   "kategori": [
     {
       "nama": "DESEMBER JANUARI",
@@ -55,7 +55,7 @@ window.PAKET_CONFIG = {
         {
           "nama": "SAIFU 2612",
           "slug": "saifu2612-quiz",
-          "total": 48,
+          "total": 62,
           "ikon": "S",
           "soalTambahan": {
             "nama": "Soal Tambahan",

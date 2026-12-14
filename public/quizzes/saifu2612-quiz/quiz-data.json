@@ -801,6 +801,36 @@
   },
   {
     "no": 17,
+    "sec_no": 17,
+    "section": "SESI 1 : MOJIGOI",
+    "image": "assets/q17_sesi1.png",
+    "audio": "",
+    "title": "",
+    "question": "Pilih jawaban yang sesuai dengan gambar.",
+    "trans": "Pilih jawaban yang sesuai dengan gambar.",
+    "trans_rom": "-",
+    "analisis": "Soal gambar tambahan dari Sesi 1 (1 poin).",
+    "options": [
+      {
+        "text": "Opsi 1",
+        "is_correct": true
+      },
+      {
+        "text": "Opsi 2",
+        "is_correct": false
+      },
+      {
+        "text": "Opsi 3",
+        "is_correct": false
+      }
+    ],
+    "answer": 0,
+    "opt_detail": [],
+    "kunci_id": "Opsi 1",
+    "img": ""
+  },
+  {
+    "no": 18,
     "sec_no": 1,
     "section": "SESI 2 : HYOUGEN",
     "img": "assets/s2_img_3.jpg",
@@ -850,7 +880,7 @@
     ]
   },
   {
-    "no": 18,
+    "no": 19,
     "sec_no": 2,
     "section": "SESI 2 : HYOUGEN",
     "img": "",
@@ -900,7 +930,7 @@
     ]
   },
   {
-    "no": 19,
+    "no": 20,
     "sec_no": 3,
     "section": "SESI 2 : HYOUGEN",
     "img": "",
@@ -950,7 +980,7 @@
     ]
   },
   {
-    "no": 20,
+    "no": 21,
     "sec_no": 4,
     "section": "SESI 2 : HYOUGEN",
     "img": "assets/s2_img_2.png",
@@ -1010,7 +1040,7 @@
     ]
   },
   {
-    "no": 21,
+    "no": 22,
     "sec_no": 5,
     "section": "SESI 2 : HYOUGEN",
     "img": "assets/s2_img_1.png",
@@ -1060,7 +1090,7 @@
     ]
   },
   {
-    "no": 22,
+    "no": 23,
     "sec_no": 6,
     "section": "SESI 2 : HYOUGEN",
     "img": "",
@@ -1110,7 +1140,7 @@
     ]
   },
   {
-    "no": 23,
+    "no": 24,
     "sec_no": 7,
     "section": "SESI 2 : HYOUGEN",
     "img": "",
@@ -1160,7 +1190,7 @@
     ]
   },
   {
-    "no": 24,
+    "no": 25,
     "sec_no": 8,
     "section": "SESI 2 : HYOUGEN",
     "img": "",
@@ -1210,7 +1240,7 @@
     ]
   },
   {
-    "no": 25,
+    "no": 26,
     "sec_no": 9,
     "section": "SESI 2 : HYOUGEN",
     "img": "",
@@ -1260,7 +1290,7 @@
     ]
   },
   {
-    "no": 26,
+    "no": 27,
     "sec_no": 10,
     "section": "SESI 2 : HYOUGEN",
     "img": "",
@@ -1310,7 +1340,7 @@
     ]
   },
   {
-    "no": 27,
+    "no": 28,
     "sec_no": 11,
     "section": "SESI 2 : HYOUGEN",
     "img": "",
@@ -1360,7 +1390,7 @@
     ]
   },
   {
-    "no": 28,
+    "no": 29,
     "sec_no": 12,
     "section": "SESI 2 : HYOUGEN",
     "img": "",
@@ -1410,7 +1440,7 @@
     ]
   },
   {
-    "no": 29,
+    "no": 30,
     "sec_no": 13,
     "section": "SESI 2 : HYOUGEN",
     "img": "",
@@ -1460,7 +1490,7 @@
     ]
   },
   {
-    "no": 30,
+    "no": 31,
     "sec_no": 14,
     "section": "SESI 2 : HYOUGEN",
     "img": "",
@@ -1510,7 +1540,7 @@
     ]
   },
   {
-    "no": 31,
+    "no": 32,
     "sec_no": 1,
     "section": "SESI 3 : CHOUKAI",
     "img": "",
@@ -1560,7 +1590,7 @@
     ]
   },
   {
-    "no": 32,
+    "no": 33,
     "sec_no": 2,
     "section": "SESI 3 : CHOUKAI",
     "img": "assets/s3_img_11.jpg",
@@ -1610,7 +1640,7 @@
     ]
   },
   {
-    "no": 33,
+    "no": 34,
     "sec_no": 3,
     "section": "SESI 3 : CHOUKAI",
     "img": "assets/s3_img_10.jpg",
@@ -1670,7 +1700,7 @@
     ]
   },
   {
-    "no": 34,
+    "no": 35,
     "sec_no": 4,
     "section": "SESI 3 : CHOUKAI",
     "img": "",
@@ -1720,7 +1750,7 @@
     ]
   },
   {
-    "no": 35,
+    "no": 36,
     "sec_no": 5,
     "section": "SESI 3 : CHOUKAI",
     "img": "",
@@ -1770,7 +1800,7 @@
     ]
   },
   {
-    "no": 36,
+    "no": 37,
     "sec_no": 6,
     "section": "SESI 3 : CHOUKAI",
     "img": "",
@@ -1823,7 +1853,7 @@
     ]
   },
   {
-    "no": 37,
+    "no": 38,
     "sec_no": 7,
     "section": "SESI 3 : CHOUKAI",
     "img": "assets/s3_img_6.jpg",
@@ -1873,7 +1903,7 @@
     ]
   },
   {
-    "no": 38,
+    "no": 39,
     "sec_no": 8,
     "section": "SESI 3 : CHOUKAI",
     "img": "assets/s3_img_5.png",
@@ -1923,7 +1953,7 @@
     ]
   },
   {
-    "no": 39,
+    "no": 40,
     "sec_no": 9,
     "section": "SESI 3 : CHOUKAI",
     "img": "assets/s3_img_4.jpg",
@@ -1983,7 +2013,7 @@
     ]
   },
   {
-    "no": 40,
+    "no": 41,
     "sec_no": 10,
     "section": "SESI 3 : CHOUKAI",
     "img": "assets/s3_img_3.jpg",
@@ -2043,7 +2073,7 @@
     ]
   },
   {
-    "no": 41,
+    "no": 42,
     "sec_no": 11,
     "section": "SESI 3 : CHOUKAI",
     "img": "assets/s3_img_2.jpg",
@@ -2103,7 +2133,7 @@
     ]
   },
   {
-    "no": 42,
+    "no": 43,
     "sec_no": 12,
     "section": "SESI 3 : CHOUKAI",
     "img": "assets/s3_img_1.jpg",
@@ -2163,7 +2193,7 @@
     ]
   },
   {
-    "no": 43,
+    "no": 44,
     "sec_no": 13,
     "section": "SESI 3 : CHOUKAI",
     "img": "",
@@ -2213,7 +2243,7 @@
     ]
   },
   {
-    "no": 44,
+    "no": 45,
     "sec_no": 14,
     "section": "SESI 3 : CHOUKAI",
     "img": "",
@@ -2263,7 +2293,7 @@
     ]
   },
   {
-    "no": 45,
+    "no": 46,
     "sec_no": 1,
     "section": "SESI 4 : DOKKAI",
     "img": "",
@@ -2316,7 +2346,7 @@
     ]
   },
   {
-    "no": 46,
+    "no": 47,
     "sec_no": 2,
     "section": "SESI 4 : DOKKAI",
     "img": "assets/s4_img_8.png",
@@ -2366,7 +2396,7 @@
     ]
   },
   {
-    "no": 47,
+    "no": 48,
     "sec_no": 3,
     "section": "SESI 4 : DOKKAI",
     "img": "assets/s4_img_8.png",
@@ -2416,7 +2446,7 @@
     ]
   },
   {
-    "no": 48,
+    "no": 49,
     "sec_no": 4,
     "section": "SESI 4 : DOKKAI",
     "img": "assets/s4_img_7.png",
@@ -2466,7 +2496,7 @@
     ]
   },
   {
-    "no": 49,
+    "no": 50,
     "sec_no": 5,
     "section": "SESI 4 : DOKKAI",
     "img": "assets/s4_img_7.png",
@@ -2506,7 +2536,7 @@
     ]
   },
   {
-    "no": 50,
+    "no": 51,
     "sec_no": 6,
     "section": "SESI 4 : DOKKAI",
     "img": "assets/s4_img_6.png",
@@ -2556,7 +2586,7 @@
     ]
   },
   {
-    "no": 51,
+    "no": 52,
     "sec_no": 7,
     "section": "SESI 4 : DOKKAI",
     "img": "assets/s4_img_6.png",
@@ -2606,7 +2636,7 @@
     ]
   },
   {
-    "no": 52,
+    "no": 53,
     "sec_no": 8,
     "section": "SESI 4 : DOKKAI",
     "img": "assets/s4_img_5.png",
@@ -2656,7 +2686,7 @@
     ]
   },
   {
-    "no": 53,
+    "no": 54,
     "sec_no": 9,
     "section": "SESI 4 : DOKKAI",
     "img": "assets/s4_img_4.jpg",
@@ -2706,7 +2736,7 @@
     ]
   },
   {
-    "no": 54,
+    "no": 55,
     "sec_no": 10,
     "section": "SESI 4 : DOKKAI",
     "img": "assets/s4_img_3.png",
@@ -2756,7 +2786,7 @@
     ]
   },
   {
-    "no": 55,
+    "no": 56,
     "sec_no": 11,
     "section": "SESI 4 : DOKKAI",
     "img": "assets/s4_img_3.png",
@@ -2806,7 +2836,7 @@
     ]
   },
   {
-    "no": 56,
+    "no": 57,
     "sec_no": 12,
     "section": "SESI 4 : DOKKAI",
     "img": "assets/s4_img_2.png",
@@ -2856,7 +2886,7 @@
     ]
   },
   {
-    "no": 57,
+    "no": 58,
     "sec_no": 13,
     "section": "SESI 4 : DOKKAI",
     "img": "assets/s4_img_2.png",
@@ -2896,7 +2926,7 @@
     ]
   },
   {
-    "no": 58,
+    "no": 59,
     "sec_no": 14,
     "section": "SESI 4 : DOKKAI",
     "img": "assets/s4_img_1.png",
@@ -2946,7 +2976,7 @@
     ]
   },
   {
-    "no": 59,
+    "no": 60,
     "sec_no": 15,
     "section": "SESI 4 : DOKKAI",
     "img": "assets/s4_img_1.png",
@@ -2996,7 +3026,7 @@
     ]
   },
   {
-    "no": 60,
+    "no": 61,
     "sec_no": 16,
     "section": "SESI 4 : DOKKAI",
     "img": "assets/s4_img_1.png",
@@ -3046,7 +3076,7 @@
     ]
   },
   {
-    "no": 61,
+    "no": 62,
     "sec_no": 17,
     "section": "SESI 4 : DOKKAI",
     "img": "",
