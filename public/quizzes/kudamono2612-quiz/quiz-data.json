@@ -1017,6 +1017,40 @@
     "no": 22,
     "sec_no": 6,
     "section": "SESI 2 : HYOUGEN",
+    "image": "",
+    "audio": "",
+    "title": "",
+    "question": "A: このおみやげは私の国からです、どうぞ\nB: __________。",
+    "trans": "A: Oleh-oleh ini dari negara saya, silakan.\nB: __________.",
+    "trans_rom": "-",
+    "analisis": "[Ungkapan Menerima Pemberian] Saat seseorang memberikan oleh-oleh (おみやげ) dengan mengatakan どうぞ (silakan), respon yang paling tepat dan sopan adalah ありがとうございます (terima kasih).",
+    "options": [
+      {
+        "text": "ありがとうございます",
+        "is_correct": true
+      },
+      {
+        "text": "ごちそうさまです。",
+        "is_correct": false
+      },
+      {
+        "text": "すみませんです",
+        "is_correct": false
+      }
+    ],
+    "answer": 0,
+    "opt_detail": [
+      "Terima kasih (ungkapan yang tepat saat menerima pemberian/oleh-oleh).",
+      "Terima kasih atas hidangannya (digunakan setelah selesai makan/minum).",
+      "Bentuk yang tidak baku/kurang tepat untuk konteks menerima oleh-oleh."
+    ],
+    "kunci_id": "ありがとうございます",
+    "img": ""
+  },
+  {
+    "no": 23,
+    "sec_no": 7,
+    "section": "SESI 2 : HYOUGEN",
     "image": null,
     "audio": "",
     "title": "家族と 電話で _____。",
@@ -1063,8 +1097,8 @@
     "img": ""
   },
   {
-    "no": 23,
-    "sec_no": 7,
+    "no": 24,
+    "sec_no": 8,
     "section": "SESI 2 : HYOUGEN",
     "image": null,
     "audio": "",
@@ -1112,8 +1146,8 @@
     "img": ""
   },
   {
-    "no": 24,
-    "sec_no": 8,
+    "no": 25,
+    "sec_no": 9,
     "section": "SESI 2 : HYOUGEN",
     "image": null,
     "audio": "",
@@ -1161,8 +1195,8 @@
     "img": ""
   },
   {
-    "no": 25,
-    "sec_no": 9,
+    "no": 26,
+    "sec_no": 10,
     "section": "SESI 2 : HYOUGEN",
     "image": null,
     "audio": "",
@@ -1210,8 +1244,8 @@
     "img": ""
   },
   {
-    "no": 26,
-    "sec_no": 10,
+    "no": 27,
+    "sec_no": 11,
     "section": "SESI 2 : HYOUGEN",
     "image": null,
     "audio": "",
@@ -1259,8 +1293,8 @@
     "img": ""
   },
   {
-    "no": 27,
-    "sec_no": 11,
+    "no": 28,
+    "sec_no": 12,
     "section": "SESI 2 : HYOUGEN",
     "image": null,
     "audio": "",
@@ -1308,8 +1342,8 @@
     "img": ""
   },
   {
-    "no": 28,
-    "sec_no": 12,
+    "no": 29,
+    "sec_no": 13,
     "section": "SESI 2 : HYOUGEN",
     "image": null,
     "audio": "",
@@ -1367,8 +1401,8 @@
     "img": ""
   },
   {
-    "no": 29,
-    "sec_no": 13,
+    "no": 30,
+    "sec_no": 14,
     "section": "SESI 2 : HYOUGEN",
     "image": null,
     "audio": "",
@@ -1416,8 +1450,8 @@
     "img": ""
   },
   {
-    "no": 30,
-    "sec_no": 14,
+    "no": 31,
+    "sec_no": 15,
     "section": "SESI 2 : HYOUGEN",
     "image": null,
     "audio": "",
@@ -1465,7 +1499,7 @@
     "img": ""
   },
   {
-    "no": 31,
+    "no": 32,
     "sec_no": 1,
     "section": "SESI 3 : CHOUKAI",
     "image": null,
@@ -1517,7 +1551,7 @@
     "subTitle": "Cowok memprediksi setelah ini ada potensi kejadian apa?"
   },
   {
-    "no": 32,
+    "no": 33,
     "sec_no": 2,
     "section": "SESI 3 : CHOUKAI",
     "image": null,
@@ -1566,7 +1600,7 @@
     "subTitle": "Paket disepakati akan tiba/diantar pada rentang jam berapa?"
   },
   {
-    "no": 33,
+    "no": 34,
     "sec_no": 3,
     "section": "SESI 3 : CHOUKAI",
     "image": null,
@@ -1618,7 +1652,7 @@
     "subTitle": "Apa minuman yang dibawa oleh rekan wanita untuk pertemuan besok?"
   },
   {
-    "no": 34,
+    "no": 35,
     "sec_no": 4,
     "section": "SESI 3 : CHOUKAI",
     "image": null,
@@ -1667,7 +1701,7 @@
     "subTitle": "Berapa jumlah teh hijau (お茶 / 緑茶) yang dibawa wanita?"
   },
   {
-    "no": 35,
+    "no": 36,
     "sec_no": 5,
     "section": "SESI 3 : CHOUKAI",
     "image": null,
@@ -1719,7 +1753,7 @@
     "subTitle": "Kedua orang tersebut sepakat ingin pergi ke mana pada hari Sabtu?"
   },
   {
-    "no": 36,
+    "no": 37,
     "sec_no": 6,
     "section": "SESI 3 : CHOUKAI",
     "image": null,
@@ -1771,7 +1805,7 @@
     "subTitle": "Menu makanan apa yang akhirnya dipesan oleh pelanggan?"
   },
   {
-    "no": 37,
+    "no": 38,
     "sec_no": 7,
     "section": "SESI 3 : CHOUKAI",
     "image": null,
@@ -1823,7 +1857,7 @@
     "subTitle": "Berapakah harga penyedot debu (そうじき) warna hitam yang dibeli?"
   },
   {
-    "no": 38,
+    "no": 39,
     "sec_no": 8,
     "section": "SESI 3 : CHOUKAI",
     "image": null,
@@ -1872,7 +1906,7 @@
     "subTitle": "Toilet di gedung tersebut berada di lantai berapa saja?"
   },
   {
-    "no": 39,
+    "no": 40,
     "sec_no": 9,
     "section": "SESI 3 : CHOUKAI",
     "image": "choukai_c9.jpg",
@@ -1921,7 +1955,7 @@
     "subTitle": "Surat izin sakit ditaruh pada bagian rak yang mana?"
   },
   {
-    "no": 40,
+    "no": 41,
     "sec_no": 10,
     "section": "SESI 3 : CHOUKAI",
     "image": null,
@@ -1970,7 +2004,7 @@
     "subTitle": "Paling lambat menyerahkan surat izin sakit tanggal berapa?"
   },
   {
-    "no": 41,
+    "no": 42,
     "sec_no": 11,
     "section": "SESI 3 : CHOUKAI",
     "image": null,
@@ -2019,7 +2053,7 @@
     "subTitle": "Pengumuman briefing penjelasan mesin baru diselenggarakan di ruangan mana?"
   },
   {
-    "no": 42,
+    "no": 43,
     "sec_no": 12,
     "section": "SESI 3 : CHOUKAI",
     "image": null,
@@ -2068,7 +2102,7 @@
     "subTitle": "Peserta harus berkumpul di ruangan pada pukul berapa?"
   },
   {
-    "no": 43,
+    "no": 44,
     "sec_no": 1,
     "section": "SESI 4 : DOKKAI",
     "image": "dokkai_d1.png",
@@ -2120,7 +2154,7 @@
     "img": "dokkai_d1.png"
   },
   {
-    "no": 44,
+    "no": 45,
     "sec_no": 2,
     "section": "SESI 4 : DOKKAI",
     "image": "dokkai_d2.png",
@@ -2172,7 +2206,7 @@
     "img": "dokkai_d2.png"
   },
   {
-    "no": 45,
+    "no": 46,
     "sec_no": 3,
     "section": "SESI 4 : DOKKAI",
     "image": "assets/dokkai_tv.png",
@@ -2221,7 +2255,7 @@
     "img": "assets/dokkai_tv.png"
   },
   {
-    "no": 46,
+    "no": 47,
     "sec_no": 4,
     "section": "SESI 4 : DOKKAI",
     "image": "assets/dokkai_tv.png",
@@ -2270,7 +2304,7 @@
     "img": "assets/dokkai_tv.png"
   },
   {
-    "no": 47,
+    "no": 48,
     "sec_no": 5,
     "section": "SESI 4 : DOKKAI",
     "image": "assets/dokkai_hotel.png",
@@ -2319,7 +2353,7 @@
     "img": "assets/dokkai_hotel.png"
   },
   {
-    "no": 48,
+    "no": 49,
     "sec_no": 6,
     "section": "SESI 4 : DOKKAI",
     "image": "assets/dokkai_hotel.png",
@@ -2368,7 +2402,7 @@
     "img": "assets/dokkai_hotel.png"
   },
   {
-    "no": 49,
+    "no": 50,
     "sec_no": 7,
     "section": "SESI 4 : DOKKAI",
     "image": "assets/dokkai_koper.png",
@@ -2417,7 +2451,7 @@
     "img": "assets/dokkai_koper.png"
   },
   {
-    "no": 50,
+    "no": 51,
     "sec_no": 8,
     "section": "SESI 4 : DOKKAI",
     "image": "assets/dokkai_koper.png",
@@ -2466,7 +2500,7 @@
     "img": "assets/dokkai_koper.png"
   },
   {
-    "no": 51,
+    "no": 52,
     "sec_no": 9,
     "section": "SESI 4 : DOKKAI",
     "image": "assets/dokkai_menu.png",
@@ -2515,7 +2549,7 @@
     "img": "assets/dokkai_menu.png"
   },
   {
-    "no": 52,
+    "no": 53,
     "sec_no": 10,
     "section": "SESI 4 : DOKKAI",
     "image": "assets/dokkai_menu.png",
@@ -2564,7 +2598,7 @@
     "img": "assets/dokkai_menu.png"
   },
   {
-    "no": 53,
+    "no": 54,
     "sec_no": 11,
     "section": "SESI 4 : DOKKAI",
     "image": "assets/dokkai_airpam.png",
@@ -2613,7 +2647,7 @@
     "img": "assets/dokkai_airpam.png"
   },
   {
-    "no": 54,
+    "no": 55,
     "sec_no": 12,
     "section": "SESI 4 : DOKKAI",
     "image": "assets/dokkai_airpam.png",
