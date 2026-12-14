@@ -661,6 +661,55 @@
   },
   {
     "no": 14,
+    "sec_no": 14,
+    "section": "SESI 1 : MOJIGOI",
+    "image": null,
+    "audio": "",
+    "title": "[ Bacaan ]\n割引クーポン\n3,000円以上 お買い物を するとき、この クーポンを 使うと 安くなります。\n\n【質問】クーポンは いつ 使うことが できますか。（買い物のあと）",
+    "subTitle": "Kapan kupon diskon bisa digunakan setelah belanja?",
+    "trans_rom": "[ Bacaan ]\nWaribiki kuupon\nSanzen-en ijou okaimono o suru toki, kono kuupon o tsukau to yasuku narimasu.\n\n[Shitsumon] Kuupon wa itsu tsukau koto ga dekimasu ka. (Kaimono no ato)",
+    "trans": "[ Bacaan ]\nKupon Diskon\nSaat berbelanja 3.000 yen atau lebih, jika menggunakan kupon ini harganya menjadi lebih murah.\n\n[Pertanyaan] Kapan kupon dapat digunakan? (Setelah berbelanja)",
+    "analisis": "[MNN Bab 23/Dokkai Kupon Diskon (~以上 / ijou)] Pada brosur kupon tertera syarat penggunaan: 『3000円以上お買い物をするとき、安くなります』 (menjadi lebih murah/diskon saat berbelanja 3.000 yen atau lebih). Kata 以上 (いじょう / ijou) berarti 'lebih dari atau sama dengan' batas nominal tersebut.",
+    "options": [
+      {
+        "text": "3000円以上買い物をするとき（3000えんいじょう）",
+        "is_correct": true
+      },
+      {
+        "text": "1000円以上買い物をするとき（1000えんいじょう）",
+        "is_correct": false
+      },
+      {
+        "text": "5000円以上買い物をするとき（5000えんいじょう）",
+        "is_correct": false
+      }
+    ],
+    "answer": 0,
+    "opt_detail": [
+      {
+        "kana": "3000円以上買い物をするとき",
+        "rom": "sanzen-en ijou kaimono o suru toki",
+        "arti": "saat berbelanja 3.000 yen atau lebih",
+        "alasan": "Tepat sekali. Sesuai dengan syarat resmi pada lembar kupon diskon (3000円以上 / 3000えんいじょう)."
+      },
+      {
+        "kana": "1000円以上買い物をするとき",
+        "rom": "sen-en ijou kaimono o suru toki",
+        "arti": "saat berbelanja 1.000 yen atau lebih",
+        "alasan": "Salah. Nominal 1.000 yen belum memenuhi syarat minimal kupon."
+      },
+      {
+        "kana": "5000円以上買い物をするとき",
+        "rom": "gosen-en ijou kaimono o suru toki",
+        "arti": "saat berbelanja 5.000 yen atau lebih",
+        "alasan": "Salah. Syarat minimal pada kupon adalah 3.000 yen, bukan 5.000 yen."
+      }
+    ],
+    "kunci_id": "3000円以上買い物をするとき（3000えんいじょう）",
+    "mnn": "Dokkai"
+  },
+  {
+    "no": 15,
     "sec_no": 1,
     "section": "SESI 2 : HYOUGEN",
     "img": "assets/k2_img_10.png",
@@ -710,7 +759,7 @@
     ]
   },
   {
-    "no": 15,
+    "no": 16,
     "sec_no": 2,
     "section": "SESI 2 : HYOUGEN",
     "img": "assets/k2_img_9.png",
@@ -760,7 +809,7 @@
     ]
   },
   {
-    "no": 16,
+    "no": 17,
     "sec_no": 3,
     "section": "SESI 2 : HYOUGEN",
     "img": "assets/k2_img_8.png",
@@ -810,7 +859,7 @@
     ]
   },
   {
-    "no": 17,
+    "no": 18,
     "sec_no": 4,
     "section": "SESI 2 : HYOUGEN",
     "img": "assets/k2_img_7.png",
@@ -860,7 +909,7 @@
     ]
   },
   {
-    "no": 18,
+    "no": 19,
     "sec_no": 5,
     "section": "SESI 2 : HYOUGEN",
     "img": "assets/k2_img_6.png",
@@ -910,7 +959,7 @@
     ]
   },
   {
-    "no": 19,
+    "no": 20,
     "sec_no": 6,
     "section": "SESI 2 : HYOUGEN",
     "img": "assets/k2_img_5.png",
@@ -960,7 +1009,7 @@
     ]
   },
   {
-    "no": 20,
+    "no": 21,
     "sec_no": 7,
     "section": "SESI 2 : HYOUGEN",
     "img": "assets/k2_img_4.png",
@@ -1010,7 +1059,7 @@
     ]
   },
   {
-    "no": 21,
+    "no": 22,
     "sec_no": 8,
     "section": "SESI 2 : HYOUGEN",
     "img": "",
@@ -1060,7 +1109,7 @@
     ]
   },
   {
-    "no": 22,
+    "no": 23,
     "sec_no": 9,
     "section": "SESI 2 : HYOUGEN",
     "img": "assets/k2_img_3.png",
@@ -1110,7 +1159,7 @@
     ]
   },
   {
-    "no": 23,
+    "no": 24,
     "sec_no": 10,
     "section": "SESI 2 : HYOUGEN",
     "img": "assets/k2_img_2.png",
@@ -1160,7 +1209,7 @@
     ]
   },
   {
-    "no": 24,
+    "no": 25,
     "sec_no": 11,
     "section": "SESI 2 : HYOUGEN",
     "img": "",
@@ -1210,7 +1259,7 @@
     ]
   },
   {
-    "no": 25,
+    "no": 26,
     "sec_no": 12,
     "section": "SESI 2 : HYOUGEN",
     "img": "assets/k2_img_1.png",
@@ -1260,7 +1309,7 @@
     ]
   },
   {
-    "no": 26,
+    "no": 27,
     "sec_no": 1,
     "section": "SESI 3 : CHOUKAI",
     "img": "",
@@ -1313,7 +1362,7 @@
     "explanation": "Dalam percakapan telepon, pria mengatakan posisinya sedang berada di minimarket (コンビニ / konbini), bukan di rumah sakit (病院) maupun bioskop (映画館)."
   },
   {
-    "no": 27,
+    "no": 28,
     "sec_no": 2,
     "section": "SESI 3 : CHOUKAI",
     "img": "",
@@ -1366,7 +1415,7 @@
     "explanation": "Oleh-oleh dari Hokkaido diletakkan di dalam kulkas (冷蔵庫 / reizouko), yaitu gambar B. Bagasi mobil (A) hanya tempat awal sebelum dipindahkan ke kulkas."
   },
   {
-    "no": 28,
+    "no": 29,
     "sec_no": 3,
     "section": "SESI 3 : CHOUKAI",
     "img": "",
@@ -1419,7 +1468,7 @@
     "explanation": "Oleh-oleh khas Hokkaido yang harus disimpan di kulkas adalah cokelat (チョコレート), yaitu gambar B."
   },
   {
-    "no": 29,
+    "no": 30,
     "sec_no": 4,
     "section": "SESI 3 : CHOUKAI",
     "img": "",
@@ -1472,7 +1521,7 @@
     "explanation": "Wanita membawa piring dan gelas (お皿・コップ), yang ditunjukkan pada gambar C."
   },
   {
-    "no": 30,
+    "no": 31,
     "sec_no": 5,
     "section": "SESI 3 : CHOUKAI",
     "img": "",
@@ -1525,7 +1574,7 @@
     "explanation": "Cara mengembalikan buku di perpustakaan adalah dengan menyerahkannya langsung kepada petugas di konter perpustakaan (図書館のカウンター), yaitu gambar A."
   },
   {
-    "no": 31,
+    "no": 32,
     "sec_no": 6,
     "section": "SESI 3 : CHOUKAI",
     "img": "",
@@ -1578,7 +1627,7 @@
     "explanation": "Kegiatan yang boleh dilakukan di perpustakaan adalah menggunakan komputer dan belajar dengan tenang (パソコンを使う・静かに勉強する), yaitu gambar B. Merokok (A) dan olahraga (C) dilarang."
   },
   {
-    "no": 32,
+    "no": 33,
     "sec_no": 7,
     "section": "SESI 3 : CHOUKAI",
     "img": "",
@@ -1631,7 +1680,7 @@
     "explanation": "Tujuan jalan-jalan wanita ke Kanagawa adalah Disneyland (gambar C), sedangkan piknik ke pantai (gambar B) adalah rencana Suzuki-san."
   },
   {
-    "no": 33,
+    "no": 34,
     "sec_no": 8,
     "section": "SESI 3 : CHOUKAI",
     "img": "",
@@ -1681,7 +1730,7 @@
     "explanation": "Password Wi-Fi yang disebutkan dalam audio adalah ABC5101 (pilihan B)."
   },
   {
-    "no": 34,
+    "no": 35,
     "sec_no": 9,
     "section": "SESI 3 : CHOUKAI",
     "img": "",
@@ -1731,7 +1780,7 @@
     "explanation": "Obat yang dibahas diminum 2 kali sehari, yaitu pada pagi dan malam hari (2回・朝と夜)."
   },
   {
-    "no": 35,
+    "no": 36,
     "sec_no": 10,
     "section": "SESI 3 : CHOUKAI",
     "img": "",
@@ -1781,7 +1830,7 @@
     "explanation": "Setelah minum obat berwarna putih, tidak boleh minum susu (牛乳 / gyuunyuu)."
   },
   {
-    "no": 36,
+    "no": 37,
     "sec_no": 11,
     "section": "SESI 3 : CHOUKAI",
     "img": "",
@@ -1831,7 +1880,7 @@
     "explanation": "Jumlah lembar yang difotokopi oleh pria dalam audio adalah 22 lembar (22枚)."
   },
   {
-    "no": 37,
+    "no": 38,
     "sec_no": 12,
     "section": "SESI 3 : CHOUKAI",
     "img": "",
@@ -1881,7 +1930,7 @@
     "explanation": "Tempat fotokopi buka sampai sebelum pukul 4:30 sore (4時半前まで / Sebelum jam 04.30)."
   },
   {
-    "no": 38,
+    "no": 39,
     "sec_no": 1,
     "section": "SESI 4 : DOKKAI",
     "img": "assets/k4_img_5.png",
@@ -1931,7 +1980,7 @@
     ]
   },
   {
-    "no": 39,
+    "no": 40,
     "sec_no": 2,
     "section": "SESI 4 : DOKKAI",
     "img": "assets/k4_img_5.png",
@@ -1981,7 +2030,7 @@
     ]
   },
   {
-    "no": 40,
+    "no": 41,
     "sec_no": 3,
     "section": "SESI 4 : DOKKAI",
     "img": "assets/k4_img_4.png",
@@ -2031,7 +2080,7 @@
     ]
   },
   {
-    "no": 41,
+    "no": 42,
     "sec_no": 4,
     "section": "SESI 4 : DOKKAI",
     "img": "assets/k4_img_4.png",
@@ -2081,7 +2130,7 @@
     ]
   },
   {
-    "no": 42,
+    "no": 43,
     "sec_no": 5,
     "section": "SESI 4 : DOKKAI",
     "img": "assets/k4_img_3.png",
@@ -2131,7 +2180,7 @@
     ]
   },
   {
-    "no": 43,
+    "no": 44,
     "sec_no": 6,
     "section": "SESI 4 : DOKKAI",
     "img": "assets/k4_img_3.png",
@@ -2181,7 +2230,7 @@
     ]
   },
   {
-    "no": 44,
+    "no": 45,
     "sec_no": 7,
     "section": "SESI 4 : DOKKAI",
     "img": "assets/k4_img_2.png",
@@ -2231,7 +2280,7 @@
     ]
   },
   {
-    "no": 45,
+    "no": 46,
     "sec_no": 8,
     "section": "SESI 4 : DOKKAI",
     "img": "assets/k4_img_2.png",
@@ -2281,7 +2330,7 @@
     ]
   },
   {
-    "no": 46,
+    "no": 47,
     "sec_no": 9,
     "section": "SESI 4 : DOKKAI",
     "img": "assets/k4_img_1.png",
@@ -2331,7 +2380,7 @@
     ]
   },
   {
-    "no": 47,
+    "no": 48,
     "sec_no": 10,
     "section": "SESI 4 : DOKKAI",
     "img": "assets/k4_img_1.png",

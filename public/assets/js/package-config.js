@@ -1,6 +1,6 @@
 window.PAKET_CONFIG = {
   "totalPaket": 33,
-  "totalSoal": 1521,
+  "totalSoal": 1522,
   "kategori": [
     {
       "nama": "DESEMBER JANUARI",
@@ -32,7 +32,7 @@ window.PAKET_CONFIG = {
         {
           "nama": "KUROI 2612",
           "slug": "kuroi2612-quiz",
-          "total": 47,
+          "total": 48,
           "ikon": "K",
           "soalTambahan": {
             "nama": "Soal Tambahan",
