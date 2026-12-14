@@ -1,6 +1,6 @@
 window.PAKET_CONFIG = {
   "totalPaket": 33,
-  "totalSoal": 1523,
+  "totalSoal": 1524,
   "kategori": [
     {
       "nama": "DESEMBER JANUARI",
@@ -43,7 +43,7 @@ window.PAKET_CONFIG = {
         {
           "nama": "KUTSUSHITA 2612",
           "slug": "kutsushita2612-quiz",
-          "total": 46,
+          "total": 47,
           "ikon": "K"
         },
         {
