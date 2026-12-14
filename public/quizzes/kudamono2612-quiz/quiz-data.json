@@ -25,7 +25,11 @@
       }
     ],
     "answer": 0,
-    "opt_detail": [],
+    "opt_detail": [
+      "Minuman kemasan botol kaca (瓶 = botol kaca, 飲料 = minuman).",
+      "Minuman kemasan kaleng (缶 = kaleng, 飲料 = minuman).",
+      "Minuman kemasan kotak/karton (紙パック = kemasan karton, 飲料 = minuman)."
+    ],
     "kunci_id": "瓶飲料（びんいんりょう）",
     "img": ""
   },
