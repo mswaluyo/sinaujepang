@@ -3,40 +3,6 @@
     "no": 1,
     "sec_no": 1,
     "section": "SESI 1 : MOJIGOI",
-    "image": "assets/q0_minuman.png",
-    "audio": "",
-    "title": "",
-    "question": "Pilih kosakata jenis kemasan minuman yang tepat (瓶飲料 / 缶飲料 / 紙パック飲料).",
-    "trans": "Pilih kosakata jenis kemasan minuman yang tepat.",
-    "trans_rom": "-",
-    "analisis": "[Kosakata Kemasan Minuman] 瓶飲料 (びんいんりょう) = minuman botol kaca, 缶飲料 (かんいんりょう) = minuman kaleng, 紙パック飲料 (かみパックいんりょう) = minuman kemasan kotak/karton.",
-    "options": [
-      {
-        "text": "瓶飲料（びんいんりょう）",
-        "is_correct": true
-      },
-      {
-        "text": "缶飲料（かんいんりょう）",
-        "is_correct": false
-      },
-      {
-        "text": "紙パック飲料（かみパックいんりょう）",
-        "is_correct": false
-      }
-    ],
-    "answer": 0,
-    "opt_detail": [
-      "Minuman kemasan botol kaca (瓶 = botol kaca, 飲料 = minuman).",
-      "Minuman kemasan kaleng (缶 = kaleng, 飲料 = minuman).",
-      "Minuman kemasan kotak/karton (紙パック = kemasan karton, 飲料 = minuman)."
-    ],
-    "kunci_id": "瓶飲料（びんいんりょう）",
-    "img": ""
-  },
-  {
-    "no": 2,
-    "sec_no": 2,
-    "section": "SESI 1 : MOJIGOI",
     "image": "assets/q1.jpg",
     "audio": "",
     "title": "",
@@ -83,8 +49,8 @@
     "img": "assets/q1.jpg"
   },
   {
-    "no": 3,
-    "sec_no": 3,
+    "no": 2,
+    "sec_no": 2,
     "section": "SESI 1 : MOJIGOI",
     "image": "assets/q2.jpg",
     "audio": "",
@@ -132,8 +98,8 @@
     "img": "assets/q2.jpg"
   },
   {
-    "no": 4,
-    "sec_no": 4,
+    "no": 3,
+    "sec_no": 3,
     "section": "SESI 1 : MOJIGOI",
     "image": "assets/q3.jpg",
     "audio": "",
@@ -181,8 +147,8 @@
     "img": "assets/q3.jpg"
   },
   {
-    "no": 5,
-    "sec_no": 5,
+    "no": 4,
+    "sec_no": 4,
     "section": "SESI 1 : MOJIGOI",
     "image": null,
     "audio": "",
@@ -230,8 +196,8 @@
     "img": ""
   },
   {
-    "no": 6,
-    "sec_no": 6,
+    "no": 5,
+    "sec_no": 5,
     "section": "SESI 1 : MOJIGOI",
     "image": null,
     "audio": "",
@@ -279,8 +245,8 @@
     "img": ""
   },
   {
-    "no": 7,
-    "sec_no": 7,
+    "no": 6,
+    "sec_no": 6,
     "section": "SESI 1 : MOJIGOI",
     "image": null,
     "audio": "",
@@ -328,8 +294,8 @@
     "img": ""
   },
   {
-    "no": 8,
-    "sec_no": 8,
+    "no": 7,
+    "sec_no": 7,
     "section": "SESI 1 : MOJIGOI",
     "image": null,
     "audio": "",
@@ -377,8 +343,8 @@
     "img": ""
   },
   {
-    "no": 9,
-    "sec_no": 9,
+    "no": 8,
+    "sec_no": 8,
     "section": "SESI 1 : MOJIGOI",
     "image": "assets/q8.jpg",
     "audio": "",
@@ -426,8 +392,8 @@
     "img": "assets/q8.jpg"
   },
   {
-    "no": 10,
-    "sec_no": 10,
+    "no": 9,
+    "sec_no": 9,
     "section": "SESI 1 : MOJIGOI",
     "image": null,
     "audio": "",
@@ -475,8 +441,8 @@
     "img": ""
   },
   {
-    "no": 11,
-    "sec_no": 11,
+    "no": 10,
+    "sec_no": 10,
     "section": "SESI 1 : MOJIGOI",
     "image": null,
     "audio": "",
@@ -524,8 +490,8 @@
     "img": ""
   },
   {
-    "no": 12,
-    "sec_no": 12,
+    "no": 11,
+    "sec_no": 11,
     "section": "SESI 1 : MOJIGOI",
     "image": null,
     "audio": "",
@@ -573,8 +539,8 @@
     "img": ""
   },
   {
-    "no": 13,
-    "sec_no": 13,
+    "no": 12,
+    "sec_no": 12,
     "section": "SESI 1 : MOJIGOI",
     "image": null,
     "audio": "",
@@ -622,8 +588,8 @@
     "img": ""
   },
   {
-    "no": 14,
-    "sec_no": 14,
+    "no": 13,
+    "sec_no": 13,
     "section": "SESI 1 : MOJIGOI",
     "image": null,
     "audio": "",
@@ -671,8 +637,8 @@
     "img": ""
   },
   {
-    "no": 15,
-    "sec_no": 15,
+    "no": 14,
+    "sec_no": 14,
     "section": "SESI 1 : MOJIGOI",
     "image": null,
     "audio": "",
@@ -720,8 +686,8 @@
     "img": ""
   },
   {
-    "no": 16,
-    "sec_no": 16,
+    "no": 15,
+    "sec_no": 15,
     "section": "SESI 1 : MOJIGOI",
     "image": null,
     "audio": "",
@@ -766,6 +732,40 @@
       }
     ],
     "kunci_id": "ほしい",
+    "img": ""
+  },
+  {
+    "no": 16,
+    "sec_no": 16,
+    "section": "SESI 1 : MOJIGOI",
+    "image": "assets/q0_minuman.png",
+    "audio": "",
+    "title": "",
+    "question": "Pilih kosakata jenis kemasan minuman yang tepat (瓶飲料 / 缶飲料 / 紙パック飲料).",
+    "trans": "Pilih kosakata jenis kemasan minuman yang tepat.",
+    "trans_rom": "-",
+    "analisis": "[Kosakata Kemasan Minuman] 瓶飲料 (びんいんりょう) = minuman botol kaca, 缶飲料 (かんいんりょう) = minuman kaleng, 紙パック飲料 (かみパックいんりょう) = minuman kemasan kotak/karton.",
+    "options": [
+      {
+        "text": "瓶飲料（びんいんりょう）",
+        "is_correct": true
+      },
+      {
+        "text": "缶飲料（かんいんりょう）",
+        "is_correct": false
+      },
+      {
+        "text": "紙パック飲料（かみパックいんりょう）",
+        "is_correct": false
+      }
+    ],
+    "answer": 0,
+    "opt_detail": [
+      "Minuman kemasan botol kaca (瓶 = botol kaca, 飲料 = minuman).",
+      "Minuman kemasan kaleng (缶 = kaleng, 飲料 = minuman).",
+      "Minuman kemasan kotak/karton (紙パック = kemasan karton, 飲料 = minuman)."
+    ],
+    "kunci_id": "瓶飲料（びんいんりょう）",
     "img": ""
   },
   {
