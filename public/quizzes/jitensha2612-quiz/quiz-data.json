@@ -602,10 +602,9 @@
       }
     ],
     "opt_note": [
-      "えいが",
-      "がっか",
-      "ようか",
-      "えいご"
+      "(eiga) Film",
+      "(bouringu) Boling",
+      "(shashin) Foto"
     ],
     "kunci_id": "映画",
     "salah": "Pilihan lain tidak cocok dengan konteks soal atau kunci jawaban resmi.",
@@ -713,7 +712,12 @@
       }
     ],
     "kunci_id": "海（うみ）",
-    "img": "assets/q14_sesi1.png"
+    "img": "assets/q14_sesi1.png",
+    "opt_note": [
+      "(yama) Gunung",
+      "(umi) Laut",
+      "(kawa) Sungai"
+    ]
   },
   {
     "no": 14,
@@ -1312,7 +1316,9 @@
       }
     ],
     "opt_note": [
-      "ほうがいいです。"
+      "(sou nan desu ka) Oh, begitu ya",
+      "(sore nara) Kalau begitu",
+      "(soshite) Kemudian / lalu"
     ],
     "kunci_id": "そうなんですか",
     "salah": "Pilihan lain tidak cocok dengan konteks soal atau kunci jawaban resmi.",
@@ -1481,7 +1487,12 @@
       }
     ],
     "kunci_id": "B",
-    "mnn": "Choukai"
+    "mnn": "Choukai",
+    "opt_note": [
+      "(A) perempuan duduk",
+      "(B) pria duduk berkacamata",
+      "(C) pria berdiri"
+    ]
   },
   {
     "no": 28,
@@ -1762,9 +1773,8 @@
       }
     ],
     "opt_note": [
-      "SEBELAH PIRING KOTOR (かげらさら)",
-      "SEBELAH GELAS TEH(お茶カップ)",
-      "SEBELAH GELAS KOPI (コーヒーカップ)"
+      "(ochawan) mangkuk warna-warni",
+      "(koppu no tonari) piring di sebelah cangkir"
     ],
     "kunci_id": "Opsi 2 (Sebelah cangkir / 皿とカップ)",
     "salah": "Pilihan lain tidak cocok dengan konteks soal atau kunci jawaban resmi.",
@@ -2175,7 +2185,9 @@
       }
     ],
     "opt_note": [
-      "Gambar pesta."
+      "(Opsi 1) Gambar Barbekyu (バーベキュー)",
+      "(Opsi 2) Gambar Pesta / PARTY (パーティー)",
+      "(Opsi 3) Gambar Piknik / Berkemah (キャンプ)"
     ],
     "kunci_id": "Opsi 2",
     "salah": "Pilihan lain tidak cocok dengan konteks soal atau kunci jawaban resmi.",
@@ -2621,7 +2633,9 @@
       }
     ],
     "opt_note": [
-      "何 も もったい で 、すぐ に 高い ところ に にげます"
+      "(nani mo nomimasen) Tidak minum apa-apa",
+      "(nani mo tabemasen) Tidak makan apa-apa",
+      "(nani mo motanai) Tidak membawa apa-apa"
     ],
     "kunci_id": "何も持ったない",
     "salah": "Pilihan lain tidak cocok dengan konteks soal atau kunci jawaban resmi.",
