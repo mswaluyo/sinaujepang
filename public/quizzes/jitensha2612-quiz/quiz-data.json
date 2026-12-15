@@ -2078,7 +2078,7 @@
   {
     "no": 38,
     "section": "SESI 4 : DOKKAI",
-    "title": "ADA GAMBAR PESAN.おたんじょうびおめでとう......。SEDANG MELAKUKAN APA?",
+    "title": "kyou wa nan no nichi desuka?\n今日は 12月7日です。\n今日は さくらさんの誕生日（たんじょうび）です。\n朝（あさ）、さくらさんは学校（がっこう）へ行きました。\n友達（ともだち）は「おめでとう！」と言（い）って、プレゼントをあげました。\n夜（よる）、さくらさんは家族（かぞく）とパーティーをします。\nケーキを食べて、歌（うた）を歌（うた）います。\n今日はとても楽（たの）しい日（ひ）です。",
     "img": "",
     "audio": "",
     "options": [
@@ -2097,10 +2097,10 @@
     ],
     "answer": 2,
     "score": "0/5",
-    "trans": "ADA GAMBAR PESAN.おたんじょうびおめでとう......。SEDANG MELAKUKAN APA?",
-    "trans_rom": "-",
+    "trans": "Hari ini hari apa?\nHari ini tanggal 7 Desember. Hari ini adalah hari ulang tahun Sakura.\nPagi hari Sakura pergi ke sekolah. Teman-temannya mengucapkan \"Selamat!\" dan memberinya hadiah.\nMalam hari Sakura mengadakan pesta bersama keluarga, makan kue, dan menyanyi.\nHari ini adalah hari yang sangat menyenangkan.",
+    "trans_rom": "Kyou wa juunigatsu nanoka desu. Kyou wa Sakura-san no tanjoubi desu...",
     "mnn": "Dokkai",
-    "analisis": "[Dokkai] Pembahasan untuk pertanyaan SESI 4 : DOKKAI nomor 3. Pilihan yang tepat adalah Opsi 3.",
+    "analisis": "[Dokkai] Pada bacaan tertulis jelas: 「今日は さくらさんの誕生日（たんじょうび）です。」 (Hari ini adalah hari ulang tahun Sakura).",
     "opt_detail": [
       {
         "kana": "Opsi 1",
@@ -2133,7 +2133,7 @@
   {
     "no": 39,
     "section": "SESI 4 : DOKKAI",
-    "title": "Gambar sedang pesta",
+    "title": "kyou wa nani ga arimasuka?\n今日はパーティーが開かれます。\n私はそのパーティーに参加します。\nたくさんの人が集まって、いっしょに楽しい時間を過ごしたいと思っています。\n皆さんが笑って、パーティーが成功しますように。\nそして、明日は海へバーベキューに行きます。\n朝から準備をして、海に着いたらみんなで料理を作ったり、写真を撮ったりする予定です。\n天気がよくて、安全に過ごせますように。\n明日も素敵な一日になりますように。",
     "img": "",
     "audio": "",
     "options": [
@@ -2144,10 +2144,10 @@
     ],
     "answer": 0,
     "score": "4/4",
-    "trans": "Gambar sedang pesta",
-    "trans_rom": "-",
+    "trans": "Hari ini ada acara apa?\nHari ini diadakan pesta. Saya ikut serta dalam pesta tersebut.\nBanyak orang berkumpul dan ingin menghabiskan waktu menyenangkan bersama.\nSemoga semua tertawa dan pestanya sukses. Besok kami akan pergi barbekyu ke pantai.",
+    "trans_rom": "Kyou wa paatii ga hirakaremasu. Watashi wa sono paatii ni sanka shimasu...",
     "mnn": "Dokkai",
-    "analisis": "[Dokkai] Pembahasan untuk pertanyaan SESI 4 : DOKKAI nomor 10. Pilihan yang tepat adalah Gambar pesta..",
+    "analisis": "[Dokkai] Pada kalimat pertama tertulis: 「今日はパーティーが開かれます。」 (Hari ini diadakan pesta).",
     "opt_detail": [
       {
         "kana": "Gambar pesta.",
