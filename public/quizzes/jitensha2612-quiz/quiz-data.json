@@ -2310,25 +2310,25 @@
     "trans": "Ada brosur acara tentang kelas percakapan bahasa Jepang. 1. Melakukan apa?",
     "trans_rom": "-",
     "mnn": "Dokkai",
-    "analisis": "[Dokkai] Pembahasan untuk pertanyaan SESI 4 : DOKKAI nomor 12. Pilihan yang tepat adalah 話します.",
+    "analisis": "[Dokkai Brosur Kelas Kaiwa] Pada brosur acara kelas percakapan bahasa Jepang (会話教室), kegiatan utamanya adalah berbicara bahasa Jepang (日本語をはなしています).",
     "opt_detail": [
       {
-        "kana": "食べます",
-        "rom": "",
-        "arti": "食べます",
-        "alasan": "Kurang tepat: 食べます tidak sesuai dengan makna atau tata bahasa yang diminta pada soal."
+        "kana": "べんきょうします",
+        "rom": "benkyou shimasu",
+        "arti": "Belajar",
+        "alasan": "Terlalu umum; brosur menekankan praktik berbicara."
       },
       {
-        "kana": "飲みます",
-        "rom": "",
-        "arti": "飲みます",
-        "alasan": "Kurang tepat: 飲みます tidak sesuai dengan makna atau tata bahasa yang diminta pada soal."
+        "kana": "日本語をはなしています",
+        "rom": "Nihongo o hanashite imasu",
+        "arti": "Berbicara bahasa Jepang",
+        "alasan": "Jawaban tepat sesuai isi brosur kelas kaiwa."
       },
       {
-        "kana": "話します",
-        "rom": "",
-        "arti": "話します",
-        "alasan": "Jawaban tepat: 話します sesuai dengan konteks kalimat/percakapan pada soal."
+        "kana": "およぎます",
+        "rom": "oyogimasu",
+        "arti": "Berenang",
+        "alasan": "Tidak berhubungan dengan kelas bahasa Jepang."
       }
     ],
     "opt_note": [
@@ -2366,25 +2366,26 @@
     "trans": "Dari jam berapa harus sudah siap?",
     "trans_rom": "-",
     "mnn": "Dokkai",
-    "analisis": "[Dokkai] Pembahasan untuk pertanyaan SESI 4 : DOKKAI nomor 13. Pilihan yang tepat adalah 09.45.",
+    "analisis": "[Dokkai Brosur Kelas Kaiwa] Berdasarkan jadwal pada brosur, peserta diminta sudah siap pada pukul 9.45.",
     "opt_detail": [
       {
-        "kana": "10.45",
-        "rom": "",
-        "arti": "10.45",
-        "alasan": "Kurang tepat: 10.45 tidak sesuai dengan makna atau tata bahasa yang diminta pada soal."
+        "kana": "9.15",
+        "rom": "kuji juugofun",
+        "arti": "Pukul 09.15",
+        "alasan": "Bukan waktu yang tertera untuk persiapan pada brosur."
       },
       {
-        "kana": "09.45",
-        "rom": "",
-        "arti": "09.45",
-        "alasan": "Jawaban tepat: 09.45 sesuai dengan konteks kalimat/percakapan pada soal."
+        "kana": "9.45",
+        "rom": "kuji yonjuugofun",
+        "arti": "Pukul 09.45",
+        "alasan": "Jawaban tepat sesuai jadwal pada brosur."
       },
       {
-        "kana": "11.45",
-        "rom": "",
-        "arti": "11.45",
-        "alasan": "Kurang tepat: 11.45 tidak sesuai dengan makna atau tata bahasa yang diminta pada soal."
+        "kana": "9.30",
+        "rom": "kuji han",
+        "arti": "Pukul 09.30",
+        "arti_note": "",
+        "alasan": "Bukan waktu yang tertera pada brosur."
       }
     ],
     "opt_note": [
@@ -2590,13 +2591,25 @@
     "trans": "Untuk yang tinggal di dekat laut ketika ada tsunami, apa yang harus dilakukan?",
     "trans_rom": "-",
     "mnn": "Dokkai",
-    "analisis": "[Dokkai] Pembahasan untuk pertanyaan SESI 4 : DOKKAI nomor 11. Pilihan yang tepat adalah 何 も もったい で 、すぐ に 高い ところ に にげます.",
+    "analisis": "[Dokkai Himbauan Tsunami] Saat terjadi gempa dan berpotensi tsunami di daerah dekat laut, warga harus segera mengungsi ke tempat tinggi tanpa membawa barang apa pun (何も持ったない / なにももたない).",
     "opt_detail": [
       {
-        "kana": "何 も もったい で 、すぐ に 高い ところ に にげます",
-        "rom": "",
-        "arti": "何 も もったい で 、すぐ に 高い ところ に にげます",
-        "alasan": "Jawaban tepat sesuai kunci dan konteks soal."
+        "kana": "何も飲みません",
+        "rom": "nani mo nomimasen",
+        "arti": "Tidak minum apa-apa",
+        "alasan": "Bukan instruksi evakuasi tsunami."
+      },
+      {
+        "kana": "何も食べません",
+        "rom": "nani mo tabemasen",
+        "arti": "Tidak makan apa-apa",
+        "alasan": "Bukan instruksi evakuasi tsunami."
+      },
+      {
+        "kana": "何も持ったない",
+        "rom": "nani mo motanai",
+        "arti": "Tidak membawa apa-apa",
+        "alasan": "Jawaban tepat: segera mengungsi tanpa membawa barang."
       }
     ],
     "opt_note": [
@@ -2632,25 +2645,25 @@
     "trans": "Cerita tentang penyedot debu (soujiki) yang mendapat rekomendasi dari teman. 1. Kenapa dia membeli penyedot debu?",
     "trans_rom": "-",
     "mnn": "Dokkai",
-    "analisis": "[Dokkai] Pembahasan untuk pertanyaan SESI 4 : DOKKAI nomor 8. Pilihan yang tepat adalah 友達からいいと言いました.",
+    "analisis": "[Dokkai Soujiki] Pada bacaan dijelaskan bahwa ia membeli penyedot debu (そうじき) tersebut karena mendapat rekomendasi dari teman (友達からいいといいました).",
     "opt_detail": [
       {
+        "kana": "友達からいいといいました",
+        "rom": "tomodachi kara ii to iimashita",
+        "arti": "Teman bilang bagus",
+        "alasan": "Jawaban tepat sesuai alasan di bacaan."
+      },
+      {
+        "kana": "値段がやすいです",
+        "rom": "nedan ga yasui desu",
+        "arti": "Harganya murah",
+        "alasan": "Bukan alasan utama pada bacaan."
+      },
+      {
         "kana": "ふるいそうじきが壊れた",
-        "rom": "",
-        "arti": "ふるいそうじきが壊れた",
-        "alasan": "Kurang tepat: ふるいそうじきが壊れた tidak sesuai dengan makna atau tata bahasa yang diminta pada soal."
-      },
-      {
-        "kana": "友達からいいと言いました",
-        "rom": "",
-        "arti": "友達からいいと言いました",
-        "alasan": "Jawaban tepat: 友達からいいと言いました sesuai dengan konteks kalimat/percakapan pada soal."
-      },
-      {
-        "kana": "値段がやすいです 1",
-        "rom": "",
-        "arti": "値段がやすいです 1",
-        "alasan": "Kurang tepat: 値段がやすいです 1 tidak sesuai dengan makna atau tata bahasa yang diminta pada soal."
+        "rom": "furui soujiki ga kowareta",
+        "arti": "Penyedot debu lama rusak",
+        "alasan": "Bukan alasan yang disebutkan di bacaan."
       }
     ],
     "opt_note": [
@@ -2688,25 +2701,25 @@
     "trans": "APA YANG DIA SESALI SETELAH MEMBELI VACUM CLEANER ITU?",
     "trans_rom": "-",
     "mnn": "Dokkai",
-    "analisis": "[Dokkai] Pembahasan untuk pertanyaan SESI 4 : DOKKAI nomor 6. Pilihan yang tepat adalah サイズは大きです.",
+    "analisis": "[Dokkai Soujiki] Hal yang dikeluhkan/disesali setelah membeli penyedot debu adalah karena suaranya berisik atau ukurannya terlalu besar (sesuai keluhan pada bacaan).",
     "opt_detail": [
       {
         "kana": "サイズは大きです",
         "rom": "",
         "arti": "サイズは大きです",
-        "alasan": "Jawaban tepat: サイズは大きです sesuai dengan konteks kalimat/percakapan pada soal."
+        "alasan": "Jawaban tepat sesuai keluhan pada bacaan."
       },
       {
         "kana": "ねだんはたかいです",
         "rom": "",
         "arti": "ねだんはたかいです",
-        "alasan": "Kurang tepat: ねだんはたかいです tidak sesuai dengan makna atau tata bahasa yang diminta pada soal."
+        "alasan": "Kurang sesuai dengan keluhan utama pada bacaan."
       },
       {
         "kana": "おもいです",
         "rom": "",
         "arti": "おもいです",
-        "alasan": "Kurang tepat: おもいです tidak sesuai dengan makna atau tata bahasa yang diminta pada soal."
+        "alasan": "Kurang sesuai dengan keluhan utama pada bacaan."
       }
     ],
     "opt_note": [
@@ -2744,25 +2757,25 @@
     "trans": "MASIH TENTANG PAMFLET BENCANA ALAM.\nSAAT GEMPA HARUS BAWA APA?",
     "trans_rom": "-",
     "mnn": "Dokkai",
-    "analisis": "[Dokkai] Pembahasan untuk pertanyaan SESI 4 : DOKKAI nomor 7. Pilihan yang tepat adalah 何も持ってこない.",
+    "analisis": "[Dokkai Himbauan Gempa] Pada pamflet bencana alam dijelaskan barang/tindakan yang harus diperhatikan saat terjadi gempa.",
     "opt_detail": [
       {
         "kana": "あかねをもってくる",
         "rom": "",
         "arti": "あかねをもってくる",
-        "alasan": "Kurang tepat: あかねをもってくる tidak sesuai dengan makna atau tata bahasa yang diminta pada soal."
+        "alasan": "Kurang sesuai dengan instruksi utama pada pamflet."
       },
       {
         "kana": "食べ物を持ってくる",
         "rom": "",
         "arti": "食べ物を持ってくる",
-        "alasan": "Kurang tepat: 食べ物を持ってくる tidak sesuai dengan makna atau tata bahasa yang diminta pada soal."
+        "alasan": "Kurang sesuai dengan instruksi utama pada pamflet."
       },
       {
         "kana": "何も持ってこない",
         "rom": "",
         "arti": "何も持ってこない",
-        "alasan": "Jawaban tepat: 何も持ってこない sesuai dengan konteks kalimat/percakapan pada soal."
+        "alasan": "Jawaban tepat sesuai instruksi pada pamflet."
       }
     ],
     "opt_note": [
