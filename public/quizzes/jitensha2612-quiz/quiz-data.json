@@ -2156,10 +2156,22 @@
     "analisis": "[Dokkai] Pada kalimat pertama tertulis: 「今日はパーティーが開かれます。」 (Hari ini diadakan pesta).",
     "opt_detail": [
       {
-        "kana": "Gambar pesta.",
-        "rom": "",
-        "arti": "Gambar pesta.",
-        "alasan": "Jawaban tepat sesuai kunci dan konteks soal."
+        "kana": "Opsi 1",
+        "rom": "Opsi 1",
+        "arti": "Gambar Opsi 1 (Pesta / パーティー)",
+        "alasan": "Jawaban tepat sesuai bacaan: 今日はパーティーが開かれます (hari ini diadakan pesta)."
+      },
+      {
+        "kana": "Opsi 2",
+        "rom": "Opsi 2",
+        "arti": "Gambar Opsi 2",
+        "alasan": "Kurang tepat: gambar tidak sesuai dengan kegiatan pesta pada bacaan."
+      },
+      {
+        "kana": "Opsi 3",
+        "rom": "Opsi 3",
+        "arti": "Gambar Opsi 3",
+        "alasan": "Kurang tepat: gambar tidak sesuai dengan kegiatan pesta pada bacaan."
       }
     ],
     "opt_note": [
@@ -2198,22 +2210,22 @@
     "analisis": "[Dokkai] Pembahasan untuk pertanyaan SESI 4 : DOKKAI nomor 1. Pilihan yang tepat adalah やまださんからでんわがある.",
     "opt_detail": [
       {
-        "kana": "やまださんからでんわがある",
-        "rom": "",
-        "arti": "やまださんからでんわがある",
-        "alasan": "Jawaban tepat: やまださんからでんわがある sesuai dengan konteks kalimat/percakapan pada soal."
+        "kana": "山田さん",
+        "rom": "Yamada-san",
+        "arti": "Saudara Yamada",
+        "alasan": "Jawaban tepat: telepon berasal dari 山田さん (Yamada-san)."
       },
       {
-        "kana": "たくさんからでんわがある",
-        "rom": "",
-        "arti": "たくさんからでんわがある",
-        "alasan": "Kurang tepat: たくさんからでんわがある tidak sesuai dengan makna atau tata bahasa yang diminta pada soal."
+        "kana": "田中さん",
+        "rom": "Tanaka-san",
+        "arti": "Saudara Tanaka",
+        "alasan": "Bukan pengirim/penelepon pada pesan."
       },
       {
-        "kana": "すずきさんからでんわがじゃない",
-        "rom": "",
-        "arti": "すずきさんからでんわがじゃない",
-        "alasan": "Kurang tepat: すずきさんからでんわがじゃない tidak sesuai dengan makna atau tata bahasa yang diminta pada soal."
+        "kana": "リファルーさん",
+        "rom": "Rifaruu-san",
+        "arti": "Saudara Rifaru",
+        "alasan": "Bukan pengirim/penelepon pada pesan."
       }
     ],
     "opt_note": [
@@ -2479,22 +2491,22 @@
     "analisis": "[Dokkai] Pembahasan untuk pertanyaan SESI 4 : DOKKAI nomor 5. Pilihan yang tepat adalah 10.00.",
     "opt_detail": [
       {
-        "kana": "10.00",
-        "rom": "",
-        "arti": "10.00",
-        "alasan": "Jawaban tepat: 10.00 sesuai dengan konteks kalimat/percakapan pada soal."
-      },
-      {
-        "kana": "9.30",
-        "rom": "",
-        "arti": "9.30",
-        "alasan": "Kurang tepat: 9.30 tidak sesuai dengan makna atau tata bahasa yang diminta pada soal."
+        "kana": "9.00",
+        "rom": "kuji",
+        "arti": "Pukul 09.00",
+        "alasan": "Bukan jam tutup lantai 3F pada papan petunjuk."
       },
       {
         "kana": "11.00",
-        "rom": "",
-        "arti": "11.00",
-        "alasan": "Kurang tepat: 11.00 tidak sesuai dengan makna atau tata bahasa yang diminta pada soal."
+        "rom": "juuichiji",
+        "arti": "Pukul 11.00",
+        "alasan": "Bukan jam tutup lantai 3F pada papan petunjuk."
+      },
+      {
+        "kana": "10.00",
+        "rom": "juuji",
+        "arti": "Pukul 10.00",
+        "alasan": "Jawaban tepat: lantai 3F buka sampai pukul 10.00."
       }
     ],
     "opt_note": [
@@ -2535,22 +2547,22 @@
     "analisis": "[Dokkai] Pembahasan untuk pertanyaan SESI 4 : DOKKAI nomor 9. Pilihan yang tepat adalah 一週間／7日.",
     "opt_detail": [
       {
-        "kana": "一週間／7日",
-        "rom": "",
-        "arti": "一週間／7日",
-        "alasan": "Jawaban tepat: 一週間／7日 sesuai dengan konteks kalimat/percakapan pada soal."
+        "kana": "2週間",
+        "rom": "nishuukan",
+        "arti": "2 minggu",
+        "alasan": "Bukan durasi persiapan makanan pada pamflet."
       },
       {
-        "kana": "1年／３２６日",
-        "rom": "",
-        "arti": "1年／３２６日",
-        "alasan": "Kurang tepat: 1年／３２６日 tidak sesuai dengan makna atau tata bahasa yang diminta pada soal."
+        "kana": "3週間",
+        "rom": "sanshuukan",
+        "arti": "3 minggu",
+        "alasan": "Bukan durasi persiapan makanan pada pamflet."
       },
       {
-        "kana": "1月／30日",
-        "rom": "",
-        "arti": "1月／30日",
-        "alasan": "Kurang tepat: 1月／30日 tidak sesuai dengan makna atau tata bahasa yang diminta pada soal."
+        "kana": "1週間",
+        "rom": "isshuukan",
+        "arti": "1 minggu",
+        "alasan": "Jawaban tepat: persiapan makanan darurat gempa adalah untuk 1 minggu (1週間)."
       }
     ],
     "opt_note": [
@@ -2754,25 +2766,25 @@
     "trans": "MASIH TENTANG PAMFLET BENCANA ALAM.\nSAAT GEMPA HARUS BAWA APA?",
     "trans_rom": "-",
     "mnn": "Dokkai",
-    "analisis": "[Dokkai Himbauan Gempa] Pada pamflet bencana alam dijelaskan barang/tindakan yang harus diperhatikan saat terjadi gempa.",
+    "analisis": "[Dokkai Pamflet Bencana Alam] Berdasarkan pamflet imbauan gempa, hal yang perlu diperhatikan/dibawa saat gempa adalah sesuai kunci jawaban: 何も持ってこない.",
     "opt_detail": [
       {
         "kana": "あかねをもってくる",
-        "rom": "",
+        "rom": "あかねをもってくる",
         "arti": "あかねをもってくる",
-        "alasan": "Kurang sesuai dengan instruksi utama pada pamflet."
+        "alasan": "Kurang tepat: tidak sesuai dengan instruksi pada pamflet."
       },
       {
         "kana": "食べ物を持ってくる",
-        "rom": "",
+        "rom": "食べ物を持ってくる",
         "arti": "食べ物を持ってくる",
-        "alasan": "Kurang sesuai dengan instruksi utama pada pamflet."
+        "alasan": "Kurang tepat: tidak sesuai dengan instruksi pada pamflet."
       },
       {
         "kana": "何も持ってこない",
-        "rom": "",
+        "rom": "何も持ってこない",
         "arti": "何も持ってこない",
-        "alasan": "Jawaban tepat sesuai instruksi pada pamflet."
+        "alasan": "Jawaban tepat sesuai instruksi pada pamflet bencana alam."
       }
     ],
     "opt_note": [
