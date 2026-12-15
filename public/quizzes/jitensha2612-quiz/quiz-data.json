@@ -228,47 +228,47 @@
   {
     "no": 5,
     "section": "SESI 1 : MOJIGOI",
-    "title": "甘いものは苦手です。",
+    "title": "あまいいものは______です",
     "img": "",
     "audio": "",
     "options": [
       {
-        "text": "にがて。苦手",
+        "text": "おおい",
         "img": ""
       },
       {
-        "text": "好きて",
+        "text": "じめじめ",
         "img": ""
       },
       {
-        "text": "ふるて",
+        "text": "にがて",
         "img": ""
       }
     ],
-    "answer": 0,
+    "answer": 2,
     "score": "4/4",
-    "trans": "甘いものは苦手です。",
-    "trans_rom": "-",
+    "trans": "Saya tidak suka (kurang menyukai) makanan yang manis.",
+    "trans_rom": "Amai mono wa ______ desu",
     "mnn": "Mojigoi",
-    "analisis": "[Mojigoi] Pembahasan untuk pertanyaan SESI 1 : MOJIGOI nomor 5. Pilihan yang tepat adalah にがて。苦手.",
+    "analisis": "[Kosakata Kata Sifat-na (苦手 / にがて)] にがて berarti tidak suka / kurang pandai dalam hal sesuatu.",
     "opt_detail": [
       {
-        "kana": "にがて。苦手",
-        "rom": "",
-        "arti": "にがて。苦手",
-        "alasan": "Jawaban tepat: にがて。苦手 sesuai dengan konteks kalimat/percakapan pada soal."
+        "kana": "おおい",
+        "rom": "ooi",
+        "arti": "Banyak",
+        "alasan": "Tidak cocok dengan pola kalimat preferensi pribadi."
       },
       {
-        "kana": "好きて",
-        "rom": "",
-        "arti": "好きて",
-        "alasan": "Kurang tepat: 好きて tidak sesuai dengan makna atau tata bahasa yang diminta pada soal."
+        "kana": "じめじめ",
+        "rom": "jimejime",
+        "arti": "Lembap / becek",
+        "alasan": "Kata keterangan untuk cuaca/tempat lembap, bukan makanan manis."
       },
       {
-        "kana": "ふるて",
-        "rom": "",
-        "arti": "ふるて",
-        "alasan": "Kurang tepat: ふるて tidak sesuai dengan makna atau tata bahasa yang diminta pada soal."
+        "kana": "にがて",
+        "rom": "nigate",
+        "arti": "Tidak suka / kurang ahli",
+        "alasan": "Jawaban tepat: 甘いものはにがてです (tidak suka makanan manis)."
       }
     ],
     "opt_note": [
@@ -276,54 +276,54 @@
       "好きて",
       "ふるて"
     ],
-    "kunci_id": "にがて。苦手",
+    "kunci_id": "にがて",
     "salah": "Pilihan lain tidak cocok dengan konteks soal atau kunci jawaban resmi.",
     "sec_no": 5
   },
   {
     "no": 6,
     "section": "SESI 1 : MOJIGOI",
-    "title": "きっと______ことができると思います",
+    "title": "部屋の中を探します、大切なゆびわはまだ________。",
     "img": "",
     "audio": "",
     "options": [
       {
-        "text": "テーブル",
+        "text": "見つかりません",
         "img": ""
       },
       {
-        "text": "みつける",
+        "text": "見つかりま",
         "img": ""
       },
       {
-        "text": "間に合わせる",
+        "text": "見つかる",
         "img": ""
       }
     ],
-    "answer": 1,
+    "answer": 0,
     "score": "0/4",
-    "trans": "きっと______ことができると思います",
-    "trans_rom": "-",
+    "trans": "Saya mencari di dalam kamar, tetapi cincin yang berharga masih belum ditemukan.",
+    "trans_rom": "Heya no naka o sagashimasu, taisetsu na yubiwa wa mada ________.",
     "mnn": "Mojigoi",
-    "analisis": "[Mojigoi] Pembahasan untuk pertanyaan SESI 1 : MOJIGOI nomor 6. Pilihan yang tepat adalah みつける.",
+    "analisis": "[Tata Bahasa (まだ ～ません)] Kata keterangan まだ (masih) yang diikuti bentuk negatif ～ません menyatakan sesuatu yang masih belum terjadi/ditemukan.",
     "opt_detail": [
       {
-        "kana": "テーブル",
-        "rom": "",
-        "arti": "テーブル",
-        "alasan": "Kurang tepat: テーブル tidak sesuai dengan makna atau tata bahasa yang diminta pada soal."
+        "kana": "見つかりません",
+        "rom": "mitsukarimasen",
+        "arti": "Tidak/belum ditemukan",
+        "alasan": "Jawaban tepat: berpasangan dengan まだ (masih belum ditemukan)."
       },
       {
-        "kana": "みつける",
-        "rom": "",
-        "arti": "みつける",
-        "alasan": "Jawaban tepat: みつける sesuai dengan konteks kalimat/percakapan pada soal."
+        "kana": "見つかりま",
+        "rom": "mitsukarima",
+        "arti": "-",
+        "alasan": "Bentuk kata yang tidak lengkap/salah."
       },
       {
-        "kana": "間に合わせる",
-        "rom": "",
-        "arti": "間に合わせる",
-        "alasan": "Kurang tepat: 間に合わせる tidak sesuai dengan makna atau tata bahasa yang diminta pada soal."
+        "kana": "見つかる",
+        "rom": "mitsukaru",
+        "arti": "Ditemukan",
+        "alasan": "Bentuk positif kamus, tidak cocok dengan konteks masih mencari (まだ)."
       }
     ],
     "opt_note": [
@@ -331,14 +331,14 @@
       "みつける",
       "間に合わせる"
     ],
-    "kunci_id": "みつける",
+    "kunci_id": "見つかりません",
     "salah": "Pilihan lain tidak cocok dengan konteks soal atau kunci jawaban resmi.",
     "sec_no": 6
   },
   {
     "no": 7,
     "section": "SESI 1 : MOJIGOI",
-    "title": "昨日の天気はわるかったですね",
+    "title": "明日はいい【天気】でしょう",
     "img": "",
     "audio": "",
     "options": [
@@ -351,34 +351,34 @@
         "img": ""
       },
       {
-        "text": "だいき",
+        "text": "てんぎ",
         "img": ""
       }
     ],
     "answer": 1,
     "score": "4/4",
-    "trans": "昨日の天気はわるかったですね",
-    "trans_rom": "-",
+    "trans": "Besok cuacanya mungkin akan bagus.",
+    "trans_rom": "Ashita wa ii tenki deshou",
     "mnn": "Mojigoi",
-    "analisis": "[Mojigoi] Pembahasan untuk pertanyaan SESI 1 : MOJIGOI nomor 7. Pilihan yang tepat adalah てんき.",
+    "analisis": "[Bacaan Kanji (天気)] Kanji 天気 dibaca てんき (tenki) yang berarti cuaca.",
     "opt_detail": [
       {
         "kana": "でんき",
-        "rom": "",
-        "arti": "でんき",
-        "alasan": "Kurang tepat: でんき tidak sesuai dengan makna atau tata bahasa yang diminta pada soal."
+        "rom": "denki",
+        "arti": "Listrik / lampu",
+        "alasan": "Bacaan untuk kanji 電気, bukan 天気."
       },
       {
         "kana": "てんき",
-        "rom": "",
-        "arti": "てんき",
-        "alasan": "Jawaban tepat: てんき sesuai dengan konteks kalimat/percakapan pada soal."
+        "rom": "tenki",
+        "arti": "Cuaca",
+        "alasan": "Jawaban tepat: cara baca kanji 天気."
       },
       {
-        "kana": "だいき",
-        "rom": "",
-        "arti": "だいき",
-        "alasan": "Kurang tepat: だいき tidak sesuai dengan makna atau tata bahasa yang diminta pada soal."
+        "kana": "てんぎ",
+        "rom": "tengi",
+        "arti": "-",
+        "alasan": "Bacaan yang salah (bukan tengi)."
       }
     ],
     "opt_note": [
@@ -393,62 +393,7 @@
   {
     "no": 8,
     "section": "SESI 1 : MOJIGOI",
-    "title": "へや の なか を 探しました たいせすな 指  は まだ。。。。",
-    "img": "",
-    "audio": "",
-    "options": [
-      {
-        "text": "見つかりません /  みつかりませ",
-        "img": ""
-      },
-      {
-        "text": "あります",
-        "img": ""
-      },
-      {
-        "text": "わからります",
-        "img": ""
-      }
-    ],
-    "answer": 0,
-    "score": "0/4",
-    "trans": "。 へや の なか を 探しました たいせすな 指  は まだ。。。。",
-    "trans_rom": "-",
-    "mnn": "Mojigoi",
-    "analisis": "[Mojigoi] Pembahasan untuk pertanyaan SESI 1 : MOJIGOI nomor 8. Pilihan yang tepat adalah 見つかりません /  みつかりませ.",
-    "opt_detail": [
-      {
-        "kana": "見つかりません /  みつかりませ",
-        "rom": "",
-        "arti": "見つかりません /  みつかりませ",
-        "alasan": "Jawaban tepat: 見つかりません /  みつかりませ sesuai dengan konteks kalimat/percakapan pada soal."
-      },
-      {
-        "kana": "あります",
-        "rom": "",
-        "arti": "あります",
-        "alasan": "Kurang tepat: あります tidak sesuai dengan makna atau tata bahasa yang diminta pada soal."
-      },
-      {
-        "kana": "わからります",
-        "rom": "",
-        "arti": "わからります",
-        "alasan": "Kurang tepat: わからります tidak sesuai dengan makna atau tata bahasa yang diminta pada soal."
-      }
-    ],
-    "opt_note": [
-      "見つかりません /  みつかりませ",
-      "あります",
-      "わからります"
-    ],
-    "kunci_id": "見つかりません /  みつかりませ",
-    "salah": "Pilihan lain tidak cocok dengan konteks soal atau kunci jawaban resmi.",
-    "sec_no": 8
-  },
-  {
-    "no": 9,
-    "section": "SESI 1 : MOJIGOI",
-    "title": "昨日、図書館 からかりた本はこれです",
+    "title": "今は【図書館】にいます",
     "img": "",
     "audio": "",
     "options": [
@@ -457,38 +402,93 @@
         "img": ""
       },
       {
-        "text": "としょうかん",
+        "text": "ゆびんきょうく",
         "img": ""
       },
       {
-        "text": "とうしょかん",
+        "text": "はくぶつかん",
         "img": ""
       }
     ],
     "answer": 0,
     "score": "0/4",
-    "trans": "昨日、図書館 からかりた本はこれです",
-    "trans_rom": "-",
+    "trans": "Sekarang saya sedang berada di perpustakaan.",
+    "trans_rom": "Ima wa toshokan ni imasu",
     "mnn": "Mojigoi",
-    "analisis": "[Mojigoi] Pembahasan untuk pertanyaan SESI 1 : MOJIGOI nomor 9. Pilihan yang tepat adalah としょかん.",
+    "analisis": "[Bacaan Kanji (図書館)] Kanji 図書館 dibaca としょかん (toshokan) yang berarti perpustakaan.",
     "opt_detail": [
       {
         "kana": "としょかん",
-        "rom": "",
-        "arti": "としょかん",
-        "alasan": "Jawaban tepat: としょかん sesuai dengan konteks kalimat/percakapan pada soal."
+        "rom": "toshokan",
+        "arti": "Perpustakaan",
+        "alasan": "Jawaban tepat: cara baca kanji 図書館."
       },
       {
-        "kana": "としょうかん",
-        "rom": "",
-        "arti": "としょうかん",
-        "alasan": "Kurang tepat: としょうかん tidak sesuai dengan makna atau tata bahasa yang diminta pada soal."
+        "kana": "ゆびんきょうく",
+        "rom": "yubinkyouku",
+        "arti": "Kantor pos (salah eja)",
+        "alasan": "Merupakan arti dari 郵便局 (ゆうびんきょく), bukan 図書館."
       },
       {
-        "kana": "とうしょかん",
-        "rom": "",
-        "arti": "とうしょかん",
-        "alasan": "Kurang tepat: とうしょかん tidak sesuai dengan makna atau tata bahasa yang diminta pada soal."
+        "kana": "はくぶつかん",
+        "rom": "hakubutsukan",
+        "arti": "Museum",
+        "alasan": "Merupakan arti dari 博物館, bukan 図書館."
+      }
+    ],
+    "opt_note": [
+      "見つかりません /  みつかりませ",
+      "あります",
+      "わからります"
+    ],
+    "kunci_id": "としょかん",
+    "salah": "Pilihan lain tidak cocok dengan konteks soal atau kunci jawaban resmi.",
+    "sec_no": 8
+  },
+  {
+    "no": 9,
+    "section": "SESI 1 : MOJIGOI",
+    "title": "【忙しい】ので手伝えません",
+    "img": "",
+    "audio": "",
+    "options": [
+      {
+        "text": "むずかしい",
+        "img": ""
+      },
+      {
+        "text": "たのしい",
+        "img": ""
+      },
+      {
+        "text": "いそがしい",
+        "img": ""
+      }
+    ],
+    "answer": 2,
+    "score": "0/4",
+    "trans": "Karena sibuk, saya tidak bisa membantu.",
+    "trans_rom": "Isogashii node tetsudaemasen",
+    "mnn": "Mojigoi",
+    "analisis": "[Bacaan Kanji (忙しい)] Kanji 忙しい dibaca いそがしい (isogashii) yang berarti sibuk.",
+    "opt_detail": [
+      {
+        "kana": "むずかしい",
+        "rom": "muzukashii",
+        "arti": "Sulit",
+        "alasan": "Merupakan bacaan untuk 難しい."
+      },
+      {
+        "kana": "たのしい",
+        "rom": "tanoshii",
+        "arti": "Menyenangkan",
+        "alasan": "Merupakan bacaan untuk 楽しい."
+      },
+      {
+        "kana": "いそがしい",
+        "rom": "isogashii",
+        "arti": "Sibuk",
+        "alasan": "Jawaban tepat: cara baca kanji 忙しい."
       }
     ],
     "opt_note": [
@@ -496,54 +496,54 @@
       "としょうかん",
       "とうしょかん"
     ],
-    "kunci_id": "としょかん",
+    "kunci_id": "いそがしい",
     "salah": "Pilihan lain tidak cocok dengan konteks soal atau kunci jawaban resmi.",
     "sec_no": 9
   },
   {
     "no": 10,
     "section": "SESI 1 : MOJIGOI",
-    "title": "いましごとは忙しいです",
+    "title": "______でちかてつにのります。",
     "img": "",
     "audio": "",
     "options": [
       {
-        "text": "いしょし",
+        "text": "駅",
         "img": ""
       },
       {
-        "text": "いそばし",
+        "text": "駐車",
         "img": ""
       },
       {
-        "text": "いそがし",
+        "text": "受付",
         "img": ""
       }
     ],
-    "answer": 2,
+    "answer": 0,
     "score": "0/4",
-    "trans": "いましごとは忙しいです",
-    "trans_rom": "-",
+    "trans": "Saya naik kereta bawah tanah di stasiun.",
+    "trans_rom": "______ de chikatetsu ni norimasu.",
     "mnn": "Mojigoi",
-    "analisis": "[Mojigoi] Pembahasan untuk pertanyaan SESI 1 : MOJIGOI nomor 10. Pilihan yang tepat adalah いそがし.",
+    "analisis": "[Kosakata Tempat (駅 / えき)] Tempat untuk naik kereta bawah tanah (地下鉄) adalah stasiun (駅 / えき).",
     "opt_detail": [
       {
-        "kana": "いしょし",
-        "rom": "",
-        "arti": "いしょし",
-        "alasan": "Kurang tepat: いしょし tidak sesuai dengan makna atau tata bahasa yang diminta pada soal."
+        "kana": "駅",
+        "rom": "eki",
+        "arti": "Stasiun",
+        "alasan": "Jawaban tepat: tempat naik kereta bawah tanah."
       },
       {
-        "kana": "いそばし",
-        "rom": "",
-        "arti": "いそばし",
-        "alasan": "Kurang tepat: いそばし tidak sesuai dengan makna atau tata bahasa yang diminta pada soal."
+        "kana": "駐車",
+        "rom": "chuusha",
+        "arti": "Parkir",
+        "alasan": "Tidak tepat untuk tempat naik kereta."
       },
       {
-        "kana": "いそがし",
-        "rom": "",
-        "arti": "いそがし",
-        "alasan": "Jawaban tepat: いそがし sesuai dengan konteks kalimat/percakapan pada soal."
+        "kana": "受付",
+        "rom": "uketsuke",
+        "arti": "Resepsionis / meja informasi",
+        "alasan": "Tidak tepat untuk tempat naik kereta."
       }
     ],
     "opt_note": [
@@ -551,64 +551,54 @@
       "いそばし",
       "いそがし"
     ],
-    "kunci_id": "いそがし",
+    "kunci_id": "駅",
     "salah": "Pilihan lain tidak cocok dengan konteks soal atau kunci jawaban resmi.",
     "sec_no": 10
   },
   {
     "no": 11,
     "section": "SESI 1 : MOJIGOI",
-    "title": "明日は映画をみにきませんか",
+    "title": "ひとりで ______ を見に行きます",
     "img": "",
     "audio": "",
     "options": [
       {
-        "text": "えいが",
+        "text": "映画",
         "img": ""
       },
       {
-        "text": "がっか",
+        "text": "ボウリング",
         "img": ""
       },
       {
-        "text": "ようか",
-        "img": ""
-      },
-      {
-        "text": "えいご",
+        "text": "写真",
         "img": ""
       }
     ],
     "answer": 0,
     "score": "0/4",
-    "trans": "明日は映画をみにきませんか",
-    "trans_rom": "-",
+    "trans": "Saya pergi menonton film sendirian.",
+    "trans_rom": "Hitori de ______ o mi ni ikimasu",
     "mnn": "Mojigoi",
-    "analisis": "[Mojigoi] Pembahasan untuk pertanyaan SESI 1 : MOJIGOI nomor 11. Pilihan yang tepat adalah えいが.",
+    "analisis": "[Kosakata Hobi (映画 / えいが)] Kata kerja を見に行きます (pergi menonton) paling tepat dipasangkan dengan 映画 (film).",
     "opt_detail": [
       {
-        "kana": "えいが",
-        "rom": "",
-        "arti": "えいが",
-        "alasan": "Jawaban tepat: えいが sesuai dengan konteks kalimat/percakapan pada soal."
+        "kana": "映画",
+        "rom": "eiga",
+        "arti": "Film",
+        "alasan": "Jawaban tepat: 映画を見に行きます (pergi menonton film)."
       },
       {
-        "kana": "がっか",
-        "rom": "",
-        "arti": "がっか",
-        "alasan": "Kurang tepat: がっか tidak sesuai dengan makna atau tata bahasa yang diminta pada soal."
+        "kana": "ボウリング",
+        "rom": "bouringu",
+        "arti": "Boling",
+        "alasan": "Biasanya memakai kata kerja をします (bermain), bukan を見に行きます."
       },
       {
-        "kana": "ようか",
-        "rom": "",
-        "arti": "ようか",
-        "alasan": "Kurang tepat: ようか tidak sesuai dengan makna atau tata bahasa yang diminta pada soal."
-      },
-      {
-        "kana": "えいご",
-        "rom": "",
-        "arti": "えいご",
-        "alasan": "Kurang tepat: えいご tidak sesuai dengan makna atau tata bahasa yang diminta pada soal."
+        "kana": "写真",
+        "rom": "shashin",
+        "arti": "Foto",
+        "alasan": "Biasanya memakai kata kerja を撮ります (mengambil foto)."
       }
     ],
     "opt_note": [
@@ -617,54 +607,54 @@
       "ようか",
       "えいご"
     ],
-    "kunci_id": "えいが",
+    "kunci_id": "映画",
     "salah": "Pilihan lain tidak cocok dengan konteks soal atau kunci jawaban resmi.",
     "sec_no": 11
   },
   {
     "no": 12,
     "section": "SESI 1 : MOJIGOI",
-    "title": "駅",
+    "title": "この部屋のものをホールへ ______ ください",
     "img": "",
     "audio": "",
     "options": [
       {
-        "text": "えこ",
+        "text": "運んで",
         "img": ""
       },
       {
-        "text": "ばしょ",
+        "text": "取る",
         "img": ""
       },
       {
-        "text": "えき",
+        "text": "貸します",
         "img": ""
       }
     ],
-    "answer": 2,
+    "answer": 0,
     "score": "0/4",
-    "trans": "。駅",
-    "trans_rom": "-",
+    "trans": "Tolong bawa/angkut barang di ruangan ini ke aula (hall).",
+    "trans_rom": "Kono heya no mono o hooru e ______ kudasai",
     "mnn": "Mojigoi",
-    "analisis": "[Mojigoi] Pembahasan untuk pertanyaan SESI 1 : MOJIGOI nomor 12. Pilihan yang tepat adalah えき.",
+    "analisis": "[Tata Bahasa (～てください)] Sebelum ください harus menggunakan kata kerja bentuk-te (て形). 運んで (hakonde) adalah bentuk-te dari 運ぶ (membawa/mengangkut).",
     "opt_detail": [
       {
-        "kana": "えこ",
-        "rom": "",
-        "arti": "えこ",
-        "alasan": "Kurang tepat: えこ tidak sesuai dengan makna atau tata bahasa yang diminta pada soal."
+        "kana": "運んで",
+        "rom": "hakonde",
+        "arti": "Membawa / mengangkut (bentuk-te)",
+        "alasan": "Jawaban tepat: bentuk-te yang sesuai sebelum ください."
       },
       {
-        "kana": "ばしょ",
-        "rom": "",
-        "arti": "ばしょ",
-        "alasan": "Kurang tepat: ばしょ tidak sesuai dengan makna atau tata bahasa yang diminta pada soal."
+        "kana": "取る",
+        "rom": "toru",
+        "arti": "Mengambil (bentuk kamus)",
+        "alasan": "Salah secara tata bahasa karena bukan bentuk-te."
       },
       {
-        "kana": "えき",
-        "rom": "",
-        "arti": "えき",
-        "alasan": "Jawaban tepat: えき sesuai dengan konteks kalimat/percakapan pada soal."
+        "kana": "貸します",
+        "rom": "kashimasu",
+        "arti": "Meminjamkan (bentuk-masu)",
+        "alasan": "Salah secara tata bahasa karena bukan bentuk-te."
       }
     ],
     "opt_note": [
@@ -672,54 +662,54 @@
       "ばしょ",
       "えき"
     ],
-    "kunci_id": "えき",
+    "kunci_id": "運んで",
     "salah": "Pilihan lain tidak cocok dengan konteks soal atau kunci jawaban resmi.",
     "sec_no": 12
   },
   {
     "no": 13,
     "section": "SESI 1 : MOJIGOI",
-    "title": "運んで",
+    "title": "明日、駅へ友達を ______ に行きます",
     "img": "",
     "audio": "",
     "options": [
       {
-        "text": "はひふ",
+        "text": "むかえ",
         "img": ""
       },
       {
-        "text": "よかった",
+        "text": "おくり",
         "img": ""
       },
       {
-        "text": "はこんで",
+        "text": "かえり",
         "img": ""
       }
     ],
-    "answer": 2,
+    "answer": 0,
     "score": "0/4",
-    "trans": "運んで",
-    "trans_rom": "-",
+    "trans": "Besok saya pergi ke stasiun untuk menjemput teman.",
+    "trans_rom": "Ashita, eki e tomodachi o ______ ni ikimasu",
     "mnn": "Mojigoi",
-    "analisis": "[Mojigoi] Pembahasan untuk pertanyaan SESI 1 : MOJIGOI nomor 13. Pilihan yang tepat adalah はこんで.",
+    "analisis": "[Kosakata Kata Kerja (迎えに行きます)] 迎えに行く (むかえにいく) berarti pergi menjemput.",
     "opt_detail": [
       {
-        "kana": "はひふ",
-        "rom": "",
-        "arti": "はひふ",
-        "alasan": "Kurang tepat: はひふ tidak sesuai dengan makna atau tata bahasa yang diminta pada soal."
+        "kana": "むかえ",
+        "rom": "mukae",
+        "arti": "Menjemput",
+        "alasan": "Jawaban tepat: 友達を迎えに行きます (pergi menjemput teman)."
       },
       {
-        "kana": "よかった",
-        "rom": "",
-        "arti": "よかった",
-        "alasan": "Kurang tepat: よかった tidak sesuai dengan makna atau tata bahasa yang diminta pada soal."
+        "kana": "おくり",
+        "rom": "okuri",
+        "arti": "Mengantar",
+        "alasan": "Kurang tepat jika konteksnya menjemput di stasiun."
       },
       {
-        "kana": "はこんで",
-        "rom": "",
-        "arti": "はこんで",
-        "alasan": "Jawaban tepat: はこんで sesuai dengan konteks kalimat/percakapan pada soal."
+        "kana": "かえり",
+        "rom": "kaeri",
+        "arti": "Pulang",
+        "alasan": "Tidak cocok dengan pola 友達を～に行きます."
       }
     ],
     "opt_note": [
@@ -727,7 +717,7 @@
       "よかった",
       "はこんで"
     ],
-    "kunci_id": "はこんで",
+    "kunci_id": "むかえ",
     "salah": "Pilihan lain tidak cocok dengan konteks soal atau kunci jawaban resmi.",
     "sec_no": 13
   },
