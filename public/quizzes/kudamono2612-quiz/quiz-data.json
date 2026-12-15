@@ -761,9 +761,24 @@
     ],
     "answer": 0,
     "opt_detail": [
-      "Minuman kemasan botol kaca (瓶 = botol kaca, 飲料 = minuman).",
-      "Minuman kemasan kaleng (缶 = kaleng, 飲料 = minuman).",
-      "Minuman kemasan kotak/karton (紙パック = kemasan karton, 飲料 = minuman)."
+      {
+        "kana": "瓶飲料（びんいんりょう）",
+        "rom": "bin inryou",
+        "arti": "Minuman botol kaca",
+        "alasan": "Jawaban tepat (瓶 = botol kaca, 飲料 = minuman)."
+      },
+      {
+        "kana": "缶飲料（かんいんりょう）",
+        "rom": "kan inryou",
+        "arti": "Minuman kaleng",
+        "alasan": "Bukan pilihan yang tepat (缶 = kaleng)."
+      },
+      {
+        "kana": "紙パック飲料（かみパックいんりょう）",
+        "rom": "kami pakku inryou",
+        "arti": "Minuman kemasan karton",
+        "alasan": "Bukan pilihan yang tepat (紙パック = kemasan karton)."
+      }
     ],
     "kunci_id": "瓶飲料（びんいんりょう）",
     "img": ""
@@ -1040,9 +1055,24 @@
     ],
     "answer": 0,
     "opt_detail": [
-      "Terima kasih (ungkapan yang tepat saat menerima pemberian/oleh-oleh).",
-      "Terima kasih atas hidangannya (digunakan setelah selesai makan/minum).",
-      "Bentuk yang tidak baku/kurang tepat untuk konteks menerima oleh-oleh."
+      {
+        "kana": "ありがとうございます",
+        "rom": "arigatou gozaimasu",
+        "arti": "Terima kasih",
+        "alasan": "Jawaban tepat saat menerima pemberian/oleh-oleh."
+      },
+      {
+        "kana": "ごちそうさまです。",
+        "rom": "gochisousama desu",
+        "arti": "Terima kasih atas hidangannya",
+        "alasan": "Digunakan setelah selesai makan/minum, bukan saat menerima oleh-oleh."
+      },
+      {
+        "kana": "すみませんです",
+        "rom": "sumimasen desu",
+        "arti": "Maaf (tidak baku)",
+        "alasan": "Bentuk tidak baku dan kurang tepat untuk konteks menerima oleh-oleh."
+      }
     ],
     "kunci_id": "ありがとうございます",
     "img": ""
