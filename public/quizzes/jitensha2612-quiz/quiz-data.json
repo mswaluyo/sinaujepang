@@ -752,9 +752,24 @@
     ],
     "answer": 1,
     "opt_detail": [
-      "Gunung (やま).",
-      "Laut (うみ) — sesuai dengan foto pantai dan laut pada gambar.",
-      "Sungai (かわ)."
+      {
+        "kana": "山（やま）",
+        "rom": "yama",
+        "arti": "Gunung",
+        "alasan": "Bukan pilihan yang tepat; gambar menampilkan pantai dan laut."
+      },
+      {
+        "kana": "海（うみ）",
+        "rom": "umi",
+        "arti": "Laut",
+        "alasan": "Jawaban tepat sesuai foto pantai dan laut pada gambar."
+      },
+      {
+        "kana": "川（かわ）",
+        "rom": "kawa",
+        "arti": "Sungai",
+        "alasan": "Bukan pilihan yang tepat; gambar menampilkan pantai dan laut."
+      }
     ],
     "kunci_id": "海（うみ）",
     "img": ""
