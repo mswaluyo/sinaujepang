@@ -718,47 +718,47 @@
   {
     "no": 14,
     "section": "SESI 2 : HYOUGEN",
-    "title": "A :この料理はなんの料理ですか\nB :バナナの＿＿＿",
+    "title": "A: これは私が作りました、魚の【料理】です\nB: ありがとうございます",
     "img": "",
     "audio": "",
     "options": [
       {
-        "text": "りょこう",
+        "text": "りょうり",
         "img": ""
       },
       {
-        "text": "くだもの",
+        "text": "りょり",
         "img": ""
       },
       {
-        "text": "りょうり。料理",
+        "text": "りうり",
         "img": ""
       }
     ],
-    "answer": 2,
+    "answer": 0,
     "score": "6/6",
-    "trans": "A :この料理はなんの料理ですか\nB :バナナの＿＿＿",
-    "trans_rom": "-",
+    "trans": "A: Ini adalah masakan ikan yang saya buat.\nB: Terima kasih.",
+    "trans_rom": "A: Kore wa watashi ga tsukurimashita, sakana no ryouri desu\nB: Arigatou gozaimasu",
     "mnn": "Hyougen",
-    "analisis": "[Hyougen] Pembahasan untuk pertanyaan SESI 2 : HYOUGEN nomor 1. Pilihan yang tepat adalah りょうり。料理.",
+    "analisis": "[Bacaan Kanji (料理)] Kanji 料理 dibaca りょうり (ryouri) yang berarti masakan.",
     "opt_detail": [
       {
-        "kana": "りょこう",
-        "rom": "",
-        "arti": "りょこう",
-        "alasan": "Kurang tepat: りょこう tidak sesuai dengan makna atau tata bahasa yang diminta pada soal."
+        "kana": "りょうり",
+        "rom": "ryouri",
+        "arti": "Masakan",
+        "alasan": "Jawaban tepat: cara baca kanji 料理."
       },
       {
-        "kana": "くだもの",
-        "rom": "",
-        "arti": "くだもの",
-        "alasan": "Kurang tepat: くだもの tidak sesuai dengan makna atau tata bahasa yang diminta pada soal."
+        "kana": "りょり",
+        "rom": "ryori",
+        "arti": "-",
+        "alasan": "Bacaan salah (kurang vokal panjang う)."
       },
       {
-        "kana": "りょうり。料理",
-        "rom": "",
-        "arti": "りょうり。料理",
-        "alasan": "Jawaban tepat: りょうり。料理 sesuai dengan konteks kalimat/percakapan pada soal."
+        "kana": "りうり",
+        "rom": "riuri",
+        "arti": "-",
+        "alasan": "Bacaan salah."
       }
     ],
     "opt_note": [
@@ -766,54 +766,54 @@
       "くだもの",
       "りょうり。料理"
     ],
-    "kunci_id": "りょうり。料理",
+    "kunci_id": "りょうり",
     "salah": "Pilihan lain tidak cocok dengan konteks soal atau kunci jawaban resmi.",
     "sec_no": 1
   },
   {
     "no": 15,
     "section": "SESI 2 : HYOUGEN",
-    "title": "昨日のイベントはあまり。。。",
+    "title": "A: やすみはどこへ行きましたか\nB: どこにも行きませんでした。家で映画をみました\nA: 映画はどうでしたか\nB: あまり ________",
     "img": "",
     "audio": "",
     "options": [
       {
-        "text": "おもしろいです",
+        "text": "おもしろかったです。",
         "img": ""
       },
       {
-        "text": "おもしろなかったです",
+        "text": "おもしろくなかった",
         "img": ""
       },
       {
-        "text": "おもしろいない",
+        "text": "おもしました",
         "img": ""
       }
     ],
     "answer": 1,
     "score": "4/4",
-    "trans": "昨日のイベントはあまり。。。",
-    "trans_rom": "-",
+    "trans": "A: Liburan kemarin pergi ke mana?\nB: Tidak pergi ke mana-mana. Saya menonton film di rumah.\nA: Bagaimana filmnya?\nB: Tidak begitu menarik.",
+    "trans_rom": "A: Yasumi wa doko e ikimashita ka\nB: Doko ni mo ikimasen deshita. Ie de eiga o mimashita\nA: Eiga wa dou deshita ka\nB: Amari ________",
     "mnn": "Hyougen",
-    "analisis": "[Hyougen] Pembahasan untuk pertanyaan SESI 2 : HYOUGEN nomor 2. Pilihan yang tepat adalah おもしろなかったです.",
+    "analisis": "[Tata Bahasa (あまり ～ない)] Kata keterangan あまり (tidak begitu) harus diikuti bentuk negatif, dan karena menanyakan film yang sudah ditonton (lampau), digunakan おもしろくなかった.",
     "opt_detail": [
       {
-        "kana": "おもしろいです",
-        "rom": "",
-        "arti": "おもしろいです",
-        "alasan": "Kurang tepat: おもしろいです tidak sesuai dengan makna atau tata bahasa yang diminta pada soal."
+        "kana": "おもしろかったです。",
+        "rom": "omoshirokatta desu",
+        "arti": "Menarik (positif lampau)",
+        "alasan": "Tidak cocok dengan あまり yang membutuhkan bentuk negatif."
       },
       {
-        "kana": "おもしろなかったです",
-        "rom": "",
-        "arti": "おもしろなかったです",
-        "alasan": "Jawaban tepat: おもしろなかったです sesuai dengan konteks kalimat/percakapan pada soal."
+        "kana": "おもしろくなかった",
+        "rom": "omoshirokunakatta",
+        "arti": "Tidak menarik (negatif lampau)",
+        "alasan": "Jawaban tepat: sesuai dengan あまり (tidak begitu menarik)."
       },
       {
-        "kana": "おもしろいない",
-        "rom": "",
-        "arti": "おもしろいない",
-        "alasan": "Kurang tepat: おもしろいない tidak sesuai dengan makna atau tata bahasa yang diminta pada soal."
+        "kana": "おもしました",
+        "rom": "omoshimashita",
+        "arti": "-",
+        "alasan": "Bukan bentuk kata yang benar."
       }
     ],
     "opt_note": [
@@ -821,54 +821,54 @@
       "おもしろなかったです",
       "おもしろいない"
     ],
-    "kunci_id": "おもしろなかったです",
+    "kunci_id": "おもしろくなかった",
     "salah": "Pilihan lain tidak cocok dengan konteks soal atau kunci jawaban resmi.",
     "sec_no": 2
   },
   {
     "no": 16,
     "section": "SESI 2 : HYOUGEN",
-    "title": "A: 金曜日の午後___________銀行にいきたいんですか\nB: そうですか、はい大丈夫です",
+    "title": "A: 金曜日の午後、銀行に行きたいんですが、________\nB: そうですか、はい大丈夫です",
     "img": "",
     "audio": "",
     "options": [
       {
-        "text": "行ってもいいですか",
+        "text": "やすんでもいですか",
         "img": ""
       },
       {
-        "text": "来てもいいですか",
+        "text": "やすんでもいいですか",
         "img": ""
       },
       {
-        "text": "休んでもいいですか",
+        "text": "やすんでもいいです",
         "img": ""
       }
     ],
-    "answer": 2,
+    "answer": 1,
     "score": "0/4",
-    "trans": "A: 金曜日の午後___________銀行にいきたいんですか\nB: そうですか、はい大丈夫です",
-    "trans_rom": "-",
+    "trans": "A: Jumat siang saya ingin pergi ke bank, bolehkah saya izin libur/istirahat?\nB: Begitu ya, baik, tidak masalah.",
+    "trans_rom": "A: Kinyoubi no gogo, ginkou ni ikitai n desu ga, ________\nB: Sou desu ka, hai daijoubu desu",
     "mnn": "Hyougen",
-    "analisis": "[Hyougen] Pembahasan untuk pertanyaan SESI 2 : HYOUGEN nomor 4. Pilihan yang tepat adalah 休んでもいいですか.",
+    "analisis": "[Tata Bahasa (～てもいいですか)] Pola untuk meminta izin dengan sopan adalah kata kerja bentuk-te + もいいですか (やすんでもいいですか = bolehkah saya istirahat/izin?).",
     "opt_detail": [
       {
-        "kana": "行ってもいいですか",
-        "rom": "",
-        "arti": "行ってもいいですか",
-        "alasan": "Kurang tepat: 行ってもいいですか tidak sesuai dengan makna atau tata bahasa yang diminta pada soal."
+        "kana": "やすんでもいですか",
+        "rom": "yasunde mo i desu ka",
+        "arti": "-",
+        "alasan": "Salah eja (kurang satu huruf い pada いい)."
       },
       {
-        "kana": "来てもいいですか",
-        "rom": "",
-        "arti": "来てもいいですか",
-        "alasan": "Kurang tepat: 来てもいいですか tidak sesuai dengan makna atau tata bahasa yang diminta pada soal."
+        "kana": "やすんでもいいですか",
+        "rom": "yasunde mo ii desu ka",
+        "arti": "Bolehkah saya izin/istirahat?",
+        "alasan": "Jawaban tepat: pola izin baku ～てもいいですか."
       },
       {
-        "kana": "休んでもいいですか",
-        "rom": "",
-        "arti": "休んでもいいですか",
-        "alasan": "Jawaban tepat: 休んでもいいですか sesuai dengan konteks kalimat/percakapan pada soal."
+        "kana": "やすんでもいいです",
+        "rom": "yasunde mo ii desu",
+        "arti": "Boleh istirahat (pernyataan)",
+        "alasan": "Tidak ada か, padahal konteksnya bertanya/meminta izin."
       }
     ],
     "opt_note": [
@@ -876,54 +876,54 @@
       "来てもいいですか",
       "休んでもいいですか"
     ],
-    "kunci_id": "休んでもいいですか",
+    "kunci_id": "やすんでもいいですか",
     "salah": "Pilihan lain tidak cocok dengan konteks soal atau kunci jawaban resmi.",
     "sec_no": 3
   },
   {
     "no": 17,
     "section": "SESI 2 : HYOUGEN",
-    "title": "車が。。。から、道がこんでいます。",
+    "title": "A: 京都の旅行はどうでしたか\nB: きれいなお寺がたくさん見られて、よかったです\nA: それはよかったですね\nB: でも、京都はクルマが ________、渋滞でつかれちゃいました",
     "img": "assets/2_img_8.jpg",
     "audio": "",
     "options": [
       {
-        "text": "おおきすぎる / おおすぎ",
+        "text": "おおいすぎ",
         "img": ""
       },
       {
-        "text": "おおいすぎは",
+        "text": "おおすぎ",
         "img": ""
       },
       {
-        "text": "おもいすぎる",
+        "text": "おすぎ",
         "img": ""
       }
     ],
-    "answer": 0,
+    "answer": 1,
     "score": "6/6",
-    "trans": "車が。。。から、道がこんでいます。",
-    "trans_rom": "-",
+    "trans": "A: Bagaimana perjalanan ke Kyoto?\nB: Bisa melihat banyak kuil indah, sangat menyenangkan.\nA: Syukurlah kalau begitu.\nB: Tapi di Kyoto mobilnya terlalu banyak, jadi lelah karena macet.",
+    "trans_rom": "A: Kyouto no ryokou wa dou deshita ka\nB: Kirei na otera ga takusan mirarete, yokatta desu\nA: Sore wa yokatta desu ne\nB: Demo, Kyouto wa kuruma ga ________, juutai de tsukarechaimashita",
     "mnn": "Hyougen",
-    "analisis": "[Hyougen] Pembahasan untuk pertanyaan SESI 2 : HYOUGEN nomor 3. Pilihan yang tepat adalah おおきすぎる / おおすぎ.",
+    "analisis": "[Tata Bahasa (～すぎる)] Untuk kata sifat-i 多い (おおい), akhiran い dihilangkan sebelum ditambahkan すぎる/すぎ, menjadi おおすぎ (terlalu banyak).",
     "opt_detail": [
       {
-        "kana": "おおきすぎる / おおすぎ",
-        "rom": "",
-        "arti": "おおきすぎる / おおすぎ",
-        "alasan": "Jawaban tepat: おおきすぎる / おおすぎ sesuai dengan konteks kalimat/percakapan pada soal."
+        "kana": "おおいすぎ",
+        "rom": "ooisugi",
+        "arti": "-",
+        "alasan": "Salah secara tata bahasa karena huruf い tidak dihilangkan."
       },
       {
-        "kana": "おおいすぎは",
-        "rom": "",
-        "arti": "おおいすぎは",
-        "alasan": "Kurang tepat: おおいすぎは tidak sesuai dengan makna atau tata bahasa yang diminta pada soal."
+        "kana": "おおすぎ",
+        "rom": "oosugi",
+        "arti": "Terlalu banyak",
+        "alasan": "Jawaban tepat: bentuk gabungan 多い + すぎる."
       },
       {
-        "kana": "おもいすぎる",
-        "rom": "",
-        "arti": "おもいすぎる",
-        "alasan": "Kurang tepat: おもいすぎる tidak sesuai dengan makna atau tata bahasa yang diminta pada soal."
+        "kana": "おすぎ",
+        "rom": "osugi",
+        "arti": "-",
+        "alasan": "Salah eja (kurang huruf お)."
       }
     ],
     "opt_note": [
@@ -931,54 +931,54 @@
       "おおいすぎは",
       "おもいすぎる"
     ],
-    "kunci_id": "おおきすぎる / おおすぎ",
+    "kunci_id": "おおすぎ",
     "salah": "Pilihan lain tidak cocok dengan konteks soal atau kunci jawaban resmi.",
     "sec_no": 4
   },
   {
     "no": 18,
     "section": "SESI 2 : HYOUGEN",
-    "title": "A：めりさん、いべんとのよていがかわったことをしっていますか？\nB：へえ、かわったんですか？ーーしりませんでした。\nA：じゃあ、よていのほかのひとに。。。ために。\nこのメッセージをつたえてください。\nB：はい、わかりました。",
+    "title": "A: すみません、これはなんですか\nB: ああ、これですか？みんなの安全のため、ほかの人に ________ 使います。",
     "img": "",
     "audio": "",
     "options": [
       {
-        "text": "おせわになる",
+        "text": "知られないように",
         "img": ""
       },
       {
-        "text": "おしらせる",
+        "text": "知られように",
         "img": ""
       },
       {
-        "text": "おくる",
+        "text": "おしらせるために",
         "img": ""
       }
     ],
-    "answer": 1,
+    "answer": 2,
     "score": "0/4",
-    "trans": "A：めりさん、いべんとのよていがかわったことをしっていますか？\nB：へえ、かわったんですか？ーーしりませんでした。\nA：じゃあ、よていのほかのひとに。。。ために。\nこのメッセージをつたえてください。\nB：はい、わかりました。",
-    "trans_rom": "-",
+    "trans": "A: Permisi, ini apa ya?\nB: Oh, ini? Demi keselamatan bersama, digunakan untuk memberi tahu orang lain.",
+    "trans_rom": "A: Sumimasen, kore wa nan desu ka\nB: Aa, kore desu ka? Minna no anzen no tame, hoka no hito ni ________ tsukaimasu.",
     "mnn": "Hyougen",
-    "analisis": "[Hyougen] Pembahasan untuk pertanyaan SESI 2 : HYOUGEN nomor 5. Pilihan yang tepat adalah おしらせる.",
+    "analisis": "[Tata Bahasa (～ために)] Menyatakan tujuan penggunaan alat/benda: おしらせるために (untuk memberi tahu).",
     "opt_detail": [
       {
-        "kana": "おせわになる",
-        "rom": "",
-        "arti": "おせわになる",
-        "alasan": "Kurang tepat: おせわになる tidak sesuai dengan makna atau tata bahasa yang diminta pada soal."
+        "kana": "知られないように",
+        "rom": "shirarenai you ni",
+        "arti": "Agar tidak diketahui",
+        "alasan": "Maknanya bertentangan dengan konteks peringatan/keselamatan."
       },
       {
-        "kana": "おしらせる",
-        "rom": "",
-        "arti": "おしらせる",
-        "alasan": "Jawaban tepat: おしらせる sesuai dengan konteks kalimat/percakapan pada soal."
+        "kana": "知られように",
+        "rom": "shirare you ni",
+        "arti": "-",
+        "alasan": "Bentuk tata bahasa tidak tepat."
       },
       {
-        "kana": "おくる",
-        "rom": "",
-        "arti": "おくる",
-        "alasan": "Kurang tepat: おくる tidak sesuai dengan makna atau tata bahasa yang diminta pada soal."
+        "kana": "おしらせるために",
+        "rom": "oshiraseru tame ni",
+        "arti": "Untuk memberi tahu",
+        "alasan": "Jawaban tepat sesuai konteks tujuan penggunaan."
       }
     ],
     "opt_note": [
@@ -986,54 +986,54 @@
       "おしらせる",
       "おくる"
     ],
-    "kunci_id": "おしらせる",
+    "kunci_id": "おしらせるために",
     "salah": "Pilihan lain tidak cocok dengan konteks soal atau kunci jawaban resmi.",
     "sec_no": 5
   },
   {
     "no": 19,
     "section": "SESI 2 : HYOUGEN",
-    "title": ". A: ネットを見て、びっくりしました\nB: どうしたんですか\nA: 私の国の有名なサッカー先週が\n日本人の歌手と___________\nA: すごいですね\nB: 好きな歌手ですから、嬉いいです",
+    "title": "A: ニュースを見て、びっくりしました\nB: どうしたんですか\nA: 私の国の有名なサッカー選手が日本人の人と ________\nB: すごいですね",
     "img": "",
     "audio": "",
     "options": [
       {
-        "text": "けっこんしたそうです",
+        "text": "ケッコンしたそうです",
         "img": ""
       },
       {
-        "text": "おめでとう",
+        "text": "ケッコンそうです",
         "img": ""
       },
       {
-        "text": "ごうがくする",
+        "text": "ケッコンしたです",
         "img": ""
       }
     ],
     "answer": 0,
     "score": "4/4",
-    "trans": ". A: ネットを見て、びっくりしました\nB: どうしたんですか\nA: 私の国の有名なサッカー先週が\n日本人の歌手と___________\nA: すごいですね\nB: 好きな歌手ですから、嬉いいです",
-    "trans_rom": "-",
+    "trans": "A: Saya kaget melihat berita.\nB: Ada apa?\nA: Katanya pemain sepak bola terkenal dari negara saya menikah dengan orang Jepang.\nB: Hebat ya.",
+    "trans_rom": "A: Nyuusu o mite, bikkuri shimashita\nB: Dou shita n desu ka\nA: Watashi no kuni no yuumei na sakkaa senshu ga Nihonjin no hito to ________\nB: Sugoi desu ne",
     "mnn": "Hyougen",
-    "analisis": "[Hyougen] Pembahasan untuk pertanyaan SESI 2 : HYOUGEN nomor 6. Pilihan yang tepat adalah けっこんしたそうです.",
+    "analisis": "[Tata Bahasa (～そうです / Kabar dari berita)] Untuk menyampaikan informasi yang didengar/dibaca dari berita, digunakan bentuk biasa + そうです (ケッコンしたそうです = katanya telah menikah).",
     "opt_detail": [
       {
-        "kana": "けっこんしたそうです",
-        "rom": "",
-        "arti": "けっこんしたそうです",
-        "alasan": "Jawaban tepat: けっこんしたそうです sesuai dengan konteks kalimat/percakapan pada soal."
+        "kana": "ケッコンしたそうです",
+        "rom": "kekkon shita sou desu",
+        "arti": "Katanya sudah menikah",
+        "alasan": "Jawaban tepat: bentuk lampau biasa + そうです (kabar berita)."
       },
       {
-        "kana": "おめでとう",
-        "rom": "",
-        "arti": "おめでとう",
-        "alasan": "Kurang tepat: おめでとう tidak sesuai dengan makna atau tata bahasa yang diminta pada soal."
+        "kana": "ケッコンそうです",
+        "rom": "kekkon sou desu",
+        "arti": "-",
+        "alasan": "Salah secara tata bahasa karena tidak ada した."
       },
       {
-        "kana": "ごうがくする",
-        "rom": "",
-        "arti": "ごうがくする",
-        "alasan": "Kurang tepat: ごうがくする tidak sesuai dengan makna atau tata bahasa yang diminta pada soal."
+        "kana": "ケッコンしたです",
+        "rom": "kekkon shita desu",
+        "arti": "-",
+        "alasan": "Salah secara tata bahasa (bentuk lampau kata kerja tidak langsung diikuti です)."
       }
     ],
     "opt_note": [
@@ -1041,54 +1041,54 @@
       "おめでとう",
       "ごうがくする"
     ],
-    "kunci_id": "けっこんしたそうです",
+    "kunci_id": "ケッコンしたそうです",
     "salah": "Pilihan lain tidak cocok dengan konteks soal atau kunci jawaban resmi.",
     "sec_no": 6
   },
   {
     "no": 20,
     "section": "SESI 2 : HYOUGEN",
-    "title": "A : すみません、ここは。。。？\nB : とうきょうです。",
+    "title": "A: すみません、ここは ________\nB: 東京です",
     "img": "",
     "audio": "",
     "options": [
       {
+        "text": "いつですか",
+        "img": ""
+      },
+      {
+        "text": "なんですか",
+        "img": ""
+      },
+      {
         "text": "どこですか",
-        "img": ""
-      },
-      {
-        "text": "どちらですか",
-        "img": ""
-      },
-      {
-        "text": "どうしますか",
         "img": ""
       }
     ],
-    "answer": 0,
+    "answer": 2,
     "score": "0/4",
-    "trans": "A : すみません、ここは。。。？\nB : とうきょうです。",
-    "trans_rom": "-",
+    "trans": "A: Permisi, di sini di mana ya?\nB: Ini Tokyo.",
+    "trans_rom": "A: Sumimasen, koko wa ________\nB: Toukyou desu",
     "mnn": "Hyougen",
-    "analisis": "[Hyougen] Pembahasan untuk pertanyaan SESI 2 : HYOUGEN nomor 9. Pilihan yang tepat adalah どこですか.",
+    "analisis": "[Kata Tanya Tempat (どこ)] Karena jawabannya adalah nama tempat (東京です), kata tanya yang tepat adalah どこですか (di mana?).",
     "opt_detail": [
       {
+        "kana": "いつですか",
+        "rom": "itsu desu ka",
+        "arti": "Kapan?",
+        "alasan": "Menanyakan waktu, bukan tempat."
+      },
+      {
+        "kana": "なんですか",
+        "rom": "nan desu ka",
+        "arti": "Apa?",
+        "alasan": "Menanyakan benda/hal, bukan tempat."
+      },
+      {
         "kana": "どこですか",
-        "rom": "",
-        "arti": "どこですか",
-        "alasan": "Jawaban tepat: どこですか sesuai dengan konteks kalimat/percakapan pada soal."
-      },
-      {
-        "kana": "どちらですか",
-        "rom": "",
-        "arti": "どちらですか",
-        "alasan": "Kurang tepat: どちらですか tidak sesuai dengan makna atau tata bahasa yang diminta pada soal."
-      },
-      {
-        "kana": "どうしますか",
-        "rom": "",
-        "arti": "どうしますか",
-        "alasan": "Kurang tepat: どうしますか tidak sesuai dengan makna atau tata bahasa yang diminta pada soal."
+        "rom": "doko desu ka",
+        "arti": "Di mana?",
+        "alasan": "Jawaban tepat untuk menanyakan lokasi/tempat."
       }
     ],
     "opt_note": [
@@ -1103,47 +1103,47 @@
   {
     "no": 21,
     "section": "SESI 2 : HYOUGEN",
-    "title": "あ：なにをちゅうもんしたのですか？\nえ：ジュース　。。。",
+    "title": "A: お客様は何になさいますか\nB: ジュース ________",
     "img": "",
     "audio": "",
     "options": [
       {
+        "text": "おねがいします",
+        "img": ""
+      },
+      {
+        "text": "してもらえませんか",
+        "img": ""
+      },
+      {
         "text": "お願いします",
-        "img": ""
-      },
-      {
-        "text": "ありがとうございました",
-        "img": ""
-      },
-      {
-        "text": "すみません",
         "img": ""
       }
     ],
-    "answer": 0,
+    "answer": 2,
     "score": "0/4",
-    "trans": "あ：なにをちゅうもんしたのですか？\nえ：ジュース　。。。",
-    "trans_rom": "-",
+    "trans": "A: Mau pesan apa, Bapak/Ibu?\nB: Jus, tolong.",
+    "trans_rom": "A: Okyakusama wa nani ni nasaimasu ka\nB: Juusu ________",
     "mnn": "Hyougen",
-    "analisis": "[Hyougen] Pembahasan untuk pertanyaan SESI 2 : HYOUGEN nomor 7. Pilihan yang tepat adalah お願いします.",
+    "analisis": "[Ungkapan Memesan (お願いします)] Saat memesan makanan/minuman, digunakan ～をお願いします (tolong ...).",
     "opt_detail": [
       {
+        "kana": "おねがいします",
+        "rom": "onegaishimasu",
+        "arti": "Tolong / mohon (hiragana)",
+        "alasan": "Maknanya sama, namun pada kunci form menggunakan penulisan kanji お願いします."
+      },
+      {
+        "kana": "してもらえませんか",
+        "rom": "shite moraemasen ka",
+        "arti": "Bisakah Anda melakukan?",
+        "alasan": "Tidak cocok digunakan langsung setelah kata benda ジュース."
+      },
+      {
         "kana": "お願いします",
-        "rom": "",
-        "arti": "お願いします",
-        "alasan": "Jawaban tepat: お願いします sesuai dengan konteks kalimat/percakapan pada soal."
-      },
-      {
-        "kana": "ありがとうございました",
-        "rom": "",
-        "arti": "ありがとうございました",
-        "alasan": "Kurang tepat: ありがとうございました tidak sesuai dengan makna atau tata bahasa yang diminta pada soal."
-      },
-      {
-        "kana": "すみません",
-        "rom": "",
-        "arti": "すみません",
-        "alasan": "Kurang tepat: すみません tidak sesuai dengan makna atau tata bahasa yang diminta pada soal."
+        "rom": "onegaishimasu",
+        "arti": "Tolong / mohon",
+        "alasan": "Jawaban tepat sesuai kunci untuk memesan minuman."
       }
     ],
     "opt_note": [
@@ -1158,47 +1158,47 @@
   {
     "no": 22,
     "section": "SESI 2 : HYOUGEN",
-    "title": "A : 山田さんは趣味は何ですか？\nB : どくしょです、。。。れきしのほんがすきです\nA：ええ、すごいですね。",
+    "title": "A: あなたのしゅみはなんですか\nB: ほんをよむことです\nA: どんな本ですか\nB: ______ 歴史の本です",
     "img": "",
     "audio": "",
     "options": [
       {
-        "text": "べつに",
-        "img": ""
-      },
-      {
-        "text": "たまに",
-        "img": ""
-      },
-      {
         "text": "とくに",
+        "img": ""
+      },
+      {
+        "text": "たしかに",
+        "img": ""
+      },
+      {
+        "text": "そのままに",
         "img": ""
       }
     ],
-    "answer": 2,
+    "answer": 0,
     "score": "0/4",
-    "trans": "A : 山田さんは趣味は何ですか？\nB : どくしょです、。。。れきしのほんがすきです\nA：ええ、すごいですね。",
-    "trans_rom": "-",
+    "trans": "A: Apa hobi Anda?\nB: Membaca buku.\nA: Buku seperti apa?\nB: Terutama buku sejarah.",
+    "trans_rom": "A: Anata no shumi wa nan desu ka\nB: Hon o yomu koto desu\nA: Donna hon desu ka\nB: ______ rekishi no hon desu",
     "mnn": "Hyougen",
-    "analisis": "[Hyougen] Pembahasan untuk pertanyaan SESI 2 : HYOUGEN nomor 12. Pilihan yang tepat adalah とくに.",
+    "analisis": "[Kosakata Keterangan (特に / とくに)] とくに berarti khususnya / terutama, cocok untuk memperjelas jenis buku yang paling disukai.",
     "opt_detail": [
       {
-        "kana": "べつに",
-        "rom": "",
-        "arti": "べつに",
-        "alasan": "Kurang tepat: べつに tidak sesuai dengan makna atau tata bahasa yang diminta pada soal."
-      },
-      {
-        "kana": "たまに",
-        "rom": "",
-        "arti": "たまに",
-        "alasan": "Kurang tepat: たまに tidak sesuai dengan makna atau tata bahasa yang diminta pada soal."
-      },
-      {
         "kana": "とくに",
-        "rom": "",
-        "arti": "とくに",
-        "alasan": "Jawaban tepat: とくに sesuai dengan konteks kalimat/percakapan pada soal."
+        "rom": "tokuni",
+        "arti": "Khususnya / terutama",
+        "alasan": "Jawaban tepat: terutama buku sejarah."
+      },
+      {
+        "kana": "たしかに",
+        "rom": "tashikani",
+        "arti": "Memang benar / tentu",
+        "alasan": "Tidak cocok untuk menyebutkan kategori favorit."
+      },
+      {
+        "kana": "そのままに",
+        "rom": "sono mama ni",
+        "arti": "Apa adanya / dibiarkan begitu",
+        "alasan": "Tidak sesuai dengan konteks kalimat."
       }
     ],
     "opt_note": [
@@ -1213,47 +1213,47 @@
   {
     "no": 23,
     "section": "SESI 2 : HYOUGEN",
-    "title": "あ：これから、。。。？\nえ：これからいっしょにいきましょう",
+    "title": "A: このあと ________\nB: おなかがすきましたね、なにか食べましょう\nA: そうですね、食べましょう",
     "img": "",
     "audio": "",
     "options": [
       {
-        "text": "どちらですか",
+        "text": "どうしたんですか",
         "img": ""
       },
       {
-        "text": "どういうことか",
+        "text": "どうしますか",
         "img": ""
       },
       {
-        "text": "どうしたんですか?",
+        "text": "どうします",
         "img": ""
       }
     ],
-    "answer": 2,
+    "answer": 1,
     "score": "0/4",
-    "trans": "あ：これから、。。。？\nえ：これからいっしょにいきましょう",
-    "trans_rom": "-",
+    "trans": "A: Setelah ini kita mau bagaimana / ngapain?\nB: Lapar ya, ayo makan sesuatu.\nA: Betul juga, ayo makan.",
+    "trans_rom": "A: Kono ato ________\nB: Onaka ga sukimashita ne, nanika tabemashou\nA: Sou desu ne, tabemashou",
     "mnn": "Hyougen",
-    "analisis": "[Hyougen] Pembahasan untuk pertanyaan SESI 2 : HYOUGEN nomor 8. Pilihan yang tepat adalah どうしたんですか?.",
+    "analisis": "[Ungkapan Bertanya Rencana (どうしますか)] どうしますか digunakan untuk menanyakan rencana atau tindakan yang akan dilakukan selanjutnya.",
     "opt_detail": [
       {
-        "kana": "どちらですか",
-        "rom": "",
-        "arti": "どちらですか",
-        "alasan": "Kurang tepat: どちらですか tidak sesuai dengan makna atau tata bahasa yang diminta pada soal."
+        "kana": "どうしたんですか",
+        "rom": "dou shita n desu ka",
+        "arti": "Ada apa? / kenapa?",
+        "alasan": "Digunakan untuk menanyakan alasan/kejadian yang sudah terjadi, bukan rencana setelah ini."
       },
       {
-        "kana": "どういうことか",
-        "rom": "",
-        "arti": "どういうことか",
-        "alasan": "Kurang tepat: どういうことか tidak sesuai dengan makna atau tata bahasa yang diminta pada soal."
+        "kana": "どうしますか",
+        "rom": "dou shimasu ka",
+        "arti": "Mau bagaimana / melakukan apa?",
+        "alasan": "Jawaban tepat untuk menanyakan rencana setelah ini."
       },
       {
-        "kana": "どうしたんですか?",
-        "rom": "",
-        "arti": "どうしたんですか?",
-        "alasan": "Jawaban tepat: どうしたんですか? sesuai dengan konteks kalimat/percakapan pada soal."
+        "kana": "どうします",
+        "rom": "dou shimasu",
+        "arti": "-",
+        "alasan": "Kurang partikel tanya か."
       }
     ],
     "opt_note": [
@@ -1261,87 +1261,107 @@
       "どういうことか",
       "どうしたんですか?"
     ],
-    "kunci_id": "どうしたんですか?",
+    "kunci_id": "どうしますか",
     "salah": "Pilihan lain tidak cocok dengan konteks soal atau kunci jawaban resmi.",
     "sec_no": 10
   },
   {
     "no": 24,
     "section": "SESI 2 : HYOUGEN",
-    "title": "Lupa soal bunpou.",
+    "title": "A: 5月に北海道に行きたいですけど、何を持って行ったらいいですか\nB: 5月はまだ寒いですよ。セーターや上着を持って行ったほうがいいと思います\nA: ________",
     "img": "",
     "audio": "",
     "options": [
       {
-        "text": "ほうがいいです。",
+        "text": "そうなんですか",
+        "img": ""
+      },
+      {
+        "text": "それなら",
+        "img": ""
+      },
+      {
+        "text": "そして",
         "img": ""
       }
     ],
     "answer": 0,
     "score": "4/4",
-    "trans": "Lupa soal bunpou.",
-    "trans_rom": "-",
+    "trans": "A: Bulan Mei saya ingin pergi ke Hokkaido, sebaiknya bawa apa ya?\nB: Bulan Mei masih dingin lho. Sebaiknya bawa sweter atau jaket.\nA: Oh begitu ya.",
+    "trans_rom": "A: Gogatsu ni Hokkaidou ni ikitai desu kedo, nani o motte ittara ii desu ka\nB: Gogatsu wa mada samui desu yo. Seetaa ya uwagi o motte itta hou ga ii to omoimasu\nA: ________",
     "mnn": "Hyougen",
-    "analisis": "[Hyougen] Pembahasan untuk pertanyaan SESI 2 : HYOUGEN nomor 11. Pilihan yang tepat adalah ほうがいいです。.",
+    "analisis": "[Ungkapan Respon (そうなんですか)] そうなんですか berarti Oh, begitu ya, digunakan saat baru mengetahui informasi atau saran dari lawan bicara.",
     "opt_detail": [
       {
-        "kana": "ほうがいいです。",
-        "rom": "",
-        "arti": "ほうがいいです。",
-        "alasan": "Jawaban tepat sesuai kunci dan konteks soal."
+        "kana": "そうなんですか",
+        "rom": "sou nan desu ka",
+        "arti": "Oh, begitu ya",
+        "alasan": "Jawaban tepat untuk merespon informasi baru."
+      },
+      {
+        "kana": "それなら",
+        "rom": "sore nara",
+        "arti": "Kalau begitu",
+        "alasan": "Kata penghubung, bukan kalimat respon lengkap."
+      },
+      {
+        "kana": "そして",
+        "rom": "soshite",
+        "arti": "Kemudian / lalu",
+        "alasan": "Kata penghubung, tidak cocok sebagai respon."
       }
     ],
     "opt_note": [
       "ほうがいいです。"
     ],
-    "kunci_id": "ほうがいいです。",
+    "kunci_id": "そうなんですか",
     "salah": "Pilihan lain tidak cocok dengan konteks soal atau kunci jawaban resmi.",
     "sec_no": 11
   },
   {
     "no": 25,
     "section": "SESI 2 : HYOUGEN",
-    "title": "あ。さいふ が ありません、コンビ二  に いるとき あとに。\nB。。。。。",
+    "title": "A: あれ！さいふがありません、コンビニにいるときあったのに\nB: ________ 落としたのかもしれませんね",
     "img": "",
     "audio": "",
     "options": [
       {
-        "text": "もしかしたら。",
+        "text": "にわかか",
         "img": ""
       },
       {
-        "text": "わからない",
+        "text": "もちろん",
         "img": ""
       },
       {
-        "text": "だれが",
+        "text": "もしかしたら",
         "img": ""
       }
     ],
-    "answer": 0,
+    "answer": 2,
     "score": "0/4",
-    "trans": "あ。さいふ が ありません、コンビ二  に いるとき あとに。\nB。。。。。",
-    "trans_rom": "-",
+    "trans": "A: Lho! Dompetnya tidak ada, padahal waktu di minimarket masih ada.\nB: Jangan-jangan mungkin terjatuh ya.",
+    "trans_rom": "A: Are! Saifu ga arimasen, konbini ni iru toki atta noni\nB: ________ otoshita no kamo shiremasen ne",
     "mnn": "Hyougen",
-    "analisis": "[Hyougen] Pembahasan untuk pertanyaan SESI 2 : HYOUGEN nomor 10. Pilihan yang tepat adalah もしかしたら。.",
+    "analisis": "[Tata Bahasa (もしかしたら ～かもしれません)] もしかしたら (jangan-jangan / barangkali) berpasangan dengan ～かもしれません (mungkin).",
     "opt_detail": [
       {
-        "kana": "もしかしたら。",
-        "rom": "",
-        "arti": "もしかしたら。",
-        "alasan": "Jawaban tepat: もしかしたら。 sesuai dengan konteks kalimat/percakapan pada soal."
+        "kana": "にわかか",
+        "rom": "niwaka ka",
+        "arti": "-",
+        "alasan": "Bukan kata yang sesuai konteks."
       },
       {
-        "kana": "わからない",
-        "rom": "",
-        "arti": "わからない",
-        "alasan": "Kurang tepat: わからない tidak sesuai dengan makna atau tata bahasa yang diminta pada soal."
+        "kana": "もちろん",
+        "rom": "mochiron",
+        "arti": "Tentu saja",
+        "alasan": "Tidak cocok dengan ketidakpastian ～かもしれません."
       },
       {
-        "kana": "だれが",
-        "rom": "",
-        "arti": "だれが",
-        "alasan": "Kurang tepat: だれが tidak sesuai dengan makna atau tata bahasa yang diminta pada soal."
+        "kana": "もしかしたら",
+        "rom": "moshikashitara",
+        "arti": "Jangan-jangan / barangkali",
+        "alasan": "Jawaban tepat: berpasangan dengan ～かもしれません."
       }
     ],
     "opt_note": [
@@ -1349,7 +1369,7 @@
       "わからない",
       "だれが"
     ],
-    "kunci_id": "もしかしたら。",
+    "kunci_id": "もしかしたら",
     "salah": "Pilihan lain tidak cocok dengan konteks soal atau kunci jawaban resmi.",
     "sec_no": 12
   },
