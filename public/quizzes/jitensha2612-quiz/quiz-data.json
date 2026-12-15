@@ -2079,20 +2079,20 @@
     "no": 38,
     "section": "SESI 4 : DOKKAI",
     "title": "kyou wa nan no nichi desuka?\n今日は 12月7日です。\n今日は さくらさんの誕生日（たんじょうび）です。\n朝（あさ）、さくらさんは学校（がっこう）へ行きました。\n友達（ともだち）は「おめでとう！」と言（い）って、プレゼントをあげました。\n夜（よる）、さくらさんは家族（かぞく）とパーティーをします。\nケーキを食べて、歌（うた）を歌（うた）います。\n今日はとても楽（たの）しい日（ひ）です。",
-    "img": "assets/s4_img_1.png",
+    "img": "",
     "audio": "",
     "options": [
       {
         "text": "Opsi 1",
-        "img": "assets/4_img_36.jpg"
+        "img": "assets/s4_img_1.png"
       },
       {
         "text": "Opsi 2",
-        "img": "assets/4_img_35.jpg"
+        "img": "assets/s4_img_2.png"
       },
       {
         "text": "Opsi 3",
-        "img": "assets/4_img_34.jpg"
+        "img": "assets/s4_img_3.jpg"
       }
     ],
     "answer": 2,
@@ -2129,18 +2129,18 @@
     "kunci_id": "Opsi 3",
     "salah": "Pilihan lain tidak cocok dengan konteks soal atau kunci jawaban resmi.",
     "sec_no": 1,
-    "image": "assets/s4_img_1.png"
+    "image": ""
   },
   {
     "no": 39,
     "section": "SESI 4 : DOKKAI",
     "title": "kyou wa nani ga arimasuka?\n今日はパーティーが開かれます。\n私はそのパーティーに参加します。\nたくさんの人が集まって、いっしょに楽しい時間を過ごしたいと思っています。\n皆さんが笑って、パーティーが成功しますように。\nそして、明日は海へバーベキューに行きます。\n朝から準備をして、海に着いたらみんなで料理を作ったり、写真を撮ったりする予定です。\n天気がよくて、安全に過ごせますように。\n明日も素敵な一日になりますように。",
-    "img": "assets/s4_img_2.png",
+    "img": "",
     "audio": "",
     "options": [
       {
         "text": "Gambar pesta.",
-        "img": "assets/4_img_33.jpg"
+        "img": "assets/s4_img_4.png"
       }
     ],
     "answer": 0,
@@ -2163,13 +2163,13 @@
     "kunci_id": "Gambar pesta.",
     "salah": "Pilihan lain tidak cocok dengan konteks soal atau kunci jawaban resmi.",
     "sec_no": 2,
-    "image": "assets/s4_img_2.png"
+    "image": ""
   },
   {
     "no": 40,
     "section": "SESI 4 : DOKKAI",
     "title": "ADA GAMBA EMAIL DARI SI(A) UNTUK SI (B)\nMEMBERITAU SOAL APA?",
-    "img": "assets/s4_img_3.jpg",
+    "img": "assets/s4_img_7.png",
     "audio": "",
     "options": [
       {
@@ -2219,13 +2219,13 @@
     "kunci_id": "やまださんからでんわがある",
     "salah": "Pilihan lain tidak cocok dengan konteks soal atau kunci jawaban resmi.",
     "sec_no": 3,
-    "image": "assets/s4_img_3.jpg"
+    "image": "assets/s4_img_7.png"
   },
   {
     "no": 41,
     "section": "SESI 4 : DOKKAI",
     "title": "MASIH EMAIL SI A&B\nSI(B) DISURUH PERGI KEMANA?",
-    "img": "assets/s4_img_4.png",
+    "img": "assets/s4_img_7.png",
     "audio": "",
     "options": [
       {
@@ -2275,13 +2275,13 @@
     "kunci_id": "やまださんのじむしょ",
     "salah": "Pilihan lain tidak cocok dengan konteks soal atau kunci jawaban resmi.",
     "sec_no": 4,
-    "image": "assets/s4_img_4.png"
+    "image": "assets/s4_img_7.png"
   },
   {
     "no": 42,
     "section": "SESI 4 : DOKKAI",
     "title": "Ada dokkai tentang apa yg dilakukan di WAIWAI CAFE",
-    "img": "assets/s4_img_5.png",
+    "img": "assets/s4_img_8.png",
     "audio": "",
     "options": [
       {
@@ -2331,13 +2331,13 @@
     "kunci_id": "話します",
     "salah": "Pilihan lain tidak cocok dengan konteks soal atau kunci jawaban resmi.",
     "sec_no": 5,
-    "image": "assets/s4_img_5.png"
+    "image": "assets/s4_img_8.png"
   },
   {
     "no": 43,
     "section": "SESI 4 : DOKKAI",
     "title": "ORANG YG PERTAMA DATANG JAM BERAPA?",
-    "img": "assets/s4_img_6.png",
+    "img": "assets/s4_img_8.png",
     "audio": "",
     "options": [
       {
@@ -2387,13 +2387,13 @@
     "kunci_id": "09.45",
     "salah": "Pilihan lain tidak cocok dengan konteks soal atau kunci jawaban resmi.",
     "sec_no": 6,
-    "image": "assets/s4_img_6.png"
+    "image": "assets/s4_img_8.png"
   },
   {
     "no": 44,
     "section": "SESI 4 : DOKKAI",
     "title": "PERCAKAPAN TENTANG CUSTOMER DAN PENJAGA MALL\nYANG JUAL TAS (バッグ) LANTAI BERAPA?",
-    "img": "assets/s4_img_7.png",
+    "img": "assets/s4_img_9.png",
     "audio": "",
     "options": [
       {
@@ -2443,13 +2443,13 @@
     "kunci_id": "LANTAI 2F",
     "salah": "Pilihan lain tidak cocok dengan konteks soal atau kunci jawaban resmi.",
     "sec_no": 7,
-    "image": "assets/s4_img_7.png"
+    "image": "assets/s4_img_9.png"
   },
   {
     "no": 45,
     "section": "SESI 4 : DOKKAI",
     "title": "MASIH SOAL PERCAKAPAN DI MALL.\nLANTAI 3F SAMPAI JAM BERAPA?",
-    "img": "assets/s4_img_8.png",
+    "img": "assets/s4_img_9.png",
     "audio": "",
     "options": [
       {
@@ -2499,13 +2499,13 @@
     "kunci_id": "10.00",
     "salah": "Pilihan lain tidak cocok dengan konteks soal atau kunci jawaban resmi.",
     "sec_no": 8,
-    "image": "assets/s4_img_8.png"
+    "image": "assets/s4_img_9.png"
   },
   {
     "no": 46,
     "section": "SESI 4 : DOKKAI",
     "title": "PAMFLET ARAHAN BENCANA ALAM（地震を時）\nPERSIAPAN BUAH-BUAHAN UNTUKBERAPA LAMA",
-    "img": "assets/s4_img_9.png",
+    "img": "assets/s4_img_10.png",
     "audio": "",
     "options": [
       {
@@ -2555,7 +2555,7 @@
     "kunci_id": "一週間／7日",
     "salah": "Pilihan lain tidak cocok dengan konteks soal atau kunci jawaban resmi.",
     "sec_no": 9,
-    "image": "assets/s4_img_9.png"
+    "image": "assets/s4_img_10.png"
   },
   {
     "no": 47,
@@ -2651,7 +2651,7 @@
     "no": 49,
     "section": "SESI 4 : DOKKAI",
     "title": "APA YANG DIA SESALI SETELAH MEMBELI VACUM CLEANER ITU?",
-    "img": "",
+    "img": "assets/s4_img_11.png",
     "audio": "",
     "options": [
       {
@@ -2700,13 +2700,14 @@
     ],
     "kunci_id": "サイズは大きです",
     "salah": "Pilihan lain tidak cocok dengan konteks soal atau kunci jawaban resmi.",
-    "sec_no": 12
+    "sec_no": 12,
+    "image": "assets/s4_img_11.png"
   },
   {
     "no": 50,
     "section": "SESI 4 : DOKKAI",
     "title": "MASIH TENTANG PAMFLET BENCANA ALAM.\nSAAT GEMPA HARUS BAWA APA?",
-    "img": "",
+    "img": "assets/s4_img_10.png",
     "audio": "",
     "options": [
       {
@@ -2755,6 +2756,7 @@
     ],
     "kunci_id": "何も持ってこない",
     "salah": "Pilihan lain tidak cocok dengan konteks soal atau kunci jawaban resmi.",
-    "sec_no": 13
+    "sec_no": 13,
+    "image": "assets/s4_img_10.png"
   }
 ]
