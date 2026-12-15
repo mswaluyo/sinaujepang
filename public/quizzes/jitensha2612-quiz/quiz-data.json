@@ -2148,7 +2148,7 @@
         "img": "assets/s4_img_6.png"
       }
     ],
-    "answer": 0,
+    "answer": 1,
     "score": "4/4",
     "trans": "Hari ini ada acara apa?\nHari ini diadakan pesta. Saya ikut serta dalam pesta tersebut.\nBanyak orang berkumpul dan ingin menghabiskan waktu menyenangkan bersama.\nSemoga semua tertawa dan pestanya sukses. Besok kami akan pergi barbekyu ke pantai.",
     "trans_rom": "Kyou wa paatii ga hirakaremasu. Watashi wa sono paatii ni sanka shimasu...",
@@ -2158,26 +2158,26 @@
       {
         "kana": "Opsi 1",
         "rom": "Opsi 1",
-        "arti": "Gambar Opsi 1 (Pesta / パーティー)",
-        "alasan": "Jawaban tepat sesuai bacaan: 今日はパーティーが開かれます (hari ini diadakan pesta)."
+        "arti": "Gambar Barbekyu (バーベキュー)",
+        "alasan": "Kurang tepat: barbekyu di pantai adalah rencana untuk besok (明日は海へバーベキューに行きます), bukan hari ini."
       },
       {
         "kana": "Opsi 2",
         "rom": "Opsi 2",
-        "arti": "Gambar Opsi 2",
-        "alasan": "Kurang tepat: gambar tidak sesuai dengan kegiatan pesta pada bacaan."
+        "arti": "Gambar Pesta / PARTY (パーティー)",
+        "alasan": "Jawaban tepat sesuai bacaan: 今日はパーティーが開かれます (hari ini diadakan pesta)."
       },
       {
         "kana": "Opsi 3",
         "rom": "Opsi 3",
-        "arti": "Gambar Opsi 3",
-        "alasan": "Kurang tepat: gambar tidak sesuai dengan kegiatan pesta pada bacaan."
+        "arti": "Gambar Piknik / Berkemah (キャンプ)",
+        "alasan": "Kurang tepat: tidak disebutkan berkemah pada bacaan."
       }
     ],
     "opt_note": [
       "Gambar pesta."
     ],
-    "kunci_id": "Opsi 1",
+    "kunci_id": "Opsi 2",
     "salah": "Pilihan lain tidak cocok dengan konteks soal atau kunci jawaban resmi.",
     "sec_no": 2,
     "image": ""
