@@ -828,7 +828,7 @@
   {
     "no": 16,
     "section": "SESI 2 : HYOUGEN",
-    "title": "A: 金曜日の午後、銀行に行きたいんですが、________\nB: そうですか、はい大丈夫です",
+    "title": "A: 金曜日に午後 吟行に行きたいですか\nB: そうだですか、はい大丈夫です",
     "img": "",
     "audio": "",
     "options": [
@@ -848,7 +848,7 @@
     "answer": 1,
     "score": "0/4",
     "trans": "A: Jumat siang saya ingin pergi ke bank, bolehkah saya izin libur/istirahat?\nB: Begitu ya, baik, tidak masalah.",
-    "trans_rom": "A: Kinyoubi no gogo, ginkou ni ikitai n desu ga, ________\nB: Sou desu ka, hai daijoubu desu",
+    "trans_rom": "A: Kinyoubi ni gogo ginkou ni ikitai desu ka\nB: Sou da desu ka, hai daijoubu desu",
     "mnn": "Hyougen",
     "analisis": "[Tata Bahasa (～てもいいですか)] Pola untuk meminta izin dengan sopan adalah kata kerja bentuk-te + もいいですか (やすんでもいいですか = bolehkah saya istirahat/izin?).",
     "opt_detail": [
