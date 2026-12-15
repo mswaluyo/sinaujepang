@@ -2139,8 +2139,16 @@
     "audio": "",
     "options": [
       {
-        "text": "Gambar pesta.",
+        "text": "Opsi 1",
         "img": "assets/s4_img_4.png"
+      },
+      {
+        "text": "Opsi 2",
+        "img": "assets/s4_img_5.png"
+      },
+      {
+        "text": "Opsi 3",
+        "img": "assets/s4_img_6.png"
       }
     ],
     "answer": 0,
@@ -2160,7 +2168,7 @@
     "opt_note": [
       "Gambar pesta."
     ],
-    "kunci_id": "Gambar pesta.",
+    "kunci_id": "Opsi 1",
     "salah": "Pilihan lain tidak cocok dengan konteks soal atau kunci jawaban resmi.",
     "sec_no": 2,
     "image": ""
@@ -2168,26 +2176,26 @@
   {
     "no": 40,
     "section": "SESI 4 : DOKKAI",
-    "title": "ADA GAMBA EMAIL DARI SI(A) UNTUK SI (B)\nMEMBERITAU SOAL APA?",
+    "title": "Ngasih tau kalau ada telefon\n1. Telfon dari siapa",
     "img": "assets/s4_img_7.png",
     "audio": "",
     "options": [
       {
-        "text": "やまださんからでんわがある",
+        "text": "山田さん",
         "img": ""
       },
       {
-        "text": "たくさんからでんわがある",
+        "text": "田中さん",
         "img": ""
       },
       {
-        "text": "すずきさんからでんわがじゃない",
+        "text": "リファルーさん",
         "img": ""
       }
     ],
     "answer": 0,
     "score": "0/7",
-    "trans": "ADA GAMBA EMAIL DARI SI(A) UNTUK SI (B)\nMEMBERITAU SOAL APA?",
+    "trans": "Memberi tahu kalau ada telepon. 1. Telepon dari siapa?",
     "trans_rom": "-",
     "mnn": "Dokkai",
     "analisis": "[Dokkai] Pembahasan untuk pertanyaan SESI 4 : DOKKAI nomor 1. Pilihan yang tepat adalah やまださんからでんわがある.",
@@ -2216,7 +2224,7 @@
       "たくさんからでんわがある",
       "すずきさんからでんわがじゃない"
     ],
-    "kunci_id": "やまださんからでんわがある",
+    "kunci_id": "山田さん",
     "salah": "Pilihan lain tidak cocok dengan konteks soal atau kunci jawaban resmi.",
     "sec_no": 3,
     "image": "assets/s4_img_7.png"
@@ -2224,26 +2232,26 @@
   {
     "no": 41,
     "section": "SESI 4 : DOKKAI",
-    "title": "MASIH EMAIL SI A&B\nSI(B) DISURUH PERGI KEMANA?",
+    "title": "sdr yamada Di suruh pergi kemana ?",
     "img": "assets/s4_img_7.png",
     "audio": "",
     "options": [
       {
-        "text": "たくさんの家",
+        "text": "じむしょ",
         "img": ""
       },
       {
-        "text": "やまださんのじむしょ",
+        "text": "かいぎしつ",
         "img": ""
       },
       {
-        "text": "山田さんの会社",
+        "text": "としょかん",
         "img": ""
       }
     ],
-    "answer": 1,
+    "answer": 0,
     "score": "7/7",
-    "trans": "MASIH EMAIL SI A&B\nSI(B) DISURUH PERGI KEMANA?",
+    "trans": "Saudara Yamada disuruh pergi ke mana?",
     "trans_rom": "-",
     "mnn": "Dokkai",
     "analisis": "[Dokkai] Pembahasan untuk pertanyaan SESI 4 : DOKKAI nomor 2. Pilihan yang tepat adalah やまださんのじむしょ.",
@@ -2272,7 +2280,7 @@
       "やまださんのじむしょ",
       "山田さんの会社"
     ],
-    "kunci_id": "やまださんのじむしょ",
+    "kunci_id": "じむしょ",
     "salah": "Pilihan lain tidak cocok dengan konteks soal atau kunci jawaban resmi.",
     "sec_no": 4,
     "image": "assets/s4_img_7.png"
@@ -2280,26 +2288,26 @@
   {
     "no": 42,
     "section": "SESI 4 : DOKKAI",
-    "title": "Ada dokkai tentang apa yg dilakukan di WAIWAI CAFE",
+    "title": "Ada brosur event tentang kelas kaiwa bahasa jepang\n1. Melakukan apa ?",
     "img": "assets/s4_img_8.png",
     "audio": "",
     "options": [
       {
-        "text": "食べます",
+        "text": "べんきょうします",
         "img": ""
       },
       {
-        "text": "飲みます",
+        "text": "日本語をはなしています",
         "img": ""
       },
       {
-        "text": "話します",
+        "text": "およぎます",
         "img": ""
       }
     ],
-    "answer": 2,
+    "answer": 1,
     "score": "0/4",
-    "trans": "Ada dokkai tentang apa yg dilakukan di WAIWAI CAFE",
+    "trans": "Ada brosur acara tentang kelas percakapan bahasa Jepang. 1. Melakukan apa?",
     "trans_rom": "-",
     "mnn": "Dokkai",
     "analisis": "[Dokkai] Pembahasan untuk pertanyaan SESI 4 : DOKKAI nomor 12. Pilihan yang tepat adalah 話します.",
@@ -2328,7 +2336,7 @@
       "飲みます",
       "話します"
     ],
-    "kunci_id": "話します",
+    "kunci_id": "日本語をはなしています",
     "salah": "Pilihan lain tidak cocok dengan konteks soal atau kunci jawaban resmi.",
     "sec_no": 5,
     "image": "assets/s4_img_8.png"
@@ -2336,26 +2344,26 @@
   {
     "no": 43,
     "section": "SESI 4 : DOKKAI",
-    "title": "ORANG YG PERTAMA DATANG JAM BERAPA?",
+    "title": "Dari jam berapa harus sudah siap ?",
     "img": "assets/s4_img_8.png",
     "audio": "",
     "options": [
       {
-        "text": "10.45",
+        "text": "9.15",
         "img": ""
       },
       {
-        "text": "09.45",
+        "text": "9.45",
         "img": ""
       },
       {
-        "text": "11.45",
+        "text": "9.30",
         "img": ""
       }
     ],
     "answer": 1,
     "score": "4/4",
-    "trans": "ORANG YG PERTAMA DATANG JAM BERAPA?",
+    "trans": "Dari jam berapa harus sudah siap?",
     "trans_rom": "-",
     "mnn": "Dokkai",
     "analisis": "[Dokkai] Pembahasan untuk pertanyaan SESI 4 : DOKKAI nomor 13. Pilihan yang tepat adalah 09.45.",
@@ -2384,7 +2392,7 @@
       "09.45",
       "11.45"
     ],
-    "kunci_id": "09.45",
+    "kunci_id": "9.45",
     "salah": "Pilihan lain tidak cocok dengan konteks soal atau kunci jawaban resmi.",
     "sec_no": 6,
     "image": "assets/s4_img_8.png"
@@ -2392,26 +2400,26 @@
   {
     "no": 44,
     "section": "SESI 4 : DOKKAI",
-    "title": "PERCAKAPAN TENTANG CUSTOMER DAN PENJAGA MALL\nYANG JUAL TAS (バッグ) LANTAI BERAPA?",
+    "title": "Ada papan petunjuk lantai 1f 2f 3f\n1. Di lantai berapa yg jual tas ?",
     "img": "assets/s4_img_9.png",
     "audio": "",
     "options": [
       {
-        "text": "LANTAI 3F",
+        "text": "2F",
         "img": ""
       },
       {
-        "text": "LANTAI 4F",
+        "text": "3F",
         "img": ""
       },
       {
-        "text": "LANTAI 2F",
+        "text": "1F",
         "img": ""
       }
     ],
-    "answer": 2,
+    "answer": 0,
     "score": "0/6",
-    "trans": "PERCAKAPAN TENTANG CUSTOMER DAN PENJAGA MALL\nYANG JUAL TAS (バッグ) LANTAI BERAPA?",
+    "trans": "Ada papan petunjuk lantai 1F, 2F, 3F. 1. Di lantai berapa yang menjual tas?",
     "trans_rom": "-",
     "mnn": "Dokkai",
     "analisis": "[Dokkai] Pembahasan untuk pertanyaan SESI 4 : DOKKAI nomor 4. Pilihan yang tepat adalah LANTAI 2F.",
@@ -2440,7 +2448,7 @@
       "LANTAI 4F",
       "LANTAI 2F"
     ],
-    "kunci_id": "LANTAI 2F",
+    "kunci_id": "2F",
     "salah": "Pilihan lain tidak cocok dengan konteks soal atau kunci jawaban resmi.",
     "sec_no": 7,
     "image": "assets/s4_img_9.png"
@@ -2448,26 +2456,26 @@
   {
     "no": 45,
     "section": "SESI 4 : DOKKAI",
-    "title": "MASIH SOAL PERCAKAPAN DI MALL.\nLANTAI 3F SAMPAI JAM BERAPA?",
+    "title": "Di lantai 3F buka sampai jam berapa?",
     "img": "assets/s4_img_9.png",
     "audio": "",
     "options": [
       {
-        "text": "10.00",
-        "img": ""
-      },
-      {
-        "text": "9.30",
+        "text": "9.00",
         "img": ""
       },
       {
         "text": "11.00",
         "img": ""
+      },
+      {
+        "text": "10.00",
+        "img": ""
       }
     ],
-    "answer": 0,
+    "answer": 2,
     "score": "0/6",
-    "trans": "MASIH SOAL PERCAKAPAN DI MALL.\nLANTAI 3F SAMPAI JAM BERAPA?",
+    "trans": "Di lantai 3F buka sampai jam berapa?",
     "trans_rom": "-",
     "mnn": "Dokkai",
     "analisis": "[Dokkai] Pembahasan untuk pertanyaan SESI 4 : DOKKAI nomor 5. Pilihan yang tepat adalah 10.00.",
@@ -2504,26 +2512,26 @@
   {
     "no": 46,
     "section": "SESI 4 : DOKKAI",
-    "title": "PAMFLET ARAHAN BENCANA ALAM（地震を時）\nPERSIAPAN BUAH-BUAHAN UNTUKBERAPA LAMA",
+    "title": "Tentang himbauan gempa\n1. Persiapan makanan sampai berapa lama ?",
     "img": "assets/s4_img_10.png",
     "audio": "",
     "options": [
       {
-        "text": "一週間／7日",
+        "text": "2週間",
         "img": ""
       },
       {
-        "text": "1年／３２６日",
+        "text": "3週間",
         "img": ""
       },
       {
-        "text": "1月／30日",
+        "text": "1週間",
         "img": ""
       }
     ],
-    "answer": 0,
+    "answer": 2,
     "score": "0/5",
-    "trans": "PAMFLET ARAHAN BENCANA ALAM（地震を時）\nPERSIAPAN BUAH-BUAHAN UNTUKBERAPA LAMA",
+    "trans": "Tentang imbauan gempa. 1. Persiapan makanan sampai berapa lama?",
     "trans_rom": "-",
     "mnn": "Dokkai",
     "analisis": "[Dokkai] Pembahasan untuk pertanyaan SESI 4 : DOKKAI nomor 9. Pilihan yang tepat adalah 一週間／7日.",
@@ -2552,7 +2560,7 @@
       "1年／３２６日",
       "1月／30日"
     ],
-    "kunci_id": "一週間／7日",
+    "kunci_id": "1週間",
     "salah": "Pilihan lain tidak cocok dengan konteks soal atau kunci jawaban resmi.",
     "sec_no": 9,
     "image": "assets/s4_img_10.png"
@@ -2560,18 +2568,26 @@
   {
     "no": 47,
     "section": "SESI 4 : DOKKAI",
-    "title": "KETIKA JINSHIN APA YG HARUS DILAKUKAN DILAKUKAN JIKA TINGGAL DEKAT UMI.",
+    "title": "Untuk yang tinggal di laut ketika ada tsunami apa yang harus lakukan?",
     "img": "assets/s4_img_10.png",
     "audio": "",
     "options": [
       {
-        "text": "何 も もったい で 、すぐ に 高い ところ に にげます",
+        "text": "何も飲みません",
+        "img": ""
+      },
+      {
+        "text": "何も食べません",
+        "img": ""
+      },
+      {
+        "text": "何も持ったない",
         "img": ""
       }
     ],
-    "answer": 0,
+    "answer": 2,
     "score": "5/5",
-    "trans": "KETIKA JINSHIN APA YG HARUS DILAKUKAN DILAKUKAN JIKA TINGGAL DEKAT UMI.",
+    "trans": "Untuk yang tinggal di dekat laut ketika ada tsunami, apa yang harus dilakukan?",
     "trans_rom": "-",
     "mnn": "Dokkai",
     "analisis": "[Dokkai] Pembahasan untuk pertanyaan SESI 4 : DOKKAI nomor 11. Pilihan yang tepat adalah 何 も もったい で 、すぐ に 高い ところ に にげます.",
@@ -2586,7 +2602,7 @@
     "opt_note": [
       "何 も もったい で 、すぐ に 高い ところ に にげます"
     ],
-    "kunci_id": "何 も もったい で 、すぐ に 高い ところ に にげます",
+    "kunci_id": "何も持ったない",
     "salah": "Pilihan lain tidak cocok dengan konteks soal atau kunci jawaban resmi.",
     "sec_no": 10,
     "image": "assets/s4_img_10.png"
@@ -2594,26 +2610,26 @@
   {
     "no": 48,
     "section": "SESI 4 : DOKKAI",
-    "title": "PERCAKAPAN TENTANG (SOUJIKI) VACUM CLEANER DAPAT RECOMEN DARI TEMAN.\nKENAPA BELI VACUM CLEANER?",
+    "title": "cerita tentang soujiki vacum cleaner dapet rekomendasi dari teman\n1. kenapa dia beli vacum cleaner?",
     "img": "assets/s4_img_11.png",
     "audio": "",
     "options": [
       {
+        "text": "友達からいいといいました",
+        "img": ""
+      },
+      {
+        "text": "値段がやすいです",
+        "img": ""
+      },
+      {
         "text": "ふるいそうじきが壊れた",
-        "img": ""
-      },
-      {
-        "text": "友達からいいと言いました",
-        "img": ""
-      },
-      {
-        "text": "値段がやすいです 1",
         "img": ""
       }
     ],
-    "answer": 1,
+    "answer": 0,
     "score": "5/5",
-    "trans": "PERCAKAPAN TENTANG (SOUJIKI) VACUM CLEANER DAPAT RECOMEN DARI TEMAN.\nKENAPA BELI VACUM CLEANER?",
+    "trans": "Cerita tentang penyedot debu (soujiki) yang mendapat rekomendasi dari teman. 1. Kenapa dia membeli penyedot debu?",
     "trans_rom": "-",
     "mnn": "Dokkai",
     "analisis": "[Dokkai] Pembahasan untuk pertanyaan SESI 4 : DOKKAI nomor 8. Pilihan yang tepat adalah 友達からいいと言いました.",
@@ -2642,7 +2658,7 @@
       "友達からいいと言いました",
       "値段がやすいです 1"
     ],
-    "kunci_id": "友達からいいと言いました",
+    "kunci_id": "友達からいいといいました",
     "salah": "Pilihan lain tidak cocok dengan konteks soal atau kunci jawaban resmi.",
     "sec_no": 11,
     "image": "assets/s4_img_11.png"
