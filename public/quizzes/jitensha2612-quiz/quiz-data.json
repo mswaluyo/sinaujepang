@@ -2,47 +2,47 @@
   {
     "no": 1,
     "section": "SESI 1 : MOJIGOI",
-    "title": "Otw Jepang  NAIK",
+    "title": "",
     "img": "assets/q1_sesi1.jpg",
     "audio": "",
     "options": [
       {
-        "text": "電車",
-        "img": ""
+        "text": "自転車",
+        "is_correct": true
       },
       {
-        "text": "自転車",
-        "img": ""
+        "text": "自動販売機",
+        "is_correct": false
       },
       {
         "text": "自動車",
-        "img": ""
+        "is_correct": false
       }
     ],
-    "answer": 1,
+    "answer": 0,
     "score": "6/6",
-    "trans": "Otw Jepang  NAIK",
+    "trans": "Pilih kosakata yang sesuai dengan gambar (sepeda).",
     "trans_rom": "-",
     "mnn": "Mojigoi",
-    "analisis": "[Mojigoi] Pembahasan untuk pertanyaan SESI 1 : MOJIGOI nomor 1. Pilihan yang tepat adalah 自転車.",
+    "analisis": "[Kosakata Transportasi] Gambar menampilkan sebuah sepeda. Dalam bahasa Jepang, sepeda adalah 自転車 (じてんしゃ / jitensha).",
     "opt_detail": [
       {
-        "kana": "電車",
-        "rom": "",
-        "arti": "電車",
-        "alasan": "Bukan pilihan yang tepat sesuai konteks kalimat/gambar."
+        "kana": "自転車",
+        "rom": "jitensha",
+        "arti": "Sepeda",
+        "alasan": "Jawaban tepat sesuai gambar sepeda."
       },
       {
-        "kana": "自転車",
-        "rom": "",
-        "arti": "自転車",
-        "alasan": "Jawaban tepat sesuai kunci dan konteks soal."
+        "kana": "自動販売機",
+        "rom": "jidouhanbaiki",
+        "arti": "Mesin penjual otomatis",
+        "alasan": "Bukan pilihan yang tepat."
       },
       {
         "kana": "自動車",
-        "rom": "",
-        "arti": "自動車",
-        "alasan": "Bukan pilihan yang tepat sesuai konteks kalimat/gambar."
+        "rom": "jidousha",
+        "arti": "Mobil",
+        "alasan": "Bukan pilihan yang tepat."
       }
     ],
     "opt_note": [
@@ -53,7 +53,8 @@
     "kunci_id": "自転車",
     "salah": "Pilihan lain tidak cocok dengan konteks soal atau kunci jawaban resmi.",
     "sec_no": 1,
-    "image": "assets/q1_sesi1.jpg"
+    "image": "assets/q1_sesi1.jpg",
+    "question": ""
   },
   {
     "no": 2,
@@ -64,41 +65,41 @@
     "options": [
       {
         "text": "つける",
-        "img": ""
+        "is_correct": true
       },
       {
-        "text": "かける",
-        "img": ""
+        "text": "ふくる",
+        "is_correct": false
       },
       {
-        "text": "まぜる",
-        "img": ""
+        "text": "しめあげる",
+        "is_correct": false
       }
     ],
     "answer": 0,
     "score": "0/5",
-    "trans": "Perhatikan konteks kalimat/gambar pada soal.",
+    "trans": "Pilih kata kerja yang sesuai dengan gambar (menyalakan/memasang).",
     "trans_rom": "-",
     "mnn": "Mojigoi",
-    "analisis": "[Mojigoi] Pembahasan untuk pertanyaan SESI 1 : MOJIGOI nomor 3. Pilihan yang tepat adalah つける.",
+    "analisis": "[Kosakata Kata Kerja] Gambar menunjukkan tindakan menyalakan/memasang (つける / tsukeru).",
     "opt_detail": [
       {
         "kana": "つける",
-        "rom": "",
-        "arti": "つける",
-        "alasan": "Jawaban tepat sesuai kunci dan konteks soal."
+        "rom": "tsukeru",
+        "arti": "Menyalakan / memasang",
+        "alasan": "Jawaban tepat sesuai gambar."
       },
       {
-        "kana": "かける",
-        "rom": "",
-        "arti": "かける",
-        "alasan": "Bukan pilihan yang tepat sesuai konteks kalimat/gambar."
+        "kana": "ふくる",
+        "rom": "fukuru",
+        "arti": "-",
+        "alasan": "Bukan pilihan yang tepat."
       },
       {
-        "kana": "まぜる",
-        "rom": "",
-        "arti": "まぜる",
-        "alasan": "Bukan pilihan yang tepat sesuai konteks kalimat/gambar."
+        "kana": "しめあげる",
+        "rom": "shimeageru",
+        "arti": "Mengencangkan",
+        "alasan": "Bukan pilihan yang tepat."
       }
     ],
     "opt_note": [
@@ -109,7 +110,8 @@
     "kunci_id": "つける",
     "salah": "Pilihan lain tidak cocok dengan konteks soal atau kunci jawaban resmi.",
     "sec_no": 2,
-    "image": "assets/q2_sesi1.png"
+    "image": "assets/q2_sesi1.png",
+    "question": ""
   },
   {
     "no": 3,
@@ -119,42 +121,42 @@
     "audio": "",
     "options": [
       {
-        "text": "服",
-        "img": ""
+        "text": "からだ",
+        "is_correct": false
       },
       {
-        "text": "お腹  。おなか",
-        "img": ""
+        "text": "あたま",
+        "is_correct": false
       },
       {
-        "text": "手",
-        "img": ""
+        "text": "おなか",
+        "is_correct": true
       }
     ],
-    "answer": 1,
+    "answer": 2,
     "score": "6/6",
-    "trans": "Perhatikan konteks kalimat/gambar pada soal.",
+    "trans": "Pilih kosakata bagian tubuh yang sesuai dengan gambar (perut).",
     "trans_rom": "-",
     "mnn": "Mojigoi",
-    "analisis": "[Mojigoi] Pembahasan untuk pertanyaan SESI 1 : MOJIGOI nomor 2. Pilihan yang tepat adalah お腹  。おなか.",
+    "analisis": "[Kosakata Bagian Tubuh] Gambar menunjuk bagian perut. Dalam bahasa Jepang, perut disebut おなか (お腹 / onaka).",
     "opt_detail": [
       {
-        "kana": "服",
-        "rom": "",
-        "arti": "服",
-        "alasan": "Bukan pilihan yang tepat sesuai konteks kalimat/gambar."
+        "kana": "からだ",
+        "rom": "karada",
+        "arti": "Tubuh / badan",
+        "alasan": "Bukan pilihan yang tepat."
       },
       {
-        "kana": "お腹  。おなか",
-        "rom": "",
-        "arti": "お腹  。おなか",
-        "alasan": "Jawaban tepat sesuai kunci dan konteks soal."
+        "kana": "あたま",
+        "rom": "atama",
+        "arti": "Kepala",
+        "alasan": "Bukan pilihan yang tepat."
       },
       {
-        "kana": "手",
-        "rom": "",
-        "arti": "手",
-        "alasan": "Bukan pilihan yang tepat sesuai konteks kalimat/gambar."
+        "kana": "おなか",
+        "rom": "onaka",
+        "arti": "Perut",
+        "alasan": "Jawaban tepat sesuai gambar."
       }
     ],
     "opt_note": [
@@ -162,10 +164,11 @@
       "お腹  。おなか",
       "手"
     ],
-    "kunci_id": "お腹  。おなか",
+    "kunci_id": "おなか",
     "salah": "Pilihan lain tidak cocok dengan konteks soal atau kunci jawaban resmi.",
     "sec_no": 3,
-    "image": "assets/q3_sesi1.jpg"
+    "image": "assets/q3_sesi1.jpg",
+    "question": ""
   },
   {
     "no": 4,
