@@ -2207,7 +2207,7 @@
     "trans": "Memberi tahu kalau ada telepon. 1. Telepon dari siapa?",
     "trans_rom": "-",
     "mnn": "Dokkai",
-    "analisis": "[Dokkai] Pembahasan untuk pertanyaan SESI 4 : DOKKAI nomor 1. Pilihan yang tepat adalah やまださんからでんわがある.",
+    "analisis": "[Dokkai Pesan Telepon] Berdasarkan isi pesan/email pada gambar, penelepon yang menghubungi adalah 山田さん (Yamada-san).",
     "opt_detail": [
       {
         "kana": "山田さん",
@@ -2263,7 +2263,7 @@
     "trans": "Saudara Yamada disuruh pergi ke mana?",
     "trans_rom": "-",
     "mnn": "Dokkai",
-    "analisis": "[Dokkai] Pembahasan untuk pertanyaan SESI 4 : DOKKAI nomor 2. Pilihan yang tepat adalah やまださんのじむしょ.",
+    "analisis": "[Dokkai Pesan Telepon] Pada isi pesan/email, Saudara Yamada diminta untuk pergi ke kantor (じむしょ / 事務所).",
     "opt_detail": [
       {
         "kana": "たくさんの家",
@@ -2431,7 +2431,7 @@
     "trans": "Ada papan petunjuk lantai 1F, 2F, 3F. 1. Di lantai berapa yang menjual tas?",
     "trans_rom": "-",
     "mnn": "Dokkai",
-    "analisis": "[Dokkai] Pembahasan untuk pertanyaan SESI 4 : DOKKAI nomor 4. Pilihan yang tepat adalah LANTAI 2F.",
+    "analisis": "[Dokkai Papan Petunjuk Mall] Berdasarkan papan petunjuk lantai gedung (1F, 2F, 3F), toko yang menjual tas berada di lantai 2F.",
     "opt_detail": [
       {
         "kana": "LANTAI 3F",
@@ -2487,7 +2487,7 @@
     "trans": "Di lantai 3F buka sampai jam berapa?",
     "trans_rom": "-",
     "mnn": "Dokkai",
-    "analisis": "[Dokkai] Pembahasan untuk pertanyaan SESI 4 : DOKKAI nomor 5. Pilihan yang tepat adalah 10.00.",
+    "analisis": "[Dokkai Papan Petunjuk Mall] Berdasarkan papan petunjuk lantai gedung, lantai 3F buka sampai pukul 10.00 (10時).",
     "opt_detail": [
       {
         "kana": "9.00",
@@ -2543,7 +2543,7 @@
     "trans": "Tentang imbauan gempa. 1. Persiapan makanan sampai berapa lama?",
     "trans_rom": "-",
     "mnn": "Dokkai",
-    "analisis": "[Dokkai] Pembahasan untuk pertanyaan SESI 4 : DOKKAI nomor 9. Pilihan yang tepat adalah 一週間／7日.",
+    "analisis": "[Dokkai Pamflet Bencana Alam] Pada pamflet imbauan gempa dijelaskan bahwa persediaan makanan darurat yang perlu disiapkan adalah untuk 1 minggu (1週間).",
     "opt_detail": [
       {
         "kana": "2週間",
