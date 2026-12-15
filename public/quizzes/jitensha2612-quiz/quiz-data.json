@@ -173,47 +173,47 @@
   {
     "no": 4,
     "section": "SESI 1 : MOJIGOI",
-    "title": "毎朝、学校へいくまえにえに、シャワーを。。。",
+    "title": "あそいだあとで, シャワーを________",
     "img": "",
     "audio": "",
     "options": [
       {
-        "text": "あそびます",
+        "text": "あびます",
         "img": ""
       },
       {
-        "text": "あびます。浴びます",
+        "text": "あすびます",
         "img": ""
       },
       {
-        "text": "あらいます",
+        "text": "のります",
         "img": ""
       }
     ],
-    "answer": 1,
+    "answer": 0,
     "score": "4/4",
-    "trans": "毎朝、学校へいくまえにえに、シャワーを。。。",
-    "trans_rom": "-",
+    "trans": "Setelah bermain, (saya) mandi shower.",
+    "trans_rom": "Asoida ato de, shawaa o ________",
     "mnn": "Mojigoi",
-    "analisis": "[Mojigoi] Pembahasan untuk pertanyaan SESI 1 : MOJIGOI nomor 4. Pilihan yang tepat adalah あびます。浴びます.",
+    "analisis": "[Kosakata Kata Kerja (シャワーを浴びます)] Ungkapan baku untuk mandi menggunakan shower dalam bahasa Jepang adalah シャワーを浴びます (あびます / abimasu).",
     "opt_detail": [
       {
-        "kana": "あそびます",
-        "rom": "",
-        "arti": "あそびます",
-        "alasan": "Kurang tepat: あそびます tidak sesuai dengan makna atau tata bahasa yang diminta pada soal."
+        "kana": "あびます",
+        "rom": "abimasu",
+        "arti": "Mandi / menyiram (shower)",
+        "alasan": "Jawaban tepat: pasangan kata kerja baku untuk シャワーを adalah 浴びます (あびます)."
       },
       {
-        "kana": "あびます。浴びます",
-        "rom": "",
-        "arti": "あびます。浴びます",
-        "alasan": "Jawaban tepat: あびます。浴びます sesuai dengan konteks kalimat/percakapan pada soal."
+        "kana": "あすびます",
+        "rom": "asubimasu",
+        "arti": "-",
+        "alasan": "Bukan kata baku (salah ketik dari あそびます / bermain)."
       },
       {
-        "kana": "あらいます",
-        "rom": "",
-        "arti": "あらいます",
-        "alasan": "Kurang tepat: あらいます tidak sesuai dengan makna atau tata bahasa yang diminta pada soal."
+        "kana": "のります",
+        "rom": "norimasu",
+        "arti": "Naik (kendaraan)",
+        "alasan": "Tidak cocok digunakan dengan kata シャワー (shower)."
       }
     ],
     "opt_note": [
@@ -221,7 +221,7 @@
       "あびます。浴びます",
       "あらいます"
     ],
-    "kunci_id": "あびます。浴びます",
+    "kunci_id": "あびます",
     "salah": "Pilihan lain tidak cocok dengan konteks soal atau kunci jawaban resmi.",
     "sec_no": 4
   },
