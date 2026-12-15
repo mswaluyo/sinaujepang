@@ -732,27 +732,31 @@
     "image": "assets/q14_sesi1.png",
     "audio": "",
     "title": "",
-    "question": "Pilih jawaban yang sesuai dengan gambar.",
-    "trans": "Pilih jawaban yang sesuai dengan gambar.",
-    "trans_rom": "-",
-    "analisis": "Soal gambar tambahan dari Sesi 1 (1 poin).",
+    "question": "この写真は 何ですか。",
+    "trans": "Foto apakah ini?",
+    "trans_rom": "Kono shashin wa nan desu ka.",
+    "analisis": "[Kosakata Alam & Pemandangan (自然・風景)] Gambar memperlihatkan pantai dengan ombak dan air laut berwarna biru. Dalam bahasa Jepang, laut disebut 海 (うみ / umi).",
     "options": [
       {
-        "text": "Opsi 1",
+        "text": "山（やま）",
+        "is_correct": false
+      },
+      {
+        "text": "海（うみ）",
         "is_correct": true
       },
       {
-        "text": "Opsi 2",
-        "is_correct": false
-      },
-      {
-        "text": "Opsi 3",
+        "text": "川（かわ）",
         "is_correct": false
       }
     ],
-    "answer": 0,
-    "opt_detail": [],
-    "kunci_id": "Opsi 1",
+    "answer": 1,
+    "opt_detail": [
+      "Gunung (やま).",
+      "Laut (うみ) — sesuai dengan foto pantai dan laut pada gambar.",
+      "Sungai (かわ)."
+    ],
+    "kunci_id": "海（うみ）",
     "img": ""
   },
   {
