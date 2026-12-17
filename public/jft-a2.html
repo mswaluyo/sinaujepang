@@ -1,4 +1,4 @@
-﻿<!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="id">
 <head>
 <script src="/assets/js/auth-guard.js"></script>
@@ -373,10 +373,11 @@
             <thead>
               <tr class="bg-slate-50/80 border-b border-slate-200 text-[11px] sm:text-xs font-bold text-slate-500 uppercase tracking-wider">
                 <th class="py-2.5 sm:py-3.5 px-2 sm:px-4 w-10 sm:w-14 text-center">No</th>
-                <th class="py-2.5 sm:py-3.5 px-2 sm:px-4 min-w-[110px] sm:w-44">Kanji</th>
-                <th class="py-2.5 sm:py-3.5 px-2 sm:px-4 min-w-[140px]">Cara Baca</th>
-                <th class="py-2.5 sm:py-3.5 px-2 sm:px-4 min-w-[140px]">Arti Indonesia</th>
-                <th class="py-2.5 sm:py-3.5 px-2 sm:px-4 min-w-[100px] sm:w-36">Kategori</th>
+                <th class="py-2.5 sm:py-3.5 px-2 sm:px-4 min-w-[120px]">Kanji</th>
+                <th class="py-2.5 sm:py-3.5 px-2 sm:px-4 min-w-[160px]">Huruf Jepang</th>
+                <th class="py-2.5 sm:py-3.5 px-2 sm:px-4 min-w-[160px]">Cara Baca</th>
+                <th class="py-2.5 sm:py-3.5 px-2 sm:px-4 min-w-[160px]">Arti Indonesia</th>
+                <th class="py-2.5 sm:py-3.5 px-2 sm:px-4 min-w-[100px] sm:w-36">Badge Paket</th>
               </tr>
             </thead>
             <tbody id="kotoba-table-body" class="divide-y divide-slate-100 text-xs sm:text-sm">
@@ -846,7 +847,29 @@
         return;
       }
 
-      kotobaTableBody.innerHTML = filtered.map((k, i) => `
+      kotobaTableBody.innerHTML = filtered.map((k, i) => {
+        const pakets = (k.paket || []).join(' ').toLowerCase();
+        let badgeText = 'jt';
+        let badgeCls = 'bg-sky-50 text-sky-700 border-sky-200';
+
+        if (pakets.includes('kudamono')) {
+          badgeText = 'kd';
+          badgeCls = 'bg-orange-50 text-orange-700 border-orange-200';
+        } else if (pakets.includes('kuroi')) {
+          badgeText = 'kr';
+          badgeCls = 'bg-indigo-50 text-indigo-700 border-indigo-200';
+        } else if (pakets.includes('kutsushita')) {
+          badgeText = 'kt';
+          badgeCls = 'bg-pink-50 text-pink-700 border-pink-200';
+        } else if (pakets.includes('okimasu')) {
+          badgeText = 'ok';
+          badgeCls = 'bg-purple-50 text-purple-700 border-purple-200';
+        } else if (pakets.includes('saifu')) {
+          badgeText = 'sf';
+          badgeCls = 'bg-emerald-50 text-emerald-700 border-emerald-200';
+        }
+
+        return `
         <tr class="hover:bg-sky-50/20 transition-colors">
           <td class="py-2.5 px-4 text-center text-xs text-slate-400 font-semibold">${i + 1}</td>
           <td class="py-2.5 px-4">
@@ -855,19 +878,22 @@
             </span>
           </td>
           <td class="py-2.5 px-4">
-            <div class="font-medium text-sky-700 jp-font">${k.kana}</div>
-            <div class="text-xs text-slate-400 font-medium mt-0.5">${k.rom}</div>
+            <div class="font-medium text-sky-700 jp-font text-base">${k.kana || '-'}</div>
+          </td>
+          <td class="py-2.5 px-4">
+            <div class="text-xs text-slate-600 font-medium">${k.rom || '-'}</div>
           </td>
           <td class="py-2.5 px-4 font-normal text-slate-700">
             ${k.arti || '-'}
           </td>
           <td class="py-2.5 px-4">
-            <span class="inline-block px-2 py-0.5 rounded-md text-[10px] sm:text-xs font-bold border ${getShortCat(k).cls}">
-              ${getShortCat(k).text}
+            <span class="inline-block px-2.5 py-1 rounded-md text-xs font-extrabold border ${badgeCls}">
+              ${badgeText}
             </span>
           </td>
         </tr>
-      `).join('');
+      `;
+      }).join('');
     }
 
     // Tab Switching Terintegrasi 4 Tab

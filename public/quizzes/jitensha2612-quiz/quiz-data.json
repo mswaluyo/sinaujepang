@@ -24,7 +24,7 @@
     "trans": "Pilih kosakata yang sesuai dengan gambar (sepeda).",
     "trans_rom": "-",
     "mnn": "Mojigoi",
-    "analisis": "[Kosakata Transportasi] Gambar menampilkan sebuah sepeda. Dalam bahasa Jepang, sepeda adalah 自転車 (じてんしゃ / jitensha).",
+    "analisis": "[MNN Bab 5 - ] Gambar menampilkan sebuah sepeda. Dalam bahasa Jepang, sepeda adalah 自転車 (じてんしゃ / jitensha).",
     "opt_detail": [
       {
         "kana": "自転車",
@@ -36,19 +36,19 @@
         "kana": "自動販売機",
         "rom": "jidouhanbaiki",
         "arti": "Mesin penjual otomatis",
-        "alasan": "Bukan pilihan yang tepat."
+        "alasan": "自動販売機 berarti mesin penjual otomatis, tidak sesuai dengan gambar sepeda."
       },
       {
         "kana": "自動車",
         "rom": "jidousha",
         "arti": "Mobil",
-        "alasan": "Bukan pilihan yang tepat."
+        "alasan": "自動車 berarti mobil, bukan sepeda."
       }
     ],
     "opt_note": [
-      "電車",
-      "自転車",
-      "自動車"
+      "(jitensha) Sepeda",
+      "(jidouhanbaiki) Mesin penjual otomatis",
+      "(jidousha) Mobil"
     ],
     "kunci_id": "自転車",
     "salah": "Pilihan lain tidak cocok dengan konteks soal atau kunci jawaban resmi.",
@@ -81,7 +81,7 @@
     "trans": "Pilih kata kerja yang sesuai dengan gambar (mencelupkan makanan ke dalam saus).",
     "trans_rom": "-",
     "mnn": "Mojigoi",
-    "analisis": "[Kosakata Kata Kerja (つける)] Gambar menunjukkan tangan memegang sumpit untuk mencelupkan makanan ke dalam saus/bumbu (焼肉のたれ / ソース / めんつゆ). Dalam bahasa Jepang, mencelupkan disebut つける (tsukeru).",
+    "analisis": "[MNN Bab 37/46 - ] Gambar menunjukkan tangan memegang sumpit untuk mencelupkan makanan ke dalam saus/bumbu (焼肉のたれ / ソース / めんつゆ). Dalam bahasa Jepang, mencelupkan disebut つける (tsukeru).",
     "opt_detail": [
       {
         "kana": "つける",
@@ -92,20 +92,20 @@
       {
         "kana": "ふくる",
         "rom": "fukuru",
-        "arti": "-",
-        "alasan": "Bukan pilihan yang tepat."
+        "arti": "Membungkus / mengantongi",
+        "alasan": "Tidak sesuai dengan gambar mencelupkan makanan ke dalam saus."
       },
       {
         "kana": "しめあげる",
         "rom": "shimeageru",
         "arti": "Mengencangkan",
-        "alasan": "Bukan pilihan yang tepat."
+        "alasan": "Berarti mengencangkan, tidak sesuai dengan gambar mencelupkan makanan."
       }
     ],
     "opt_note": [
-      "つける",
-      "かける",
-      "まぜる"
+      "(tsukeru) Mencelupkan (ke saus/bumbu)",
+      "(fukuru) Membungkus / mengantongi",
+      "(shimeageru) Mengencangkan"
     ],
     "kunci_id": "つける",
     "salah": "Pilihan lain tidak cocok dengan konteks soal atau kunci jawaban resmi.",
@@ -138,19 +138,19 @@
     "trans": "Pilih kosakata bagian tubuh yang sesuai dengan gambar (perut).",
     "trans_rom": "-",
     "mnn": "Mojigoi",
-    "analisis": "[Kosakata Bagian Tubuh] Gambar menunjuk bagian perut. Dalam bahasa Jepang, perut disebut おなか (お腹 / onaka).",
+    "analisis": "[MNN Bab 17 - ] Gambar menunjuk bagian perut. Dalam bahasa Jepang, perut disebut おなか (お腹 / onaka).",
     "opt_detail": [
       {
         "kana": "からだ",
         "rom": "karada",
         "arti": "Tubuh / badan",
-        "alasan": "Bukan pilihan yang tepat."
+        "alasan": "からだ (Tubuh / badan) tidak sesuai dengan konteks gambar pada soal."
       },
       {
         "kana": "あたま",
         "rom": "atama",
         "arti": "Kepala",
-        "alasan": "Bukan pilihan yang tepat."
+        "alasan": "あたま (Kepala) tidak sesuai dengan konteks gambar pada soal."
       },
       {
         "kana": "おなか",
@@ -160,9 +160,9 @@
       }
     ],
     "opt_note": [
-      "服",
-      "お腹  。おなか",
-      "手"
+      "(karada) Tubuh / badan",
+      "(atama) Kepala",
+      "(onaka) Perut"
     ],
     "kunci_id": "おなか",
     "salah": "Pilihan lain tidak cocok dengan konteks soal atau kunci jawaban resmi.",
@@ -195,7 +195,7 @@
     "trans": "Setelah bermain, (saya) mandi shower.",
     "trans_rom": "Asoida ato de, shawaa o ________",
     "mnn": "Mojigoi",
-    "analisis": "[Kosakata Kata Kerja (シャワーを浴びます)] Ungkapan baku untuk mandi menggunakan shower dalam bahasa Jepang adalah シャワーを浴びます (あびます / abimasu).",
+    "analisis": "[MNN Bab 16 - ] Ungkapan baku untuk mandi menggunakan shower dalam bahasa Jepang adalah シャワーを浴びます (あびます / abimasu).",
     "opt_detail": [
       {
         "kana": "あびます",
@@ -217,9 +217,9 @@
       }
     ],
     "opt_note": [
-      "あそびます",
-      "あびます。浴びます",
-      "あらいます"
+      "(abimasu) Mandi / menyiram (shower)",
+      "(asubimasu) -",
+      "(norimasu) Naik (kendaraan)"
     ],
     "kunci_id": "あびます",
     "salah": "Pilihan lain tidak cocok dengan konteks soal atau kunci jawaban resmi.",
@@ -250,7 +250,7 @@
     "trans": "Saya tidak suka (kurang menyukai) makanan yang manis.",
     "trans_rom": "Amai mono wa ______ desu",
     "mnn": "Mojigoi",
-    "analisis": "[Kosakata Kata Sifat-na (苦手 / にがて)] にがて berarti tidak suka / kurang pandai dalam hal sesuatu.",
+    "analisis": "[MNN Bab 9 - ] にがて berarti tidak suka / kurang pandai dalam hal sesuatu.",
     "opt_detail": [
       {
         "kana": "おおい",
@@ -272,9 +272,9 @@
       }
     ],
     "opt_note": [
-      "にがて。苦手",
-      "好きて",
-      "ふるて"
+      "(ooi) Banyak",
+      "(jimejime) Lembap / becek",
+      "(nigate) Tidak suka / kurang ahli"
     ],
     "kunci_id": "にがて",
     "salah": "Pilihan lain tidak cocok dengan konteks soal atau kunci jawaban resmi.",
@@ -305,7 +305,7 @@
     "trans": "Saya mencari di dalam kamar, tetapi cincin yang berharga masih belum ditemukan.",
     "trans_rom": "Heya no naka o sagashimasu, taisetsu na yubiwa wa mada ________.",
     "mnn": "Mojigoi",
-    "analisis": "[Tata Bahasa (まだ ～ません)] Kata keterangan まだ (masih) yang diikuti bentuk negatif ～ません menyatakan sesuatu yang masih belum terjadi/ditemukan.",
+    "analisis": "[MNN Bab 27 - ] Kata keterangan まだ (masih) yang diikuti bentuk negatif ～ません menyatakan sesuatu yang masih belum terjadi/ditemukan.",
     "opt_detail": [
       {
         "kana": "見つかりません",
@@ -327,9 +327,9 @@
       }
     ],
     "opt_note": [
-      "テーブル",
-      "みつける",
-      "間に合わせる"
+      "(mitsukarimasen) Tidak/belum ditemukan",
+      "(mitsukarima) -",
+      "(mitsukaru) Ditemukan"
     ],
     "kunci_id": "見つかりません",
     "salah": "Pilihan lain tidak cocok dengan konteks soal atau kunci jawaban resmi.",
@@ -360,7 +360,7 @@
     "trans": "Besok cuacanya mungkin akan bagus.",
     "trans_rom": "Ashita wa ii tenki deshou",
     "mnn": "Mojigoi",
-    "analisis": "[Bacaan Kanji (天気)] Kanji 天気 dibaca てんき (tenki) yang berarti cuaca.",
+    "analisis": "[MNN Bab 21 - ] Kanji 天気 dibaca てんき (tenki) yang berarti cuaca.",
     "opt_detail": [
       {
         "kana": "でんき",
@@ -382,9 +382,9 @@
       }
     ],
     "opt_note": [
-      "でんき",
-      "てんき",
-      "だいき"
+      "(denki) Listrik / lampu",
+      "(tenki) Cuaca",
+      "(tengi) -"
     ],
     "kunci_id": "てんき",
     "salah": "Pilihan lain tidak cocok dengan konteks soal atau kunci jawaban resmi.",
@@ -415,7 +415,7 @@
     "trans": "Sekarang saya sedang berada di perpustakaan.",
     "trans_rom": "Ima wa toshokan ni imasu",
     "mnn": "Mojigoi",
-    "analisis": "[Bacaan Kanji (図書館)] Kanji 図書館 dibaca としょかん (toshokan) yang berarti perpustakaan.",
+    "analisis": "[MNN Bab 10 - ] Kanji 図書館 dibaca としょかん (toshokan) yang berarti perpustakaan.",
     "opt_detail": [
       {
         "kana": "としょかん",
@@ -437,9 +437,9 @@
       }
     ],
     "opt_note": [
-      "見つかりません /  みつかりませ",
-      "あります",
-      "わからります"
+      "(toshokan) Perpustakaan",
+      "(yubinkyouku) Kantor pos (salah eja)",
+      "(hakubutsukan) Museum"
     ],
     "kunci_id": "としょかん",
     "salah": "Pilihan lain tidak cocok dengan konteks soal atau kunci jawaban resmi.",
@@ -470,7 +470,7 @@
     "trans": "Karena sibuk, saya tidak bisa membantu.",
     "trans_rom": "Isogashii node tetsudaemasen",
     "mnn": "Mojigoi",
-    "analisis": "[Bacaan Kanji (忙しい)] Kanji 忙しい dibaca いそがしい (isogashii) yang berarti sibuk.",
+    "analisis": "[MNN Bab 8 - ] Kanji 忙しい dibaca いそがしい (isogashii) yang berarti sibuk.",
     "opt_detail": [
       {
         "kana": "むずかしい",
@@ -492,9 +492,9 @@
       }
     ],
     "opt_note": [
-      "としょかん",
-      "としょうかん",
-      "とうしょかん"
+      "(muzukashii) Sulit",
+      "(tanoshii) Menyenangkan",
+      "(isogashii) Sibuk"
     ],
     "kunci_id": "いそがしい",
     "salah": "Pilihan lain tidak cocok dengan konteks soal atau kunci jawaban resmi.",
@@ -525,7 +525,7 @@
     "trans": "Saya naik kereta bawah tanah di stasiun.",
     "trans_rom": "______ de chikatetsu ni norimasu.",
     "mnn": "Mojigoi",
-    "analisis": "[Kosakata Tempat (駅 / えき)] Tempat untuk naik kereta bawah tanah (地下鉄) adalah stasiun (駅 / えき).",
+    "analisis": "[MNN Bab 5/16 - ] Tempat untuk naik kereta bawah tanah (地下鉄) adalah stasiun (駅 / えき).",
     "opt_detail": [
       {
         "kana": "駅",
@@ -547,9 +547,9 @@
       }
     ],
     "opt_note": [
-      "いしょし",
-      "いそばし",
-      "いそがし"
+      "(eki) Stasiun",
+      "(chuusha) Parkir",
+      "(uketsuke) Resepsionis / meja informasi"
     ],
     "kunci_id": "駅",
     "salah": "Pilihan lain tidak cocok dengan konteks soal atau kunci jawaban resmi.",
@@ -580,7 +580,7 @@
     "trans": "Saya pergi menonton film sendirian.",
     "trans_rom": "Hitori de ______ o mi ni ikimasu",
     "mnn": "Mojigoi",
-    "analisis": "[Kosakata Hobi (映画 / えいが)] Kata kerja を見に行きます (pergi menonton) paling tepat dipasangkan dengan 映画 (film).",
+    "analisis": "[MNN Bab 6 - ] Kata kerja を見に行きます (pergi menonton) paling tepat dipasangkan dengan 映画 (film).",
     "opt_detail": [
       {
         "kana": "映画",
@@ -635,7 +635,7 @@
     "trans": "Tolong bawa/angkut barang di ruangan ini ke aula (hall).",
     "trans_rom": "Kono heya no mono o hooru e ______ kudasai",
     "mnn": "Mojigoi",
-    "analisis": "[Tata Bahasa (～てください)] Sebelum ください harus menggunakan kata kerja bentuk-te (て形). 運んで (hakonde) adalah bentuk-te dari 運ぶ (membawa/mengangkut).",
+    "analisis": "[MNN Bab 14 - ] Sebelum ください harus menggunakan kata kerja bentuk-te (て形). 運んで (hakonde) adalah bentuk-te dari 運ぶ (membawa/mengangkut).",
     "opt_detail": [
       {
         "kana": "運んで",
@@ -657,9 +657,9 @@
       }
     ],
     "opt_note": [
-      "えこ",
-      "ばしょ",
-      "えき"
+      "(hakonde) Membawa / mengangkut (bentuk-te)",
+      "(toru) Mengambil (bentuk kamus)",
+      "(kashimasu) Meminjamkan (bentuk-masu)"
     ],
     "kunci_id": "運んで",
     "salah": "Pilihan lain tidak cocok dengan konteks soal atau kunci jawaban resmi.",
@@ -675,7 +675,7 @@
     "question": "この写真は 何ですか。",
     "trans": "Foto apakah ini?",
     "trans_rom": "Kono shashin wa nan desu ka.",
-    "analisis": "[Kosakata Alam & Pemandangan (自然・風景)] Gambar memperlihatkan pantai dengan ombak dan air laut berwarna biru. Dalam bahasa Jepang, laut disebut 海 (うみ / umi).",
+    "analisis": "[MNN Bab 10 - ] Gambar memperlihatkan pantai dengan ombak dan air laut berwarna biru. Dalam bahasa Jepang, laut disebut 海 (うみ / umi).",
     "options": [
       {
         "text": "山（やま）",
@@ -721,7 +721,7 @@
   },
   {
     "no": 14,
-    "section": "SESI 2 : HYOUGEN",
+    "section": "SESI 1 : MOJIGOI",
     "title": "A:これは私が作りました、肴の【料理】です*\nB:ありがとうございます",
     "img": "",
     "audio": "",
@@ -743,8 +743,8 @@
     "score": "6/6",
     "trans": "A: Ini adalah masakan ikan yang saya buat.\nB: Terima kasih.",
     "trans_rom": "A: Kore wa watashi ga tsukurimashita, sakana no ryouri desu\nB: Arigatou gozaimasu",
-    "mnn": "Hyougen",
-    "analisis": "[Bacaan Kanji (料理)] Kanji 料理 dibaca りょうり (ryouri) yang berarti masakan.",
+    "mnn": "Mojigoi",
+    "analisis": "[MNN Bab 6 - ] Kanji 料理 dibaca りょうり (ryouri) yang berarti masakan.",
     "opt_detail": [
       {
         "kana": "りょうり",
@@ -766,9 +766,9 @@
       }
     ],
     "opt_note": [
-      "りょこう",
-      "くだもの",
-      "りょうり。料理"
+      "(ryouri) Masakan",
+      "(ryori) -",
+      "(riuri) -"
     ],
     "kunci_id": "りょうり",
     "salah": "Pilihan lain tidak cocok dengan konteks soal atau kunci jawaban resmi.",
@@ -799,7 +799,7 @@
     "trans": "A: Liburan kemarin pergi ke mana?\nB: Tidak pergi ke mana-mana. Saya menonton film di rumah.\nA: Bagaimana filmnya?\nB: Tidak begitu menarik.",
     "trans_rom": "A: Yasumi wa doko e ikimashita ka\nB: Doko ni mo ikimasen deshita. Ie de eiga o mimashita\nA: Eiga wa dou deshita ka\nB: Amari ________",
     "mnn": "Hyougen",
-    "analisis": "[Tata Bahasa (あまり ～ない)] Kata keterangan あまり (tidak begitu) harus diikuti bentuk negatif, dan karena menanyakan film yang sudah ditonton (lampau), digunakan おもしろくなかった.",
+    "analisis": "[MNN Bab 8/12 - ] Kata keterangan あまり (tidak begitu) harus diikuti bentuk negatif, dan karena menanyakan film yang sudah ditonton (lampau), digunakan おもしろくなかった.",
     "opt_detail": [
       {
         "kana": "おもしろかったです。",
@@ -821,9 +821,9 @@
       }
     ],
     "opt_note": [
-      "おもしろいです",
-      "おもしろなかったです",
-      "おもしろいない"
+      "(omoshirokatta desu) Menarik (positif lampau)",
+      "(omoshirokunakatta) Tidak menarik (negatif lampau)",
+      "(omoshimashita) -"
     ],
     "kunci_id": "おもしろくなかった",
     "salah": "Pilihan lain tidak cocok dengan konteks soal atau kunci jawaban resmi.",
@@ -854,7 +854,7 @@
     "trans": "A: Jumat siang saya ingin pergi ke bank, bolehkah saya izin libur/istirahat?\nB: Begitu ya, baik, tidak masalah.",
     "trans_rom": "A: Kinyoubi ni gogo ginkou ni ikitai desu ka\nB: Sou da desu ka, hai daijoubu desu",
     "mnn": "Hyougen",
-    "analisis": "[Tata Bahasa (～てもいいですか)] Pola untuk meminta izin dengan sopan adalah kata kerja bentuk-te + もいいですか (やすんでもいいですか = bolehkah saya istirahat/izin?).",
+    "analisis": "[MNN Bab 15 - ] Pola untuk meminta izin dengan sopan adalah kata kerja bentuk-te + もいいですか (やすんでもいいですか = bolehkah saya istirahat/izin?).",
     "opt_detail": [
       {
         "kana": "やすんでもいですか",
@@ -876,9 +876,9 @@
       }
     ],
     "opt_note": [
-      "行ってもいいですか",
-      "来てもいいですか",
-      "休んでもいいですか"
+      "(yasunde mo i desu ka) -",
+      "(yasunde mo ii desu ka) Bolehkah saya izin/istirahat?",
+      "(yasunde mo ii desu) Boleh istirahat (pernyataan)"
     ],
     "kunci_id": "やすんでもいいですか",
     "salah": "Pilihan lain tidak cocok dengan konteks soal atau kunci jawaban resmi.",
@@ -909,7 +909,7 @@
     "trans": "A: Bagaimana perjalanan ke Kyoto?\nB: Bisa melihat banyak kuil indah, sangat menyenangkan.\nA: Syukurlah kalau begitu.\nB: Tapi di Kyoto mobilnya terlalu banyak, jadi lelah karena macet.",
     "trans_rom": "A: Kyouto no ryokou wa dou deshita ka\nB: Kirei na otera ga takusan mirarete, yokatta desu\nA: Sore wa yokatta desu ne\nB: Demo, Kyouto wa kuruma ga ________, juutai de tsukarechaimashita",
     "mnn": "Hyougen",
-    "analisis": "[Tata Bahasa (～すぎる)] Untuk kata sifat-i 多い (おおい), akhiran い dihilangkan sebelum ditambahkan すぎる/すぎ, menjadi おおすぎ (terlalu banyak).",
+    "analisis": "[MNN Bab 44 - ] Untuk kata sifat-i 多い (おおい), akhiran い dihilangkan sebelum ditambahkan すぎる/すぎ, menjadi おおすぎ (terlalu banyak).",
     "opt_detail": [
       {
         "kana": "おおいすぎ",
@@ -931,9 +931,9 @@
       }
     ],
     "opt_note": [
-      "おおきすぎる / おおすぎ",
-      "おおいすぎは",
-      "おもいすぎる"
+      "(ooisugi) -",
+      "(oosugi) Terlalu banyak",
+      "(osugi) -"
     ],
     "kunci_id": "おおすぎ",
     "salah": "Pilihan lain tidak cocok dengan konteks soal atau kunci jawaban resmi.",
@@ -964,7 +964,7 @@
     "trans": "A: Permisi, ini apa ya?\nB: Oh, ini? Demi keselamatan bersama, digunakan untuk memberi tahu orang lain.",
     "trans_rom": "A: Sumimasen, kore wa nan desu ka\nB: Aa, kore desu ka? Minna no anzen no tame, hoka no hito ni ________ tsukaimasu.",
     "mnn": "Hyougen",
-    "analisis": "[Tata Bahasa (～ために)] Menyatakan tujuan penggunaan alat/benda: おしらせるために (untuk memberi tahu).",
+    "analisis": "[MNN Bab 42 - ] Menyatakan tujuan penggunaan alat/benda: おしらせるために (untuk memberi tahu).",
     "opt_detail": [
       {
         "kana": "知られないように",
@@ -986,9 +986,9 @@
       }
     ],
     "opt_note": [
-      "おせわになる",
-      "おしらせる",
-      "おくる"
+      "(shirarenai you ni) Agar tidak diketahui",
+      "(shirare you ni) -",
+      "(oshiraseru tame ni) Untuk memberi tahu"
     ],
     "kunci_id": "おしらせるために",
     "salah": "Pilihan lain tidak cocok dengan konteks soal atau kunci jawaban resmi.",
@@ -1019,7 +1019,7 @@
     "trans": "A: Saya kaget melihat berita.\nB: Ada apa?\nA: Katanya pemain sepak bola terkenal dari negara saya menikah dengan orang Jepang.\nB: Hebat ya.",
     "trans_rom": "A: Nyuusu o mite, bikkuri shimashita\nB: Dou shita n desu ka\nA: Watashi no kuni no yuumei na sakkaa senshu ga Nihonjin no hito to ________\nB: Sugoi desu ne",
     "mnn": "Hyougen",
-    "analisis": "[Tata Bahasa (～そうです / Kabar dari berita)] Untuk menyampaikan informasi yang didengar/dibaca dari berita, digunakan bentuk biasa + そうです (ケッコンしたそうです = katanya telah menikah).",
+    "analisis": "[MNN Bab 47 - ] Untuk menyampaikan informasi yang didengar/dibaca dari berita, digunakan bentuk biasa + そうです (ケッコンしたそうです = katanya telah menikah).",
     "opt_detail": [
       {
         "kana": "ケッコンしたそうです",
@@ -1041,9 +1041,9 @@
       }
     ],
     "opt_note": [
-      "けっこんしたそうです",
-      "おめでとう",
-      "ごうがくする"
+      "(kekkon shita sou desu) Katanya sudah menikah",
+      "(kekkon sou desu) -",
+      "(kekkon shita desu) -"
     ],
     "kunci_id": "ケッコンしたそうです",
     "salah": "Pilihan lain tidak cocok dengan konteks soal atau kunci jawaban resmi.",
@@ -1074,7 +1074,7 @@
     "trans": "A: Permisi, di sini di mana ya?\nB: Ini Tokyo.",
     "trans_rom": "A: Sumimasen, koko wa ________\nB: Toukyou desu",
     "mnn": "Hyougen",
-    "analisis": "[Kata Tanya Tempat (どこ)] Karena jawabannya adalah nama tempat (東京です), kata tanya yang tepat adalah どこですか (di mana?).",
+    "analisis": "[MNN Bab 3 - ] Karena jawabannya adalah nama tempat (東京です), kata tanya yang tepat adalah どこですか (di mana?).",
     "opt_detail": [
       {
         "kana": "いつですか",
@@ -1096,9 +1096,9 @@
       }
     ],
     "opt_note": [
-      "どこですか",
-      "どちらですか",
-      "どうしますか"
+      "(itsu desu ka) Kapan?",
+      "(nan desu ka) Apa?",
+      "(doko desu ka) Di mana?"
     ],
     "kunci_id": "どこですか",
     "salah": "Pilihan lain tidak cocok dengan konteks soal atau kunci jawaban resmi.",
@@ -1129,7 +1129,7 @@
     "trans": "A: Mau pesan apa, Bapak/Ibu?\nB: Jus, tolong.",
     "trans_rom": "A: Okyakusama wa nani ni nasaimasu ka\nB: Juusu ________",
     "mnn": "Hyougen",
-    "analisis": "[Ungkapan Memesan (お願いします)] Saat memesan makanan/minuman, digunakan ～をお願いします (tolong ...).",
+    "analisis": "[MNN Bab 3 - ] Saat memesan makanan/minuman, digunakan ～をお願いします (tolong ...).",
     "opt_detail": [
       {
         "kana": "おねがいします",
@@ -1151,9 +1151,9 @@
       }
     ],
     "opt_note": [
-      "お願いします",
-      "ありがとうございました",
-      "すみません"
+      "(onegaishimasu) Tolong / mohon (hiragana)",
+      "(shite moraemasen ka) Bisakah Anda melakukan?",
+      "(onegaishimasu) Tolong / mohon"
     ],
     "kunci_id": "おねがいします",
     "salah": "Pilihan lain tidak cocok dengan konteks soal atau kunci jawaban resmi.",
@@ -1184,7 +1184,7 @@
     "trans": "A: Apa hobi Anda?\nB: Membaca buku.\nA: Buku seperti apa?\nB: Terutama buku sejarah.",
     "trans_rom": "A: Anata no shumi wa nan desu ka\nB: Hon o yomu koto desu\nA: Donna hon desu ka\nB: ______ rekishi no hon desu",
     "mnn": "Hyougen",
-    "analisis": "[Kosakata Keterangan (特に / とくに)] とくに berarti khususnya / terutama, cocok untuk memperjelas jenis buku yang paling disukai.",
+    "analisis": "[MNN Bab 18 - ] とくに berarti khususnya / terutama, cocok untuk memperjelas jenis buku yang paling disukai.",
     "opt_detail": [
       {
         "kana": "とくに",
@@ -1206,9 +1206,9 @@
       }
     ],
     "opt_note": [
-      "べつに",
-      "たまに",
-      "とくに"
+      "(tokuni) Khususnya / terutama",
+      "(tashikani) Memang benar / tentu",
+      "(sono mama ni) Apa adanya / dibiarkan begitu"
     ],
     "kunci_id": "とくに",
     "salah": "Pilihan lain tidak cocok dengan konteks soal atau kunci jawaban resmi.",
@@ -1239,7 +1239,7 @@
     "trans": "A: Setelah ini kita mau bagaimana / ngapain?\nB: Lapar ya, ayo makan sesuatu.\nA: Betul juga, ayo makan.",
     "trans_rom": "A: Kono ato ________\nB: Onaka ga sukimashita ne, nanika tabemashou\nA: Sou desu ne, tabemashou",
     "mnn": "Hyougen",
-    "analisis": "[Ungkapan Bertanya Rencana (どうしますか)] どうしますか digunakan untuk menanyakan rencana atau tindakan yang akan dilakukan selanjutnya.",
+    "analisis": "[MNN Bab 14/26 - ] どうしますか digunakan untuk menanyakan rencana atau tindakan yang akan dilakukan selanjutnya.",
     "opt_detail": [
       {
         "kana": "どうしたんですか",
@@ -1261,9 +1261,9 @@
       }
     ],
     "opt_note": [
-      "どちらですか",
-      "どういうことか",
-      "どうしたんですか?"
+      "(dou shita n desu ka) Ada apa? / kenapa?",
+      "(dou shimasu ka) Mau bagaimana / melakukan apa?",
+      "(dou shimasu) -"
     ],
     "kunci_id": "どうしますか",
     "salah": "Pilihan lain tidak cocok dengan konteks soal atau kunci jawaban resmi.",
@@ -1294,7 +1294,7 @@
     "trans": "A: Bulan Mei saya ingin pergi ke Hokkaido, sebaiknya bawa apa ya?\nB: Bulan Mei masih dingin lho. Sebaiknya bawa sweter atau jaket.\nA: Oh begitu ya.",
     "trans_rom": "A: Gogatsu ni Hokkaidou ni ikitai desu kedo, nani o motte ittara ii desu ka\nB: Gogatsu wa mada samui desu yo. Seetaa ya uwagi o motte itta hou ga ii to omoimasu\nA: ________",
     "mnn": "Hyougen",
-    "analisis": "[Ungkapan Respon (そうなんですか)] そうなんですか berarti Oh, begitu ya, digunakan saat baru mengetahui informasi atau saran dari lawan bicara.",
+    "analisis": "[MNN Bab 26 - ] そうなんですか berarti Oh, begitu ya, digunakan saat baru mengetahui informasi atau saran dari lawan bicara.",
     "opt_detail": [
       {
         "kana": "そうなんですか",
@@ -1349,7 +1349,7 @@
     "trans": "A: Lho! Dompetnya tidak ada, padahal waktu di minimarket masih ada.\nB: Jangan-jangan mungkin terjatuh ya.",
     "trans_rom": "A: Are! Saifu ga arimasen, konbini ni iru toki atta noni\nB: ________ otoshita no kamo shiremasen ne",
     "mnn": "Hyougen",
-    "analisis": "[Tata Bahasa (もしかしたら ～かもしれません)] もしかしたら (jangan-jangan / barangkali) berpasangan dengan ～かもしれません (mungkin).",
+    "analisis": "[MNN Bab 32 - ] もしかしたら (jangan-jangan / barangkali) berpasangan dengan ～かもしれません (mungkin).",
     "opt_detail": [
       {
         "kana": "にわかか",
@@ -1371,9 +1371,9 @@
       }
     ],
     "opt_note": [
-      "もしかしたら。",
-      "わからない",
-      "だれが"
+      "(niwaka ka) -",
+      "(mochiron) Tentu saja",
+      "(moshikashitara) Jangan-jangan / barangkali"
     ],
     "kunci_id": "もしかしたら",
     "salah": "Pilihan lain tidak cocok dengan konteks soal atau kunci jawaban resmi.",
@@ -1429,9 +1429,9 @@
       }
     ],
     "opt_note": [
-      "テニスをします",
-      "バスケットをします",
-      "サッカーをします"
+      "(souji shimasu) bersih-bersih / menyapu",
+      "(oyogimasu) berenang",
+      "(sakkaa o shimasu) bermain sepak bola"
     ],
     "kunci_id": "Opsi 3 (Sepak bola / サッカーをします)",
     "salah": "Pilihan lain tidak cocok dengan konteks soal atau kunci jawaban resmi.",
@@ -1544,9 +1544,9 @@
       }
     ],
     "opt_note": [
-      "Opsi 1",
-      "Naik perahu / menyelam atau kapal klw ada disalah satu itu pilih aja. 😉",
-      "Opsi 3"
+      "(fune ni noru) naik perahu/kapal",
+      "(daibingu) menyelam / diving",
+      "(sukii) bermain ski"
     ],
     "kunci_id": "Opsi 2 (Menyelam / ダイビング)",
     "salah": "Pilihan lain tidak cocok dengan konteks soal atau kunci jawaban resmi.",
@@ -1604,9 +1604,9 @@
       }
     ],
     "opt_note": [
-      "３５０円",
-      "２５０円",
-      "３００円"
+      "(nihyaku-en) 200 yen",
+      "(hyaku-en) 100 yen",
+      "(nihyaku gojuu-en) 250 yen"
     ],
     "kunci_id": "250円",
     "salah": "Pilihan lain tidak cocok dengan konteks soal atau kunci jawaban resmi.",
@@ -1664,9 +1664,9 @@
       }
     ],
     "opt_note": [
-      "土曜日",
-      "水曜日",
-      "金曜日"
+      "(mokuyoubi) hari Kamis",
+      "(doyoubi) hari Sabtu",
+      "(suiyoubi) hari Rabu"
     ],
     "kunci_id": "土曜日",
     "salah": "Pilihan lain tidak cocok dengan konteks soal atau kunci jawaban resmi.",
@@ -1724,9 +1724,9 @@
       }
     ],
     "opt_note": [
-      "たべものをいれます",
-      "くだものをだします",
-      "やさいをだします"
+      "(nakami o dasu) mengeluarkan isi kulkas",
+      "(konsento o nuku) mencabut colokan listrik",
+      "(reizouko o hakobu) mengangkat kulkas"
     ],
     "kunci_id": "Opsi 2 (Mencabut colokan listrik)",
     "salah": "Pilihan lain tidak cocok dengan konteks soal atau kunci jawaban resmi.",
@@ -1761,20 +1761,20 @@
     "opt_detail": [
       {
         "kana": "Opsi 1 (Mangkuk warna-warni)",
-        "rom": "ochawan",
-        "arti": "mangkuk warna-warni",
-        "alasan": "Salah."
+        "rom": "opushi 1",
+        "arti": "Opsi 1 (Mangkuk warna-warni)",
+        "alasan": "Tidak sesuai dengan konteks audio."
       },
       {
         "kana": "Opsi 2 (Sebelah cangkir / 皿とカップ)",
-        "rom": "koppu no tonari",
-        "arti": "piring di sebelah cangkir",
-        "alasan": "Tepat sekali. Sesuai gambar cangkir dan piring pada Opsi B."
+        "rom": "opushi 2",
+        "arti": "Opsi 2 (Sebelah cangkir / 皿とカップ)",
+        "alasan": "Jawaban tepat sesuai konteks audio."
       }
     ],
     "opt_note": [
-      "(ochawan) mangkuk warna-warni",
-      "(koppu no tonari) piring di sebelah cangkir"
+      "(opushi 1) Opsi 1 (Mangkuk warna-warni)",
+      "(opushi 2) Opsi 2 (Sebelah cangkir / 皿とカップ)"
     ],
     "kunci_id": "Opsi 2 (Sebelah cangkir / 皿とカップ)",
     "salah": "Pilihan lain tidak cocok dengan konteks soal atau kunci jawaban resmi.",
@@ -1832,9 +1832,9 @@
       }
     ],
     "opt_note": [
-      "ちゃいろのはこ （茶色の箱）",
-      "黄色の箱 （きいろのはこ）",
-      "くろいろのはこ（くろいろのはこ））"
+      "(osara) tumpukan piring",
+      "(ki no hako) kotak kayu",
+      "(shokkidana) rak piring"
     ],
     "kunci_id": "Opsi 2 (Kotak kayu / 木の箱)",
     "salah": "Pilihan lain tidak cocok dengan konteks soal atau kunci jawaban resmi.",
@@ -1892,9 +1892,9 @@
       }
     ],
     "opt_note": [
-      "いちご",
-      "バナナ",
-      "りんご"
+      "(banana) pisang",
+      "(mikan) jeruk",
+      "(ichigo) stroberi"
     ],
     "kunci_id": "Opsi 1 (Pisang / バナナ)",
     "salah": "Pilihan lain tidak cocok dengan konteks soal atau kunci jawaban resmi.",
@@ -1952,9 +1952,9 @@
       }
     ],
     "opt_note": [
-      "１白い、１赤い",
-      "2白い、1赤い",
-      "１白い、2赤い"
+      "(shiro hitotsu, aka futatsu) 1 tablet putih dan 2 tablet merah",
+      "(kapuseru to pinku) kapsul coklat dan tablet pink",
+      "(pinku no kusuri) tablet di atas buku"
     ],
     "kunci_id": "Opsi 1 (1 putih, 2 merah)",
     "salah": "Pilihan lain tidak cocok dengan konteks soal atau kunci jawaban resmi.",
@@ -2012,9 +2012,9 @@
       }
     ],
     "opt_note": [
-      "ホテル",
-      "うけつけ",
-      "スパ"
+      "(uketsuke) meja resepsionis",
+      "(shokutaku) meja makan bundar",
+      "(keijiban) antrean di papan jadwal"
     ],
     "kunci_id": "Opsi 1 (Resepsionis / Reception)",
     "salah": "Pilihan lain tidak cocok dengan konteks soal atau kunci jawaban resmi.",
@@ -2072,9 +2072,9 @@
       }
     ],
     "opt_note": [
-      "ホテル",
-      "うけつけ",
-      "スパ"
+      "(kaigishitsu) ruang rapat",
+      "(jimusho) ruang kantor",
+      "(shokudou) kantin / ruang makan"
     ],
     "kunci_id": "Opsi 3 (Kantin / Ruang makan)",
     "salah": "Pilihan lain tidak cocok dengan konteks soal atau kunci jawaban resmi.",
@@ -2107,31 +2107,31 @@
     "trans": "Hari ini hari apa?\nHari ini tanggal 7 Desember. Hari ini adalah hari ulang tahun Sakura.\nPagi hari Sakura pergi ke sekolah. Teman-temannya mengucapkan \"Selamat!\" dan memberinya hadiah.\nMalam hari Sakura mengadakan pesta bersama keluarga, makan kue, dan menyanyi.\nHari ini adalah hari yang sangat menyenangkan.",
     "trans_rom": "Kyou wa juunigatsu nanoka desu. Kyou wa Sakura-san no tanjoubi desu...",
     "mnn": "Dokkai",
-    "analisis": "[Dokkai] Pada bacaan tertulis jelas: 「今日は さくらさんの誕生日（たんじょうび）です。」 (Hari ini adalah hari ulang tahun Sakura).",
+    "analisis": "[MNN Bab 5 - ] Pada bacaan tertulis jelas: 「今日は さくらさんの誕生日（たんじょうび）です。」 (Hari ini adalah hari ulang tahun Sakura).",
     "opt_detail": [
       {
         "kana": "Opsi 1",
-        "rom": "",
+        "rom": "opushi 1",
         "arti": "Opsi 1",
         "alasan": "Kurang tepat: Opsi 1 tidak sesuai dengan makna atau tata bahasa yang diminta pada soal."
       },
       {
         "kana": "Opsi 2",
-        "rom": "",
+        "rom": "opushi 2",
         "arti": "Opsi 2",
         "alasan": "Kurang tepat: Opsi 2 tidak sesuai dengan makna atau tata bahasa yang diminta pada soal."
       },
       {
         "kana": "Opsi 3",
-        "rom": "",
+        "rom": "opushi 3",
         "arti": "Opsi 3",
         "alasan": "Jawaban tepat: Opsi 3 sesuai dengan konteks kalimat/percakapan pada soal."
       }
     ],
     "opt_note": [
-      "Opsi 1",
-      "Opsi 2",
-      "Opsi 3"
+      "(opushi 1) Opsi 1",
+      "(opushi 2) Opsi 2",
+      "(opushi 3) Opsi 3"
     ],
     "kunci_id": "Opsi 3",
     "salah": "Pilihan lain tidak cocok dengan konteks soal atau kunci jawaban resmi.",
@@ -2163,7 +2163,7 @@
     "trans": "Hari ini ada acara apa?\nHari ini diadakan pesta. Saya ikut serta dalam pesta tersebut.\nBanyak orang berkumpul dan ingin menghabiskan waktu menyenangkan bersama.\nSemoga semua tertawa dan pestanya sukses. Besok kami akan pergi barbekyu ke pantai.",
     "trans_rom": "Kyou wa paatii ga hirakaremasu. Watashi wa sono paatii ni sanka shimasu...",
     "mnn": "Dokkai",
-    "analisis": "[Dokkai] Pada kalimat pertama tertulis: 「今日はパーティーが開かれます。」 (Hari ini diadakan pesta).",
+    "analisis": "[MNN Bab 10/19 - ] Pada kalimat pertama tertulis: 「今日はパーティーが開かれます。」 (Hari ini diadakan pesta).",
     "opt_detail": [
       {
         "kana": "Opsi 1",
@@ -2219,7 +2219,7 @@
     "trans": "Memberi tahu kalau ada telepon. 1. Telepon dari siapa?",
     "trans_rom": "-",
     "mnn": "Dokkai",
-    "analisis": "[Dokkai Pesan Telepon] Berdasarkan isi pesan/email pada gambar, penelepon yang menghubungi adalah 山田さん (Yamada-san).",
+    "analisis": "[MNN Bab 7 - ] Berdasarkan isi pesan/email pada gambar, penelepon yang menghubungi adalah 山田さん (Yamada-san).",
     "opt_detail": [
       {
         "kana": "山田さん",
@@ -2241,9 +2241,9 @@
       }
     ],
     "opt_note": [
-      "やまださんからでんわがある",
-      "たくさんからでんわがある",
-      "すずきさんからでんわがじゃない"
+      "(Yamada-san) Saudara Yamada",
+      "(Tanaka-san) Saudara Tanaka",
+      "(Rifaruu-san) Saudara Rifaru"
     ],
     "kunci_id": "山田さん",
     "salah": "Pilihan lain tidak cocok dengan konteks soal atau kunci jawaban resmi.",
@@ -2275,31 +2275,31 @@
     "trans": "Saudara Yamada disuruh pergi ke mana?",
     "trans_rom": "-",
     "mnn": "Dokkai",
-    "analisis": "[Dokkai Pesan Telepon] Pada isi pesan/email, Saudara Yamada diminta untuk pergi ke kantor (じむしょ / 事務所).",
+    "analisis": "[MNN Bab 3/5 - ] Pada isi pesan/email, Saudara Yamada diminta untuk pergi ke kantor (じむしょ / 事務所).",
     "opt_detail": [
       {
         "kana": "たくさんの家",
-        "rom": "",
-        "arti": "たくさんの家",
+        "rom": "takusan no ie",
+        "arti": "Banyak rumah",
         "alasan": "Kurang tepat: たくさんの家 tidak sesuai dengan makna atau tata bahasa yang diminta pada soal."
       },
       {
         "kana": "やまださんのじむしょ",
-        "rom": "",
-        "arti": "やまださんのじむしょ",
+        "rom": "yamada-san no jimusho",
+        "arti": "Kantor Sdr. Yamada",
         "alasan": "Jawaban tepat: やまださんのじむしょ sesuai dengan konteks kalimat/percakapan pada soal."
       },
       {
         "kana": "山田さんの会社",
-        "rom": "",
-        "arti": "山田さんの会社",
+        "rom": "yamada-san no kaisha",
+        "arti": "Perusahaan Sdr. Yamada",
         "alasan": "Kurang tepat: 山田さんの会社 tidak sesuai dengan makna atau tata bahasa yang diminta pada soal."
       }
     ],
     "opt_note": [
-      "たくさんの家",
-      "やまださんのじむしょ",
-      "山田さんの会社"
+      "(takusan no ie) Banyak rumah",
+      "(yamada-san no jimusho) Kantor Sdr. Yamada",
+      "(yamada-san no kaisha) Perusahaan Sdr. Yamada"
     ],
     "kunci_id": "じむしょ",
     "salah": "Pilihan lain tidak cocok dengan konteks soal atau kunci jawaban resmi.",
@@ -2331,7 +2331,7 @@
     "trans": "Ada brosur acara tentang kelas percakapan bahasa Jepang. 1. Melakukan apa?",
     "trans_rom": "-",
     "mnn": "Dokkai",
-    "analisis": "[Dokkai Brosur Kelas Kaiwa] Pada brosur acara kelas percakapan bahasa Jepang (会話教室), kegiatan utamanya adalah berbicara bahasa Jepang (日本語をはなしています).",
+    "analisis": "[MNN Bab 14 - ] Pada brosur acara kelas percakapan bahasa Jepang (会話教室), kegiatan utamanya adalah berbicara bahasa Jepang (日本語をはなしています).",
     "opt_detail": [
       {
         "kana": "べんきょうします",
@@ -2353,9 +2353,9 @@
       }
     ],
     "opt_note": [
-      "食べます",
-      "飲みます",
-      "話します"
+      "(benkyou shimasu) Belajar",
+      "(Nihongo o hanashite imasu) Berbicara bahasa Jepang",
+      "(oyogimasu) Berenang"
     ],
     "kunci_id": "日本語をはなしています",
     "salah": "Pilihan lain tidak cocok dengan konteks soal atau kunci jawaban resmi.",
@@ -2387,7 +2387,7 @@
     "trans": "Dari jam berapa harus sudah siap?",
     "trans_rom": "-",
     "mnn": "Dokkai",
-    "analisis": "[Dokkai Brosur Kelas Kaiwa] Berdasarkan jadwal pada brosur, peserta diminta sudah siap pada pukul 9.30.",
+    "analisis": "[MNN Bab 4 - ] Berdasarkan jadwal pada brosur, peserta diminta sudah siap pada pukul 9.30.",
     "opt_detail": [
       {
         "kana": "9.15",
@@ -2409,9 +2409,9 @@
       }
     ],
     "opt_note": [
-      "10.45",
-      "09.45",
-      "11.45"
+      "(kuji juugofun) Pukul 09.15",
+      "(kuji yonjuugofun) Pukul 09.45",
+      "(kuji han) Pukul 09.30"
     ],
     "kunci_id": "9.30",
     "salah": "Pilihan lain tidak cocok dengan konteks soal atau kunci jawaban resmi.",
@@ -2443,31 +2443,31 @@
     "trans": "Ada papan petunjuk lantai 1F, 2F, 3F. 1. Di lantai berapa yang menjual tas?",
     "trans_rom": "-",
     "mnn": "Dokkai",
-    "analisis": "[Dokkai Papan Petunjuk Mall] Berdasarkan papan petunjuk lantai gedung (1F, 2F, 3F), toko yang menjual tas berada di lantai 2F.",
+    "analisis": "[MNN Bab 3 - ] Berdasarkan papan petunjuk lantai gedung (1F, 2F, 3F), toko yang menjual tas berada di lantai 2F.",
     "opt_detail": [
       {
         "kana": "LANTAI 3F",
-        "rom": "",
-        "arti": "LANTAI 3F",
+        "rom": "sangai (3F)",
+        "arti": "Lantai 3",
         "alasan": "Kurang tepat: LANTAI 3F tidak sesuai dengan makna atau tata bahasa yang diminta pada soal."
       },
       {
         "kana": "LANTAI 4F",
-        "rom": "",
-        "arti": "LANTAI 4F",
+        "rom": "yongai (4F)",
+        "arti": "Lantai 4",
         "alasan": "Kurang tepat: LANTAI 4F tidak sesuai dengan makna atau tata bahasa yang diminta pada soal."
       },
       {
         "kana": "LANTAI 2F",
-        "rom": "",
-        "arti": "LANTAI 2F",
+        "rom": "nikai (2F)",
+        "arti": "Lantai 2",
         "alasan": "Jawaban tepat: LANTAI 2F sesuai dengan konteks kalimat/percakapan pada soal."
       }
     ],
     "opt_note": [
-      "LANTAI 3F",
-      "LANTAI 4F",
-      "LANTAI 2F"
+      "(sangai (3F)) Lantai 3",
+      "(yongai (4F)) Lantai 4",
+      "(nikai (2F)) Lantai 2"
     ],
     "kunci_id": "2F",
     "salah": "Pilihan lain tidak cocok dengan konteks soal atau kunci jawaban resmi.",
@@ -2499,7 +2499,7 @@
     "trans": "Di lantai 3F buka sampai jam berapa?",
     "trans_rom": "-",
     "mnn": "Dokkai",
-    "analisis": "[Dokkai Papan Petunjuk Mall] Berdasarkan papan petunjuk lantai gedung, lantai 3F buka sampai pukul 10.00 (10時).",
+    "analisis": "[MNN Bab 4 - ] Berdasarkan papan petunjuk lantai gedung, lantai 3F buka sampai pukul 10.00 (10時).",
     "opt_detail": [
       {
         "kana": "9.00",
@@ -2521,9 +2521,9 @@
       }
     ],
     "opt_note": [
-      "10.00",
-      "9.30",
-      "11.00"
+      "(kuji) Pukul 09.00",
+      "(juuichiji) Pukul 11.00",
+      "(juuji) Pukul 10.00"
     ],
     "kunci_id": "10.00",
     "salah": "Pilihan lain tidak cocok dengan konteks soal atau kunci jawaban resmi.",
@@ -2555,7 +2555,7 @@
     "trans": "Tentang imbauan gempa. 1. Persiapan makanan sampai berapa lama?",
     "trans_rom": "-",
     "mnn": "Dokkai",
-    "analisis": "[Dokkai Pamflet Bencana Alam] Pada pamflet imbauan gempa dijelaskan bahwa persediaan makanan darurat yang perlu disiapkan adalah untuk 1 minggu (1週間).",
+    "analisis": "[MNN Bab 11 - ] Pada pamflet imbauan gempa dijelaskan bahwa persediaan makanan darurat yang perlu disiapkan adalah untuk 1 minggu (1週間).",
     "opt_detail": [
       {
         "kana": "2週間",
@@ -2577,9 +2577,9 @@
       }
     ],
     "opt_note": [
-      "一週間／7日",
-      "1年／３２６日",
-      "1月／30日"
+      "(nishuukan) 2 minggu",
+      "(sanshuukan) 3 minggu",
+      "(isshuukan) 1 minggu"
     ],
     "kunci_id": "1週間",
     "salah": "Pilihan lain tidak cocok dengan konteks soal atau kunci jawaban resmi.",
@@ -2611,7 +2611,7 @@
     "trans": "Untuk yang tinggal di dekat laut ketika ada tsunami, apa yang harus dilakukan?",
     "trans_rom": "-",
     "mnn": "Dokkai",
-    "analisis": "[Dokkai Himbauan Tsunami] Saat terjadi gempa dan berpotensi tsunami di daerah dekat laut, warga harus segera mengungsi ke tempat tinggi tanpa membawa barang apa pun (何も持ったない / なにももたない).",
+    "analisis": "[MNN Bab 17 - ] Saat terjadi gempa dan berpotensi tsunami di daerah dekat laut, warga harus segera mengungsi ke tempat tinggi tanpa membawa barang apa pun (何も持ったない / なにももたない).",
     "opt_detail": [
       {
         "kana": "何も飲みません",
@@ -2667,7 +2667,7 @@
     "trans": "Cerita tentang penyedot debu (soujiki) yang mendapat rekomendasi dari teman. 1. Kenapa dia membeli penyedot debu?",
     "trans_rom": "-",
     "mnn": "Dokkai",
-    "analisis": "[Dokkai Soujiki] Pada bacaan dijelaskan bahwa ia membeli penyedot debu (そうじき) tersebut karena mendapat rekomendasi dari teman (友達からいいといいました).",
+    "analisis": "[MNN Bab 21 - ] Pada bacaan dijelaskan bahwa ia membeli penyedot debu (そうじき) tersebut karena mendapat rekomendasi dari teman (友達からいいといいました).",
     "opt_detail": [
       {
         "kana": "友達からいいといいました",
@@ -2689,9 +2689,9 @@
       }
     ],
     "opt_note": [
-      "ふるいそうじきが壊れた",
-      "友達からいいと言いました",
-      "値段がやすいです 1"
+      "(tomodachi kara ii to iimashita) Teman bilang bagus",
+      "(nedan ga yasui desu) Harganya murah",
+      "(furui soujiki ga kowareta) Penyedot debu lama rusak"
     ],
     "kunci_id": "友達からいいといいました",
     "salah": "Pilihan lain tidak cocok dengan konteks soal atau kunci jawaban resmi.",
@@ -2723,31 +2723,31 @@
     "trans": "APA YANG DIA SESALI SETELAH MEMBELI VACUM CLEANER ITU?",
     "trans_rom": "-",
     "mnn": "Dokkai",
-    "analisis": "[Dokkai Soujiki] Hal yang dikeluhkan/disesali setelah membeli penyedot debu adalah karena suaranya berisik atau ukurannya terlalu besar (sesuai keluhan pada bacaan).",
+    "analisis": "[MNN Bab 8/44 - Dokkai] [Dokkai Soujiki] Hal yang dikeluhkan/disesali setelah membeli penyedot debu adalah karena suaranya berisik atau ukurannya terlalu besar (sesuai keluhan pada bacaan).",
     "opt_detail": [
       {
         "kana": "サイズは大きです",
-        "rom": "",
-        "arti": "サイズは大きです",
+        "rom": "saizu wa ookii desu",
+        "arti": "Ukurannya besar",
         "alasan": "Jawaban tepat sesuai keluhan pada bacaan."
       },
       {
         "kana": "ねだんはたかいです",
-        "rom": "",
-        "arti": "ねだんはたかいです",
+        "rom": "nedan wa takai desu",
+        "arti": "Harganya mahal",
         "alasan": "Kurang sesuai dengan keluhan utama pada bacaan."
       },
       {
         "kana": "おもいです",
-        "rom": "",
-        "arti": "おもいです",
+        "rom": "omoi desu",
+        "arti": "Beratnya berat",
         "alasan": "Kurang sesuai dengan keluhan utama pada bacaan."
       }
     ],
     "opt_note": [
-      "サイズは大きです",
-      "ねだんはたかいです",
-      "おもいです"
+      "(saizu wa ookii desu) Ukurannya besar",
+      "(nedan wa takai desu) Harganya mahal",
+      "(omoi desu) Beratnya berat"
     ],
     "kunci_id": "サイズは大きです",
     "salah": "Pilihan lain tidak cocok dengan konteks soal atau kunci jawaban resmi.",
@@ -2779,7 +2779,7 @@
     "trans": "MASIH TENTANG PAMFLET BENCANA ALAM.\nSAAT GEMPA HARUS BAWA APA?",
     "trans_rom": "-",
     "mnn": "Dokkai",
-    "analisis": "[Dokkai Pamflet Bencana Alam] Berdasarkan pamflet imbauan gempa, hal yang perlu diperhatikan/dibawa saat gempa adalah sesuai kunci jawaban: 何も持ってこない.",
+    "analisis": "[MNN Bab 17 - Dokkai] [Dokkai Pamflet Bencana Alam] Berdasarkan pamflet imbauan gempa, hal yang perlu diperhatikan/dibawa saat gempa adalah sesuai kunci jawaban: 何も持ってこない.",
     "opt_detail": [
       {
         "kana": "あかねをもってくる",

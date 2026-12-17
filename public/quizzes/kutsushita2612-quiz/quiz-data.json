@@ -49,9 +49,9 @@
       }
     ],
     "opt_note": [
-      "辞書",
-      "靴",
-      "靴下  / くつした"
+      "(jisho) kamus",
+      "(kutsu) sepatu",
+      "(kutsushita) kaus kaki"
     ],
     "kunci_id": "靴下  / くつした",
     "salah": "Pilihan lain tidak cocok dengan konteks soal atau kunci jawaban resmi.",
@@ -104,9 +104,9 @@
       }
     ],
     "opt_note": [
-      "こうちょう",
-      "えいが",
-      "かしゅ .  歌手"
+      "(kouchou) kepala sekolah",
+      "(eiga) film",
+      "(kashu) penyanyi"
     ],
     "kunci_id": "かしゅ .  歌手",
     "salah": "Pilihan lain tidak cocok dengan konteks soal atau kunci jawaban resmi.",
@@ -159,9 +159,9 @@
       }
     ],
     "opt_note": [
-      "さんぽします",
-      "およぎます /泳ぎます",
-      "けんがくします"
+      "(sanpo shimasu) berjalan-jalan",
+      "(oyogimasu) berenang",
+      "(kengaku shimasu) meninjau / studi banding"
     ],
     "kunci_id": "およぎます /泳ぎます",
     "salah": "Pilihan lain tidak cocok dengan konteks soal atau kunci jawaban resmi.",
@@ -214,9 +214,9 @@
       }
     ],
     "opt_note": [
-      "からい",
-      "おいしい",
-      "ふべん"
+      "(karai) pedas",
+      "(oishii) enak / lezat",
+      "(fuben) tidak praktis"
     ],
     "kunci_id": "おいしい",
     "salah": "Pilihan lain tidak cocok dengan konteks soal atau kunci jawaban resmi.",
@@ -269,9 +269,9 @@
       }
     ],
     "opt_note": [
-      "中",
-      "外",
-      "上"
+      "(naka) dalam",
+      "(soto) luar",
+      "(ue) atas"
     ],
     "kunci_id": "中",
     "salah": "Pilihan lain tidak cocok dengan konteks soal atau kunci jawaban resmi.",
@@ -456,9 +456,9 @@
       }
     ],
     "opt_note": [
-      "ちゅうし",
-      "ちょうし",
-      "ちゅうしい"
+      "(chuushi) batal / dihentikan",
+      "(choushi) kondisi / irama",
+      "(chuushii) pengecoh panjang い"
     ],
     "kunci_id": "ちゅうし",
     "salah": "Pilihan lain tidak cocok dengan konteks soal atau kunci jawaban resmi.",
@@ -643,9 +643,9 @@
       }
     ],
     "opt_note": [
-      "あさごはん",
-      "おいのり",
-      "おいわい"
+      "(asagohan) sarapan pagi",
+      "(oinori) doa",
+      "(oiwai) perayaan / hadiah selamat"
     ],
     "kunci_id": "おいわい",
     "salah": "Pilihan lain tidak cocok dengan konteks soal atau kunci jawaban resmi.",
@@ -698,9 +698,9 @@
       }
     ],
     "opt_note": [
-      "病院",
-      "図書館",
-      "速度"
+      "(byouin) rumah sakit",
+      "(toshokan) perpustakaan",
+      "(sokudo) kecepatan"
     ],
     "kunci_id": "病院",
     "salah": "Pilihan lain tidak cocok dengan konteks soal atau kunci jawaban resmi.",
@@ -716,7 +716,7 @@
     "question": "Pilih jawaban yang sesuai dengan gambar.",
     "trans": "Pilih jawaban yang sesuai dengan gambar.",
     "trans_rom": "-",
-    "analisis": "Soal gambar tambahan dari Sesi 1 (1 poin).",
+    "analisis": "[MNN Bab 1-25 - Umum] Soal gambar tambahan dari Sesi 1 (1 poin).",
     "options": [
       {
         "text": "Opsi 1",
@@ -783,9 +783,9 @@
       }
     ],
     "opt_note": [
-      "気持ちが悪いです",
-      "気持ちがいいです",
-      "気持ちがよくないです"
+      "(kimochi ga warui desu) tidak enak badan / mual",
+      "(kimochi ga ii desu) nyaman / segar",
+      "(kimochi ga yokunai desu) tidak nyaman"
     ],
     "kunci_id": "気持ちがいいです",
     "salah": "Pilihan lain tidak cocok dengan konteks soal atau kunci jawaban resmi.",
@@ -838,9 +838,9 @@
       }
     ],
     "opt_note": [
-      "ありません",
-      "あります",
-      "います"
+      "(arimasen) tidak ada (benda mati)",
+      "(arimasu) ada (benda mati)",
+      "(imasu) ada (makhluk hidup)"
     ],
     "kunci_id": "ありません",
     "salah": "Pilihan lain tidak cocok dengan konteks soal atau kunci jawaban resmi.",
@@ -893,9 +893,9 @@
       }
     ],
     "opt_note": [
-      "買ってもらえませんか",
-      "教えてもらえませんか",
-      "食べてもらえませんか"
+      "(katte moraemasen ka) bisakah membelikan?",
+      "(oshiete moraemasen ka) bisakah memberitahu?",
+      "(tabete moraemasen ka) bisakah memakan?"
     ],
     "kunci_id": "教えてもらえませんか",
     "salah": "Pilihan lain tidak cocok dengan konteks soal atau kunci jawaban resmi.",
@@ -948,9 +948,9 @@
       }
     ],
     "opt_note": [
-      "おわるそうです",
-      "おわりそうです",
-      "おわるようです"
+      "(owaru sou desu) katanya akan selesai (kabar)",
+      "(owari sou desu) sepertinya akan selesai",
+      "(owaru you desu) tampaknya selesai"
     ],
     "kunci_id": "おわりそうです",
     "salah": "Pilihan lain tidak cocok dengan konteks soal atau kunci jawaban resmi.",
@@ -1201,9 +1201,9 @@
       }
     ],
     "opt_note": [
-      "それはいいですね",
-      "それはこまりましたね",
-      "それはのまりましたね"
+      "(sore wa ii desu ne) wah, bagus ya",
+      "(sore wa komarimashita ne) wah, merepotkan/susah ya",
+      "(sore wa nomarimashita ne) salah ketik/tidak ada"
     ],
     "kunci_id": "それはこまりましたね",
     "salah": "Pilihan lain tidak cocok dengan konteks soal atau kunci jawaban resmi.",
@@ -1256,9 +1256,9 @@
       }
     ],
     "opt_note": [
-      "きをつけて",
-      "おさしぶりて",
-      "おかげさまで"
+      "(ki o tsukete) hati-hati (di jalan)",
+      "(osashiburite) salah ketik dari お久しぶり (lama tak jumpa)",
+      "(okagesama de) berkat doa Anda"
     ],
     "kunci_id": "きをつけて",
     "salah": "Pilihan lain tidak cocok dengan konteks soal atau kunci jawaban resmi.",
@@ -1311,9 +1311,9 @@
       }
     ],
     "opt_note": [
-      "おつかれさま",
-      "たのしみです",
-      "たのしいです"
+      "(otsukaresama) terima kasih atas kerja kerasnya",
+      "(tanoshimi desu) tidak sabar / menantikan",
+      "(tanoshii desu) menyenangkan (saat ini)"
     ],
     "kunci_id": "たのしみです",
     "salah": "Pilihan lain tidak cocok dengan konteks soal atau kunci jawaban resmi.",
@@ -1366,9 +1366,9 @@
       }
     ],
     "opt_note": [
-      "ながく",
-      "みじかく",
-      "あじかく"
+      "(nagaku) panjang",
+      "(mijikaku) pendek",
+      "(ajikaku) bukan kata yang valid"
     ],
     "kunci_id": "みじかく",
     "salah": "Pilihan lain tidak cocok dengan konteks soal atau kunci jawaban resmi.",
@@ -1600,9 +1600,9 @@
       }
     ],
     "opt_note": [
-      "7 かい",
-      "10かい",
-      "8かい"
+      "(nanakai) lantai 7",
+      "(jukkai) lantai 10",
+      "(hachikai) lantai 8"
     ],
     "kunci_id": "7 かい",
     "salah": "Pilihan lain tidak cocok dengan konteks soal atau kunci jawaban resmi.",
@@ -1701,9 +1701,9 @@
       }
     ],
     "opt_note": [
-      "10月5日",
-      "5月10日",
-      "10月2日"
+      "(juugatsu itsuka) 5 Oktober (sesuai kunci arsip)",
+      "(gogatsu tooka) 10 Mei",
+      "(juugatsu futsuka) 2 Oktober"
     ],
     "kunci_id": "10月5日",
     "salah": "Pilihan lain tidak cocok dengan konteks soal atau kunci jawaban resmi.",
@@ -1757,9 +1757,9 @@
       }
     ],
     "opt_note": [
-      "Orang daftar email",
-      "Daftar lewat hp",
-      "Resepsionis"
+      "(hoomupeejii / meeru) mendaftar via online/email",
+      "(denwa de) mendaftar lewat telepon",
+      "(uketsuke) datang ke resepsionis"
     ],
     "kunci_id": "Orang daftar email",
     "salah": "Pilihan lain tidak cocok dengan konteks soal atau kunci jawaban resmi.",
@@ -1813,9 +1813,9 @@
       }
     ],
     "opt_note": [
-      "青いボールペン",
-      "黒のボールペン",
-      "赤ボールペン"
+      "(aoi boorupen) bolpoin biru",
+      "(kuro no boorupen) bolpoin hitam",
+      "(aka boorupen) bolpoin merah"
     ],
     "kunci_id": "青いボールペン",
     "salah": "Pilihan lain tidak cocok dengan konteks soal atau kunci jawaban resmi.",
@@ -1869,9 +1869,9 @@
       }
     ],
     "opt_note": [
-      "22枚",
-      "20枚",
-      "25枚"
+      "(nijuu-nimai) 22 lembar",
+      "(nijuumai) 20 lembar",
+      "(nijuu-gomai) 25 lembar"
     ],
     "kunci_id": "25枚",
     "salah": "Pilihan lain tidak cocok dengan konteks soal atau kunci jawaban resmi.",
@@ -1925,9 +1925,9 @@
       }
     ],
     "opt_note": [
-      "３８０円",
-      "８００円",
-      "５００円"
+      "(sanbyaku hachijuu-en) 380 yen (daging BBQ)",
+      "(happyaku-en) 800 yen",
+      "(gohyaku-en) 500 yen"
     ],
     "kunci_id": "５００円",
     "salah": "Pilihan lain tidak cocok dengan konteks soal atau kunci jawaban resmi.",
@@ -1981,9 +1981,9 @@
       }
     ],
     "opt_note": [
-      "車",
-      "バス",
-      "航空機"
+      "(kuruma) mobil",
+      "(basu) bus",
+      "(koukuuki) pesawat terbang"
     ],
     "kunci_id": "バス",
     "salah": "Pilihan lain tidak cocok dengan konteks soal atau kunci jawaban resmi.",
@@ -2037,9 +2037,9 @@
       }
     ],
     "opt_note": [
-      "11時",
-      "12時",
-      "13時"
+      "(juuichiji) pukul 11:00",
+      "(juuniji) pukul 12:00",
+      "(juusanji) pukul 13:00"
     ],
     "kunci_id": "12時",
     "salah": "Pilihan lain tidak cocok dengan konteks soal atau kunci jawaban resmi.",
@@ -2125,9 +2125,9 @@
       }
     ],
     "opt_note": [
-      "3年",
-      "2年",
-      "5年"
+      "(sannen) 3 tahun",
+      "(ninen) 2 tahun",
+      "(gonen) 5 tahun"
     ],
     "kunci_id": "3年",
     "salah": "Pilihan lain tidak cocok dengan konteks soal atau kunci jawaban resmi.",
@@ -2279,9 +2279,9 @@
       }
     ],
     "opt_note": [
-      "どうぐをつかったら、もとのところにかえします",
-      "ねながらしごとしたりあそんだり",
-      "すわって、しごとをしないでください"
+      "(dougu o tsukattara, moto no tokoro ni kaeshimasu) setelah memakai alat, kembalikan ke tempat semula",
+      "(nenagara shigoto shitari asondari) bekerja atau bermain sambil tiduran",
+      "(suwatte, shigoto o shinaide kudasai) jangan bekerja sambil duduk"
     ],
     "kunci_id": "どうぐをつかったら、もとのところにかえします",
     "salah": "Pilihan lain tidak cocok dengan konteks soal atau kunci jawaban resmi.",
@@ -2334,9 +2334,9 @@
       }
     ],
     "opt_note": [
-      "みなみこうえん。",
-      "みなみえき",
-      "南ターミナル"
+      "(Minami-kouen) Taman Minami",
+      "(Minami-eki) Stasiun Minami",
+      "(Minami Taaminaru) Terminal Selatan"
     ],
     "kunci_id": "みなみこうえん。",
     "salah": "Pilihan lain tidak cocok dengan konteks soal atau kunci jawaban resmi.",
@@ -2389,9 +2389,9 @@
       }
     ],
     "opt_note": [
-      "12.10",
-      "1.17",
-      "13.00"
+      "(juuniji juppun) pukul 12:10",
+      "(ichiji juushichifun) pukul 1:17",
+      "(juusanji) pukul 13:00"
     ],
     "kunci_id": "13.00",
     "salah": "Pilihan lain tidak cocok dengan konteks soal atau kunci jawaban resmi.",
@@ -2444,9 +2444,9 @@
       }
     ],
     "opt_note": [
-      "木曜日",
-      "火曜日",
-      "金曜日"
+      "(mokuyoubi) hari Kamis",
+      "(kayoubi) hari Selasa",
+      "(kinyoubi) hari Jumat"
     ],
     "kunci_id": "木曜日",
     "salah": "Pilihan lain tidak cocok dengan konteks soal atau kunci jawaban resmi.",
@@ -2499,9 +2499,9 @@
       }
     ],
     "opt_note": [
-      "でんわする",
-      "メールする",
-      "うくえつけいく"
+      "(denwa suru) menelepon",
+      "(meeru suru) mengirim email",
+      "(uketsuke iku) pergi ke resepsionis"
     ],
     "kunci_id": "メールする",
     "salah": "Pilihan lain tidak cocok dengan konteks soal atau kunci jawaban resmi.",
@@ -2554,9 +2554,9 @@
       }
     ],
     "opt_note": [
-      "アレルギーくすり",
-      "めがかゆいくすり",
-      "せきくすり"
+      "(arerugii kusuri) obat alergi",
+      "(me ga kayui kusuri) obat mata gatal",
+      "(seki kusuri) obat batuk"
     ],
     "kunci_id": "めがかゆいくすり",
     "salah": "Pilihan lain tidak cocok dengan konteks soal atau kunci jawaban resmi.",
@@ -2609,9 +2609,9 @@
       }
     ],
     "opt_note": [
-      "いしゃ に 相談する",
-      "くすりをしようしないでください",
-      "くすりをつかってください"
+      "(isha ni soudan suru) berkonsultasi dengan dokter",
+      "(kusuri o shiyou shinaide kudasai) jangan menggunakan obat",
+      "(kusuri o tsukatte kudasai) silakan gunakan obat"
     ],
     "kunci_id": "いしゃ に 相談する",
     "salah": "Pilihan lain tidak cocok dengan konteks soal atau kunci jawaban resmi.",

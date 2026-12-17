@@ -46,7 +46,12 @@
       }
     ],
     "kunci_id": "くだもの",
-    "img": "assets/q1.jpg"
+    "img": "assets/q1.jpg",
+    "opt_note": [
+      "(kudamono) buah-buahan",
+      "(tabemono) makanan (umum)",
+      "(nomimono) minuman"
+    ]
   },
   {
     "no": 2,
@@ -95,7 +100,12 @@
       }
     ],
     "kunci_id": "押すます",
-    "img": "assets/q2.jpg"
+    "img": "assets/q2.jpg",
+    "opt_note": [
+      "(oshimasu / osu) menekan / memencet",
+      "(osaeru) menahan / mengendalikan",
+      "(suteru) membuang"
+    ]
   },
   {
     "no": 3,
@@ -144,7 +154,12 @@
       }
     ],
     "kunci_id": "じこ",
-    "img": "assets/q3.jpg"
+    "img": "assets/q3.jpg",
+    "opt_note": [
+      "(jiko) kecelakaan",
+      "(jigo) bentuk salah pengejaan",
+      "(koji) anak yatim piatu / cerita kuno"
+    ]
   },
   {
     "no": 4,
@@ -193,7 +208,12 @@
       }
     ],
     "kunci_id": "こんしゅう",
-    "img": ""
+    "img": "",
+    "opt_note": [
+      "(konshuu) minggu ini",
+      "(raishuu) minggu depan",
+      "(senshuu) minggu lalu"
+    ]
   },
   {
     "no": 5,
@@ -242,7 +262,12 @@
       }
     ],
     "kunci_id": "おくる",
-    "img": ""
+    "img": "",
+    "opt_note": [
+      "(okiru) bangun tidur",
+      "(okuru / okurimasu) mengirim",
+      "(aruku) berjalan kaki"
+    ]
   },
   {
     "no": 6,
@@ -291,7 +316,12 @@
       }
     ],
     "kunci_id": "近くて",
-    "img": ""
+    "img": "",
+    "opt_note": [
+      "(chikakute) dekat dan...",
+      "(chikaku de) di dekat...",
+      "(chikaku ni) ke dekat / di sekitar"
+    ]
   },
   {
     "no": 7,
@@ -340,7 +370,12 @@
       }
     ],
     "kunci_id": "いきませんか",
-    "img": ""
+    "img": "",
+    "opt_note": [
+      "(itte mo ii desu ka) apakah boleh pergi?",
+      "(ikimashou) ayo kita pergi",
+      "(ikimasen ka) maukah pergi?"
+    ]
   },
   {
     "no": 8,
@@ -389,7 +424,12 @@
       }
     ],
     "kunci_id": "くじです",
-    "img": "assets/q8.jpg"
+    "img": "assets/q8.jpg",
+    "opt_note": [
+      "(kuji desu) pukul 9 tepat",
+      "(kyuuji desu) bentuk pelafalan keliru",
+      "(kyuji desu) bentuk pelafalan keliru"
+    ]
   },
   {
     "no": 9,
@@ -438,7 +478,12 @@
       }
     ],
     "kunci_id": "はたらきます",
-    "img": ""
+    "img": "",
+    "opt_note": [
+      "(undou) olahraga / latihan fisik",
+      "(ugokimasu) bergerak",
+      "(hatarakimasu) bekerja"
+    ]
   },
   {
     "no": 10,
@@ -487,7 +532,12 @@
       }
     ],
     "kunci_id": "弾く",
-    "img": ""
+    "img": "",
+    "opt_note": [
+      "(hiku) memetik / menekan tuts / memainkan alat musik",
+      "(suru) melakukan / bermain (olahraga)",
+      "(osu) menekan / mendorong"
+    ]
   },
   {
     "no": 11,
@@ -536,7 +586,12 @@
       }
     ],
     "kunci_id": "思います",
-    "img": ""
+    "img": "",
+    "opt_note": [
+      "(suitei suru) memperkirakan / menduga",
+      "(oboemasu) mengingat / menghafal",
+      "(omoimasu) berpikir / merasa"
+    ]
   },
   {
     "no": 12,
@@ -585,7 +640,12 @@
       }
     ],
     "kunci_id": "分かる",
-    "img": ""
+    "img": "",
+    "opt_note": [
+      "(wakaru) mengetahui / mengerti",
+      "(wakatta) sudah tahu / sudah paham",
+      "(wakareru) terpisah / bercabang"
+    ]
   },
   {
     "no": 13,
@@ -634,7 +694,12 @@
       }
     ],
     "kunci_id": "美味しい",
-    "img": ""
+    "img": "",
+    "opt_note": [
+      "(oishikute) enak dan...",
+      "(oishiku) dengan lezat / secara enak",
+      "(oishii) lezat / enak (akar kata)"
+    ]
   },
   {
     "no": 14,
@@ -683,7 +748,12 @@
       }
     ],
     "kunci_id": "かっていました",
-    "img": ""
+    "img": "",
+    "opt_note": [
+      "(konbini desu) minimarket",
+      "(furi maketto) pasar loak",
+      "(katte imashita) telah membelinya"
+    ]
   },
   {
     "no": 15,
@@ -732,7 +802,12 @@
       }
     ],
     "kunci_id": "ほしい",
-    "img": ""
+    "img": "",
+    "opt_note": [
+      "(totemo) sangat",
+      "(hoshii) ingin / menginginkan",
+      "(samui) dingin (cuaca)"
+    ]
   },
   {
     "no": 16,
@@ -744,7 +819,7 @@
     "question": "Pilih kosakata jenis kemasan minuman yang tepat (瓶飲料 / 缶飲料 / 紙パック飲料).",
     "trans": "Pilih kosakata jenis kemasan minuman yang tepat.",
     "trans_rom": "-",
-    "analisis": "[Kosakata Kemasan Minuman] 瓶飲料 (びんいんりょう) = minuman botol kaca, 缶飲料 (かんいんりょう) = minuman kaleng, 紙パック飲料 (かみパックいんりょう) = minuman kemasan kotak/karton.",
+    "analisis": "[MNN Bab 1-25 - ] 瓶飲料 (びんいんりょう) = minuman botol kaca, 缶飲料 (かんいんりょう) = minuman kaleng, 紙パック飲料 (かみパックいんりょう) = minuman kemasan kotak/karton.",
     "options": [
       {
         "text": "瓶飲料（びんいんりょう）",
@@ -781,7 +856,12 @@
       }
     ],
     "kunci_id": "瓶飲料（びんいんりょう）",
-    "img": ""
+    "img": "",
+    "opt_note": [
+      "(bin inryou) Minuman botol kaca",
+      "(kan inryou) Minuman kaleng",
+      "(kami pakku inryou) Minuman kemasan karton"
+    ]
   },
   {
     "no": 17,
@@ -830,7 +910,12 @@
       }
     ],
     "kunci_id": "こちらこそ",
-    "img": ""
+    "img": "",
+    "opt_note": [
+      "(arigatou gozaimasu) terima kasih",
+      "(kochira koso) justru pihak kami / saya pun demikian",
+      "(itadakimasu) selamat makan / saya terima"
+    ]
   },
   {
     "no": 18,
@@ -879,7 +964,12 @@
       }
     ],
     "kunci_id": "もう一度",
-    "img": ""
+    "img": "",
+    "opt_note": [
+      "(mou owarimashita ka) apakah sudah selesai?",
+      "(mou ichido) sekali lagi",
+      "(mou ippai) satu cangkir/gelas lagi"
+    ]
   },
   {
     "no": 19,
@@ -928,7 +1018,12 @@
       }
     ],
     "kunci_id": "乗りやすい",
-    "img": ""
+    "img": "",
+    "opt_note": [
+      "(noriyasui) mudah/nyaman dikendarai",
+      "(notte) naik dan...",
+      "(nonda) sudah minum"
+    ]
   },
   {
     "no": 20,
@@ -977,7 +1072,12 @@
       }
     ],
     "kunci_id": "いいんですか",
-    "img": ""
+    "img": "",
+    "opt_note": [
+      "(ii n desu ka) apakah boleh? / tidak merepotkan?",
+      "(okage de) berkat (bantuan)...",
+      "(kanarazu) pasti / tanpa gagal"
+    ]
   },
   {
     "no": 21,
@@ -1026,7 +1126,12 @@
       }
     ],
     "kunci_id": "そんなことないよ",
-    "img": ""
+    "img": "",
+    "opt_note": [
+      "(sonna koto nai yo) tidak seperti itu kok / biasa saja",
+      "(benkyou ni narimasu) ini jadi pelajaran berharga bagi saya",
+      "(tashika ni) memang benar demikian"
+    ]
   },
   {
     "no": 22,
@@ -1038,7 +1143,7 @@
     "question": "A: このおみやげは私の国からです、どうぞ\nB: __________。",
     "trans": "A: Oleh-oleh ini dari negara saya, silakan.\nB: __________.",
     "trans_rom": "-",
-    "analisis": "[Ungkapan Menerima Pemberian] Saat seseorang memberikan oleh-oleh (おみやげ) dengan mengatakan どうぞ (silakan), respon yang paling tepat dan sopan adalah ありがとうございます (terima kasih).",
+    "analisis": "[MNN Bab 1-25 - ] Saat seseorang memberikan oleh-oleh (おみやげ) dengan mengatakan どうぞ (silakan), respon yang paling tepat dan sopan adalah ありがとうございます (terima kasih).",
     "options": [
       {
         "text": "ありがとうございます",
@@ -1075,7 +1180,12 @@
       }
     ],
     "kunci_id": "ありがとうございます",
-    "img": ""
+    "img": "",
+    "opt_note": [
+      "(arigatou gozaimasu) Terima kasih",
+      "(gochisousama desu) Terima kasih atas hidangannya",
+      "(sumimasen desu) Maaf (tidak baku)"
+    ]
   },
   {
     "no": 23,
@@ -1124,7 +1234,12 @@
       }
     ],
     "kunci_id": "話します",
-    "img": ""
+    "img": "",
+    "opt_note": [
+      "(benkyou shimasu) belajar",
+      "(suri o shimasu) mencopet",
+      "(hanashimasu) berbicara / mengobrol"
+    ]
   },
   {
     "no": 24,
@@ -1173,7 +1288,12 @@
       }
     ],
     "kunci_id": "ずっと",
-    "img": ""
+    "img": "",
+    "opt_note": [
+      "(kitto) pasti (dugaan)",
+      "(zutto) terus-menerus / sepanjang waktu",
+      "(nai) tidak ada"
+    ]
   },
   {
     "no": 25,
@@ -1222,7 +1342,12 @@
       }
     ],
     "kunci_id": "予約する",
-    "img": ""
+    "img": "",
+    "opt_note": [
+      "(yoyakushite) reservasi dan...",
+      "(yoyakushita) telah reservasi",
+      "(yoyaku suru) melakukan reservasi (bentuk kamus)"
+    ]
   },
   {
     "no": 26,
@@ -1271,7 +1396,12 @@
       }
     ],
     "kunci_id": "喜ぶかもしりません",
-    "img": ""
+    "img": "",
+    "opt_note": [
+      "(yorokabu...) bentuk salah eja",
+      "(yorokoide...) bentuk konjugasi rusak",
+      "(yorokobu kamoshiremasen) mungkin akan merasa gembira"
+    ]
   },
   {
     "no": 27,
@@ -1320,7 +1450,12 @@
       }
     ],
     "kunci_id": "気をつけて",
-    "img": ""
+    "img": "",
+    "opt_note": [
+      "(daijoubu desu) tidak apa-apa",
+      "(arigatou) terima kasih",
+      "(ki o tsukete) berhati-hati"
+    ]
   },
   {
     "no": 28,
@@ -1369,7 +1504,12 @@
       }
     ],
     "kunci_id": "貸してくれませんか",
-    "img": ""
+    "img": "",
+    "opt_note": [
+      "(kashite kuremasen ka) maukah meminjamkan kepada saya?",
+      "(kashita hou ga ii desu) sebaiknya meminjamkan",
+      "(kasenaide kudasai) tata bahasa tidak baku"
+    ]
   },
   {
     "no": 29,
@@ -1404,31 +1544,30 @@
     "opt_detail": [
       {
         "kana": "よかったですね。",
-        "rom": "yokatta desu ne",
-        "arti": "syukurlah ya",
-        "alasan": "Merupakan kalimat tanggapan A di akhir, bukan pelengkap kalimat B."
+        "rom": "opushi 1",
+        "arti": "よかったですね。",
+        "alasan": "Tidak sesuai dengan konteks soal."
       },
       {
-        "kana": "かいしゃができて [ 会社ができて ]",
-        "rom": "kaisha ga dekite",
-        "arti": "perusahaan terbentuk",
-        "alasan": "Salah konteks."
+        "kana": "会社ができて",
+        "rom": "opushi 2",
+        "arti": "会社ができて",
+        "alasan": "Tidak sesuai dengan konteks soal."
       },
       {
-        "kana": "でんわができて [ 電話ができて ]",
-        "rom": "denwa ga dekite",
-        "arti": "bisa saling menelepon",
-        "alasan": "Tepat sekali. Bentuk potensial dari bertelepon yang menjadi alasan timbulnya rasa senang (電話ができて嬉しい)."
-      },
-      {
-        "kana": "でんしゃができて [ 電車ができて ]",
-        "rom": "densha ga dekite",
-        "arti": "kereta jadi",
-        "alasan": "Tidak cocok dengan 'kazoku ni'."
+        "kana": "電話ができて",
+        "rom": "opushi 3",
+        "arti": "電話ができて",
+        "alasan": "Jawaban tepat sesuai konteks soal."
       }
     ],
     "kunci_id": "電話ができて",
-    "img": ""
+    "img": "",
+    "opt_note": [
+      "(opushi 1) よかったですね。",
+      "(opushi 2) 会社ができて",
+      "(opushi 3) 電話ができて"
+    ]
   },
   {
     "no": 30,
@@ -1477,7 +1616,12 @@
       }
     ],
     "kunci_id": "おねがいします",
-    "img": ""
+    "img": "",
+    "opt_note": [
+      "(arigatou gozaimasu) terima kasih",
+      "(onegaishimasu) tolong minta / tolong berikan",
+      "(omedetou gozaimasu) selamat (ucapan)"
+    ]
   },
   {
     "no": 31,
@@ -1526,10 +1670,227 @@
       }
     ],
     "kunci_id": "○ いただきます",
-    "img": ""
+    "img": "",
+    "opt_note": [
+      "(ittekimasu) saya berangkat dulu",
+      "(itadakimasu) saya terima dengan senang hati",
+      "(itterasshai) selamat jalan / hati-hati di jalan"
+    ]
   },
   {
     "no": 32,
+    "section": "SESI 2 : HYOUGEN",
+    "title": "A: 歯が痛いんです。\nB: 一度歯医者さんに行ってみてください。原因が _____。",
+    "img": "",
+    "audio": "",
+    "options": [
+      {
+        "text": "わかるかもしれません",
+        "img": ""
+      },
+      {
+        "text": "わかる",
+        "img": ""
+      },
+      {
+        "text": "わかりません",
+        "img": ""
+      }
+    ],
+    "answer": 0,
+    "score": "0/4",
+    "trans": "A: Gigi saya sakit.\nB: Cobalah pergi ke dokter gigi sekali. Penyebabnya mungkin bisa diketahui.",
+    "trans_rom": "-",
+    "mnn": "Hyougen",
+    "analisis": "[MNN Bab 32 - Pola Dugaan (～かもしれません)] Dalam konstruksi dugaan sopan (mungkin penyebabnya bisa diketahui), pola yang tepat adalah Kata Kerja bentuk kamus + かもしれません, yaitu わかるかもしれません.",
+    "opt_detail": [
+      {
+        "kana": "わかるかもしれません",
+        "rom": "wakaru kamoshiremasen",
+        "arti": "Mungkin bisa diketahui",
+        "alasan": "Tepat menggunakan pola dugaan ～かもしれません sesuai konteks saran."
+      },
+      {
+        "kana": "わかる",
+        "rom": "wakaru",
+        "arti": "Tahu / mengerti",
+        "alasan": "Bentuk kamus langsung tanpa nuansa dugaan dan kurang sopan di akhir kalimat."
+      },
+      {
+        "kana": "わかりません",
+        "rom": "wakarimasen",
+        "arti": "Tidak tahu",
+        "alasan": "Konteks kalimat menyarankan ke dokter agar penyebabnya diketahui, bukan tidak tahu."
+      }
+    ],
+    "opt_note": [
+      "(wakaru kamoshiremasen) Mungkin bisa diketahui",
+      "(wakaru) Tahu / mengerti",
+      "(wakarimasen) Tidak tahu"
+    ],
+    "kunci_id": "わかるかもしれません"
+  },
+  {
+    "no": 33,
+    "section": "SESI 2 : HYOUGEN",
+    "title": "はじめまして。_____ です。_____ おねがいします。",
+    "img": "",
+    "audio": "",
+    "options": [
+      {
+        "text": "どうぞよろしく",
+        "img": ""
+      },
+      {
+        "text": "どうぞ",
+        "img": ""
+      },
+      {
+        "text": "ありがとうございます",
+        "img": ""
+      }
+    ],
+    "answer": 0,
+    "score": "0/4",
+    "trans": "Perkenalkan. Saya (...). Mohon bantuannya / senang berkenalan dengan Anda.",
+    "trans_rom": "-",
+    "mnn": "Hyougen",
+    "analisis": "[MNN Bab 1 - Ungkapan Perkenalan (どうぞよろしくお願いします)] Pada frasa penutup perkenalan diri, ungkapan lengkap yang sesuai sebelum おねがいします adalah どうぞよろしく.",
+    "opt_detail": [
+      {
+        "kana": "どうぞよろしく",
+        "rom": "douzo yoroshiku",
+        "arti": "Senang berkenalan / mohon bantuannya",
+        "alasan": "Ungkapan baku penutup perkenalan bersama おねがいします."
+      },
+      {
+        "kana": "どうぞ",
+        "rom": "douzo",
+        "arti": "Silakan",
+        "alasan": "Digunakan untuk mempersilakan, bukan penutup perkenalan."
+      },
+      {
+        "kana": "ありがとうございます",
+        "rom": "arigatou gozaimasu",
+        "arti": "Terima kasih",
+        "alasan": "Bukan frasa standar penutup perkenalan diri."
+      }
+    ],
+    "opt_note": [
+      "(douzo yoroshiku) Senang berkenalan / mohon bantuannya",
+      "(douzo) Silakan",
+      "(arigatou gozaimasu) Terima kasih"
+    ],
+    "kunci_id": "どうぞよろしく"
+  },
+  {
+    "no": 34,
+    "section": "SESI 2 : HYOUGEN",
+    "title": "新しい自転車は _____ ですから、毎日使っています。",
+    "img": "",
+    "audio": "",
+    "options": [
+      {
+        "text": "のりやすい",
+        "img": ""
+      },
+      {
+        "text": "やすい",
+        "img": ""
+      },
+      {
+        "text": "のりにくい",
+        "img": ""
+      }
+    ],
+    "answer": 0,
+    "score": "0/4",
+    "trans": "Sepeda baru ini mudah dinaiki/dikendarai, jadi saya memakainya setiap hari.",
+    "trans_rom": "-",
+    "mnn": "Hyougen",
+    "analisis": "[MNN Bab 44 - Kata Sifat Turunan (～やすい)] Untuk menggambarkan sepeda yang nyaman atau mudah dikendarai digunakan bentuk ます-stem + やすい, yaitu 乗りやすい (のりやすい).",
+    "opt_detail": [
+      {
+        "kana": "のりやすい",
+        "rom": "noriyasui",
+        "arti": "Mudah dinaiki / nyaman dikendarai",
+        "alasan": "Tepat sesuai konteks sepeda baru yang dipakai setiap hari."
+      },
+      {
+        "kana": "やすい",
+        "rom": "yasui",
+        "arti": "Murah",
+        "alasan": "Berarti murah, bukan mudah dinaiki."
+      },
+      {
+        "kana": "のりにくい",
+        "rom": "norinikui",
+        "arti": "Susah dinaiki",
+        "alasan": "Makna berkebalikan dengan alasan memakainya setiap hari."
+      }
+    ],
+    "opt_note": [
+      "(noriyasui) Mudah dinaiki / nyaman dikendarai",
+      "(yasui) Murah",
+      "(norinikui) Susah dinaiki"
+    ],
+    "kunci_id": "のりやすい"
+  },
+  {
+    "no": 35,
+    "section": "SESI 2 : HYOUGEN",
+    "title": "A: 休みの日は旅行ですか。\nB: いいえ、私も _____ 家にいました。",
+    "img": "",
+    "audio": "",
+    "options": [
+      {
+        "text": "ずっと",
+        "img": ""
+      },
+      {
+        "text": "ずと",
+        "img": ""
+      },
+      {
+        "text": "ちょっと",
+        "img": ""
+      }
+    ],
+    "answer": 0,
+    "score": "0/4",
+    "trans": "A: Apakah hari libur pergi berwisata?\nB: Tidak, saya juga terus-terusan berada di rumah.",
+    "trans_rom": "-",
+    "mnn": "Hyougen",
+    "analisis": "[MNN Bab 12/14 - Keterangan Waktu (ずっと)] Penulisan hiragana yang benar untuk terus-menerus adalah ずっと dengan sokuon (っ).",
+    "opt_detail": [
+      {
+        "kana": "ずっと",
+        "rom": "zutto",
+        "arti": "Terus-menerus / sepanjang waktu",
+        "alasan": "Penulisan hiragana yang benar dengan sokuon (っ)."
+      },
+      {
+        "kana": "ずと",
+        "rom": "zuto",
+        "arti": "(Salah eja)",
+        "alasan": "Bukan kata baku karena kekurangan huruf っ."
+      },
+      {
+        "kana": "ちょっと",
+        "rom": "chotto",
+        "arti": "Sebentar / sedikit",
+        "alasan": "Kurang tepat untuk menyatakan berada di rumah sepanjang hari libur."
+      }
+    ],
+    "opt_note": [
+      "(zutto) Terus-menerus / sepanjang waktu",
+      "(zuto) (Salah eja)",
+      "(chotto) Sebentar / sedikit"
+    ],
+    "kunci_id": "ずっと"
+  },
+  {
+    "no": 36,
     "sec_no": 1,
     "section": "SESI 3 : CHOUKAI",
     "image": null,
@@ -1578,10 +1939,15 @@
     ],
     "kunci_id": "Opsi 3 (Kecelakaan kereta / 事故が起こる)",
     "img": "",
-    "subTitle": "Cowok memprediksi setelah ini ada potensi kejadian apa?"
+    "subTitle": "Cowok memprediksi setelah ini ada potensi kejadian apa?",
+    "opt_note": [
+      "(Hikouki) gambar pesawat terbang",
+      "(Jidousha to baiku no jiko) gambar kecelakaan tabrakan mobil dan motor",
+      "(Densha no jiko) gambar kecelakaan kereta api (事故が起こる)"
+    ]
   },
   {
-    "no": 33,
+    "no": 37,
     "sec_no": 2,
     "section": "SESI 3 : CHOUKAI",
     "image": null,
@@ -1627,10 +1993,15 @@
     ],
     "kunci_id": "12.00-14.00",
     "img": "",
-    "subTitle": "Paket disepakati akan tiba/diantar pada rentang jam berapa?"
+    "subTitle": "Paket disepakati akan tiba/diantar pada rentang jam berapa?",
+    "opt_note": [
+      "(juuji kara juuichiji) pukul 10:00 - 11:00",
+      "(juuniji kara juuyonji) pukul 12:00 - 14:00 (siang)",
+      "(nijyuuji kara nijyuuichiji) pukul 20:00 - 21:00 (malam)"
+    ]
   },
   {
-    "no": 34,
+    "no": 38,
     "sec_no": 3,
     "section": "SESI 3 : CHOUKAI",
     "image": null,
@@ -1679,10 +2050,15 @@
     ],
     "kunci_id": "Opsi 2 (Teh hijau / 緑茶)",
     "img": "",
-    "subTitle": "Apa minuman yang dibawa oleh rekan wanita untuk pertemuan besok?"
+    "subTitle": "Apa minuman yang dibawa oleh rekan wanita untuk pertemuan besok?",
+    "opt_note": [
+      "(Opsi 1) jus kalengan",
+      "(Opsi 2) teh hijau (緑茶)",
+      "(Opsi 3) kopi"
+    ]
   },
   {
-    "no": 35,
+    "no": 39,
     "sec_no": 4,
     "section": "SESI 3 : CHOUKAI",
     "image": null,
@@ -1728,10 +2104,15 @@
     ],
     "kunci_id": "3 (みつ)",
     "img": "",
-    "subTitle": "Berapa jumlah teh hijau (お茶 / 緑茶) yang dibawa wanita?"
+    "subTitle": "Berapa jumlah teh hijau (お茶 / 緑茶) yang dibawa wanita?",
+    "opt_note": [
+      "(futatsu) 2 buah",
+      "(mittsu) 3 buah",
+      "(hitotsu) 1 buah"
+    ]
   },
   {
-    "no": 36,
+    "no": 40,
     "sec_no": 5,
     "section": "SESI 3 : CHOUKAI",
     "image": null,
@@ -1780,10 +2161,15 @@
     ],
     "kunci_id": "Opsi 1 (Kebun binatang / 動物園)",
     "img": "",
-    "subTitle": "Kedua orang tersebut sepakat ingin pergi ke mana pada hari Sabtu?"
+    "subTitle": "Kedua orang tersebut sepakat ingin pergi ke mana pada hari Sabtu?",
+    "opt_note": [
+      "(Opsi 1) kebun binatang (動物園)",
+      "(Opsi 2) taman bermain",
+      "(Opsi 3) museum"
+    ]
   },
   {
-    "no": 37,
+    "no": 41,
     "sec_no": 6,
     "section": "SESI 3 : CHOUKAI",
     "image": null,
@@ -1832,10 +2218,15 @@
     ],
     "kunci_id": "Opsi 1 (Miso Ramen / 味噌ラーメン)",
     "img": "",
-    "subTitle": "Menu makanan apa yang akhirnya dipesan oleh pelanggan?"
+    "subTitle": "Menu makanan apa yang akhirnya dipesan oleh pelanggan?",
+    "opt_note": [
+      "(Opsi 1) ramen rasa miso (味噌ラーメン)",
+      "(Opsi 2) sushi",
+      "(Opsi 3) tempura"
+    ]
   },
   {
-    "no": 38,
+    "no": 42,
     "sec_no": 7,
     "section": "SESI 3 : CHOUKAI",
     "image": null,
@@ -1884,10 +2275,15 @@
     ],
     "kunci_id": "15.000 円",
     "img": "",
-    "subTitle": "Berapakah harga penyedot debu (そうじき) warna hitam yang dibeli?"
+    "subTitle": "Berapakah harga penyedot debu (そうじき) warna hitam yang dibeli?",
+    "opt_note": [
+      "(ichiman-en) 10.000 yen",
+      "(ichiman gosen-en) 15.000 yen",
+      "(15.000 yen (opsi redundan)) duplikat opsi naskah"
+    ]
   },
   {
-    "no": 39,
+    "no": 43,
     "sec_no": 8,
     "section": "SESI 3 : CHOUKAI",
     "image": null,
@@ -1933,10 +2329,15 @@
     ],
     "kunci_id": "2階と4階にあります",
     "img": "",
-    "subTitle": "Toilet di gedung tersebut berada di lantai berapa saja?"
+    "subTitle": "Toilet di gedung tersebut berada di lantai berapa saja?",
+    "opt_note": [
+      "(nikai to yonkai ni arimasu) ada di lantai 2 dan 4",
+      "(ikkai to nikai...) ada di lantai 1 dan 2",
+      "(sankai to gokai...) ada di lantai 3 dan 5"
+    ]
   },
   {
-    "no": 40,
+    "no": 44,
     "sec_no": 9,
     "section": "SESI 3 : CHOUKAI",
     "image": "choukai_c9.jpg",
@@ -1982,10 +2383,15 @@
     ],
     "kunci_id": "Opsi 3 (一番下の棚・上から3番目 / Rak terbawah urutan ke-3 dari atas)",
     "img": "choukai_c9.jpg",
-    "subTitle": "Surat izin sakit ditaruh pada bagian rak yang mana?"
+    "subTitle": "Surat izin sakit ditaruh pada bagian rak yang mana?",
+    "opt_note": [
+      "(Opsi 1) rak bagian paling atas",
+      "(Opsi 2) rak tengah",
+      "(Opsi 3) rak bawah, nomor 3 dari atas (上から3番目)"
+    ]
   },
   {
-    "no": 41,
+    "no": 45,
     "sec_no": 10,
     "section": "SESI 3 : CHOUKAI",
     "image": null,
@@ -2031,10 +2437,15 @@
     ],
     "kunci_id": "１３日",
     "img": "",
-    "subTitle": "Paling lambat menyerahkan surat izin sakit tanggal berapa?"
+    "subTitle": "Paling lambat menyerahkan surat izin sakit tanggal berapa?",
+    "opt_note": [
+      "(juuni-nichi) tanggal 12",
+      "(juuichi-nichi) tanggal 11",
+      "(juusan-nichi) tanggal 13"
+    ]
   },
   {
-    "no": 42,
+    "no": 46,
     "sec_no": 11,
     "section": "SESI 3 : CHOUKAI",
     "image": null,
@@ -2080,10 +2491,15 @@
     ],
     "kunci_id": "しょくどうのかいぎしつ (会議室)",
     "img": "",
-    "subTitle": "Pengumuman briefing penjelasan mesin baru diselenggarakan di ruangan mana?"
+    "subTitle": "Pengumuman briefing penjelasan mesin baru diselenggarakan di ruangan mana?",
+    "opt_note": [
+      "(watashi no uchi) rumah saya",
+      "(shokudou no kaigishitsu) ruang rapat di area kantin/kafetaria",
+      "(daidokoro) dapur"
+    ]
   },
   {
-    "no": 43,
+    "no": 47,
     "sec_no": 12,
     "section": "SESI 3 : CHOUKAI",
     "image": null,
@@ -2129,10 +2545,121 @@
     ],
     "kunci_id": "12.50",
     "img": "",
-    "subTitle": "Peserta harus berkumpul di ruangan pada pukul berapa?"
+    "subTitle": "Peserta harus berkumpul di ruangan pada pukul berapa?",
+    "opt_note": [
+      "(juuniji sanjuppun) pukul 12:30",
+      "(juuichiji yonjippun) pukul 11:40",
+      "(juuniji gojippun) pukul 12:50"
+    ]
   },
   {
-    "no": 44,
+    "no": 48,
+    "section": "SESI 3 : CHOUKAI",
+    "title": "2. Harus berkumpul di ruangan jam berapa?",
+    "img": "",
+    "audio": "",
+    "options": [
+      {
+        "text": "12.30",
+        "img": ""
+      },
+      {
+        "text": "11.40",
+        "img": ""
+      },
+      {
+        "text": "12.50",
+        "img": ""
+      }
+    ],
+    "answer": 2,
+    "score": "0/4",
+    "trans": "Jam berapa harus berkumpul di ruangan?",
+    "trans_rom": "-",
+    "mnn": "Choukai",
+    "analisis": "[MNN Bab 4 - Menyimak Waktu (12時50分)] Dalam audio pengumuman penjelasan mesin baru, peserta diminta berkumpul 10 menit sebelum acara pukul 13.00 atau tepat pukul 12.50 (12時50分 / じゅうにじごじゅっぷん).",
+    "opt_detail": [
+      {
+        "kana": "12.30",
+        "rom": "juuniji sanjuppun",
+        "arti": "Pukul 12.30",
+        "alasan": "Tidak sesuai dengan waktu berkumpul yang diumumkan di audio."
+      },
+      {
+        "kana": "11.40",
+        "rom": "juuichiji yonjuppun",
+        "arti": "Pukul 11.40",
+        "alasan": "Tidak sesuai dengan isi pengumuman."
+      },
+      {
+        "kana": "12.50",
+        "rom": "juuniji gojuppun",
+        "arti": "Pukul 12.50",
+        "alasan": "Jawaban tepat sesuai pengumuman berkumpul 10 menit sebelum pukul 13.00."
+      }
+    ],
+    "opt_note": [
+      "(juuniji sanjuppun) Pukul 12.30",
+      "(juuichiji yonjuppun) Pukul 11.40",
+      "(juuniji gojuppun) Pukul 12.50"
+    ],
+    "kunci_id": "12.50"
+  },
+  {
+    "no": 49,
+    "section": "SESI 3 : CHOUKAI",
+    "title": "ORANG LAGI NGAPAIN",
+    "img": "",
+    "audio": "",
+    "options": [
+      {
+        "text": "Gambar orang menjemur pakaian",
+        "img": ""
+      },
+      {
+        "text": "Gambar orang mencuci piring",
+        "img": ""
+      },
+      {
+        "text": "Gambar orang menyapu lantai",
+        "img": ""
+      }
+    ],
+    "answer": 0,
+    "score": "0/4",
+    "trans": "Apa yang sedang dilakukan orang pada gambar/audio?",
+    "trans_rom": "-",
+    "mnn": "Choukai",
+    "analisis": "[MNN Bab 14 - Aktivitas Rumah Tangga (洗濯物を干す)] Deskripsi aktivitas yang tepat adalah 洗濯物を干しています (せんたくものをほしています) yang berarti sedang menjemur pakaian.",
+    "opt_detail": [
+      {
+        "kana": "洗濯物を干しています",
+        "rom": "sentakumono o hoshite imasu",
+        "arti": "Gambar orang menjemur pakaian",
+        "alasan": "Jawaban tepat sesuai aktivitas pada soal."
+      },
+      {
+        "kana": "お皿を洗っています",
+        "rom": "osara o aratte imasu",
+        "arti": "Gambar orang mencuci piring",
+        "alasan": "Bukan aktivitas yang dimaksud."
+      },
+      {
+        "kana": "床を掃いています",
+        "rom": "yuka o haite imasu",
+        "arti": "Gambar orang menyapu lantai",
+        "alasan": "Bukan aktivitas yang dimaksud."
+      }
+    ],
+    "opt_note": [
+      "(sentakumono o hoshite imasu) Gambar orang menjemur pakaian",
+      "(osara o aratte imasu) Gambar orang mencuci piring",
+      "(yuka o haite imasu) Gambar orang menyapu lantai"
+    ],
+    "kunci_id": "Gambar orang menjemur pakaian"
+  },
+  {
+    "no": 50,
     "sec_no": 1,
     "section": "SESI 4 : DOKKAI",
     "image": "dokkai_d1.png",
@@ -2181,10 +2708,15 @@
       }
     ],
     "kunci_id": "Opsi 2 (Pekerjaan sangat sibuk / 仕事が忙しかった)",
-    "img": "dokkai_d1.png"
+    "img": "dokkai_d1.png",
+    "opt_note": [
+      "(Opsi 1) pergi liburan santai",
+      "(Opsi 2) pekerjaan sangat sibuk (仕事が忙しい)",
+      "(Opsi 3) sakit dirawat"
+    ]
   },
   {
-    "no": 45,
+    "no": 51,
     "sec_no": 2,
     "section": "SESI 4 : DOKKAI",
     "image": "dokkai_d2.png",
@@ -2233,10 +2765,15 @@
       }
     ],
     "kunci_id": "Opsi 1 (掃除をしてから、友達と映画を見に行きます)",
-    "img": "dokkai_d2.png"
+    "img": "dokkai_d2.png",
+    "opt_note": [
+      "(Opsi 1) bersih-bersih lalu nonton film bersama teman",
+      "(Opsi 2) tidur seharian di rumah",
+      "(Opsi 3) bekerja seharian di kantor"
+    ]
   },
   {
-    "no": 46,
+    "no": 52,
     "sec_no": 3,
     "section": "SESI 4 : DOKKAI",
     "image": "assets/dokkai_tv.png",
@@ -2282,10 +2819,15 @@
       }
     ],
     "kunci_id": "21.00",
-    "img": "assets/dokkai_tv.png"
+    "img": "assets/dokkai_tv.png",
+    "opt_note": [
+      "(nijuppun sanjuppun) pukul 20:30",
+      "(nijuuichiji) pukul 21:00",
+      "(nijuuichiji sanjuppun) pukul 21:30"
+    ]
   },
   {
-    "no": 47,
+    "no": 53,
     "sec_no": 4,
     "section": "SESI 4 : DOKKAI",
     "image": "assets/dokkai_tv.png",
@@ -2331,10 +2873,15 @@
       }
     ],
     "kunci_id": "さくら",
-    "img": "assets/dokkai_tv.png"
+    "img": "assets/dokkai_tv.png",
+    "opt_note": [
+      "(tsunade) saluran Tsunade",
+      "(hinata) saluran Hinata",
+      "(sakura) saluran Sakura"
+    ]
   },
   {
-    "no": 48,
+    "no": 54,
     "sec_no": 5,
     "section": "SESI 4 : DOKKAI",
     "image": "assets/dokkai_hotel.png",
@@ -2380,10 +2927,15 @@
       }
     ],
     "kunci_id": "浴衣を借りることができます",
-    "img": "assets/dokkai_hotel.png"
+    "img": "assets/dokkai_hotel.png",
+    "opt_note": [
+      "(yukata o kariru koto ga dekimasu) dapat meminjam baju yukata",
+      "(yasui desu kara) karena murah",
+      "(biru ga atarashii desu) gedungnya baru"
+    ]
   },
   {
-    "no": 49,
+    "no": 55,
     "sec_no": 6,
     "section": "SESI 4 : DOKKAI",
     "image": "assets/dokkai_hotel.png",
@@ -2429,10 +2981,15 @@
       }
     ],
     "kunci_id": "食事中静かにできない/部屋がうるさい。3",
-    "img": "assets/dokkai_hotel.png"
+    "img": "assets/dokkai_hotel.png",
+    "opt_note": [
+      "(basuroomu ga yogorete iru) kamar mandi kotor",
+      "(shokujichuu shizuka ni dekinai / heya ga urusai) tidak bisa tenang saat makan & kamar berisik",
+      "(nete iru aida...) banyak nyamuk/serangga di dapur"
+    ]
   },
   {
-    "no": 50,
+    "no": 56,
     "sec_no": 7,
     "section": "SESI 4 : DOKKAI",
     "image": "assets/dokkai_koper.png",
@@ -2478,10 +3035,15 @@
       }
     ],
     "kunci_id": "たくさんの色が選べるので",
-    "img": "assets/dokkai_koper.png"
+    "img": "assets/dokkai_koper.png",
+    "opt_note": [
+      "(takusan no iro ga eraberu node) karena bisa memilih banyak warna",
+      "(yasui node...) karena murah banyak pembeli",
+      "(eraberu moderu...) karena modelnya banyak"
+    ]
   },
   {
-    "no": 51,
+    "no": 57,
     "sec_no": 8,
     "section": "SESI 4 : DOKKAI",
     "image": "assets/dokkai_koper.png",
@@ -2527,10 +3089,15 @@
       }
     ],
     "kunci_id": "納期 1～3日",
-    "img": "assets/dokkai_koper.png"
+    "img": "assets/dokkai_koper.png",
+    "opt_note": [
+      "(nouki ichinichi) pengiriman 1 hari",
+      "(nouki ichi kara futsuka) pengiriman 1-2 hari",
+      "(nouki ichi kara mikka) estimasi pengiriman 1 sampai 3 hari"
+    ]
   },
   {
-    "no": 52,
+    "no": 58,
     "sec_no": 9,
     "section": "SESI 4 : DOKKAI",
     "image": "assets/dokkai_menu.png",
@@ -2576,10 +3143,15 @@
       }
     ],
     "kunci_id": "天ぷら",
-    "img": "assets/dokkai_menu.png"
+    "img": "assets/dokkai_menu.png",
+    "opt_note": [
+      "(tenpura) tempura (paket gorengan)",
+      "(sushi) sushi",
+      "(raamen) ramen"
+    ]
   },
   {
-    "no": 53,
+    "no": 59,
     "sec_no": 10,
     "section": "SESI 4 : DOKKAI",
     "image": "assets/dokkai_menu.png",
@@ -2625,10 +3197,15 @@
       }
     ],
     "kunci_id": "900",
-    "img": "assets/dokkai_menu.png"
+    "img": "assets/dokkai_menu.png",
+    "opt_note": [
+      "(kyuuhyaku-en) 900 yen",
+      "(nanahyaku-en) 700 yen",
+      "(happyaku-en) 800 yen"
+    ]
   },
   {
-    "no": 54,
+    "no": 60,
     "sec_no": 11,
     "section": "SESI 4 : DOKKAI",
     "image": "assets/dokkai_airpam.png",
@@ -2674,10 +3251,15 @@
       }
     ],
     "kunci_id": "15.00",
-    "img": "assets/dokkai_airpam.png"
+    "img": "assets/dokkai_airpam.png",
+    "opt_note": [
+      "(juuyonji) pukul 14:00 (jam 2 siang)",
+      "(juusanji) pukul 13:00 (jam 1 siang)",
+      "(juugoji) pukul 15:00 (jam 3 sore)"
+    ]
   },
   {
-    "no": 55,
+    "no": 61,
     "sec_no": 12,
     "section": "SESI 4 : DOKKAI",
     "image": "assets/dokkai_airpam.png",
@@ -2723,6 +3305,11 @@
       }
     ],
     "kunci_id": "5分くらい水を出します",
-    "img": "assets/dokkai_airpam.png"
+    "img": "assets/dokkai_airpam.png",
+    "opt_note": [
+      "(gofun kurai mizu o dashimasu) mengalirkan air keran sekitar 5 menit",
+      "(juppun gurai...) mengalirkan air 10 menit (salah eja dashi madzu)",
+      "(ichijikan kurai...) mengalirkan air 1 jam"
+    ]
   }
 ]
