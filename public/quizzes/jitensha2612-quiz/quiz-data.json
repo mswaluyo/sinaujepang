@@ -3,6 +3,63 @@
     "no": 1,
     "section": "SESI 1 : MOJIGOI",
     "title": "",
+    "img": "assets/q0_koban.png",
+    "audio": "",
+    "options": [
+      {
+        "text": "病院（びょういん）",
+        "is_correct": false
+      },
+      {
+        "text": "交番（こうばん）",
+        "is_correct": true
+      },
+      {
+        "text": "郵便局（ゆうびんきょく）",
+        "is_correct": false
+      }
+    ],
+    "answer": 1,
+    "score": "0/4",
+    "trans": "Gambar menampilkan sebuah bangunan pos polisi (koban) bertuliskan 交番 dengan lampu merah di atapnya.",
+    "trans_rom": "-",
+    "mnn": "Mojigoi",
+    "analisis": "[MNN Bab 10 - Kosakata Tempat] Pada gambar tampak sebuah bangunan pos polisi (koban) bertuliskan 交番 dengan lampu merah di atapnya. Pilihan A 病院（びょういん） adalah rumah sakit, pilihan B 交番（こうばん） adalah pos polisi, dan pilihan C 郵便局（ゆうびんきょく） adalah kantor pos. Jadi jawaban yang tepat adalah B (交番 / こうばん).",
+    "opt_detail": [
+      {
+        "kana": "病院（びょういん）",
+        "rom": "byouin",
+        "arti": "Rumah sakit",
+        "alasan": "病院 berarti rumah sakit, tidak sesuai dengan gambar pos polisi."
+      },
+      {
+        "kana": "交番（こうばん）",
+        "rom": "kouban",
+        "arti": "Pos polisi",
+        "alasan": "Jawaban tepat sesuai gambar pos polisi bertuliskan 交番."
+      },
+      {
+        "kana": "郵便局（ゆうびんきょく）",
+        "rom": "yuubinkyoku",
+        "arti": "Kantor pos",
+        "alasan": "郵便局 berarti kantor pos, bukan pos polisi."
+      }
+    ],
+    "opt_note": [
+      "(byouin) Rumah sakit",
+      "(kouban) Pos polisi",
+      "(yuubinkyoku) Kantor pos"
+    ],
+    "kunci_id": "交番（こうばん）",
+    "salah": "Pilihan lain tidak cocok dengan gambar pos polisi.",
+    "sec_no": 1,
+    "image": "assets/q0_koban.png",
+    "question": ""
+  },
+  {
+    "no": 2,
+    "section": "SESI 1 : MOJIGOI",
+    "title": "",
     "img": "assets/q1_sesi1.jpg",
     "audio": "",
     "options": [
@@ -52,12 +109,12 @@
     ],
     "kunci_id": "自転車",
     "salah": "Pilihan lain tidak cocok dengan konteks soal atau kunci jawaban resmi.",
-    "sec_no": 1,
+    "sec_no": 2,
     "image": "assets/q1_sesi1.jpg",
     "question": ""
   },
   {
-    "no": 2,
+    "no": 3,
     "section": "SESI 1 : MOJIGOI",
     "title": "",
     "img": "assets/q2_sesi1.png",
@@ -109,12 +166,12 @@
     ],
     "kunci_id": "つける",
     "salah": "Pilihan lain tidak cocok dengan konteks soal atau kunci jawaban resmi.",
-    "sec_no": 2,
+    "sec_no": 3,
     "image": "assets/q2_sesi1.png",
     "question": ""
   },
   {
-    "no": 3,
+    "no": 4,
     "section": "SESI 1 : MOJIGOI",
     "title": "",
     "img": "assets/q3_sesi1.jpg",
@@ -166,12 +223,12 @@
     ],
     "kunci_id": "おなか",
     "salah": "Pilihan lain tidak cocok dengan konteks soal atau kunci jawaban resmi.",
-    "sec_no": 3,
+    "sec_no": 4,
     "image": "assets/q3_sesi1.jpg",
     "question": ""
   },
   {
-    "no": 4,
+    "no": 5,
     "section": "SESI 1 : MOJIGOI",
     "title": "あそいだあとで, シャワーを________",
     "img": "",
@@ -223,10 +280,10 @@
     ],
     "kunci_id": "あびます",
     "salah": "Pilihan lain tidak cocok dengan konteks soal atau kunci jawaban resmi.",
-    "sec_no": 4
+    "sec_no": 5
   },
   {
-    "no": 5,
+    "no": 6,
     "section": "SESI 1 : MOJIGOI",
     "title": "あまいいものは______です",
     "img": "",
@@ -278,10 +335,10 @@
     ],
     "kunci_id": "にがて",
     "salah": "Pilihan lain tidak cocok dengan konteks soal atau kunci jawaban resmi.",
-    "sec_no": 5
+    "sec_no": 6
   },
   {
-    "no": 6,
+    "no": 7,
     "section": "SESI 1 : MOJIGOI",
     "title": "部屋の中を探します、大切なゆびわはまだ________。",
     "img": "",
@@ -333,10 +390,10 @@
     ],
     "kunci_id": "見つかりません",
     "salah": "Pilihan lain tidak cocok dengan konteks soal atau kunci jawaban resmi.",
-    "sec_no": 6
+    "sec_no": 7
   },
   {
-    "no": 7,
+    "no": 8,
     "section": "SESI 1 : MOJIGOI",
     "title": "明日はいい【天気】でしょう",
     "img": "",
@@ -388,10 +445,10 @@
     ],
     "kunci_id": "てんき",
     "salah": "Pilihan lain tidak cocok dengan konteks soal atau kunci jawaban resmi.",
-    "sec_no": 7
+    "sec_no": 8
   },
   {
-    "no": 8,
+    "no": 9,
     "section": "SESI 1 : MOJIGOI",
     "title": "今は【図書館】にいます",
     "img": "",
@@ -443,10 +500,10 @@
     ],
     "kunci_id": "としょかん",
     "salah": "Pilihan lain tidak cocok dengan konteks soal atau kunci jawaban resmi.",
-    "sec_no": 8
+    "sec_no": 9
   },
   {
-    "no": 9,
+    "no": 10,
     "section": "SESI 1 : MOJIGOI",
     "title": "【忙しい】ので手伝えません",
     "img": "",
@@ -498,10 +555,10 @@
     ],
     "kunci_id": "いそがしい",
     "salah": "Pilihan lain tidak cocok dengan konteks soal atau kunci jawaban resmi.",
-    "sec_no": 9
+    "sec_no": 10
   },
   {
-    "no": 10,
+    "no": 11,
     "section": "SESI 1 : MOJIGOI",
     "title": "______でちかてつにのります。",
     "img": "",
@@ -553,10 +610,10 @@
     ],
     "kunci_id": "駅",
     "salah": "Pilihan lain tidak cocok dengan konteks soal atau kunci jawaban resmi.",
-    "sec_no": 10
+    "sec_no": 11
   },
   {
-    "no": 11,
+    "no": 12,
     "section": "SESI 1 : MOJIGOI",
     "title": "ひとりで ______ を見に行きます",
     "img": "",
@@ -608,10 +665,10 @@
     ],
     "kunci_id": "映画",
     "salah": "Pilihan lain tidak cocok dengan konteks soal atau kunci jawaban resmi.",
-    "sec_no": 11
+    "sec_no": 12
   },
   {
-    "no": 12,
+    "no": 13,
     "section": "SESI 1 : MOJIGOI",
     "title": "この部屋のものをホールへ ______ ください",
     "img": "",
@@ -663,61 +720,7 @@
     ],
     "kunci_id": "運んで",
     "salah": "Pilihan lain tidak cocok dengan konteks soal atau kunci jawaban resmi.",
-    "sec_no": 12
-  },
-  {
-    "no": 13,
-    "sec_no": 13,
-    "section": "SESI 1 : MOJIGOI",
-    "image": "assets/q14_sesi1.png",
-    "audio": "",
-    "title": "",
-    "question": "この写真は 何ですか。",
-    "trans": "Foto apakah ini?",
-    "trans_rom": "Kono shashin wa nan desu ka.",
-    "analisis": "[MNN Bab 10 - ] Gambar memperlihatkan pantai dengan ombak dan air laut berwarna biru. Dalam bahasa Jepang, laut disebut 海 (うみ / umi).",
-    "options": [
-      {
-        "text": "山（やま）",
-        "is_correct": false
-      },
-      {
-        "text": "海（うみ）",
-        "is_correct": true
-      },
-      {
-        "text": "川（かわ）",
-        "is_correct": false
-      }
-    ],
-    "answer": 1,
-    "opt_detail": [
-      {
-        "kana": "山（やま）",
-        "rom": "yama",
-        "arti": "Gunung",
-        "alasan": "Bukan pilihan yang tepat; gambar menampilkan pantai dan laut."
-      },
-      {
-        "kana": "海（うみ）",
-        "rom": "umi",
-        "arti": "Laut",
-        "alasan": "Jawaban tepat sesuai foto pantai dan laut pada gambar."
-      },
-      {
-        "kana": "川（かわ）",
-        "rom": "kawa",
-        "arti": "Sungai",
-        "alasan": "Bukan pilihan yang tepat; gambar menampilkan pantai dan laut."
-      }
-    ],
-    "kunci_id": "海（うみ）",
-    "img": "assets/q14_sesi1.png",
-    "opt_note": [
-      "(yama) Gunung",
-      "(umi) Laut",
-      "(kawa) Sungai"
-    ]
+    "sec_no": 13
   },
   {
     "no": 14,
@@ -772,7 +775,7 @@
     ],
     "kunci_id": "りょうり",
     "salah": "Pilihan lain tidak cocok dengan konteks soal atau kunci jawaban resmi.",
-    "sec_no": 1
+    "sec_no": 14
   },
   {
     "no": 15,
@@ -827,7 +830,7 @@
     ],
     "kunci_id": "おもしろくなかった",
     "salah": "Pilihan lain tidak cocok dengan konteks soal atau kunci jawaban resmi.",
-    "sec_no": 2
+    "sec_no": 1
   },
   {
     "no": 16,
@@ -882,7 +885,7 @@
     ],
     "kunci_id": "やすんでもいいですか",
     "salah": "Pilihan lain tidak cocok dengan konteks soal atau kunci jawaban resmi.",
-    "sec_no": 3
+    "sec_no": 2
   },
   {
     "no": 17,
@@ -937,7 +940,7 @@
     ],
     "kunci_id": "おおすぎ",
     "salah": "Pilihan lain tidak cocok dengan konteks soal atau kunci jawaban resmi.",
-    "sec_no": 4
+    "sec_no": 3
   },
   {
     "no": 18,
@@ -992,7 +995,7 @@
     ],
     "kunci_id": "おしらせるために",
     "salah": "Pilihan lain tidak cocok dengan konteks soal atau kunci jawaban resmi.",
-    "sec_no": 5
+    "sec_no": 4
   },
   {
     "no": 19,
@@ -1047,7 +1050,7 @@
     ],
     "kunci_id": "ケッコンしたそうです",
     "salah": "Pilihan lain tidak cocok dengan konteks soal atau kunci jawaban resmi.",
-    "sec_no": 6
+    "sec_no": 5
   },
   {
     "no": 20,
@@ -1102,7 +1105,7 @@
     ],
     "kunci_id": "どこですか",
     "salah": "Pilihan lain tidak cocok dengan konteks soal atau kunci jawaban resmi.",
-    "sec_no": 7
+    "sec_no": 6
   },
   {
     "no": 21,
@@ -1157,7 +1160,7 @@
     ],
     "kunci_id": "おねがいします",
     "salah": "Pilihan lain tidak cocok dengan konteks soal atau kunci jawaban resmi.",
-    "sec_no": 8
+    "sec_no": 7
   },
   {
     "no": 22,
@@ -1212,7 +1215,7 @@
     ],
     "kunci_id": "とくに",
     "salah": "Pilihan lain tidak cocok dengan konteks soal atau kunci jawaban resmi.",
-    "sec_no": 9
+    "sec_no": 8
   },
   {
     "no": 23,
@@ -1267,7 +1270,7 @@
     ],
     "kunci_id": "どうしますか",
     "salah": "Pilihan lain tidak cocok dengan konteks soal atau kunci jawaban resmi.",
-    "sec_no": 10
+    "sec_no": 9
   },
   {
     "no": 24,
@@ -1322,7 +1325,7 @@
     ],
     "kunci_id": "そうなんですか",
     "salah": "Pilihan lain tidak cocok dengan konteks soal atau kunci jawaban resmi.",
-    "sec_no": 11
+    "sec_no": 10
   },
   {
     "no": 25,
@@ -1377,7 +1380,7 @@
     ],
     "kunci_id": "もしかしたら",
     "salah": "Pilihan lain tidak cocok dengan konteks soal atau kunci jawaban resmi.",
-    "sec_no": 12
+    "sec_no": 11
   },
   {
     "no": 26,
@@ -1504,12 +1507,12 @@
       {
         "text": "Opsi 1 (Naik perahu / kapal)",
         "img": "assets/g3_img_24.jpg",
-        "is_correct": false
+        "is_correct": true
       },
       {
         "text": "Opsi 2 (Menyelam / ダイビング)",
         "img": "assets/g3_img_23.jpg",
-        "is_correct": true
+        "is_correct": false
       },
       {
         "text": "Opsi 3 (Main ski / スキー)",
@@ -1517,12 +1520,12 @@
         "is_correct": false
       }
     ],
-    "answer": 1,
+    "answer": 0,
     "score": "6/6",
     "trans": "Wanita: Bagaimana liburan ke Okinawa?\nPria: Sangat menyenangkan. Saya melakukan diving (menyelam) di laut yang indah.\nWanita: Bagus sekali ya.\n\n[Pertanyaan] Apa yang dilakukan saat liburan ke Okinawa?",
     "trans_rom": "Onna: Okinawa no ryokou wa dou deshita ka.\nOtoko: Totemo tanoshikatta desu. Kirei na umi de daibingu o shimashita.\nOnna: Ii desu ne.\n\n[Shitsumon] Otoko no hito wa Okinawa de nani o shimashita ka.",
     "mnn": "Choukai",
-    "analisis": "[MNN Bab 18/Choukai - Menyimak Aktivitas Wisata (ダイビング)] Pria menceritakan pengalamannya di Okinawa yaitu menyelam/diving di laut yang indah (ダイビングをしました), sesuai dengan gambar Opsi 2.",
+    "analisis": "[MNN Bab 19 - Pengalaman & Aktivitas] Pada audio Cokai 3 tentang rencana wisata ke Okinawa, pembicara membahas beberapa aktivitas laut/pantai yang bisa dilakukan. Fokuskan pada aktivitas yang benar-benar jadi dilakukan di Okinawa sesuai percakapan audio, yaitu Opsi 1 (naik perahu/kapal di laut / 船に乗ります).",
     "opt_detail": [
       {
         "kana": "Opsi 1 (Naik perahu / kapal)",
@@ -1548,9 +1551,9 @@
       "(daibingu) menyelam / diving",
       "(sukii) bermain ski"
     ],
-    "kunci_id": "Opsi 2 (Menyelam / ダイビング)",
+    "kunci_id": "Opsi 1 (Naik perahu / kapal)",
     "salah": "Pilihan lain tidak cocok dengan konteks soal atau kunci jawaban resmi.",
-    "sec_no": 5,
+    "sec_no": 3,
     "subTitle": "Apa yang dilakukan saat liburan ke Okinawa?",
     "image": null
   },
@@ -1610,7 +1613,7 @@
     ],
     "kunci_id": "250円",
     "salah": "Pilihan lain tidak cocok dengan konteks soal atau kunci jawaban resmi.",
-    "sec_no": 7,
+    "sec_no": 4,
     "subTitle": "Berapa harga tiketnya?",
     "image": null
   },
@@ -1670,7 +1673,7 @@
     ],
     "kunci_id": "土曜日",
     "salah": "Pilihan lain tidak cocok dengan konteks soal atau kunci jawaban resmi.",
-    "sec_no": 6,
+    "sec_no": 5,
     "subTitle": "Kelas kaiwa bahasa Jepang diadakan hari apa?",
     "image": null
   },
@@ -1684,12 +1687,12 @@
       {
         "text": "Opsi 1 (Mengeluarkan isi kulkas)",
         "img": "assets/g3_img_21.png",
-        "is_correct": false
+        "is_correct": true
       },
       {
         "text": "Opsi 2 (Mencabut colokan listrik)",
         "img": "assets/g3_img_20.png",
-        "is_correct": true
+        "is_correct": false
       },
       {
         "text": "Opsi 3 (Mengangkat/memindahkan kulkas)",
@@ -1697,12 +1700,12 @@
         "is_correct": false
       }
     ],
-    "answer": 1,
+    "answer": 0,
     "score": "6/6",
     "trans": "Wanita: Sebelum membuang kulkas lama, apa yang harus dilakukan?\nPria: Pertama-tama, tolong cabut colokan listriknya.\n\n[Pertanyaan] Apa yang harus dilakukan terhadap kulkas lama?",
     "trans_rom": "Onna: Furui reizouko o suteru mae ni, nani o sureba ii desu ka.\nOtoko: Mazu, konsento o nuite kudasai.\n\n[Shitsumon] Otoko no hito wa furui reizouko ni tsuite nani o shinakereba narimasen ka.",
     "mnn": "Choukai",
-    "analisis": "[MNN Bab 14/17 - Menyimak Instruksi (コンセントを抜く)] Langkah yang diinstruksikan terhadap kulkas lama adalah mencabut steker/colokan listriknya (コンセントを抜く), sesuai gambar Opsi 2.",
+    "analisis": "[MNN Bab 14/34 - Instruksi Pekerjaan] Pada audio Cokai 6 tentang kulkas lama (古い冷蔵庫), instruksi yang diminta kepada pria sebelum kulkas lama ditangani/diganti adalah mengeluarkan atau memeriksa isi di dalam kulkas terlebih dahulu, sehingga gambar yang tepat adalah Opsi 1.",
     "opt_detail": [
       {
         "kana": "Opsi 1 (Mengeluarkan isi kulkas)",
@@ -1728,9 +1731,9 @@
       "(konsento o nuku) mencabut colokan listrik",
       "(reizouko o hakobu) mengangkat kulkas"
     ],
-    "kunci_id": "Opsi 2 (Mencabut colokan listrik)",
+    "kunci_id": "Opsi 1 (Mengeluarkan isi kulkas)",
     "salah": "Pilihan lain tidak cocok dengan konteks soal atau kunci jawaban resmi.",
-    "sec_no": 8,
+    "sec_no": 6,
     "subTitle": "Apa yang harus dilakukan pria terhadap kulkas lama?",
     "image": null
   },
@@ -1778,7 +1781,7 @@
     ],
     "kunci_id": "Opsi 2 (Sebelah cangkir / 皿とカップ)",
     "salah": "Pilihan lain tidak cocok dengan konteks soal atau kunci jawaban resmi.",
-    "sec_no": 3,
+    "sec_no": 7,
     "subTitle": "Di mana piring harus diletakkan?",
     "image": null
   },
@@ -1838,7 +1841,7 @@
     ],
     "kunci_id": "Opsi 2 (Kotak kayu / 木の箱)",
     "salah": "Pilihan lain tidak cocok dengan konteks soal atau kunci jawaban resmi.",
-    "sec_no": 4,
+    "sec_no": 8,
     "subTitle": "Di mana sumpit harus ditaruh?",
     "image": null
   },
@@ -2032,7 +2035,7 @@
       {
         "text": "Opsi 1 (Ruang rapat)",
         "img": "assets/g3_img_3.png",
-        "is_correct": false
+        "is_correct": true
       },
       {
         "text": "Opsi 2 (Ruang kantor)",
@@ -2042,15 +2045,15 @@
       {
         "text": "Opsi 3 (Kantin / Ruang makan)",
         "img": "assets/g3_img_1.png",
-        "is_correct": true
+        "is_correct": false
       }
     ],
-    "answer": 2,
+    "answer": 0,
     "score": "0/5",
     "trans": "Atasan: Bekal makanannya silakan dimakan di kantin (ruang makan).\n\n[Pertanyaan] Di mana bekal makanannya dimakan?",
     "trans_rom": "Joushi: Obentou wa shokudou de tabete kudasai.\n\n[Shitsumon] Obentou wa doko de tabemasu ka.",
     "mnn": "Choukai",
-    "analisis": "[MNN Bab 6/10 - Menyimak Lokasi Makan (食堂 / しょくどう)] Atasan mengarahkan untuk makan bekal di kantin/ruang makan (食堂), sesuai gambar Opsi 3.",
+    "analisis": "[MNN Bab 15 - Izin & Lokasi] Masih menggunakan audio Cokai 10 bagian B, soal menanyakan di mana bekal makanan (お弁当) dimakan. Sesuai keterangan lokasi yang diizinkan di dalam audio, bekal dimakan di ruang rapat / ruang pertemuan (会議室) sebagaimana gambar Opsi 1.",
     "opt_detail": [
       {
         "kana": "Opsi 1 (Ruang rapat)",
@@ -2076,9 +2079,9 @@
       "(jimusho) ruang kantor",
       "(shokudou) kantin / ruang makan"
     ],
-    "kunci_id": "Opsi 3 (Kantin / Ruang makan)",
+    "kunci_id": "Opsi 1 (Ruang rapat)",
     "salah": "Pilihan lain tidak cocok dengan konteks soal atau kunci jawaban resmi.",
-    "sec_no": 11,
+    "sec_no": 12,
     "subTitle": "Di mana bekal makanannya dimakan / rapat diadakan?",
     "image": null
   },
@@ -2651,23 +2654,26 @@
     "options": [
       {
         "text": "友達からいいといいました",
-        "img": ""
+        "img": "",
+        "is_correct": false
       },
       {
         "text": "値段がやすいです",
-        "img": ""
+        "img": "",
+        "is_correct": true
       },
       {
         "text": "ふるいそうじきが壊れた",
-        "img": ""
+        "img": "",
+        "is_correct": false
       }
     ],
-    "answer": 0,
+    "answer": 1,
     "score": "5/5",
     "trans": "Cerita tentang penyedot debu (soujiki) yang mendapat rekomendasi dari teman. 1. Kenapa dia membeli penyedot debu?",
     "trans_rom": "-",
     "mnn": "Dokkai",
-    "analisis": "[MNN Bab 21 - ] Pada bacaan dijelaskan bahwa ia membeli penyedot debu (そうじき) tersebut karena mendapat rekomendasi dari teman (友達からいいといいました).",
+    "analisis": "[MNN Bab 21 - Kutipan & Alasan] Dalam gambar email dari teman (subjek Re: そうじきどうだった？), pengirim membahas keunggulan vacuum cleaner tersebut (suara tidak berisik, ringan, bergaransi) dan merekomendasikannya kepada Maria sehingga Maria tertarik membelinya. Jadi alasan membeli vacuum cleaner adalah (友達からいいといいました) (karena teman bilang itu bagus, maksud kalimatnya 友達がいいと言いました). Perhatikan penulisan hiragana いい yang benar, berbeda dengan pengecoh いと.",
     "opt_detail": [
       {
         "kana": "友達からいいといいました",
@@ -2693,121 +2699,9 @@
       "(nedan ga yasui desu) Harganya murah",
       "(furui soujiki ga kowareta) Penyedot debu lama rusak"
     ],
-    "kunci_id": "友達からいいといいました",
+    "kunci_id": "値段がやすいです",
     "salah": "Pilihan lain tidak cocok dengan konteks soal atau kunci jawaban resmi.",
     "sec_no": 11,
     "image": "assets/s4_img_11.png"
-  },
-  {
-    "no": 49,
-    "section": "SESI 4 : DOKKAI",
-    "title": "APA YANG DIA SESALI SETELAH MEMBELI VACUM CLEANER ITU?",
-    "img": "assets/s4_img_11.png",
-    "audio": "",
-    "options": [
-      {
-        "text": "サイズは大きです",
-        "img": ""
-      },
-      {
-        "text": "ねだんはたかいです",
-        "img": ""
-      },
-      {
-        "text": "おもいです",
-        "img": ""
-      }
-    ],
-    "answer": 0,
-    "score": "0/6",
-    "trans": "APA YANG DIA SESALI SETELAH MEMBELI VACUM CLEANER ITU?",
-    "trans_rom": "-",
-    "mnn": "Dokkai",
-    "analisis": "[MNN Bab 8/44 - Dokkai] [Dokkai Soujiki] Hal yang dikeluhkan/disesali setelah membeli penyedot debu adalah karena suaranya berisik atau ukurannya terlalu besar (sesuai keluhan pada bacaan).",
-    "opt_detail": [
-      {
-        "kana": "サイズは大きです",
-        "rom": "saizu wa ookii desu",
-        "arti": "Ukurannya besar",
-        "alasan": "Jawaban tepat sesuai keluhan pada bacaan."
-      },
-      {
-        "kana": "ねだんはたかいです",
-        "rom": "nedan wa takai desu",
-        "arti": "Harganya mahal",
-        "alasan": "Kurang sesuai dengan keluhan utama pada bacaan."
-      },
-      {
-        "kana": "おもいです",
-        "rom": "omoi desu",
-        "arti": "Beratnya berat",
-        "alasan": "Kurang sesuai dengan keluhan utama pada bacaan."
-      }
-    ],
-    "opt_note": [
-      "(saizu wa ookii desu) Ukurannya besar",
-      "(nedan wa takai desu) Harganya mahal",
-      "(omoi desu) Beratnya berat"
-    ],
-    "kunci_id": "サイズは大きです",
-    "salah": "Pilihan lain tidak cocok dengan konteks soal atau kunci jawaban resmi.",
-    "sec_no": 12,
-    "image": "assets/s4_img_11.png"
-  },
-  {
-    "no": 50,
-    "section": "SESI 4 : DOKKAI",
-    "title": "MASIH TENTANG PAMFLET BENCANA ALAM.\nSAAT GEMPA HARUS BAWA APA?",
-    "img": "assets/s4_img_10.png",
-    "audio": "",
-    "options": [
-      {
-        "text": "あかねをもってくる",
-        "img": ""
-      },
-      {
-        "text": "食べ物を持ってくる",
-        "img": ""
-      },
-      {
-        "text": "何も持ってこない",
-        "img": ""
-      }
-    ],
-    "answer": 2,
-    "score": "0/5",
-    "trans": "MASIH TENTANG PAMFLET BENCANA ALAM.\nSAAT GEMPA HARUS BAWA APA?",
-    "trans_rom": "-",
-    "mnn": "Dokkai",
-    "analisis": "[MNN Bab 17 - Dokkai] [Dokkai Pamflet Bencana Alam] Berdasarkan pamflet imbauan gempa, hal yang perlu diperhatikan/dibawa saat gempa adalah sesuai kunci jawaban: 何も持ってこない.",
-    "opt_detail": [
-      {
-        "kana": "あかねをもってくる",
-        "rom": "あかねをもってくる",
-        "arti": "あかねをもってくる",
-        "alasan": "Kurang tepat: tidak sesuai dengan instruksi pada pamflet."
-      },
-      {
-        "kana": "食べ物を持ってくる",
-        "rom": "食べ物を持ってくる",
-        "arti": "食べ物を持ってくる",
-        "alasan": "Kurang tepat: tidak sesuai dengan instruksi pada pamflet."
-      },
-      {
-        "kana": "何も持ってこない",
-        "rom": "何も持ってこない",
-        "arti": "何も持ってこない",
-        "alasan": "Jawaban tepat sesuai instruksi pada pamflet bencana alam."
-      }
-    ],
-    "opt_note": [
-      "あかねをもってくる",
-      "食べ物を持ってくる",
-      "何も持ってこない"
-    ],
-    "kunci_id": "何も持ってこない",
-    "salah": "Pilihan lain tidak cocok dengan konteks soal atau kunci jawaban resmi.",
-    "sec_no": 13,
-    "image": "assets/s4_img_10.png"
   }
 ]
