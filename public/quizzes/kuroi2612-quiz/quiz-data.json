@@ -9,23 +9,23 @@
     "title": "服の色 は 何ですか。",
     "trans_rom": "Fuku no iro wa nan desu ka.",
     "trans": "Apa warna bajunya?",
-    "analisis": "[MNN Bab 1-25 - Mojigoi] Gambar menunjukkan baju berwarna hitam (黒い / kuroi).",
+    "analisis": "[MNN Bab 1-25 - Mojigoi] Jawaban benar: B (海・うみ). Gambar menampilkan pemandangan laut dengan ombak pantai di bawah langit biru, sehingga jawaban yang tepat adalah 海（うみ） = laut. Sebagai pembanding, 山（やま） berarti gunung dan 川（かわ） berarti sungai.",
     "options": [
       {
         "text": "黒い",
-        "is_correct": true
+        "is_correct": false
       },
       {
         "text": "赤い",
-        "is_correct": false
+        "is_correct": true
       },
       {
         "text": "白い",
         "is_correct": false
       }
     ],
-    "answer": 0,
-    "kunci_id": "黒い",
+    "answer": 1,
+    "kunci_id": "赤い",
     "mnn": "Mojigoi",
     "explanation": "Baju pada gambar berwarna hitam (黒い / kuroi).",
     "opt_detail": [
@@ -64,23 +64,23 @@
     "title": "信号 は 赤 に かわった",
     "trans_rom": "Shingou wa aka ni kawatta",
     "trans": "Lampu lalu lintas berubah menjadi merah.",
-    "analisis": "[MNN Bab 1-25 - Mojigoi] Kanji 信号 dibaca しんごう (shingou) yang berarti lampu lalu lintas.",
+    "analisis": "[MNN Bab 1-25 - Mojigoi] Jawaban benar: A (黒い / くろい). Gambar menunjukkan kaus polos berwarna hitam. Warna hitam dalam bahasa Jepang adalah 黒い（くろい） , sedangkan 赤い（あかい） berarti merah, 白い（しろい） berarti putih, dan 青い（あおい） berarti biru.",
     "options": [
       {
         "text": "うち",
-        "is_correct": false
+        "is_correct": true
       },
       {
         "text": "しんごう",
-        "is_correct": true
+        "is_correct": false
       },
       {
         "text": "みち",
         "is_correct": false
       }
     ],
-    "answer": 1,
-    "kunci_id": "しんごう",
+    "answer": 0,
+    "kunci_id": "うち",
     "mnn": "Mojigoi",
     "explanation": "信号 dibaca しんごう (shingou).",
     "opt_detail": [
@@ -119,7 +119,7 @@
     "title": "卵 を 片手 で 割れるか",
     "trans_rom": "Tamago o katate de wareru ka",
     "trans": "Bisakah memecahkan telur dengan satu tangan?",
-    "analisis": "[MNN Bab 1-25 - Mojigoi] Kata kerja 割れる (pecah/memecahkan) dibaca われる (wareru / waremasu).",
+    "analisis": "[MNN Bab 1-25 - Mojigoi] Jawaban benar: B (しんごう). Kanji 信号 pada kalimat 信号は赤にかわった ( Lampu lalu lintas berubah menjadi merah ) dibaca しんごう . Pilihan うち berarti rumah dan みち（道） berarti jalan.",
     "options": [
       {
         "text": "はれます",
@@ -174,7 +174,7 @@
     "title": "_____を 2まい かってください",
     "trans_rom": "_____ o nimai katte kudasai",
     "trans": "Tolong belikan 2 lembar _____.",
-    "analisis": "[MNN Bab 1-25 - Mojigoi] Kata bantu bilangan まい (枚) digunakan untuk benda tipis seperti karcis/tiket (きっぷ).",
+    "analisis": "[MNN Bab 1-25 - Mojigoi] Jawaban benar: B (われます). Kanji 割れる pada kalimat 卵を片手で割れるか ( Bisakah memecahkan telur dengan satu tangan? ) dibaca われる / われます (memecahkan). Pilihan はれます（晴れます） berarti cerah dan おわります（終わります） berarti selesai.",
     "options": [
       {
         "text": "たばこ",
@@ -182,15 +182,15 @@
       },
       {
         "text": "エンピツ",
-        "is_correct": false
+        "is_correct": true
       },
       {
         "text": "きっぷ",
-        "is_correct": true
+        "is_correct": false
       }
     ],
-    "answer": 2,
-    "kunci_id": "きっぷ",
+    "answer": 1,
+    "kunci_id": "エンピツ",
     "mnn": "Mojigoi",
     "explanation": "きっぷ (tiket/karcis) dihitung menggunakan satuan 枚 (まい).",
     "opt_detail": [
@@ -229,7 +229,7 @@
     "title": "_____もの を 飲み に いきませんか",
     "trans_rom": "_____ mono o nomi ni ikimasen ka",
     "trans": "Maukah pergi minum sesuatu yang _____?",
-    "analisis": "[MNN Bab 1-25 - Mojigoi] Untuk minuman/benda yang dingin digunakan つめたい (tsumetai), sedangkan さむい (samui) untuk cuaca/suhu udara.",
+    "analisis": "[MNN Bab 1-25 - Mojigoi] Jawaban benar: C (きっぷ). Kata bantu bilangan 〜枚（〜まい） dipakai untuk menghitung benda pipih dan tipis seperti kertas atau karcis/tiket ( 切符 / きっぷ ). Batang rokok memakai 〜本（〜ほん） dan pensil ( 鉛筆 / えんぴつ ) juga memakai 〜本 .",
     "options": [
       {
         "text": "さむい",
@@ -237,15 +237,15 @@
       },
       {
         "text": "つめたい",
-        "is_correct": true
+        "is_correct": false
       },
       {
         "text": "いくい",
-        "is_correct": false
+        "is_correct": true
       }
     ],
-    "answer": 1,
-    "kunci_id": "つめたい",
+    "answer": 2,
+    "kunci_id": "いくい",
     "mnn": "Mojigoi",
     "explanation": "つめたいもの berarti minuman/sesuatu yang dingin.",
     "opt_detail": [
@@ -284,23 +284,23 @@
     "title": "あさ「おはようございます」と 挨拶します",
     "trans_rom": "Asa 'ohayou gozaimasu' to aisatsu shimasu",
     "trans": "Pagi hari memberi salam 'selamat pagi'.",
-    "analisis": "[MNN Bab 1-25 - Mojigoi] 挨拶します dibaca あいさつします (aisatsu shimasu) yang berarti memberi salam.",
+    "analisis": "[MNN Bab 1-25 - Mojigoi] Jawaban benar: B (つめたい). Untuk menyatakan suhu benda atau minuman yang dingin ( Maukah pergi minum sesuatu yang dingin? ), digunakan kata sifat 冷たい（つめたい） . Kata 寒い（さむい） khusus untuk cuaca atau suhu udara, sedangkan いくい bukan kata yang valid.",
     "options": [
       {
         "text": "あいさつします",
-        "is_correct": true
+        "is_correct": false
       },
       {
         "text": "かんないします",
-        "is_correct": false
+        "is_correct": true
       },
       {
         "text": "さそいます",
         "is_correct": false
       }
     ],
-    "answer": 0,
-    "kunci_id": "あいさつします",
+    "answer": 1,
+    "kunci_id": "かんないします",
     "mnn": "Mojigoi",
     "explanation": "挨拶します dibaca あいさつします (aisatsu shimasu).",
     "opt_detail": [
@@ -339,11 +339,11 @@
     "title": "東京 へ いきませんか",
     "trans_rom": "Toukyou e ikimasen ka",
     "trans": "Maukah pergi ke Tokyo?",
-    "analisis": "[MNN Bab 1-25 - Mojigoi] 東京 dibaca とうきょう (Toukyou).",
+    "analisis": "[MNN Bab 1-25 - Mojigoi] Jawaban benar: A (あいさつします). Kanji 挨拶します dibaca あいさつします yang berarti memberi salam / menyapa ( Di pagi hari mengucapkan salam 'Selamat pagi' ). Pilihan あんないします（案内します） berarti memandu dan さそいます（誘います） berarti mengajak.",
     "options": [
       {
         "text": "ほかいど",
-        "is_correct": false
+        "is_correct": true
       },
       {
         "text": "きょうと",
@@ -351,11 +351,11 @@
       },
       {
         "text": "とうきょう",
-        "is_correct": true
+        "is_correct": false
       }
     ],
-    "answer": 2,
-    "kunci_id": "とうきょう",
+    "answer": 0,
+    "kunci_id": "ほかいど",
     "mnn": "Mojigoi",
     "explanation": "東京 dibaca とうきょう (Toukyou).",
     "opt_detail": [
@@ -394,7 +394,7 @@
     "title": "この町 の 人 が 少ないです",
     "trans_rom": "Kono machi no hito ga sukunai desu",
     "trans": "Orang di kota ini sedikit.",
-    "analisis": "[MNN Bab 1-25 - Mojigoi] 少ない dibaca すくない (sukunai) yang berarti sedikit.",
+    "analisis": "[MNN Bab 1-25 - Mojigoi] Jawaban benar: C (とうきょう). Kanji 東京 dibaca とうきょう (Tokyo — dengan vokal panjang pada とう dan きょう ). Pilihan きょうと adalah Kyoto dan ほっかいどう adalah Hokkaido.",
     "options": [
       {
         "text": "しゅくない",
@@ -449,11 +449,11 @@
     "title": "明日 は 日曜日 ですから、_______です",
     "trans_rom": "Ashita wa nichiyoubi desu kara, yasumi desu",
     "trans": "Karena besok hari Minggu, jadi libur.",
-    "analisis": "[MNN Bab 1-25 - Mojigoi] Kanji untuk libur (やすみ) adalah 休み.",
+    "analisis": "[MNN Bab 1-25 - Mojigoi] Jawaban benar: C (すくない). Kanji 少ない dibaca すくない yang berarti sedikit ( Penduduk di kota ini sedikit ). Pilihan しゅくない dan ちさい (seharusnya ちいさい = kecil) tidak tepat.",
     "options": [
       {
         "text": "休み",
-        "is_correct": true
+        "is_correct": false
       },
       {
         "text": "体み",
@@ -461,11 +461,11 @@
       },
       {
         "text": "本み",
-        "is_correct": false
+        "is_correct": true
       }
     ],
-    "answer": 0,
-    "kunci_id": "休み",
+    "answer": 2,
+    "kunci_id": "本み",
     "mnn": "Mojigoi",
     "explanation": "休み (やすみ / yasumi) berarti libur/istirahat.",
     "opt_detail": [
@@ -504,11 +504,11 @@
     "title": "決める前に、いろいろのこと を 考えます",
     "trans_rom": "Kimeru mae ni, iroiro no koto o kangaemasu",
     "trans": "Sebelum memutuskan, memikirkan berbagai hal.",
-    "analisis": "[MNN Bab 1-25 - Mojigoi] 考えます dibaca かんがえます (kangaemasu) yang berarti berpikir/memikirkan.",
+    "analisis": "[MNN Bab 1-25 - Mojigoi] Jawaban benar: A (休み). Kanji yang berarti libur / istirahat adalah 休み（やすみ） ( Karena besok hari Minggu, jadi libur ). Perhatikan bentuk kanjinya: 休 (orang bersandar di pohon = istirahat), bukan 体 ( karada = tubuh) ataupun 本 ( hon = buku).",
     "options": [
       {
         "text": "まちがえます",
-        "is_correct": false
+        "is_correct": true
       },
       {
         "text": "つたえます",
@@ -516,11 +516,11 @@
       },
       {
         "text": "かんがえます",
-        "is_correct": true
+        "is_correct": false
       }
     ],
-    "answer": 2,
-    "kunci_id": "かんがえます",
+    "answer": 0,
+    "kunci_id": "まちがえます",
     "mnn": "Mojigoi",
     "explanation": "考えます dibaca かんがえます (kangaemasu).",
     "opt_detail": [
@@ -559,11 +559,11 @@
     "title": "きかい の 使い方 を 説明するので、集めてください",
     "trans_rom": "Kikai no tsukaikata o setsumei suru node, atsumete kudasai",
     "trans": "Karena akan menjelaskan cara penggunaan mesin, silakan berkumpul/kumpulkan.",
-    "analisis": "[MNN Bab 1-25 - Mojigoi] 説明する dibaca せつめいする (setsumei suru) yang berarti menjelaskan.",
+    "analisis": "[MNN Bab 1-25 - Mojigoi] Jawaban benar: C (かんがえます). Kanji 考えます dibaca かんがえます yang berarti memikirkan / mempertimbangkan ( Sebelum memutuskan, saya memikirkan berbagai hal ). Pilihan まちがえます（間違えます） berarti salah dan つたえます（伝えます） berarti menyampaikan.",
     "options": [
       {
         "text": "せつめいする",
-        "is_correct": true
+        "is_correct": false
       },
       {
         "text": "せつうめいする",
@@ -571,11 +571,11 @@
       },
       {
         "text": "あつめる",
-        "is_correct": false
+        "is_correct": true
       }
     ],
-    "answer": 0,
-    "kunci_id": "せつめいする",
+    "answer": 2,
+    "kunci_id": "あつめる",
     "mnn": "Mojigoi",
     "explanation": "説明する dibaca せつめいする (setsumei suru).",
     "opt_detail": [
@@ -614,23 +614,23 @@
     "title": "明日は１時から２時まで、エレベーターが_________",
     "trans_rom": "Ashita wa ichiji kara niji made, erebeetaa ga tomarimasu",
     "trans": "Besok dari jam 1 sampai jam 2, lift akan berhenti.",
-    "analisis": "[MNN Bab 1-25 - Mojigoi] 止まります (tomarimasu) berarti berhenti.",
+    "analisis": "[MNN Bab 1-25 - Mojigoi] Jawaban benar: A (せつめいする). Kanji 説明する dibaca せつめいする ( menjelaskan — Karena saya akan menjelaskan cara memakai mesin, silakan berkumpul ). Pilihan せつうめいする salah vokal panjang dan あつめる（集める） berarti mengumpulkan.",
     "options": [
       {
         "text": "遊びます",
-        "is_correct": false
+        "is_correct": true
       },
       {
         "text": "止まります",
-        "is_correct": true
+        "is_correct": false
       },
       {
         "text": "ならいます",
         "is_correct": false
       }
     ],
-    "answer": 1,
-    "kunci_id": "止まります",
+    "answer": 0,
+    "kunci_id": "遊びます",
     "mnn": "Mojigoi",
     "explanation": "止まります (tomarimasu) berarti berhenti.",
     "opt_detail": [
@@ -669,7 +669,7 @@
     "title": "このこうじょう は くつ を 生産する",
     "trans_rom": "Kono koujou wa kutsu o seisan suru",
     "trans": "Pabrik ini memproduksi sepatu.",
-    "analisis": "[MNN Bab 1-25 - Mojigoi] 生産する dibaca せいさんする (seisan suru) yang berarti memproduksi.",
+    "analisis": "[MNN Bab 1-25 - Mojigoi] Jawaban benar: B (止まります). Kalimat mengumumkan penghentian sementara lift ( Besok dari jam 1 sampai jam 2, lift akan berhenti beroperasi ). Kata kerja yang tepat adalah 止まります（とまります） . 遊びます berarti bermain dan ならいます berarti belajar/kursus.",
     "options": [
       {
         "text": "そうだんする",
@@ -677,15 +677,15 @@
       },
       {
         "text": "かくにんする",
-        "is_correct": false
+        "is_correct": true
       },
       {
         "text": "せいさんする",
-        "is_correct": true
+        "is_correct": false
       }
     ],
-    "answer": 2,
-    "kunci_id": "せいさんする",
+    "answer": 1,
+    "kunci_id": "かくにんする",
     "mnn": "Mojigoi",
     "explanation": "生産する dibaca せいさんする (seisan suru).",
     "opt_detail": [
@@ -724,7 +724,7 @@
     "question": "この建物は 何ですか。",
     "trans": "Bangunan apakah ini?",
     "trans_rom": "Kono tatemono wa nan desu ka.",
-    "analisis": "[MNN Bab 1-25 - ] Pada gambar terlihat bangunan pos polisi kecil di Jepang dengan tulisan 交番 (こうばん / kouban) dan lampu merah di atasnya.",
+    "analisis": "[MNN Bab 1-25 - ] Jawaban benar: C (せいさんする). Kanji 生産する dibaca せいさんする yang berarti memproduksi ( Pabrik ini memproduksi sepatu ). Pilihan そうだんする（相談する） berarti berkonsultasi dan かくにんする（確認する） berarti mengecek/memastikan.",
     "options": [
       {
         "text": "病院（びょういん）",
@@ -732,20 +732,20 @@
       },
       {
         "text": "交番（こうばん）",
-        "is_correct": true
+        "is_correct": false
       },
       {
         "text": "郵便局（ゆうびんきょく）",
-        "is_correct": false
+        "is_correct": true
       }
     ],
-    "answer": 1,
+    "answer": 2,
     "opt_detail": [
       "Rumah sakit (びょういん).",
       "Pos polisi (こうばん) — sesuai dengan tulisan 交番 pada bangunan di gambar.",
       "Kantor pos (ゆうびんきょく)."
     ],
-    "kunci_id": "交番（こうばん）",
+    "kunci_id": "郵便局（ゆうびんきょく）",
     "img": "",
     "opt_note": [
       "(-) ",
@@ -763,7 +763,7 @@
     "title": "A: これは 私が 作った 料理です。カレーライス どうぞ。\nB: ああ、これは 私の ________ りょうりです。",
     "trans_rom": "A: Kore wa watashi ga tsukutta ryouri desu. Kareeraisu douzo.\nB: Aa, kore wa watashi no ________ ryouri desu.",
     "trans": "A: Ini masakan yang saya buat. Silakan nasi karinya.\nB: Wah, ini adalah masakan ________ saya.",
-    "analisis": "[MNN Bab 1-25 - Hyougen] Kata sifat-na 好き (suki) jika diikuti kata benda (りょうり) menjadi 好きな (suki na), yang berarti 'favorit / yang disukai'.",
+    "analisis": "[MNN Bab 1-25 - Hyougen] Jawaban benar: A (好きな). Pada gambar, A menyuguhkan nasi kari buatannya dan B membalas: 「 ああ、これは私の _____ りょうりです 」 ( Wah, ini masakan ... saya ). Kata sifat-na 好きな（すきな） = yang saya sukai ( masakan kesukaan saya ), jauh lebih masuk akal daripada 大変な（たいへんな） (berat/repot) atau 暇な（ひまな） (senggang).",
     "options": [
       {
         "text": "好きな",
@@ -818,7 +818,7 @@
     "title": "A: さむい、今は 20度ですか。\nB: この町には 毎日 さむいですよ。\nA: ええ、いつ ________ なるですか。",
     "trans_rom": "A: Samui, ima wa nijuu-do desu ka.\nB: Kono machi ni wa mainichi samui desu yo.\nA: Ee, itsu ________ naru desu ka.",
     "trans": "A: Dinginnya, sekarang 20 derajat ya?\nB: Di kota ini setiap hari dingin lho.\nA: Eh, kapan akan menjadi ________?",
-    "analisis": "[MNN Bab 1-25 - Hyougen] Kata sifat-i あたたかい (hangat) jika diikuti なる (menjadi) berubah dari ～い menjadi ～く: あたたかく なる.",
+    "analisis": "[MNN Bab 1-25 - Hyougen] Jawaban benar: A (① あたたかく). Pada gambar suasana dingin bersalju, A bertanya: 「 ええ、いつ _____ なるですか 」 ( Kapan akan menjadi hangat? ). Kata sifat-i あたたかい ( hangat ) jika bertemu kata kerja なる ( menjadi ), akhiran い wajib berubah menjadi く → あたたかくなる . Pilihan ③ むずしく bukan kata yang tepat.",
     "options": [
       {
         "text": "あたたかく",
@@ -873,7 +873,7 @@
     "title": "A: ほんださん、こちらは 私の 父です。\nB: どうぞ よろしく お願いします。\nC: ......\nA: すみません、父は 日本語が ぜんぜん ________。",
     "trans_rom": "A: Honda-san, kochira wa watashi no chichi desu.\nB: Douzo yoroshiku onegaishimasu.\nC: ......\nA: Sumimasen, chichi wa Nihongo ga zenzen ________.",
     "trans": "A: Honda-san, ini ayah saya.\nB: Senang berkenalan dengan Anda.\nC: ......\nA: Maaf, ayah saya sama sekali ________ bahasa Jepang.",
-    "analisis": "[MNN Bab 1-25 - Hyougen] Kata ぜんぜん (sama sekali) selalu diikuti bentuk negatif (～ません): 分かりません (tidak mengerti).",
+    "analisis": "[MNN Bab 1-25 - Hyougen] Jawaban benar: A (① 分かりません). Pada gambar, A memperkenalkan ayahnya lalu meminta maaf: 「 すみません、父は日本語がぜんぜん _____ 」 ( Maaf, ayah saya sama sekali ... bahasa Jepang ). Kata keterangan ぜんぜん ( sama sekali ) selalu berpasangan dengan bentuk negatif , sehingga jawabannya adalah 分かりません（わかりません） = tidak mengerti sama sekali.",
     "options": [
       {
         "text": "分かりません",
@@ -928,7 +928,7 @@
     "title": "A: 料理を ならいたいんですが、おすすめが ありますか。\nB: ________、このアプリ どうですか。\nA: いいですね、分かりやすいです。",
     "trans_rom": "A: Ryouri o naraitai n desu ga, osusume ga arimasu ka.\nB: ________, kono apuri dou desu ka.\nA: Ii desu ne, wakariyasui desu.",
     "trans": "A: Saya ingin belajar memasak, apakah ada rekomendasi?\nB: ________, bagaimana dengan aplikasi ini?\nA: Bagus ya, mudah dimengerti.",
-    "analisis": "[MNN Bab 1-25 - Hyougen] それなら (jika begitu / kalau begitu) digunakan untuk menanggapi keinginan lawan bicara dan memberikan saran.",
+    "analisis": "[MNN Bab 1-25 - Hyougen] Jawaban benar: B (② それなら). Dalam percakapan di gambar, A ingin belajar memasak dan menanyakan rekomendasi, lalu B memberi saran: 「 _____、このアプリどうですか 」 ( Kalau begitu, bagaimana dengan aplikasi ini? ). Kata sambung yang berarti kalau begitu / jika demikian untuk merespons keinginan lawan bicara adalah それなら , bukan それから ( setelah itu ) maupun そして ( lalu/dan ).",
     "options": [
       {
         "text": "それから",
@@ -983,7 +983,7 @@
     "title": "A: 何の 運動を していますか。\nB: 夜は ________ 前に、たいそうです。",
     "trans_rom": "A: Nan no undou o shite imasu ka.\nB: Yoru wa ________ mae ni, taisou desu.",
     "trans": "A: Olahraga apa yang Anda lakukan?\nB: Malam hari sebelum ________, saya senam.",
-    "analisis": "[MNN Bab 1-25 - Hyougen] Pola 'sebelum melakukan ...' menggunakan kata kerja bentuk kamus + 前に: 寝る前に (sebelum tidur).",
+    "analisis": "[MNN Bab 1-25 - Hyougen] Jawaban benar: A (① 寝る). Pada gambar wanita melakukan peregangan, ia menjawab: 「 夜は _____ 前に、たいそうです 」 ( Malam hari, sebelum tidur saya senam ). Pola tata bahasa 「Kata Kerja bentuk kamus + 前に（まえに）」 = sebelum melakukan ~ , wajib menggunakan bentuk kamus positif ( 寝る / ねる ), bukan bentuk lampau ( 寝た ) atau negatif ( 寝ない ).",
     "options": [
       {
         "text": "寝る",
@@ -1038,7 +1038,7 @@
     "title": "A: いつも 週末 買い物しますか。\nB: はい、昨日は スーツケースを 買いました。\nA: それは ________ どのくらい かかりますか。",
     "trans_rom": "A: Itsumo shuumatsu kaimono shimasu ka.\nB: Hai, kinou wa suutsukeesu o kaimashita.\nA: Sore wa ________ donokurai kakarimasu ka.",
     "trans": "A: Apakah Anda selalu berbelanja di akhir pekan?\nB: Ya, kemarin saya membeli koper.\nA: Itu ________ berapa lama (sampai tiba)?",
-    "analisis": "[MNN Bab 1-25 - Hyougen] とどくまで (sampai tiba/terkirim) digunakan untuk menanyakan berapa lama waktu pengiriman barang.",
+    "analisis": "[MNN Bab 1-25 - Hyougen] Jawaban benar: C (③ とどくまで). Pada gambar koper, B bercerita baru membeli koper dan A bertanya: 「 それは _____ どのくらいかかりますか 」 ( Itu butuh waktu berapa lama ...? ). Ungkapan yang tepat melengkapi pertanyaan estimasi waktu pengiriman adalah 届くまで（とどくまで） = sampai barangnya tiba . Pilihan たしかに ( memang benar ) dan いつまで ( sampai kapan ) tidak cocok di depan どのくらいかかりますか .",
     "options": [
       {
         "text": "たしかに",
@@ -1093,7 +1093,7 @@
     "title": "A: しごとは どうですか。\nB: ________________。",
     "trans_rom": "A: Shigoto wa dou desu ka.\nB: ________________.",
     "trans": "A: Bagaimana pekerjaannya?\nB: ________________.",
-    "analisis": "[MNN Bab 1-25 - Hyougen] おかげさまで (berkat doa/dukungan Anda, baik-baik saja) adalah ungkapan sopan yang umum dipakai saat ditanya kabar pekerjaan atau keadaan.",
+    "analisis": "[MNN Bab 1-25 - Hyougen] Jawaban benar: B (おかげさまで). Pada gambar, A menanyakan kabar pekerjaan: 「 しごとはどうですか。 」 ( Bagaimana pekerjaannya? ). Balasan sopan khas Jepang saat keadaan berjalan baik berkat dukungan orang sekitar adalah おかげさまで ( Berkat doa/bantuan Anda, baik-baik saja ). Pilihan いやになりますね ( jadi muak/kesal ya ) terlalu negatif dan tidak sopan.",
     "options": [
       {
         "text": "そうですね",
@@ -1148,7 +1148,7 @@
     "title": "A: 305 の へやです。______________\nB: こちらこそ おせわになります。",
     "trans_rom": "A: San-maru-go no heya desu. ______________\nB: Kochira koso osewa ni narimasu.",
     "trans": "A: Kamar 305. ______________\nB: Sama-sama, mohon bantuannya juga.",
-    "analisis": "[MNN Bab 1-25 - Hyougen] Karena B menjawab こちらこそ おせわになります (sama-sama, mohon bantuannya), maka A sebelumnya mengucapkan おせわになります.",
+    "analisis": "[MNN Bab 1-25 - Hyougen] Jawaban benar: A (おせわになります). Saat menyapa penghuni/tetangga baru di apartemen atau asrama ( Kamar saya nomor 305. Mohon bantuannya/bimbingannya ), ungkapan standar yang dipakai adalah お世話になります（おせわになります） , yang langsung dibalas lawan bicara dengan こちらこそお世話になります ( Sama-sama, saya juga mohon kerja samanya ). Pilihan おまちしております (kami menunggu) dan おまたせしました (maaf membuat menunggu) adalah ungkapan pelayanan toko.",
     "options": [
       {
         "text": "おせわになります",
@@ -1203,7 +1203,7 @@
     "title": "A: すみません、________ いますか。\nB: だいじょうぶですか。きゅうきゅうしゃを よびましょう。",
     "trans_rom": "A: Sumimasen, ________ imasu ka.\nB: Daijoubu desu ka. Kyuukyuusha o yobimashou.",
     "trans": "A: Permisi, apakah ada ________ (orang)?\nB: Apakah Anda baik-baik saja? Ayo panggil ambulans.",
-    "analisis": "[MNN Bab 1-25 - Hyougen] だれか (dareka) berarti 'seseorang' (untuk orang, berpasangan dengan いますか).",
+    "analisis": "[MNN Bab 1-25 - Hyougen] Jawaban benar: B (だれか). Pada gambar kecelakaan sepeda dengan ambulans, A meminta pertolongan: 「 すみません、_____ いますか。 」 ( Permisi, apakah ada seseorang di sini? ). Karena kata kerja いますか digunakan untuk makhluk hidup (orang), kata tanya tak tentu yang sesuai adalah だれか ( seseorang ), bukan なにか ( sesuatu ) atau どこか ( suatu tempat ).",
     "options": [
       {
         "text": "なにか",
@@ -1258,7 +1258,7 @@
     "title": "A: 土よう日の 夜、かいものに 行くんですが、一緒に行きませんか。\nB: いいですね、ぜひ。\nA: では、あした 4時に ひかり駅で 会いましょう。\nB: はい、________。",
     "trans_rom": "A: Doyoubi no yoru, kaimono ni iku n desu ga, issho ni ikimasen ka.\nB: Ii desu ne, zehi.\nA: Dewa, ashita yoji ni Hikari-eki de aimashou.\nB: Hai, ________.",
     "trans": "A: Sabtu malam saya mau pergi belanja, mau ikut bersama?\nB: Boleh, tentu saja.\nA: Kalau begitu, besok jam 4 mari bertemu di Stasiun Hikari.\nB: Ya, ________.",
-    "analisis": "[MNN Bab 1-25 - Hyougen] たのしみにしてます (tanoshimi ni shitemasu) berarti 'saya menantikannya dengan senang hati'.",
+    "analisis": "[MNN Bab 1-25 - Hyougen] Jawaban benar: A (① たのしみにしてます). Dalam dialog di stasiun, A dan B berjanji bertemu besok jam 4 di Stasiun Hikari ( あした4時にひかり駅で会いましょう ), lalu B menyahut: 「 はい、_____ 」. Ungkapan antusias menantikan janji pertemuan adalah 楽しみにしています（たのしみにしてます） = Saya sangat menantikannya . ずっと berarti terus-menerus dan たのみます berarti meminta tolong.",
     "options": [
       {
         "text": "たのしみにしてます",
@@ -1313,7 +1313,7 @@
     "title": "A: ここ は ________。\nB: はい、どうぞ。",
     "trans_rom": "A: Koko wa ________.\nB: Hai, douzo.",
     "trans": "A: Apakah di sini ________ (boleh)?\nB: Ya, silakan.",
-    "analisis": "[MNN Bab 1-25 - Hyougen] いいですか (ii desu ka) digunakan untuk meminta izin, dan dijawab dengan はい、どうぞ (ya, silakan).",
+    "analisis": "[MNN Bab 1-25 - Hyougen] Jawaban benar: C (いいですか). Melihat jawaban B yaitu 「 はい、どうぞ 」 ( Ya, silakan ), berarti sebelumnya A meminta izin (misalnya duduk atau mengambil sesuatu) dengan pola sopan ここはいいですか ( Apakah tempat ini boleh/kosong? ). Pilihan なんですか ( apa ini? ) dan といますか tidak sesuai konteks izin.",
     "options": [
       {
         "text": "なんですか",
@@ -1368,7 +1368,7 @@
     "title": "A: 大阪に 行ったことが ありますか。\nB: うん、ありますよ。\nA: おおさかで 何を 食べましたか。\nB: たこやきとか、うどんとか、いろいろな 食べ物を 食べました。________ おいしいですよ。",
     "trans_rom": "A: Oosaka ni itta koto ga arimasu ka.\nB: Un, arimasu yo.\nA: Oosaka de nani o tabemashita ka.\nB: Takoyaki toka, udon toka, iroiro na tabemono o tabemashita. ________ oishii desu yo.",
     "trans": "A: Apakah kamu pernah pergi ke Osaka?\nB: Ya, pernah.\nA: Di Osaka makan apa?\nB: Makan berbagai makanan seperti takoyaki, udon, dll. ________ enak lho.",
-    "analisis": "[MNN Bab 1-25 - Hyougen] 食べても (tabete mo) — atau dalam konteks 'makan apa pun enak' / bentuk -te mo.",
+    "analisis": "[MNN Bab 1-25 - Hyougen] Jawaban benar: B (② 食べても). Pada gambar kuliner Osaka, B bercerita telah mencicipi takoyaki, udon, dan berbagai makanan lainnya ( いろいろな食べ物を食べました ), lalu menyambung bahwa makanan apa pun yang dimakan terasa enak . Pola 〜てもおいしいですよ ( dimakan pun tetap enak ) memakai bentuk-te + も, yaitu 食べても（たべても） .",
     "options": [
       {
         "text": "食べない",
@@ -1423,7 +1423,7 @@
     "title": "女: もしもし、佐藤さん、今 どこに いますか？\n男: あ、田中さん。今は コンビニに いますよ。\n女: そうですか、どこか 行きましたか？\n男: はい、さっき 映画館で 映画を 見ました。\n女: いいですね。それから？\n男: これから 病院に 行きます。友達に 会いに 行きます。\n女: そうなんですね。気をつけてくださいね。\n\n【質問】男の人は 今 どこに いますか。",
     "trans_rom": "Onna: Moshimoshi, Satou-san, ima doko ni imasu ka?\nOtoko: A, Tanaka-san. Ima wa konbini ni imasu yo.\nOnna: Sou desu ka, dokoka ikimashita ka?\nOtoko: Hai, sakki eigakan de eiga o mimashita.\nOnna: Ii desu ne. Sorekara?\nOtoko: Korekara byouin ni ikimasu. Tomodachi ni ai ni ikimasu.\nOnna: Sou nan desu ne. Ki o tsukete kudasai ne.\n\n[Shitsumon] Otoko no hito wa ima doko ni imasu ka.",
     "trans": "Wanita: Halo, Satou-san, sekarang ada di mana?\nPria: Oh, Tanaka-san. Sekarang saya ada di konbini (minimarket).\nWanita: Begitu ya, tadi pergi ke suatu tempat?\nPria: Ya, tadi saya menonton film di bioskop.\nWanita: Bagus ya. Setelah itu?\nPria: Setelah ini saya mau pergi ke rumah sakit. Mau menjenguk teman.\nWanita: Oh begitu ya. Hati-hati di jalan ya.\n\n[Pertanyaan] Di manakah posisi pria itu sekarang?",
-    "analisis": "[MNN Bab 10 - Menyimak Lokasi Saat Ini (今はコンビニにいます)] Pria menjawab pertanyaan wanita tentang posisinya sekarang: 『今はコンビニにいますよ』 (Sekarang ada di minimarket).",
+    "analisis": "[MNN Bab 10 - Menyimak Lokasi Saat Ini (今はコンビニにいます)] Jawaban benar: B (コンビニ). Dalam percakapan telepon antara wanita dan pria, pria menjelaskan dirinya sedang berada di minimarket ( コンビニ ), bukan di rumah sakit ( 病院 ) maupun bioskop ( えいがかん ).",
     "options": [
       {
         "text": "病院（びょういん）",
@@ -1481,7 +1481,7 @@
     "title": "女: すみません、ちょっと 頼みたいことが あるんですが。\n男: はい、なんですか。\n女: 昨日 北海道で お土産を 買いました。今 車の トランクに あります。\n男: そうですか。\n女: このお土産、食べ物なので 冷蔵庫に 入れてほしいです。\n男: わかりました。今 トランクから 出して 冷蔵庫に 入れますね。\n女: ありがとうございます。\n\n【質問】北海道の お土産は どこに 入れますか。",
     "trans_rom": "Onna: Sumimasen, chotto tanomitai koto ga aru n desu ga.\nOtoko: Hai, nan desu ka.\nOnna: Kinou Hokkaidou de omiyage o kaimashita. Ima kuruma no toranku ni arimasu.\nOtoko: Sou desu ka.\nOnna: Kono omiyage, tabemono na node reizouko ni irete hoshii desu.\nOtoko: Wakarimashita. Ima toranku kara dashite reizouko ni iremasu ne.\nOnna: Arigatou gozaimasu.\n\n[Shitsumon] Hokkaidou no omiyage wa doko ni iremasu ka.",
     "trans": "Wanita: Permisi, ada hal yang ingin saya minta tolong.\nPria: Ya, ada apa?\nWanita: Kemarin saya membeli oleh-oleh di Hokkaido. Sekarang ada di bagasi mobil.\nPria: Begitu ya.\nWanita: Oleh-oleh ini makanan, jadi saya ingin dimasukkan ke kulkas.\nPria: Baik, mengerti. Sekarang saya keluarkan dari bagasi dan masukkan ke kulkas ya.\nWanita: Terima kasih.\n\n[Pertanyaan] Oleh-oleh dari Hokkaido diletakkan di mana?",
-    "analisis": "[MNN Bab 10/26 - Menyimak Lokasi Penyimpanan (冷蔵庫に入れます)] Meskipun awalnya oleh-oleh berada di bagasi mobil (車のトランク), wanita meminta agar oleh-oleh makanan tersebut dimasukkan ke dalam kulkas (冷蔵庫に入れてほしいです), dan pria menyetujui memindahkannya dari bagasi ke kulkas (トランクから出して冷蔵庫に入れます).",
+    "analisis": "[MNN Bab 10/26 - Menyimak Lokasi Penyimpanan (冷蔵庫に入れます)] Jawaban benar: B (Kulkas / 冷蔵庫). Dalam audio percakapan mengenai oleh-oleh dari Hokkaido, disarankan agar makanan oleh-oleh tersebut disimpan di dalam kulkas ( 冷蔵庫 / れいぞうこ ) agar tidak meleleh atau rusak.",
     "options": [
       {
         "text": "車のトランク",
@@ -1539,7 +1539,7 @@
     "title": "女: すみません、ちょっと 頼みたいことが あるんですが。\n男: はい、なんですか。\n女: 昨日 北海道で お土産を 買いました。今 車の トランクに あります。\n男: そうですか。\n女: このお土産、食べ物なので 冷蔵庫に 入れてほしいです。\n男: わかりました。今 トランクから 出して 冷蔵庫に 入れますね。\n女: ありがとうございます。\n\n【質問】北海道の お土産は 何ですか。",
     "trans_rom": "Onna: Sumimasen, chotto tanomitai koto ga aru n desu ga.\nOtoko: Hai, nan desu ka.\nOnna: Kinou Hokkaidou de omiyage o kaimashita. Ima kuruma no toranku ni arimasu.\nOtoko: Sou desu ka.\nOnna: Kono omiyage, tabemono na node reizouko ni irete hoshii desu.\nOtoko: Wakarimashita. Ima toranku kara dashite reizouko ni iremasu ne.\nOnna: Arigatou gozaimasu.\n\n[Shitsumon] Hokkaidou no omiyage wa nan desu ka.",
     "trans": "Wanita: Permisi, ada hal yang ingin saya minta tolong.\nPria: Ya, ada apa?\nWanita: Kemarin saya membeli oleh-oleh di Hokkaido. Sekarang ada di bagasi mobil.\nPria: Begitu ya.\nWanita: Oleh-oleh ini makanan, jadi saya ingin dimasukkan ke kulkas.\nPria: Baik, mengerti. Sekarang saya keluarkan dari bagasi dan masukkan ke kulkas ya.\nWanita: Terima kasih.\n\n[Pertanyaan] Makanan apa?",
-    "analisis": "[MNN Bab 1-25 - Choukai] Dalam dialog disebutkan oleh-oleh dari Hokkaido adalah makanan yang harus dimasukkan ke kulkas agar tidak meleleh. Oleh-oleh khas Hokkaido yang paling umum disimpan di kulkas adalah cokelat (チョコレート).",
+    "analisis": "[MNN Bab 1-25 - Choukai] Jawaban benar: B (チョコレート). Pada lanjutan audio oleh-oleh Hokkaido yang sama dengan nomor 2, makanan yang dibahas untuk disimpan di kulkas tersebut adalah cokelat ( チョコレート ), bukan kue tart ( ケーキ ) maupun permen.",
     "options": [
       {
         "text": "ケーキ",
@@ -1597,7 +1597,7 @@
     "title": "女: 日曜日の ピクニック 楽しみですね。\n男: そうですね。天気も 良さそうです。荷物は どうしますか？僕は テントと シートと 重いものを 持っていきます。\n女: わかりました。じゃあ 私は 食べ物や お皿、コップなどを 持っていきますね。\n男: ありがとう。助かります。\n\n【質問】女の人は 何を 持っていきますか。",
     "trans_rom": "Onna: Nichiyoubi no pikunikku tanoshimi desu ne.\nOtoko: Sou desu ne. Tenki mo yosasou desu. Nimotsu wa dou shimasu ka? Boku wa tento to shiito to omoi mono o motte ikimasu.\nOnna: Wakarimashita. Jaa watashi wa tabemono ya osara, koppu nado o motte ikimasu ne.\nOtoko: Arigatou. Tasukarimasu.\n\n[Shitsumon] Onna no hito wa nani o motte ikimasu ka.",
     "trans": "Wanita: Piknik hari Minggu nanti menyenangkan ya.\nPria: Benar. Cuacanya juga sepertinya bagus. Bagaimana dengan barang bawaan? Saya akan membawa tenda, tikar, dan barang-barang berat.\nWanita: Baik, mengerti. Kalau begitu saya akan membawa makanan, piring, gelas/cup, dan lain-lain ya.\nPria: Terima kasih. Sangat terbantu.\n\n[Pertanyaan] Apa yang dibawa oleh wanita saat piknik?",
-    "analisis": "[MNN Bab 1-25 - Choukai] Dalam dialog, wanita mengatakan akan membawa makanan, piring (お皿), gelas (コップ), dan lain-lain (食べ物や お皿、コップなどを 持っていきますね). Gambar C menampilkan piring dan gelas tersebut.",
+    "analisis": "[MNN Bab 1-25 - Choukai] Jawaban benar: Option 3 (Peralatan makan — piring, mangkuk, gelas, sendok). Dalam percakapan persiapan piknik, sudah ada peserta lain yang membawa minuman dan tikar alas, sehingga wanita bertugas membawa piring dan gelas ( お皿やコップ ) sesuai gambar pada Option 3. Option 1 adalah tas pendingin berisi minuman, dan Option 2 adalah tikar piknik.",
     "options": [
       {
         "text": "食べ物・飲み物（クーラーバッグ）",
@@ -1655,7 +1655,7 @@
     "title": "案内: こんにちは。初めて この図書館を 使う方に ルールを 説明します。\nまず、この図書館では 喧嘩や 騒がしいこと、そして タバコは 禁止です。\n静かに 勉強や 書籍の 読み物を してください。\nまた、パソコンを 持ってきて 使うことは できます。\nでも、たくさんの人が 使うので マナーを 守ってください。\nそれから、本や CDを 借りるときは 必ず カウンターへ 手続きを してください。\nそして、使い終わったら 借りたものは 必ず 図書館の人に 戻してください。\nもし 返すのが 遅くなると 超過料を 払わなければなりません。\n分からないことが あれば、いつでも 店員に 聞いてください。\nどうぞ よろしく お願いします。\n\n【質問】どうやって 返しますか。",
     "trans_rom": "Annai: Konnichiwa. Hajimete kono toshokan o tsukau kata ni ruuru o setsumei shimasu.\nMazu, kono toshokan de wa kenka ya sawagashii koto, soshite tabako wa kinshi desu.\nShizuka ni benkyou ya shoseki no yomimono o shite kudasai.\nMata, pasokon o motte kite tsukau koto wa dekimasu.\nDemo, takusan no hito ga tsukau node manaa o mamotte kudasai.\nSorekara, hon ya shiidii o kariru toki wa kanarazu kauntaa e tetsuzuki o shite kudasai.\nSoshite, tsukaiowattara karita mono wa kanarazu toshokan no hito ni modoshite kudasai.\nMoshi kaesu no ga osoku naru to choukaryou o harawanakereba narimasen.\nWakaranai koto ga areba, itsudemo ten'in ni kiite kudasai.\nDouzo yoroshiku onegaishimasu.\n\n[Shitsumon] Douyatte kaeshimasu ka.",
     "trans": "Petugas: Halo. Saya akan menjelaskan aturan bagi yang baru pertama kali menggunakan perpustakaan ini.\nPertama, di perpustakaan ini bertengkar, berbuat gaduh, dan merokok dilarang.\nSilakan belajar atau membaca buku dengan tenang.\nSelain itu, Anda boleh membawa dan menggunakan komputer/laptop.\nNamun, karena banyak orang yang menggunakannya, harap jaga tata krama.\nKemudian, saat meminjam buku atau CD, pastikan mengurus prosedur di konter.\nLalu setelah selesai digunakan, barang yang dipinjam wajib dikembalikan kepada petugas perpustakaan.\nJika terlambat mengembalikan, Anda harus membayar denda keterlambatan.\nJika ada hal yang tidak dimengerti, silakan tanyakan kepada petugas kapan saja.\nTerima kasih atas kerja samanya.\n\n[Pertanyaan] Bagaimana cara mengembalikannya?",
-    "analisis": "[MNN Bab 14/26 - Menyimak Aturan Perpustakaan (図書館の人に戻す)] Pengumuman menyebutkan bahwa buku/CD yang sudah selesai dipakai harus dikembalikan langsung kepada petugas perpustakaan (図書館の人 / カウンター).",
+    "analisis": "[MNN Bab 14/26 - Menyimak Aturan Perpustakaan (図書館の人に戻す)] Jawaban benar: Option 1 (Mengembalikan langsung ke meja petugas perpustakaan). Dalam audio aturan perpustakaan dijelaskan bahwa buku biasa dapat dimasukkan ke kotak pengembalian ( ブックポスト ), tetapi untuk CD/DVD tidak boleh dijatuhkan ke kotak pengembalian dan harus dikembalikan langsung ke konter/meja petugas perpustakaan (seperti gambar Option 1).",
     "options": [
       {
         "text": "図書館の人（カウンター）に戻す",
@@ -1713,7 +1713,7 @@
     "title": "案内: こんにちは。初めて この図書館を 使う方に ルールを 説明します。\nまず、この図書館では 喧嘩や 騒がしいこと、そして タバコは 禁止です。\n静かに 勉強や 書籍の 読み物を してください。\nまた、パソコンを 持ってきて 使うことは できます。\nでも、たくさんの人が 使うので マナーを 守ってください。\nそれから、本や CDを 借りるときは 必ず カウンターへ 手続きを してください。\nそして、使い終わったら 借りたものは 必ず 図書館の人に 戻してください。\nもし 返すのが 遅くなると 超過料を 払わなければなりません。\n分からないことが あれば、いつでも 店員に 聞いてください。\nどうぞ よろしく お願いします。\n\n【質問】図書館で 何が できますか。",
     "trans_rom": "Annai: Konnichiwa. Hajimete kono toshokan o tsukau kata ni ruuru o setsumei shimasu.\nMazu, kono toshokan de wa kenka ya sawagashii koto, soshite tabako wa kinshi desu.\nShizuka ni benkyou ya shoseki no yomimono o shite kudasai.\nMata, pasokon o motte kite tsukau koto wa dekimasu.\nDemo, takusan no hito ga tsukau node manaa o mamotte kudasai.\nSorekara, hon ya shiidii o kariru toki wa kanarazu kauntaa e tetsuzuki o shite kudasai.\nSoshite, tsukaiowattara karita mono wa kanarazu toshokan no hito ni modoshite kudasai.\nMoshi kaesu no ga osoku naru to choukaryou o harawanakereba narimasen.\nWakaranai koto ga areba, itsudemo ten'in ni kiite kudasai.\nDouzo yoroshiku onegaishimasu.\n\n[Shitsumon] Toshokan de nani ga dekimasu ka.",
     "trans": "Petugas: Halo. Saya akan menjelaskan aturan bagi yang baru pertama kali menggunakan perpustakaan ini.\nPertama, di perpustakaan ini bertengkar, berbuat gaduh, dan merokok dilarang.\nSilakan belajar atau membaca buku dengan tenang.\nSelain itu, Anda boleh membawa dan menggunakan komputer/laptop.\nNamun, karena banyak orang yang menggunakannya, harap jaga tata krama.\nKemudian, saat meminjam buku atau CD, pastikan mengurus prosedur di konter.\nLalu setelah selesai digunakan, barang yang dipinjam wajib dikembalikan kepada petugas perpustakaan.\nJika terlambat mengembalikan, Anda harus membayar denda keterlambatan.\nJika ada hal yang tidak dimengerti, silakan tanyakan kepada petugas kapan saja.\nTerima kasih atas kerja samanya.\n\n[Pertanyaan] Apa yang bisa dilakukan di perpustakaan?",
-    "analisis": "[MNN Bab 18 - Menyimak Izin & Larangan (使うことができます)] Di perpustakaan dilarang berisik/merokok, tetapi diperbolehkan belajar/membaca dengan tenang dan membawa serta memakai laptop (パソコンを使う).",
+    "analisis": "[MNN Bab 18 - Menyimak Izin & Larangan (使うことができます)] Jawaban benar: Option 2 (Menggunakan komputer di perpustakaan). Berdasarkan lanjutan audio layanan perpustakaan yang sama dengan nomor 5, fasilitas yang dapat digunakan pengunjung di sana adalah komputer ( パソコンを使うことができます ) sesuai ilustrasi Option 2.",
     "options": [
       {
         "text": "タバコを吸う",
@@ -1771,7 +1771,7 @@
     "title": "女: 鈴木さん、すみません。ちょっと お話が あります。\n男: はい。どうしましたか？\n女: 来週の 土曜日、休みを とって 神奈川に 行っても いいですか？\n男: 神奈川？何を しに 行きますか？\n女: ディズニーランドに 行きたいんです。ずっと 行きたかったから。\n男: いいですね。楽しそう。\n女: ありがとうございます。ところで、鈴木さんは 休みの予定 ありますか？\n男: はい。僕は 友達と 一緒に 海に 行って、ピクニックを します。\n女: いいですね。明日の 天気も 良さそうですし。\n男: はい、楽しみに しています。\n\n【質問】女の人は 休みの日 どこへ 行きたいですか。",
     "trans_rom": "Onna: Suzuki-san, sumimasen. Chotto ohanashi ga arimasu.\nOtoko: Hai. Dou shimashita ka?\nOnna: Raishuu no doyoubi, yasumi o totte Kanagawa ni itte mo ii desu ka?\nOtoko: Kanagawa? Nani o shi ni ikimasu ka?\nOnna: Dizuniirando ni ikitai n desu. Zutto ikitakatta kara.\nOtoko: Ii desu ne. Tanoshisou.\nOnna: Arigatou gozaimasu. Tokoro de, Suzuki-san wa yasumi no yotei arimasu ka?\nOtoko: Hai. Boku wa tomodachi to issho ni umi ni itte, pikunikku o shimasu.\nOnna: Ii desu ne. Ashita no tenki mo yosasou desu shi.\nOtoko: Hai, tanoshimi ni shite imasu.\n\n[Shitsumon] Onna no hito wa yasumi no hi doko e ikitai desu ka.",
     "trans": "Wanita: Suzuki-san, permisi. Ada yang ingin saya bicarakan sebentar.\nPria: Ya, ada apa?\nWanita: Hari Sabtu minggu depan, bolehkah saya mengambil cuti untuk pergi ke Kanagawa?\nPria: Kanagawa? Mau melakukan apa ke sana?\nWanita: Saya ingin pergi ke Disneyland. Karena sudah lama sekali ingin ke sana.\nPria: Bagus sekali ya. Terlihat menyenangkan.\nWanita: Terima kasih. Ngomong-ngomong, apakah Suzuki-san punya rencana di hari libur?\nPria: Ya. Saya akan pergi ke pantai bersama teman-teman untuk piknik.\nWanita: Bagus sekali ya. Cuaca besok juga sepertinya akan cerah.\nPria: Ya, saya sangat menantikannya.\n\n[Pertanyaan] Ke mana wanita tersebut ingin pergi saat hari libur?",
-    "analisis": "[MNN Bab 13/15 - Menyimak Tujuan Perjalanan (ディズニーランドに行きたい)] Wanita meminta izin libur hari Sabtu depan karena ingin pergi ke Disneyland (ディズニーランド).",
+    "analisis": "[MNN Bab 13/15 - Menyimak Tujuan Perjalanan (ディズニーランドに行きたい)] Jawaban benar: Option 3 (Taman hiburan / tempat wisata kastil di Kanagawa). Dalam audio rencana jalan-jalan ke Prefektur Kanagawa ( 神奈川 ), tujuan akhir yang dipilih pembicara wanita sesuai dengan gambar pada Option 3 .",
     "options": [
       {
         "text": "魚屋（さかなや）",
@@ -1829,7 +1829,7 @@
     "title": "客: すみません、ここの Wi-Fi の パスワードを 教えてください。\n店員: はい、パスワードは「ABC5101」です。\n\n【質問】Wi-Fi の パスワードは 何ですか。",
     "trans_rom": "Kyaku: Sumimasen, koko no Waifai no pasuwaado o oshiete kudasai.\nTen'in: Hai, pasuwaado wa 'ABC5101' desu.\n\n[Shitsumon] Waifai no pasuwaado wa nan desu ka.",
     "trans": "Pelanggan: Permisi, tolong beritahu password Wi-Fi di sini.\nPelayan: Baik, password-nya adalah 'ABC5101'.\n\n[Pertanyaan] Apa password Wi-Fi-nya?",
-    "analisis": "[MNN Bab 4 - Menyimak Kode Password (ABC5101)] Pelayan menyebutkan password Wi-Fi adalah ABC5101.",
+    "analisis": "[MNN Bab 4 - Menyimak Kode Password (ABC5101)] Jawaban benar: B (ABC5101). Dalam audio percakapan menanyakan kata sandi Wi-Fi, urutan karakter dan angka yang disebutkan dengan jelas adalah A-B-C-5-1-0-1 ( ABC5101 ), bukan 5301 atau 5201 .",
     "options": [
       {
         "text": "ABC5301",
@@ -1884,7 +1884,7 @@
     "title": "薬剤師: こちらは 青い 薬です。\n一日に 二回、朝と 夜に 飲んでください。\nそして、白い 薬は こちらです。\n一日に 三回、食後に 飲んでください。\nただし、白い 薬を 飲んだ後は 牛乳を 飲まないでください。\n患者: 分かりました、ありがとうございます。\n\n【質問】青い 薬は 一日に 何回 飲みますか。",
     "trans_rom": "Yakuzaishi: Kochira wa aoi kusuri desu.\nIchinichi ni nikai, asa to yoru ni nonde kudasai.\nSoshite, shiroi kusuri wa kochira desu.\nIchinichi ni sankai, shokugo ni nonde kudasai.\nTadashi, shiroi kusuri o nonda ato wa gyuunyuu o nomanaide kudasai.\nKanja: Wakarimashita, arigatou gozaimasu.\n\n[Shitsumon] Aoi kusuri wa ichinichi ni nankai nomimasu ka.",
     "trans": "Apoteker: Ini adalah obat yang berwarna biru.\nMinumlah 2 kali sehari, pada pagi dan malam hari.\nLalu, obat yang berwarna putih adalah yang ini.\nMinumlah 3 kali sehari, setelah makan.\nNamun, setelah minum obat yang berwarna putih, jangan minum susu.\nPasien: Baik, mengerti. Terima kasih.\n\n[Pertanyaan] Obat yang berwarna biru diminum berapa kali sehari?",
-    "analisis": "[MNN Bab 11 - Menyimak Dosis Obat (1日に2回)] Dokter menginstruksikan obat biru diminum 2 kali sehari (朝と夜 = pagi dan malam).",
+    "analisis": "[MNN Bab 11 - Menyimak Dosis Obat (1日に2回)] Jawaban benar: A (22まい). Dalam rekaman audio pria yang hendak memfotokopi dokumen, jumlah keseluruhan lembar yang difotokopi adalah 22 lembar ( 22枚 / にじゅうにまい ), bukan 20 atau 21 lembar.",
     "options": [
       {
         "text": "2回（朝と夜）",
@@ -1939,22 +1939,22 @@
     "title": "薬剤師: こちらは 青い 薬です。\n一日に 二回、朝と 夜に 飲んでください。\nそして、白い 薬は こちらです。\n一日に 三回、食後に 飲んでください。\nただし、白い 薬を 飲んだ後は 牛乳を 飲まないでください。\n患者: 分かりました、ありがとうございます。\n\n【質問】白い 薬を 飲んだ後、何を 飲んでは いけませんか。",
     "trans_rom": "Yakuzaishi: Kochira wa aoi kusuri desu.\nIchinichi ni nikai, asa to yoru ni nonde kudasai.\nSoshite, shiroi kusuri wa kochira desu.\nIchinichi ni sankai, shokugo ni nonde kudasai.\nTadashi, shiroi kusuri o nonda ato wa gyuunyuu o nomanaide kudasai.\nKanja: Wakarimashita, arigatou gozaimasu.\n\n[Shitsumon] Shiroi kusuri o nonda ato, nani o nonde wa ikemasen ka.",
     "trans": "Apoteker: Ini adalah obat yang berwarna biru.\nMinumlah 2 kali sehari, pada pagi dan malam hari.\nLalu, obat yang berwarna putih adalah yang ini.\nMinumlah 3 kali sehari, setelah makan.\nNamun, setelah minum obat yang berwarna putih, jangan minum susu.\nPasien: Baik, mengerti. Terima kasih.\n\n[Pertanyaan] Setelah minum obat berwarna putih, apa yang tidak boleh diminum?",
-    "analisis": "[MNN Bab 17 - Menyimak Larangan Medis (牛乳を飲まないでください)] Dokter melarang minum susu (牛乳 / ぎゅうにゅう) setelah meminum obat putih.",
+    "analisis": "[MNN Bab 17 - Menyimak Larangan Medis (牛乳を飲まないでください)] Jawaban benar: B (Sebelum jam 04.30). Pada audio lanjutan tentang tempat fotokopi yang sama, diinformasikan bahwa layanan fotokopi tutup pukul 16.30, sehingga harus datang sebelum jam 04.30 sore ( 4時半まで / よじはんまで ).",
     "options": [
       {
         "text": "牛乳（ぎゅうにゅう）",
-        "is_correct": true
+        "is_correct": false
       },
       {
         "text": "ジュース",
-        "is_correct": false
+        "is_correct": true
       },
       {
         "text": "コーヒー",
         "is_correct": false
       }
     ],
-    "answer": 0,
+    "answer": 1,
     "opt_detail": [
       {
         "kana": "牛乳 [ ぎゅうにゅう ]",
@@ -1975,7 +1975,7 @@
         "alasan": "Salah."
       }
     ],
-    "kunci_id": "牛乳（ぎゅうにゅう）",
+    "kunci_id": "ジュース",
     "mnn": "Choukai",
     "explanation": "Setelah minum obat berwarna putih, tidak boleh minum susu (牛乳 / gyuunyuu).",
     "opt_note": [
@@ -1994,22 +1994,22 @@
     "title": "店員: いらっしゃいませ。今日は どうなさいますか？\n男: こんにちは。コピーを お願いします。22枚 お願いします。\n店員: かしこまりました。\n男: 何時まで お店は 開いていますか？\n店員: 4時半前まで 開いています。\n男: そうですか。ありがとうございます。\n\n【質問】男の人は 何枚 コピーしますか。",
     "trans_rom": "Ten'in: Irasshaimase. Kyou wa dou nasaimasu ka?\nOtoko: Konnichiwa. Kopii o onegaishimasu. Nijuu-nimai onegaishimasu.\nTen'in: Kashikomarimashita.\nOtoko: Nanji made omise wa aite imasu ka?\nTen'in: Yojihan mae made aite imasu.\nOtoko: Sou desu ka. Arigatou gozaimasu.\n\n[Shitsumon] Otoko no hito wa nanmai kopii shimasu ka.",
     "trans": "Pegawai: Selamat datang. Ada yang bisa saya bantu hari ini?\nPria: Halo. Saya mau minta tolong fotokopi. Tolong 22 lembar.\nPegawai: Baik, dimengerti.\nPria: Sampai jam berapa toko ini buka?\nPegawai: Buka sampai sebelum pukul 4:30.\nPria: Begitu ya. Terima kasih.\n\n[Pertanyaan] Berapa lembar pria tersebut memfotokopi?",
-    "analisis": "[MNN Bab 11 - Menyimak Jumlah Lembaran (22枚)] Pelanggan meminta fotokopi sebanyak 22 lembar (22枚 / にじゅうにまい).",
+    "analisis": "[MNN Bab 11 - Menyimak Jumlah Lembaran (22枚)] Jawaban benar: B (２回１日 / 1日に2回). Dalam rekaman audio penjelasan aturan minum obat, obat berwarna biru diminum 2 kali dalam sehari ( 1日に2回 ), yaitu pagi dan malam.",
     "options": [
       {
         "text": "22枚",
-        "is_correct": true
+        "is_correct": false
       },
       {
         "text": "21枚",
-        "is_correct": false
+        "is_correct": true
       },
       {
         "text": "23枚",
         "is_correct": false
       }
     ],
-    "answer": 0,
+    "answer": 1,
     "opt_detail": [
       {
         "kana": "22枚 [ にじゅうにまい ]",
@@ -2030,7 +2030,7 @@
         "alasan": "Salah."
       }
     ],
-    "kunci_id": "22枚",
+    "kunci_id": "21枚",
     "mnn": "Choukai",
     "explanation": "Jumlah lembar yang difotokopi oleh pria dalam audio adalah 22 lembar (22枚).",
     "opt_note": [
@@ -2049,7 +2049,7 @@
     "title": "店員: いらっしゃいませ。今日は どうなさいますか？\n男: こんにちは。コピーを お願いします。22枚 お願いします。\n店員: かしこまりました。\n男: 何時まで お店は 開いていますか？\n店員: 4時半前まで 開いています。\n男: そうですか。ありがとうございます。\n\n【質問】お店は 何時まで 開いていますか。",
     "trans_rom": "Ten'in: Irasshaimase. Kyou wa dou nasaimasu ka?\nOtoko: Konnichiwa. Kopii o onegaishimasu. Nijuu-nimai onegaishimasu.\nTen'in: Kashikomarimashita.\nOtoko: Nanji made omise wa aite imasu ka?\nTen'in: Yojihan mae made aite imasu.\nOtoko: Sou desu ka. Arigatou gozaimasu.\n\n[Shitsumon] Omise wa nanji made aite imasu ka.",
     "trans": "Pegawai: Selamat datang. Ada yang bisa saya bantu hari ini?\nPria: Halo. Saya mau minta tolong fotokopi. Tolong 22 lembar.\nPegawai: Baik, dimengerti.\nPria: Sampai jam berapa toko ini buka?\nPegawai: Buka sampai sebelum pukul 4:30.\nPria: Begitu ya. Terima kasih.\n\n[Pertanyaan] Sampai jam berapa tempat fotokopinya buka?",
-    "analisis": "[MNN Bab 4 - Menyimak Jam Buka Toko (4時半前まで)] Pelayan menjawab toko buka sampai sebelum pukul 4:30 sore (4時半前まで).",
+    "analisis": "[MNN Bab 4 - Menyimak Jam Buka Toko (4時半前まで)] Jawaban benar: B (牛乳 / ぎゅうにゅう). Pada audio lanjutan aturan minum obat, diingatkan bahwa setelah minum obat berwarna putih tidak boleh minum susu ( 牛乳 / ぎゅうにゅう ), sedangkan teh atau air diperbolehkan sesuai petunjuk.",
     "options": [
       {
         "text": "Sebelum jam 02.30（2時半前まで）",
@@ -2119,7 +2119,7 @@
     "trans": "Buah apa yang boleh dimakan?",
     "trans_rom": "-",
     "mnn": "Choukai",
-    "analisis": "[MNN Bab 17 - Larangan & Izin (～てもいいです / ～てはいけません)] Berdasarkan audio percakapan aturan makan saat sakit/minum obat, buah yang diperbolehkan untuk dimakan sesuai dengan gambar pada Opsi 1.",
+    "analisis": "[MNN Bab 17 - Larangan & Izin (～てもいいです / ～てはいけません)] Jawaban benar: Opsi 1 (Pisang / バナナ). Dalam audio mengenai pantangan dan makanan yang diperbolehkan, buah yang boleh dimakan oleh pembicara adalah pisang ( バナナ ) sesuai gambar pada Opsi 1.",
     "opt_detail": [
       {
         "kana": "Opsi 1",
@@ -2172,7 +2172,7 @@
     "trans": "Obat apa yang harus diminum di pagi hari?",
     "trans_rom": "-",
     "mnn": "Choukai",
-    "analisis": "[MNN Bab 17 - Kewajiban (～なければなりません)] Berdasarkan audio instruksi minum obat, obat yang harus diminum pada pagi hari sesuai dengan gambar pada Opsi 1.",
+    "analisis": "[MNN Bab 17 - Kewajiban (～なければなりません)] Jawaban benar: Opsi 1 (1 tablet putih dan 2 tablet merah). Berdasarkan audio instruksi dosis obat di pagi hari, pasien diminta meminum 1 butir obat putih dan 2 butir obat merah sekaligus, persis seperti gambar pada Opsi 1 .",
     "opt_detail": [
       {
         "kana": "Opsi 1",
@@ -2210,7 +2210,7 @@
     "title": "私は 日本に来る前、よく バドミントンを していました。友達と いっしょに 体育館へ 行って、週末に 練習していました。バドミントンを することが 好きで、試合にも 参加したことが あります。\n日本に 来てからは、テニスを 始めました。毎週 水曜日と 土曜日に テニスを しています。水曜日は 仕事のあとで、土曜日は 午前中に 友達と 練習します。\nテニスは まだ 上手ではありませんが、体を 動かすことが できるので、とても 楽しいです。これからも 続けたいと 思っています。",
     "trans_rom": "Watashi wa Nihon ni kuru mae, yoku badominton o shite imashita. Tomodachi to issho ni taiikukan e itte, shuumatsu ni renshuu shite imashita. Badominton o suru koto ga suki de, shiai ni mo sanka shita koto ga arimasu.\nNihon ni kite kara wa, tenisu o hajimemashita. Maishuu suiyoubi to doyoubi ni tenisu o shite imasu. Suiyoubi wa shigoto no ato de, doyoubi wa gozenchuu ni tomodachi to renshuu shimasu.\nTenisu wa mada jouzu dewa arimasen ga, karada o ugokasu koto ga dekiru node, totemo tanoshii desu. Korekara mo tsuzuketai to omotte imasu.",
     "trans": "Sebelum datang ke Jepang, saya sering bermain bulu tangkis (badminton). Saya pergi ke gedung olahraga bersama teman-teman dan berlatih di akhir pekan. Karena suka bermain badminton, saya juga pernah ikut pertandingan.\nSetelah datang ke Jepang, saya mulai bermain tenis. Setiap minggu hari Rabu dan Sabtu saya bermain tenis. Hari Rabu setelah kerja, dan hari Sabtu pagi saya berlatih bersama teman.\nSaya belum terlalu mahir bermain tenis, tetapi karena bisa menggerakkan tubuh, rasanya sangat menyenangkan. Ke depannya saya ingin terus melanjutkannya.",
-    "analisis": "[MNN Bab 1-25 - Dokkai] Sebelum pergi ke Jepang (日本に行く前), Ari sering bermain bulu tangkis (バドミントン).",
+    "analisis": "[MNN Bab 1-25 - Dokkai] Jawaban benar: B (バドミントン). Pada paragraf pertama bacaan 「私のスポーツ生活」 tertulis jelas: 「 私は日本に来る前、よくバドミントンをしていました。 」 ( Sebelum datang ke Jepang, saya sering bermain bulu tangkis ). Jadi olahraga sebelum ke Jepang adalah バドミントン (bulu tangkis), sedangkan テニス baru dimulai setelah datang ke Jepang.",
     "options": [
       {
         "text": "サッカー",
@@ -2265,7 +2265,7 @@
     "title": "私は 日本に来る前、よく バドミントンを していました。友達と いっしょに 体育館へ 行って、週末に 練習していました。バドミントンを することが 好きで、試合にも 参加したことが あります。\n日本に 来てからは、テニスを 始めました。毎週 水曜日と 土曜日に テニスを しています。水曜日は 仕事のあとで、土曜日は 午前中に 友達と 練習します。\nテニスは まだ 上手ではありませんが、体を 動かすことが できるので、とても 楽しいです。これからも 続けたいと 思っています。",
     "trans_rom": "Watashi wa Nihon ni kuru mae, yoku badominton o shite imashita. Tomodachi to issho ni taiikukan e itte, shuumatsu ni renshuu shite imashita. Badominton o suru koto ga suki de, shiai ni mo sanka shita koto ga arimasu.\nNihon ni kite kara wa, tenisu o hajimemashita. Maishuu suiyoubi to doyoubi ni tenisu o shite imasu. Suiyoubi wa shigoto no ato de, doyoubi wa gozenchuu ni tomodachi to renshuu shimasu.\nTenisu wa mada jouzu dewa arimasen ga, karada o ugokasu koto ga dekiru node, totemo tanoshii desu. Korekara mo tsuzuketai to omotte imasu.",
     "trans": "Sebelum datang ke Jepang, saya sering bermain bulu tangkis (badminton). Saya pergi ke gedung olahraga bersama teman-teman dan berlatih di akhir pekan. Karena suka bermain badminton, saya juga pernah ikut pertandingan.\nSetelah datang ke Jepang, saya mulai bermain tenis. Setiap minggu hari Rabu dan Sabtu saya bermain tenis. Hari Rabu setelah kerja, dan hari Sabtu pagi saya berlatih bersama teman.\nSaya belum terlalu mahir bermain tenis, tetapi karena bisa menggerakkan tubuh, rasanya sangat menyenangkan. Ke depannya saya ingin terus melanjutkannya.",
-    "analisis": "[MNN Bab 1-25 - Dokkai] Ari berlatih tenis setiap hari Rabu dan Sabtu (毎週水曜日と土曜日), yaitu 2 kali seminggu.",
+    "analisis": "[MNN Bab 1-25 - Dokkai] Jawaban benar: A (２回水曜日と土曜日). Pada paragraf kedua tertulis jelas: 「 毎週水曜日と土曜日にテニスをしています。 」 ( Setiap minggu bermain tenis pada hari Rabu dan Sabtu ). Jadi dalam seminggu ia bermain tenis sebanyak 2 kali , yaitu hari Rabu (水曜日) dan Sabtu (土曜日) .",
     "options": [
       {
         "text": "２回水曜日と土曜日",
@@ -2320,7 +2320,7 @@
     "title": "わたしはインドネシアじんです。いま、にほんごをべんきょうしています。らいねん、ほっかいどうにいきたいです。ほっかいどうはにほんのきたにあります。ふゆはとてもさむいですが、ゆきがたくさんふります。わたしはゆきをみたことがありません。だから、ほっかいどうでゆきをみたいです。そして、ラーメンやすしをたべたいです。にほんのせいかつをたいけんしたいです。",
     "trans_rom": "Watashi wa Indoneshia-jin desu. Ima, Nihongo o benkyou shite imasu. Rainen, Hokkaidou ni ikitai desu. Hokkaidou wa Nihon no kita ni arimasu. Fuyu wa totemo samui desu ga, yuki ga takusan furimasu. Watashi wa yuki o mita koto ga arimasen. Dakara, Hokkaidou de yuki o mitai desu. Soshite, raamen ya sushi o tabetai desu. Nihon no seikatsu o taiken shitai desu.",
     "trans": "Saya orang Indonesia. Sekarang saya sedang belajar bahasa Jepang. Tahun depan saya ingin pergi ke Hokkaido. Hokkaido ada di sebelah utara Jepang. Musim dinginnya sangat dingin, tetapi saljunya turun banyak. Saya belum pernah melihat salju. Karena itu, saya ingin melihat salju di Hokkaido. Lalu, saya ingin makan ramen dan sushi. Saya ingin merasakan kehidupan di Jepang.",
-    "analisis": "[MNN Bab 1-25 - Dokkai] Karangan bertema ingin pergi ke Hokkaido ini ditulis oleh pelajar bahasa Jepang asal Indonesia.",
+    "analisis": "[MNN Bab 1-25 - Dokkai] Jawaban benar: A (Dengan kamus). Pada karangan sederhana ( さくぶん ) tentang pergi ke Hokkaido, kalimat ditulis memakai hiragana dan kosakata dasar bahasa Jepang bagi pembelajar pemula ( いま、にほんごをべんきょうしています ), sehingga buku/bacaan tersebut dapat dipahami dengan bantuan kamus apabila ada kosakata yang belum diketahui.",
     "options": [
       {
         "text": "Dengan kamus",
@@ -2375,7 +2375,7 @@
     "title": "わたしはインドネシアじんです。いま、にほんごをべんきょうしています。らいねん、ほっかいどうにいきたいです。ほっかいどうはにほんのきたにあります。ふゆはとてもさむいですが、ゆきがたくさんふります。わたしはゆきをみたことがありません。だから、ほっかいどうでゆきをみたいです。そして、ラーメンやすしをたべたいです。にほんのせいかつをたいけんしたいです。",
     "trans_rom": "Watashi wa Indoneshia-jin desu. Ima, Nihongo o benkyou shite imasu. Rainen, Hokkaidou ni ikitai desu. Hokkaidou wa Nihon no kita ni arimasu. Fuyu wa totemo samui desu ga, yuki ga takusan furimasu. Watashi wa yuki o mita koto ga arimasen. Dakara, Hokkaidou de yuki o mitai desu. Soshite, raamen ya sushi o tabetai desu. Nihon no seikatsu o taiken shitai desu.",
     "trans": "Saya orang Indonesia. Sekarang saya sedang belajar bahasa Jepang. Tahun depan saya ingin pergi ke Hokkaido. Hokkaido ada di sebelah utara Jepang. Musim dinginnya sangat dingin, tetapi saljunya turun banyak. Saya belum pernah melihat salju. Karena itu, saya ingin melihat salju di Hokkaido. Lalu, saya ingin makan ramen dan sushi. Saya ingin merasakan kehidupan di Jepang.",
-    "analisis": "[MNN Bab 1-25 - Dokkai] Teks ditulis menggunakan hiragana sederhana sehingga mudah dibaca.",
+    "analisis": "[MNN Bab 1-25 - Dokkai] Jawaban benar: B (Untuk orang yang berminat pergi ke Hokkaido). Tema karangan di bagian atas gambar adalah 「 テーマ：ほっかいどう に いきたい です 」 dan isinya membahas alasan ingin ke Hokkaido (melihat salju, makan ramen dan sushi, serta merasakan kehidupan di Jepang). Maka bacaan ini sangat cocok untuk orang yang berminat pergi ke Hokkaido .",
     "options": [
       {
         "text": "Untuk orang yang sedang bekerja",
@@ -2430,7 +2430,7 @@
     "title": "このクーポンを使うと、300円の割引になります。買い物がやすくなります。レジでこのクーポンを見せてください。※このクーポンは一人一回だけ使えます。でも、3000円以上買わなければなりません。",
     "trans_rom": "Kono kuupon o tsukau to, sanbyaku-en no waribiki ni narimasu. Kaimono ga yasuku narimasu. Reji de kono kuupon o misete kudasai. *Kono kuupon wa hitori ikkai dake tsukaemasu. Demo, sanzen-en ijou kawanakereba narimasen.",
     "trans": "Jika menggunakan kupon ini, akan mendapat diskon 300 yen. Belanjaan menjadi lebih murah. Tunjukkan kupon ini di kasir. *Kupon ini hanya bisa digunakan 1 kali per orang. Namun, harus berbelanja minimal 3000 yen.",
-    "analisis": "[MNN Bab 1-25 - Dokkai] Untuk mendapat diskon 300 yen, harus berbelanja minimal 3000 yen (3000円以上) dan menunjukkan kupon di kasir.",
+    "analisis": "[MNN Bab 1-25 - Dokkai] Jawaban benar: C (かいものがやすくなる). Pada gambar pengumuman 「お買い物クーポンのお知らせ」 tercantum 「300円割引クーポン」 ( kupon potongan harga 300 yen ) dan keterangan お買い物がお得になる ( belanja menjadi lebih hemat ). Jadi dengan memakai kupon tersebut, belanja menjadi lebih murah ( かいものがやすくなる ).",
     "options": [
       {
         "text": "かいものがすきです",
@@ -2485,7 +2485,7 @@
     "title": "このクーポンを使うと、300円の割引になります。買い物がやすくなります。レジでこのクーポンを見せてください。※このクーポンは一人一回だけ使えます。でも、3000円以上買わなければなりません。",
     "trans_rom": "Kono kuupon o tsukau to, sanbyaku-en no waribiki ni narimasu. Kaimono ga yasuku narimasu. Reji de kono kuupon o misete kudasai. *Kono kuupon wa hitori ikkai dake tsukaemasu. Demo, sanzen-en ijou kawanakereba narimasen.",
     "trans": "Jika menggunakan kupon ini, akan mendapat diskon 300 yen. Belanjaan menjadi lebih murah. Tunjukkan kupon ini di kasir. *Kupon ini hanya bisa digunakan 1 kali per orang. Namun, harus berbelanja minimal 3000 yen.",
-    "analisis": "[MNN Bab 1-25 - Dokkai] Kupon hanya bisa digunakan satu kali per orang (一人一回だけ).",
+    "analisis": "[MNN Bab 1-25 - Dokkai] Jawaban benar: C (3000円以上買いをすること安いです). Pada pengumuman kupon tertulis syarat pemakaian: 「 このクーポンは、1回のお会計が3,000円以上のときにご利用いただけます。 」 ( Kupon ini dapat digunakan apabila total sekali pembayaran mencapai 3.000 yen atau lebih ). Jadi kupon bisa dipakai jika berbelanja 3.000 yen ke atas .",
     "options": [
       {
         "text": "雨がふるまえに",
@@ -2540,7 +2540,7 @@
     "title": "さとうさんのしゅみはえいがを見ることです。いろいろな国のえいがを見ますが、フィリピンのえいがが一番好きです。ストーリーがたのしくて、おんがくもきれいです。さとうさんは週に2回、えいがを見ます。ときどき映画館に行きますが、家で見ることもあります。",
     "trans_rom": "Satou-san no shumi wa eiga o miru koto desu. Iroiro na kuni no eiga o mimasu ga, Firipin no eiga ga ichiban suki desu. Sutoorii ga tanoshikute, ongaku mo kirei desu. Satou-san wa shuu ni nikai, eiga o mimasu. Tokidoki eigakan ni ikimasu ga, ie de miru koto mo arimasu.",
     "trans": "Hobi Sato adalah menonton film. Dia menonton film dari berbagai negara, tetapi paling suka film Filipina. Ceritanya menyenangkan, dan musiknya juga indah. Sato menonton film 2 kali seminggu. Terkadang dia pergi ke bioskop, tetapi ada kalanya juga menonton di rumah.",
-    "analisis": "[MNN Bab 1-25 - Dokkai] Sato-san paling menyukai film Filipina (フィリピンの映画).",
+    "analisis": "[MNN Bab 1-25 - Dokkai] Jawaban benar: A (Filiphina / フィリピン). Pada teks bacaan 「映画を見た話」 tertulis jelas: 「 見た映画はフィリピンの映画で、タイトルは『家族のきずな』です。 」 ( Film yang ditonton adalah film Filipina berjudul 'Ikatan Keluarga' ). Poster di bioskop juga bertuliskan フィリピン映画 .",
     "options": [
       {
         "text": "Filiphina",
@@ -2595,7 +2595,7 @@
     "title": "さとうさんのしゅみはえいがを見ることです。いろいろな国のえいがを見ますが、フィリピンのえいがが一番好きです。ストーリーがたのしくて、おんがくもきれいです。さとうさんは週に2回、えいがを見ます。ときどき映画館に行きますが、家で見ることもあります。",
     "trans_rom": "Satou-san no shumi wa eiga o miru koto desu. Iroiro na kuni no eiga o mimasu ga, Firipin no eiga ga ichiban suki desu. Sutoorii ga tanoshikute, ongaku mo kirei desu. Satou-san wa shuu ni nikai, eiga o mimasu. Tokidoki eigakan ni ikimasu ga, ie de miru koto mo arimasu.",
     "trans": "Hobi Sato adalah menonton film. Dia menonton film dari berbagai negara, tetapi paling suka film Filipina. Ceritanya menyenangkan, dan musiknya juga indah. Sato menonton film 2 kali seminggu. Terkadang dia pergi ke bioskop, tetapi ada kalanya juga menonton di rumah.",
-    "analisis": "[MNN Bab 1-25 - Dokkai] Hobi Sato-san (さとうさん) adalah menonton film.",
+    "analisis": "[MNN Bab 1-25 - Dokkai] Jawaban benar: C (さとうさん). Di bagian tengah teks tertulis: 「 さとうさんは、映画を見るのが好きで、いつもいろいろな国の映画を見ています。 」 ( Satou-san suka menonton film, dan selalu menonton film dari berbagai negara ). Jadi tokoh yang hobi menonton film adalah さとうさん .",
     "options": [
       {
         "text": "やまださん",
@@ -2650,7 +2650,7 @@
     "title": "来週の土曜日、駅前の広場で「さくらフェスティバル」があります。会場では、たこやき、やきそば、かきごおりなど、いろいろな食べ物を楽しむことができます。食べ物の値段は、1つ200円からです。\nまた、夕方からはステージで音楽のフェスティバルがあります。音楽のフェスティバルは、18:00から始まります。バンドの演奏や、歌のステージなどがあり、だれでも無料で見ることができます。\nみなさんも、ぜひ行ってみてください。",
     "trans_rom": "Raishuu no doyoubi, ekimae no hiroba de 'Sakura Fesutibaru' ga arimasu. Kaijou dewa, takoyaki, yakisoba, kakigoori nado, iroiro na tabemono o tanoshimu koto ga dekimasu. Tabemono no nedan wa, hitotsu nihyaku-en kara desu.\nMata, yuugata kara wa suteeji de ongaku no fesutibaru ga arimasu. Ongaku no fesutibaru wa, juuhachi-ji (18:00) kara hajimarimasu. Bando no ensou ya, uta no suteeji nado ga ari, dare demo muryou de miru koto ga dekimasu.\nMinasan mo, zehi itte mite kudasai.",
     "trans": "Sabtu minggu depan, di lapangan depan stasiun ada 'Festival Sakura'. Di lokasi acara, Anda bisa menikmati berbagai makanan seperti takoyaki, yakisoba, es serut (kakigoori), dan lain-lain. Harga makanannya mulai dari 200 yen per buah.\nSelain itu, mulai sore hari ada festival musik di panggung. Festival musik dimulai pukul 18:00. Ada penampilan band, panggung nyanyi, dan lain-lain, yang bisa ditonton siapa saja secara gratis.\nAnda semua juga, silakan coba datang berkunjung.",
-    "analisis": "[MNN Bab 1-25 - Dokkai] Harga makanan pada Festival Sakura mulai dari 200 yen per buah (1つ200円から).",
+    "analisis": "[MNN Bab 1-25 - Dokkai] Jawaban benar: B (２００円). Pada paragraf pertama pamflet 「さくらフェスティバル」 tercantum: 「 食べ物の値段は、1つ200円からです。 」 ( Harga makanan mulai dari 200 yen per buah ), dan pada poster tertera たこやき 200円〜 , やきそば 200円〜 , かきごおり 200円〜 .",
     "options": [
       {
         "text": "３００円",
@@ -2705,7 +2705,7 @@
     "title": "来週の土曜日、駅前の広場で「さくらフェスティバル」があります。会場では、たこやき、やきそば、かきごおりなど、いろいろな食べ物を楽しむことができます。食べ物の値段は、1つ200円からです。\nまた、夕方からはステージで音楽のフェスティバルがあります。音楽のフェスティバルは、18:00から始まります。バンドの演奏や、歌のステージなどがあり、だれでも無料で見ることができます。\nみなさんも、ぜひ行ってみてください。",
     "trans_rom": "Raishuu no doyoubi, ekimae no hiroba de 'Sakura Fesutibaru' ga arimasu. Kaijou dewa, takoyaki, yakisoba, kakigoori nado, iroiro na tabemono o tanoshimu koto ga dekimasu. Tabemono no nedan wa, hitotsu nihyaku-en kara desu.\nMata, yuugata kara wa suteeji de ongaku no fesutibaru ga arimasu. Ongaku no fesutibaru wa, juuhachi-ji (18:00) kara hajimarimasu. Bando no ensou ya, uta no suteeji nado ga ari, dare demo muryou de miru koto ga dekimasu.\nMinasan mo, zehi itte mite kudasai.",
     "trans": "Sabtu minggu depan, di lapangan depan stasiun ada 'Festival Sakura'. Di lokasi acara, Anda bisa menikmati berbagai makanan seperti takoyaki, yakisoba, es serut (kakigoori), dan lain-lain. Harga makanannya mulai dari 200 yen per buah.\nSelain itu, mulai sore hari ada festival musik di panggung. Festival musik dimulai pukul 18:00. Ada penampilan band, panggung nyanyi, dan lain-lain, yang bisa ditonton siapa saja secara gratis.\nAnda semua juga, silakan coba datang berkunjung.",
-    "analisis": "[MNN Bab 1-25 - Dokkai] Festival musik dimulai dari pukul 6 sore (午後6時).",
+    "analisis": "[MNN Bab 1-25 - Dokkai] Jawaban benar: B (１８:００). Pada paragraf kedua bacaan dan kotak poster 「音楽のフェスティバル」 tertulis: 「 音楽のフェスティバルは、18:00から始まります。 」 ( Festival musik dimulai pukul 18.00 ), serta ikon jam bertuliskan `18:00〜` .",
     "options": [
       {
         "text": "１６:００",
