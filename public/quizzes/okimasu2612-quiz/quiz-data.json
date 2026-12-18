@@ -2,55 +2,58 @@
   {
     "no": 1,
     "section": "SESI 1 : MOJIGOI",
-    "title": "",
-    "img": "assets/1_img_4.jpg",
+    "title": "ここに 名前 を 書いて ください",
+    "img": "",
     "audio": "",
     "options": [
       {
-        "text": "ねます",
-        "img": ""
+        "text": "かいて",
+        "img": "",
+        "is_correct": false
       },
       {
-        "text": "おきます",
-        "img": ""
+        "text": "かして",
+        "img": "",
+        "is_correct": true
       },
       {
-        "text": "すわります",
-        "img": ""
+        "text": "かなて",
+        "img": "",
+        "is_correct": false
       }
     ],
     "answer": 1,
-    "score": "4/4",
-    "trans": "Perhatikan konteks kalimat/gambar pada soal.",
+    "score": "0/4",
+    "trans": "ここに 名前 を 書いて ください",
     "trans_rom": "-",
     "mnn": "Mojigoi",
-    "analisis": "[MNN Bab 1-25 - ] Pembahasan untuk pertanyaan SESI 1 : MOJIGOI nomor 1. Pilihan yang tepat adalah おきます.",
+    "analisis": "[MNN Bab 1-25 - ] Jawaban benar: B (缶飲料・かんいんりょう). Gambar memperlihatkan minuman kaleng ( Asahi Super Dry ). Dalam bahasa Jepang, kaleng adalah 缶（かん） sehingga minuman kaleng disebut 缶飲料（かんいんりょう） . Pilihan 瓶飲料（びんいんりょう） berarti minuman botol kaca dan 紙パック飲料 berarti minuman kemasan karton.",
     "opt_detail": [
       {
-        "kana": "ねます",
+        "kana": "かいて",
         "rom": "",
-        "arti": "ねます",
-        "alasan": "Bukan pilihan yang tepat sesuai konteks kalimat/gambar."
-      },
-      {
-        "kana": "おきます",
-        "rom": "",
-        "arti": "おきます",
+        "arti": "かいて",
         "alasan": "Jawaban tepat sesuai kunci dan konteks soal."
       },
       {
-        "kana": "すわります",
+        "kana": "かして",
         "rom": "",
-        "arti": "すわります",
+        "arti": "かして",
+        "alasan": "Bukan pilihan yang tepat sesuai konteks kalimat/gambar."
+      },
+      {
+        "kana": "かなて",
+        "rom": "",
+        "arti": "かなて",
         "alasan": "Bukan pilihan yang tepat sesuai konteks kalimat/gambar."
       }
     ],
     "opt_note": [
-      "(-) ねます",
-      "(-) おきます",
-      "(-) すわります"
+      "(-) かいて",
+      "(-) かして",
+      "(-) かなて"
     ],
-    "kunci_id": "おきます",
+    "kunci_id": "かして",
     "salah": "Pilihan lain tidak cocok dengan konteks soal atau kunci jawaban resmi.",
     "sec_no": 1
   },
@@ -63,23 +66,26 @@
     "options": [
       {
         "text": "くらい",
-        "img": ""
+        "img": "",
+        "is_correct": false
       },
       {
         "text": "おもしろい",
-        "img": ""
+        "img": "",
+        "is_correct": true
       },
       {
         "text": "あかるい",
-        "img": ""
+        "img": "",
+        "is_correct": false
       }
     ],
-    "answer": 0,
+    "answer": 1,
     "score": "0/5",
     "trans": "Perhatikan konteks kalimat/gambar pada soal.",
     "trans_rom": "-",
     "mnn": "Mojigoi",
-    "analisis": "[MNN Bab 1-25 - ] Pembahasan untuk pertanyaan SESI 1 : MOJIGOI nomor 2. Pilihan yang tepat adalah くらい.",
+    "analisis": "[MNN Bab 1-25 - ] Jawaban benar: B (おきます). Gambar menunjukkan seseorang bangun tidur dan menggeliat di pagi hari, yang dalam bahasa Jepang adalah 起きます（おきます） = bangun tidur. Pilihan ねます（寝ます） berarti tidur, dan すわります（座ります） berarti duduk.",
     "opt_detail": [
       {
         "kana": "くらい",
@@ -105,7 +111,7 @@
       "(-) おもしろい",
       "(-) あかるい"
     ],
-    "kunci_id": "くらい",
+    "kunci_id": "おもしろい",
     "salah": "Pilihan lain tidak cocok dengan konteks soal atau kunci jawaban resmi.",
     "sec_no": 2
   },
@@ -118,23 +124,26 @@
     "options": [
       {
         "text": "いけ",
-        "img": ""
+        "img": "",
+        "is_correct": true
       },
       {
         "text": "しま",
-        "img": ""
+        "img": "",
+        "is_correct": false
       },
       {
         "text": "しまあ",
-        "img": ""
+        "img": "",
+        "is_correct": false
       }
     ],
-    "answer": 1,
+    "answer": 0,
     "score": "0/6",
     "trans": "Perhatikan konteks kalimat/gambar pada soal.",
     "trans_rom": "-",
     "mnn": "Mojigoi",
-    "analisis": "[MNN Bab 1-25 - ] Pembahasan untuk pertanyaan SESI 1 : MOJIGOI nomor 3. Pilihan yang tepat adalah しま.",
+    "analisis": "[MNN Bab 1-25 - ] Jawaban benar: A (くらい). Gambar memperlihatkan suasana langit senja/malam yang gelap, sehingga kata sifat-i yang sesuai adalah 暗い（くらい） = gelap. Pilihan くろい（黒い） berarti berwarna hitam, sedangkan かるい（軽い） berarti ringan.",
     "opt_detail": [
       {
         "kana": "いけ",
@@ -160,12 +169,70 @@
       "(-) しま",
       "(-) しまあ"
     ],
-    "kunci_id": "しま",
+    "kunci_id": "いけ",
     "salah": "Pilihan lain tidak cocok dengan konteks soal atau kunci jawaban resmi.",
     "sec_no": 3
   },
   {
     "no": 4,
+    "section": "SESI 1 : MOJIGOI",
+    "title": "。ジュース を 飲みたいん です.  .  . が 乾いたから",
+    "img": "",
+    "audio": "",
+    "options": [
+      {
+        "text": "くび",
+        "img": "",
+        "is_correct": false
+      },
+      {
+        "text": "ゆび",
+        "img": "",
+        "is_correct": true
+      },
+      {
+        "text": "のど",
+        "img": "",
+        "is_correct": false
+      }
+    ],
+    "answer": 1,
+    "score": "0/4",
+    "trans": "。ジュース を 飲みたいん です.  .  . が 乾いたから",
+    "trans_rom": "-",
+    "mnn": "Mojigoi",
+    "analisis": "[MNN Bab 1-25 - ] Jawaban benar: B (しま). Gambar memperlihatkan sebuah pulau dikelilingi laut, yang disebut 島（しま） = pulau. Pilihan いけ（池） berarti kolam, sedangkan しまあ bukan ejaan kata yang benar.",
+    "opt_detail": [
+      {
+        "kana": "くび",
+        "rom": "",
+        "arti": "くび",
+        "alasan": "Bukan pilihan yang tepat sesuai konteks kalimat/gambar."
+      },
+      {
+        "kana": "ゆび",
+        "rom": "",
+        "arti": "ゆび",
+        "alasan": "Bukan pilihan yang tepat sesuai konteks kalimat/gambar."
+      },
+      {
+        "kana": "のど",
+        "rom": "",
+        "arti": "のど",
+        "alasan": "Jawaban tepat sesuai kunci dan konteks soal."
+      }
+    ],
+    "opt_note": [
+      "(-) くび",
+      "(-) ゆび",
+      "(-) のど"
+    ],
+    "kunci_id": "ゆび",
+    "salah": "Pilihan lain tidak cocok dengan konteks soal atau kunci jawaban resmi.",
+    "sec_no": 4
+  },
+  {
+    "no": 5,
     "section": "SESI 1 : MOJIGOI",
     "title": "。休みなので 部屋 の。。。をしました",
     "img": "",
@@ -189,7 +256,7 @@
     "trans": "。休みなので 部屋 の。。。をしました",
     "trans_rom": "-",
     "mnn": "Mojigoi",
-    "analisis": "[MNN Bab 1-25 - ] Pembahasan untuk pertanyaan SESI 1 : MOJIGOI nomor 4. Pilihan yang tepat adalah そうじ.",
+    "analisis": "[MNN Bab 1-25 - ] Jawaban benar: A (そうじ). Pada kalimat 「休みなので、部屋の そうじ をします」 ( Karena libur, saya membersihkan kamar ), kegiatan merapikan/membersihkan ruangan adalah 掃除（そうじ） . せんたく（洗濯） berarti mencuci pakaian dan なきます（泣きます） berarti menangis.",
     "opt_detail": [
       {
         "kana": "そうじ",
@@ -217,10 +284,10 @@
     ],
     "kunci_id": "そうじ",
     "salah": "Pilihan lain tidak cocok dengan konteks soal atau kunci jawaban resmi.",
-    "sec_no": 4
+    "sec_no": 5
   },
   {
-    "no": 5,
+    "no": 6,
     "section": "SESI 1 : MOJIGOI",
     "title": "。春 に 桜 が。。。。。。",
     "img": "",
@@ -228,23 +295,26 @@
     "options": [
       {
         "text": "なきます",
-        "img": ""
+        "img": "",
+        "is_correct": true
       },
       {
         "text": "さきます",
-        "img": ""
+        "img": "",
+        "is_correct": false
       },
       {
         "text": "ふきます",
-        "img": ""
+        "img": "",
+        "is_correct": false
       }
     ],
-    "answer": 1,
+    "answer": 0,
     "score": "4/4",
     "trans": "。春 に 桜 が。。。。。。",
     "trans_rom": "-",
     "mnn": "Mojigoi",
-    "analisis": "[MNN Bab 1-25 - ] Pembahasan untuk pertanyaan SESI 1 : MOJIGOI nomor 5. Pilihan yang tepat adalah さきます.",
+    "analisis": "[MNN Bab 1-25 - ] Jawaban benar: A (咲きます). Kalimat membahas bunga sakura di musim semi ( 春になったら、桜が咲きます = Ketika musim semi tiba, bunga sakura bermekaran ). Kata kerja untuk bunga mekar adalah 咲きます（さきます） . 泣きます（なきます） berarti menangis dan 吹きます（ふきます） berarti bertiup (angin).",
     "opt_detail": [
       {
         "kana": "なきます",
@@ -270,62 +340,7 @@
       "(-) さきます",
       "(-) ふきます"
     ],
-    "kunci_id": "さきます",
-    "salah": "Pilihan lain tidak cocok dengan konteks soal atau kunci jawaban resmi.",
-    "sec_no": 5
-  },
-  {
-    "no": 6,
-    "section": "SESI 1 : MOJIGOI",
-    "title": "。ジュース を 飲みたいん です.  .  . が 乾いたから",
-    "img": "",
-    "audio": "",
-    "options": [
-      {
-        "text": "くび",
-        "img": ""
-      },
-      {
-        "text": "ゆび",
-        "img": ""
-      },
-      {
-        "text": "のど",
-        "img": ""
-      }
-    ],
-    "answer": 2,
-    "score": "0/4",
-    "trans": "。ジュース を 飲みたいん です.  .  . が 乾いたから",
-    "trans_rom": "-",
-    "mnn": "Mojigoi",
-    "analisis": "[MNN Bab 1-25 - ] Pembahasan untuk pertanyaan SESI 1 : MOJIGOI nomor 6. Pilihan yang tepat adalah のど.",
-    "opt_detail": [
-      {
-        "kana": "くび",
-        "rom": "",
-        "arti": "くび",
-        "alasan": "Bukan pilihan yang tepat sesuai konteks kalimat/gambar."
-      },
-      {
-        "kana": "ゆび",
-        "rom": "",
-        "arti": "ゆび",
-        "alasan": "Bukan pilihan yang tepat sesuai konteks kalimat/gambar."
-      },
-      {
-        "kana": "のど",
-        "rom": "",
-        "arti": "のど",
-        "alasan": "Jawaban tepat sesuai kunci dan konteks soal."
-      }
-    ],
-    "opt_note": [
-      "(-) くび",
-      "(-) ゆび",
-      "(-) のど"
-    ],
-    "kunci_id": "のど",
+    "kunci_id": "なきます",
     "salah": "Pilihan lain tidak cocok dengan konteks soal atau kunci jawaban resmi.",
     "sec_no": 6
   },
@@ -354,7 +369,7 @@
     "trans": "。新しい   くつ を かあたいです",
     "trans_rom": "-",
     "mnn": "Mojigoi",
-    "analisis": "[MNN Bab 1-25 - ] Pembahasan untuk pertanyaan SESI 1 : MOJIGOI nomor 7. Pilihan yang tepat adalah あたらしい.",
+    "analisis": "[MNN Bab 1-25 - ] Jawaban benar: B (のど). Ungkapan bahasa Jepang untuk haus / tenggorokan kering adalah のどが乾きました（のどがかわきました） , sehingga のどが乾いたので、ジュースを飲みたいです berarti Karena haus, saya ingin minum jus . Pilihan くび（首） berarti leher dan ゆび（指） berarti jari.",
     "opt_detail": [
       {
         "kana": "いそがしい",
@@ -386,6 +401,64 @@
   },
   {
     "no": 8,
+    "section": "SESI 2 : HYOUGEN",
+    "title": "かた  がいた  とき",
+    "img": "",
+    "audio": "",
+    "options": [
+      {
+        "text": "まわすこと",
+        "img": "",
+        "is_correct": true
+      },
+      {
+        "text": "まわすと",
+        "img": "",
+        "is_correct": false
+      },
+      {
+        "text": "まわで",
+        "img": "",
+        "is_correct": false
+      }
+    ],
+    "answer": 0,
+    "score": "4/4",
+    "trans": "かた  がいた  とき",
+    "trans_rom": "-",
+    "mnn": "Hyougen",
+    "analisis": "[MNN Bab 1-25 - ] Jawaban benar: A (あたらしい). Kanji 新しい ( baru ) pada kalimat 新しいくつをかいたいです ( Saya ingin membeli sepatu baru ) dibaca あたらしい . Pilihan あならしい dan あぶらしい merupakan pengecoh bunyi yang tidak baku.",
+    "opt_detail": [
+      {
+        "kana": "まわすこと",
+        "rom": "",
+        "arti": "まわすこと",
+        "alasan": "Bukan pilihan yang tepat sesuai konteks kalimat/gambar."
+      },
+      {
+        "kana": "まわすと",
+        "rom": "",
+        "arti": "まわすと",
+        "alasan": "Jawaban tepat sesuai kunci dan konteks soal."
+      },
+      {
+        "kana": "まわで",
+        "rom": "",
+        "arti": "まわで",
+        "alasan": "Bukan pilihan yang tepat sesuai konteks kalimat/gambar."
+      }
+    ],
+    "opt_note": [
+      "(-) まわすこと",
+      "(-) まわすと",
+      "(-) まわで"
+    ],
+    "kunci_id": "まわすこと",
+    "salah": "Pilihan lain tidak cocok dengan konteks soal atau kunci jawaban resmi.",
+    "sec_no": 1
+  },
+  {
+    "no": 9,
     "section": "SESI 1 : MOJIGOI",
     "title": "。この 本 は  大切な  ほんです",
     "img": "",
@@ -393,23 +466,26 @@
     "options": [
       {
         "text": "たいせつな",
-        "img": ""
+        "img": "",
+        "is_correct": false
       },
       {
         "text": "だいせつな",
-        "img": ""
+        "img": "",
+        "is_correct": false
       },
       {
         "text": "だいぜつな",
-        "img": ""
+        "img": "",
+        "is_correct": true
       }
     ],
-    "answer": 0,
+    "answer": 2,
     "score": "0/4",
     "trans": "。この 本 は  大切な  ほんです",
     "trans_rom": "-",
     "mnn": "Mojigoi",
-    "analisis": "[MNN Bab 1-25 - ] Pembahasan untuk pertanyaan SESI 1 : MOJIGOI nomor 8. Pilihan yang tepat adalah たいせつな.",
+    "analisis": "[MNN Bab 1-25 - ] Jawaban benar: C (たいせつな). Kanji 大切な dibaca たいせつな (tanpa dakuten pada つ) yang berarti penting / berharga ( Mengingat kosakata yang penting ). Pilihan たいせづな dan たいぜつな salah tanda dakuten.",
     "opt_detail": [
       {
         "kana": "たいせつな",
@@ -435,64 +511,9 @@
       "(-) だいせつな",
       "(-) だいぜつな"
     ],
-    "kunci_id": "たいせつな",
+    "kunci_id": "だいぜつな",
     "salah": "Pilihan lain tidak cocok dengan konteks soal atau kunci jawaban resmi.",
     "sec_no": 8
-  },
-  {
-    "no": 9,
-    "section": "SESI 1 : MOJIGOI",
-    "title": "ここに 名前 を 書いて ください",
-    "img": "",
-    "audio": "",
-    "options": [
-      {
-        "text": "かいて",
-        "img": ""
-      },
-      {
-        "text": "かして",
-        "img": ""
-      },
-      {
-        "text": "かなて",
-        "img": ""
-      }
-    ],
-    "answer": 0,
-    "score": "0/4",
-    "trans": "ここに 名前 を 書いて ください",
-    "trans_rom": "-",
-    "mnn": "Mojigoi",
-    "analisis": "[MNN Bab 1-25 - ] Pembahasan untuk pertanyaan SESI 1 : MOJIGOI nomor 9. Pilihan yang tepat adalah かいて.",
-    "opt_detail": [
-      {
-        "kana": "かいて",
-        "rom": "",
-        "arti": "かいて",
-        "alasan": "Jawaban tepat sesuai kunci dan konteks soal."
-      },
-      {
-        "kana": "かして",
-        "rom": "",
-        "arti": "かして",
-        "alasan": "Bukan pilihan yang tepat sesuai konteks kalimat/gambar."
-      },
-      {
-        "kana": "かなて",
-        "rom": "",
-        "arti": "かなて",
-        "alasan": "Bukan pilihan yang tepat sesuai konteks kalimat/gambar."
-      }
-    ],
-    "opt_note": [
-      "(-) かいて",
-      "(-) かして",
-      "(-) かなて"
-    ],
-    "kunci_id": "かいて",
-    "salah": "Pilihan lain tidak cocok dengan konteks soal atau kunci jawaban resmi.",
-    "sec_no": 9
   },
   {
     "no": 10,
@@ -503,23 +524,26 @@
     "options": [
       {
         "text": "むりょ",
-        "img": ""
+        "img": "",
+        "is_correct": false
       },
       {
         "text": "むりょう",
-        "img": ""
+        "img": "",
+        "is_correct": true
       },
       {
         "text": "むりまう",
-        "img": ""
+        "img": "",
+        "is_correct": false
       }
     ],
-    "answer": 0,
+    "answer": 1,
     "score": "4/4",
     "trans": "。この 飲み物 は  無料 です",
     "trans_rom": "-",
     "mnn": "Mojigoi",
-    "analisis": "[MNN Bab 1-25 - ] Pembahasan untuk pertanyaan SESI 1 : MOJIGOI nomor 10. Pilihan yang tepat adalah むりょう.",
+    "analisis": "[MNN Bab 1-25 - ] Jawaban benar: B (むりょう). Kanji 無料 dibaca むりょう (memiliki vokal panjang う , bukan むりょ atau むうりょう ) yang berarti gratis / tidak berbayar ( Kopi di lobi menjadi gratis ).",
     "opt_detail": [
       {
         "kana": "むりょ",
@@ -545,12 +569,67 @@
       "(-) むりょう",
       "(-) むりまう"
     ],
-    "kunci_id": "むりょ",
+    "kunci_id": "むりょう",
+    "salah": "Pilihan lain tidak cocok dengan konteks soal atau kunci jawaban resmi.",
+    "sec_no": 9
+  },
+  {
+    "no": 11,
+    "section": "SESI 1 : MOJIGOI",
+    "title": "机の上に。。。。。。ものを置いてください",
+    "img": "",
+    "audio": "",
+    "options": [
+      {
+        "text": "重い",
+        "img": ""
+      },
+      {
+        "text": "遠い",
+        "img": ""
+      },
+      {
+        "text": "強い",
+        "img": ""
+      }
+    ],
+    "answer": 0,
+    "score": "0/4",
+    "trans": "机の上に。。。。。。ものを置いてください",
+    "trans_rom": "-",
+    "mnn": "Mojigoi",
+    "analisis": "[MNN Bab 1-25 - ] Jawaban benar: A (かいて). Kanji 書く（かく） dalam bentuk-te sebelum ください ( Tolong tulis nama di sini ) mengalami perubahan bunyi k → i , menjadi 書いて（かいて） . Bentuk かきて tidak gramatikal, dan かく adalah bentuk kamus.",
+    "opt_detail": [
+      {
+        "kana": "重い",
+        "rom": "",
+        "arti": "重い",
+        "alasan": "Jawaban tepat sesuai kunci dan konteks soal."
+      },
+      {
+        "kana": "遠い",
+        "rom": "",
+        "arti": "遠い",
+        "alasan": "Bukan pilihan yang tepat sesuai konteks kalimat/gambar."
+      },
+      {
+        "kana": "強い",
+        "rom": "",
+        "arti": "強い",
+        "alasan": "Bukan pilihan yang tepat sesuai konteks kalimat/gambar."
+      }
+    ],
+    "opt_note": [
+      "(-) 重い",
+      "(-) 遠い",
+      "(-) 強い"
+    ],
+    "kunci_id": "重い",
     "salah": "Pilihan lain tidak cocok dengan konteks soal atau kunci jawaban resmi.",
     "sec_no": 10
   },
   {
-    "no": 11,
+    "no": 12,
     "section": "SESI 1 : MOJIGOI",
     "title": "。つくえ の うえに  重い もの を おかない で ください",
     "img": "",
@@ -574,7 +653,7 @@
     "trans": "。つくえ の うえに  重い もの を おかない で ください",
     "trans_rom": "-",
     "mnn": "Mojigoi",
-    "analisis": "[MNN Bab 1-25 - ] Pembahasan untuk pertanyaan SESI 1 : MOJIGOI nomor 11. Pilihan yang tepat adalah おもい.",
+    "analisis": "[MNN Bab 1-25 - ] Jawaban benar: A (重い). Kalimat つくえのうえに重いものをおかないでください berarti Jangan meletakkan barang yang berat di atas meja . Kanji untuk berat adalah 重い（おもい） . Sedangkan 遠い（とおい） berarti jauh dan 強い（つよい） berarti kuat.",
     "opt_detail": [
       {
         "kana": "おもい",
@@ -605,7 +684,7 @@
     "sec_no": 11
   },
   {
-    "no": 12,
+    "no": 13,
     "section": "SESI 1 : MOJIGOI",
     "title": "。マスク を して かぜ を ひかな いように  注意  してください。",
     "img": "",
@@ -629,7 +708,7 @@
     "trans": "。マスク を して かぜ を ひかな いように  注意  してください。",
     "trans_rom": "-",
     "mnn": "Mojigoi",
-    "analisis": "[MNN Bab 1-25 - ] Pembahasan untuk pertanyaan SESI 1 : MOJIGOI nomor 12. Pilihan yang tepat adalah ちゅうい.",
+    "analisis": "[MNN Bab 1-25 - ] Jawaban benar: B (ちゅうい). Kanji 注意 dibaca ちゅうい (vokal panjang pada ちゅう ) yang berarti perhatian / berhati-hati ( Pakailah masker dan berhati-hatilah agar tidak masuk angin ). Pilihan きんし（禁止） berarti larangan.",
     "opt_detail": [
       {
         "kana": "ちゅうえ",
@@ -660,7 +739,7 @@
     "sec_no": 12
   },
   {
-    "no": 13,
+    "no": 14,
     "section": "SESI 1 : MOJIGOI",
     "title": "休みの日は、音楽を聞いたり本を________しています",
     "img": "",
@@ -668,23 +747,26 @@
     "options": [
       {
         "text": "読むし",
-        "img": ""
+        "img": "",
+        "is_correct": true
       },
       {
         "text": "読むや",
-        "img": ""
+        "img": "",
+        "is_correct": false
       },
       {
         "text": "読んだり",
-        "img": ""
+        "img": "",
+        "is_correct": false
       }
     ],
-    "answer": 2,
+    "answer": 0,
     "score": "0/4",
     "trans": "休みの日は、音楽を聞いたり本を________しています",
     "trans_rom": "-",
     "mnn": "Mojigoi",
-    "analisis": "[MNN Bab 1-25 - ] Pembahasan untuk pertanyaan SESI 1 : MOJIGOI nomor 13. Pilihan yang tepat adalah 読んだり.",
+    "analisis": "[MNN Bab 1-25 - ] Jawaban benar: A (ちゅうし). Kanji 中止 dibaca ちゅうし (dengan vokal panjang pada ちゅう , bukan ちゅし atau ちゅうしい ) dan berarti pembatalan ( Berencana membatalkan pesta besok ).",
     "opt_detail": [
       {
         "kana": "読むし",
@@ -710,64 +792,9 @@
       "(-) 読むや",
       "(-) 読んだり"
     ],
-    "kunci_id": "読んだり",
+    "kunci_id": "読むし",
     "salah": "Pilihan lain tidak cocok dengan konteks soal atau kunci jawaban resmi.",
     "sec_no": 13
-  },
-  {
-    "no": 14,
-    "section": "SESI 1 : MOJIGOI",
-    "title": "机の上に。。。。。。ものを置いてください",
-    "img": "",
-    "audio": "",
-    "options": [
-      {
-        "text": "重い",
-        "img": ""
-      },
-      {
-        "text": "遠い",
-        "img": ""
-      },
-      {
-        "text": "強い",
-        "img": ""
-      }
-    ],
-    "answer": 0,
-    "score": "0/4",
-    "trans": "机の上に。。。。。。ものを置いてください",
-    "trans_rom": "-",
-    "mnn": "Mojigoi",
-    "analisis": "[MNN Bab 1-25 - ] Pembahasan untuk pertanyaan SESI 1 : MOJIGOI nomor 14. Pilihan yang tepat adalah 重い.",
-    "opt_detail": [
-      {
-        "kana": "重い",
-        "rom": "",
-        "arti": "重い",
-        "alasan": "Jawaban tepat sesuai kunci dan konteks soal."
-      },
-      {
-        "kana": "遠い",
-        "rom": "",
-        "arti": "遠い",
-        "alasan": "Bukan pilihan yang tepat sesuai konteks kalimat/gambar."
-      },
-      {
-        "kana": "強い",
-        "rom": "",
-        "arti": "強い",
-        "alasan": "Bukan pilihan yang tepat sesuai konteks kalimat/gambar."
-      }
-    ],
-    "opt_note": [
-      "(-) 重い",
-      "(-) 遠い",
-      "(-) 強い"
-    ],
-    "kunci_id": "重い",
-    "salah": "Pilihan lain tidak cocok dengan konteks soal atau kunci jawaban resmi.",
-    "sec_no": 14
   },
   {
     "no": 15,
@@ -778,23 +805,26 @@
     "options": [
       {
         "text": "ふきます",
-        "img": ""
+        "img": "",
+        "is_correct": false
       },
       {
         "text": "ひきます",
-        "img": ""
+        "img": "",
+        "is_correct": true
       },
       {
         "text": "かぶります",
-        "img": ""
+        "img": "",
+        "is_correct": false
       }
     ],
-    "answer": 0,
+    "answer": 1,
     "score": "0/4",
     "trans": "今日、台風ですから、風が_________",
     "trans_rom": "-",
     "mnn": "Mojigoi",
-    "analisis": "[MNN Bab 1-25 - ] Pembahasan untuk pertanyaan SESI 1 : MOJIGOI nomor 15. Pilihan yang tepat adalah ふきます.",
+    "analisis": "[MNN Bab 1-25 - ] Jawaban benar: B (いきます). Kalimat menyatakan tujuan bepergian berbelanja ( 買い物に行きます / かいものにいきます = pergi berbelanja). (Catatan penulisan: dalam kalimat baku bersama teman, partikelnya memakai と : 友だちと買い物に行きます ). さんかします berarti berpartisipasi (acara/rapat) dan かえります berarti pulang.",
     "opt_detail": [
       {
         "kana": "ふきます",
@@ -820,42 +850,12 @@
       "(-) ひきます",
       "(-) かぶります"
     ],
-    "kunci_id": "ふきます",
+    "kunci_id": "ひきます",
     "salah": "Pilihan lain tidak cocok dengan konteks soal atau kunci jawaban resmi.",
-    "sec_no": 15
+    "sec_no": 14
   },
   {
     "no": 16,
-    "sec_no": 16,
-    "section": "SESI 1 : MOJIGOI",
-    "image": "assets/q16_sesi1.png",
-    "audio": "",
-    "title": "",
-    "question": "Pilih jawaban yang sesuai dengan gambar.",
-    "trans": "Pilih jawaban yang sesuai dengan gambar.",
-    "trans_rom": "-",
-    "analisis": "[MNN Bab 1-25 - Umum] Soal gambar tambahan dari Sesi 1 (1 poin).",
-    "options": [
-      {
-        "text": "Opsi 1",
-        "is_correct": true
-      },
-      {
-        "text": "Opsi 2",
-        "is_correct": false
-      },
-      {
-        "text": "Opsi 3",
-        "is_correct": false
-      }
-    ],
-    "answer": 0,
-    "opt_detail": [],
-    "kunci_id": "Opsi 1",
-    "img": ""
-  },
-  {
-    "no": 17,
     "section": "SESI 2 : HYOUGEN",
     "title": "A : ペン は どこ に 。。。。。\nB: はこの なか です",
     "img": "",
@@ -863,23 +863,26 @@
     "options": [
       {
         "text": "あいます",
-        "img": ""
+        "img": "",
+        "is_correct": true
       },
       {
         "text": "あそびます",
-        "img": ""
+        "img": "",
+        "is_correct": false
       },
       {
         "text": "ありますか",
-        "img": ""
+        "img": "",
+        "is_correct": false
       }
     ],
-    "answer": 2,
+    "answer": 0,
     "score": "0/4",
     "trans": "A : ペン は どこ に 。。。。。\nB: はこの なか です",
     "trans_rom": "-",
     "mnn": "Hyougen",
-    "analisis": "[MNN Bab 1-25 - ] Pembahasan untuk pertanyaan SESI 2 : HYOUGEN nomor 1. Pilihan yang tepat adalah ありますか.",
+    "analisis": "[MNN Bab 1-25 - ] Jawaban benar: A (ありますか). Pada gambar, A bertanya: 「 アニさん、ペンはどこに ( )……？ 」 dan B menjawab 「 はこの なかです 」 ( Di dalam kotak ). Karena ペン (pulpen) adalah benda mati, kata kerja keberadaan yang digunakan adalah ありますか , bukan いますか (untuk makhluk hidup).",
     "opt_detail": [
       {
         "kana": "あいます",
@@ -905,12 +908,12 @@
       "(-) あそびます",
       "(-) ありますか"
     ],
-    "kunci_id": "ありますか",
+    "kunci_id": "あいます",
     "salah": "Pilihan lain tidak cocok dengan konteks soal atau kunci jawaban resmi.",
-    "sec_no": 1
+    "sec_no": 2
   },
   {
-    "no": 18,
+    "no": 17,
     "section": "SESI 2 : HYOUGEN",
     "title": "A : 今日の試験はどうですか?.. \nB : ::よく。。。。。。ぜんぜんだめでした\nC ：そうですか",
     "img": "",
@@ -918,23 +921,26 @@
     "options": [
       {
         "text": ".勉強したのに",
-        "img": ""
+        "img": "",
+        "is_correct": false
       },
       {
         "text": ".勉強したら",
-        "img": ""
+        "img": "",
+        "is_correct": true
       },
       {
         "text": "勉強したから",
-        "img": ""
+        "img": "",
+        "is_correct": false
       }
     ],
-    "answer": 0,
+    "answer": 1,
     "score": "0/4",
     "trans": "A : 今日の試験はどうですか?.. \nB : ::よく。。。。。。ぜんぜんだめでした\nC ：そうですか",
     "trans_rom": "-",
     "mnn": "Hyougen",
-    "analisis": "[MNN Bab 1-25 - ] Pembahasan untuk pertanyaan SESI 2 : HYOUGEN nomor 2. Pilihan yang tepat adalah .勉強したのに.",
+    "analisis": "[MNN Bab 1-25 - ] Jawaban benar: B (にぎやかな). Dalam kalimat 「 ここはあさくさです、東京に ( ) 町です 」 ( Di sini Asakusa, kota yang ramai di Tokyo ), kata にぎやか ( ramai ) adalah kata sifat-na . Saat kata sifat-na menerangkan kata benda di belakangnya ( 町 / まち ), wajib disisipkan partikel な , menjadi にぎやかな町 .",
     "opt_detail": [
       {
         "kana": ".勉強したのに",
@@ -960,287 +966,12 @@
       "(-) .勉強したら",
       "(-) 勉強したから"
     ],
-    "kunci_id": ".勉強したのに",
-    "salah": "Pilihan lain tidak cocok dengan konteks soal atau kunci jawaban resmi.",
-    "sec_no": 2
-  },
-  {
-    "no": 19,
-    "section": "SESI 2 : HYOUGEN",
-    "title": "A : 明日何時にしますか\nB : 7時はどうですか\nA : ちょっと早いです。8時でもいいですか\nB : ＿＿＿＿",
-    "img": "",
-    "audio": "",
-    "options": [
-      {
-        "text": "じゃあ、またあし",
-        "img": ""
-      },
-      {
-        "text": "さよなら",
-        "img": ""
-      },
-      {
-        "text": "いってきます",
-        "img": ""
-      }
-    ],
-    "answer": 0,
-    "score": "0/4",
-    "trans": "A : 明日何時にしますか\nB : 7時はどうですか\nA : ちょっと早いです。8時でもいいですか\nB : ＿＿＿＿",
-    "trans_rom": "-",
-    "mnn": "Hyougen",
-    "analisis": "[MNN Bab 1-25 - ] Pembahasan untuk pertanyaan SESI 2 : HYOUGEN nomor 3. Pilihan yang tepat adalah じゃあ、またあし.",
-    "opt_detail": [
-      {
-        "kana": "じゃあ、またあし",
-        "rom": "",
-        "arti": "じゃあ、またあし",
-        "alasan": "Jawaban tepat sesuai kunci dan konteks soal."
-      },
-      {
-        "kana": "さよなら",
-        "rom": "",
-        "arti": "さよなら",
-        "alasan": "Bukan pilihan yang tepat sesuai konteks kalimat/gambar."
-      },
-      {
-        "kana": "いってきます",
-        "rom": "",
-        "arti": "いってきます",
-        "alasan": "Bukan pilihan yang tepat sesuai konteks kalimat/gambar."
-      }
-    ],
-    "opt_note": [
-      "(-) じゃあ、またあし",
-      "(-) さよなら",
-      "(-) いってきます"
-    ],
-    "kunci_id": "じゃあ、またあし",
+    "kunci_id": ".勉強したら",
     "salah": "Pilihan lain tidak cocok dengan konteks soal atau kunci jawaban resmi.",
     "sec_no": 3
   },
   {
-    "no": 20,
-    "section": "SESI 2 : HYOUGEN",
-    "title": "",
-    "img": "assets/2_img_11.jpg",
-    "audio": "",
-    "options": [
-      {
-        "text": "にぎやかで",
-        "img": ""
-      },
-      {
-        "text": "にぎやかな",
-        "img": ""
-      },
-      {
-        "text": "まち です。",
-        "img": ""
-      }
-    ],
-    "answer": 1,
-    "score": "4/4",
-    "trans": "Perhatikan konteks kalimat/gambar pada soal.",
-    "trans_rom": "-",
-    "mnn": "Hyougen",
-    "analisis": "[MNN Bab 1-25 - ] Pembahasan untuk pertanyaan SESI 2 : HYOUGEN nomor 4. Pilihan yang tepat adalah にぎやかな.",
-    "opt_detail": [
-      {
-        "kana": "にぎやかで",
-        "rom": "",
-        "arti": "にぎやかで",
-        "alasan": "Bukan pilihan yang tepat sesuai konteks kalimat/gambar."
-      },
-      {
-        "kana": "にぎやかな",
-        "rom": "",
-        "arti": "にぎやかな",
-        "alasan": "Jawaban tepat sesuai kunci dan konteks soal."
-      },
-      {
-        "kana": "まち です。",
-        "rom": "",
-        "arti": "まち です。",
-        "alasan": "Bukan pilihan yang tepat sesuai konteks kalimat/gambar."
-      }
-    ],
-    "opt_note": [
-      "(-) にぎやかで",
-      "(-) にぎやかな",
-      "(-) まち です。"
-    ],
-    "kunci_id": "にぎやかな",
-    "salah": "Pilihan lain tidak cocok dengan konteks soal atau kunci jawaban resmi.",
-    "sec_no": 4
-  },
-  {
-    "no": 21,
-    "section": "SESI 2 : HYOUGEN",
-    "title": "かた  がいた  とき",
-    "img": "",
-    "audio": "",
-    "options": [
-      {
-        "text": "まわすこと",
-        "img": ""
-      },
-      {
-        "text": "まわすと",
-        "img": ""
-      },
-      {
-        "text": "まわで",
-        "img": ""
-      }
-    ],
-    "answer": 1,
-    "score": "4/4",
-    "trans": "かた  がいた  とき",
-    "trans_rom": "-",
-    "mnn": "Hyougen",
-    "analisis": "[MNN Bab 1-25 - ] Pembahasan untuk pertanyaan SESI 2 : HYOUGEN nomor 5. Pilihan yang tepat adalah まわすと.",
-    "opt_detail": [
-      {
-        "kana": "まわすこと",
-        "rom": "",
-        "arti": "まわすこと",
-        "alasan": "Bukan pilihan yang tepat sesuai konteks kalimat/gambar."
-      },
-      {
-        "kana": "まわすと",
-        "rom": "",
-        "arti": "まわすと",
-        "alasan": "Jawaban tepat sesuai kunci dan konteks soal."
-      },
-      {
-        "kana": "まわで",
-        "rom": "",
-        "arti": "まわで",
-        "alasan": "Bukan pilihan yang tepat sesuai konteks kalimat/gambar."
-      }
-    ],
-    "opt_note": [
-      "(-) まわすこと",
-      "(-) まわすと",
-      "(-) まわで"
-    ],
-    "kunci_id": "まわすと",
-    "salah": "Pilihan lain tidak cocok dengan konteks soal atau kunci jawaban resmi.",
-    "sec_no": 5
-  },
-  {
-    "no": 22,
-    "section": "SESI 2 : HYOUGEN",
-    "title": "A : 富士山 の 絵 きれいですね\nB : そうですね、私はとくに富士山の絵。。。。\nA : そうですね",
-    "img": "",
-    "audio": "",
-    "options": [
-      {
-        "text": "すばらしいと思います",
-        "img": ""
-      },
-      {
-        "text": "すばらしそうです",
-        "img": ""
-      },
-      {
-        "text": "すばらしくなります",
-        "img": ""
-      }
-    ],
-    "answer": 0,
-    "score": "4/4",
-    "trans": "A : 富士山 の 絵 きれいですね\nB : そうですね、私はとくに富士山の絵。。。。\nA : そうですね",
-    "trans_rom": "-",
-    "mnn": "Hyougen",
-    "analisis": "[MNN Bab 1-25 - ] Pembahasan untuk pertanyaan SESI 2 : HYOUGEN nomor 6. Pilihan yang tepat adalah すばらしいと思います.",
-    "opt_detail": [
-      {
-        "kana": "すばらしいと思います",
-        "rom": "",
-        "arti": "すばらしいと思います",
-        "alasan": "Jawaban tepat sesuai kunci dan konteks soal."
-      },
-      {
-        "kana": "すばらしそうです",
-        "rom": "",
-        "arti": "すばらしそうです",
-        "alasan": "Bukan pilihan yang tepat sesuai konteks kalimat/gambar."
-      },
-      {
-        "kana": "すばらしくなります",
-        "rom": "",
-        "arti": "すばらしくなります",
-        "alasan": "Bukan pilihan yang tepat sesuai konteks kalimat/gambar."
-      }
-    ],
-    "opt_note": [
-      "(-) すばらしいと思います",
-      "(-) すばらしそうです",
-      "(-) すばらしくなります"
-    ],
-    "kunci_id": "すばらしいと思います",
-    "salah": "Pilihan lain tidak cocok dengan konteks soal atau kunci jawaban resmi.",
-    "sec_no": 6
-  },
-  {
-    "no": 23,
-    "section": "SESI 2 : HYOUGEN",
-    "title": "社長 に 。。。。。",
-    "img": "",
-    "audio": "",
-    "options": [
-      {
-        "text": "ほめられました",
-        "img": ""
-      },
-      {
-        "text": "ほめれます",
-        "img": ""
-      },
-      {
-        "text": "はなせます",
-        "img": ""
-      }
-    ],
-    "answer": 0,
-    "score": "4/4",
-    "trans": "社長 に 。。。。。",
-    "trans_rom": "-",
-    "mnn": "Hyougen",
-    "analisis": "[MNN Bab 1-25 - ] Pembahasan untuk pertanyaan SESI 2 : HYOUGEN nomor 7. Pilihan yang tepat adalah ほめられました.",
-    "opt_detail": [
-      {
-        "kana": "ほめられました",
-        "rom": "",
-        "arti": "ほめられました",
-        "alasan": "Jawaban tepat sesuai kunci dan konteks soal."
-      },
-      {
-        "kana": "ほめれます",
-        "rom": "",
-        "arti": "ほめれます",
-        "alasan": "Bukan pilihan yang tepat sesuai konteks kalimat/gambar."
-      },
-      {
-        "kana": "はなせます",
-        "rom": "",
-        "arti": "はなせます",
-        "alasan": "Bukan pilihan yang tepat sesuai konteks kalimat/gambar."
-      }
-    ],
-    "opt_note": [
-      "(-) ほめられました",
-      "(-) ほめれます",
-      "(-) はなせます"
-    ],
-    "kunci_id": "ほめられました",
-    "salah": "Pilihan lain tidak cocok dengan konteks soal atau kunci jawaban resmi.",
-    "sec_no": 7
-  },
-  {
-    "no": 24,
+    "no": 18,
     "section": "SESI 2 : HYOUGEN",
     "title": "A : タイ語。。。。人はさがしているんですが. おしえていただけませんか.\nB : タイ語ですね。さがしてみます\nA : ありがとうございます.  よろしくお願いします。",
     "img": "",
@@ -1248,23 +979,26 @@
     "options": [
       {
         "text": "話せる 。はなせる",
-        "img": ""
+        "img": "",
+        "is_correct": false
       },
       {
         "text": "話す",
-        "img": ""
+        "img": "",
+        "is_correct": true
       },
       {
         "text": "話して",
-        "img": ""
+        "img": "",
+        "is_correct": false
       }
     ],
-    "answer": 0,
+    "answer": 1,
     "score": "0/4",
     "trans": "A : タイ語。。。。人はさがしているんですが. おしえていただけませんか.\nB : タイ語ですね。さがしてみます\nA : ありがとうございます.  よろしくお願いします。",
     "trans_rom": "-",
     "mnn": "Hyougen",
-    "analisis": "[MNN Bab 1-25 - ] Pembahasan untuk pertanyaan SESI 2 : HYOUGEN nomor 8. Pilihan yang tepat adalah 話せる 。はなせる.",
+    "analisis": "[MNN Bab 1-25 - ] Jawaban benar: B (まわすと). Pada gambar, A mengeluh bahunya sakit ( かたがいたいよ ) dan B memberi saran sambil mengilustrasikan gerakan memutar bahu: 「 かたがいたいとき、(まわすと) いいですよ 」 ( Saat bahu sakit, kalau diputar akan terasa lebih baik ). Pola 「Kata Kerja kamus + と + いいですよ」 menyatakan saran atau solusi praktis. はなすと berarti kalau berbicara/melepas .",
     "opt_detail": [
       {
         "kana": "話せる 。はなせる",
@@ -1290,12 +1024,12 @@
       "(-) 話す",
       "(-) 話して"
     ],
-    "kunci_id": "話せる 。はなせる",
+    "kunci_id": "話す",
     "salah": "Pilihan lain tidak cocok dengan konteks soal atau kunci jawaban resmi.",
-    "sec_no": 8
+    "sec_no": 4
   },
   {
-    "no": 25,
+    "no": 19,
     "section": "SESI 2 : HYOUGEN",
     "title": "A : おべんと買って、温かくしてますか\nB : いいえ、。。。。",
     "img": "",
@@ -1319,7 +1053,7 @@
     "trans": "A : おべんと買って、温かくしてますか\nB : いいえ、。。。。",
     "trans_rom": "-",
     "mnn": "Hyougen",
-    "analisis": "[MNN Bab 1-25 - ] Pembahasan untuk pertanyaan SESI 2 : HYOUGEN nomor 9. Pilihan yang tepat adalah けっこうです.",
+    "analisis": "[MNN Bab 1-25 - ] Jawaban benar: A (すばらしいと思います). Pada gambar lukisan Gunung Fuji, A memuji: 「 富士山の絵きれいですね 」 ( Lukisan Gunung Fujinya indah ya ). B menyetujui dan memberi pendapat: 「 そうですね、とくに富士山の絵がすばらしいと思います 」 ( Betul, terutama lukisan Gunung Fujinya menurut saya sangat menakjubkan ). Pola 〜と思います menyatakan pendapat pribadi, sedangkan 〜そうです dipakai untuk kabar dari orang lain atau perkiraan visual.",
     "opt_detail": [
       {
         "kana": "けっこうです",
@@ -1347,10 +1081,68 @@
     ],
     "kunci_id": "けっこうです",
     "salah": "Pilihan lain tidak cocok dengan konteks soal atau kunci jawaban resmi.",
-    "sec_no": 9
+    "sec_no": 5
   },
   {
-    "no": 26,
+    "no": 20,
+    "section": "SESI 2 : HYOUGEN",
+    "title": "A : 富士山 の 絵 きれいですね\nB : そうですね、私はとくに富士山の絵。。。。\nA : そうですね",
+    "img": "",
+    "audio": "",
+    "options": [
+      {
+        "text": "すばらしいと思います",
+        "img": "",
+        "is_correct": false
+      },
+      {
+        "text": "すばらしそうです",
+        "img": "",
+        "is_correct": true
+      },
+      {
+        "text": "すばらしくなります",
+        "img": "",
+        "is_correct": false
+      }
+    ],
+    "answer": 1,
+    "score": "4/4",
+    "trans": "A : 富士山 の 絵 きれいですね\nB : そうですね、私はとくに富士山の絵。。。。\nA : そうですね",
+    "trans_rom": "-",
+    "mnn": "Hyougen",
+    "analisis": "[MNN Bab 1-25 - ] Jawaban benar: B (褒められた). Pada gambar pertandingan sepak bola, B menjelaskan mengapa ia tampak gembira: 「 昨日の試合に勝ちました、社長さんに (褒められた) 」 ( Kemarin menang pertandingan, saya dipuji oleh direktur ). Karena subjek pembicara menerima pujian pada waktu kemarin (lampau) , dipakai bentuk pasif lampau : 褒められた（ほめられた） atau 褒められました . 褒めました berarti memuji (aktif).",
+    "opt_detail": [
+      {
+        "kana": "すばらしいと思います",
+        "rom": "",
+        "arti": "すばらしいと思います",
+        "alasan": "Jawaban tepat sesuai kunci dan konteks soal."
+      },
+      {
+        "kana": "すばらしそうです",
+        "rom": "",
+        "arti": "すばらしそうです",
+        "alasan": "Bukan pilihan yang tepat sesuai konteks kalimat/gambar."
+      },
+      {
+        "kana": "すばらしくなります",
+        "rom": "",
+        "arti": "すばらしくなります",
+        "alasan": "Bukan pilihan yang tepat sesuai konteks kalimat/gambar."
+      }
+    ],
+    "opt_note": [
+      "(-) すばらしいと思います",
+      "(-) すばらしそうです",
+      "(-) すばらしくなります"
+    ],
+    "kunci_id": "すばらしそうです",
+    "salah": "Pilihan lain tidak cocok dengan konteks soal atau kunci jawaban resmi.",
+    "sec_no": 6
+  },
+  {
+    "no": 21,
     "section": "SESI 2 : HYOUGEN",
     "title": "A : すみません、ちょっとてつだってもらいませんか。\nB :__________________。",
     "img": "",
@@ -1358,23 +1150,26 @@
     "options": [
       {
         "text": "ええ、おねがいします",
-        "img": ""
+        "img": "",
+        "is_correct": true
       },
       {
         "text": "ええ、どうもありがとう",
-        "img": ""
+        "img": "",
+        "is_correct": false
       },
       {
         "text": "ええ、いいですよ",
-        "img": ""
+        "img": "",
+        "is_correct": false
       }
     ],
-    "answer": 2,
+    "answer": 0,
     "score": "4/4",
     "trans": "A : すみません、ちょっとてつだってもらいませんか。\nB :__________________。",
     "trans_rom": "-",
     "mnn": "Hyougen",
-    "analisis": "[MNN Bab 1-25 - ] Pembahasan untuk pertanyaan SESI 2 : HYOUGEN nomor 10. Pilihan yang tepat adalah ええ、いいですよ.",
+    "analisis": "[MNN Bab 1-25 - ] Jawaban benar: A (話せる). Pada gambar, A bertanya: 「 あのう、ここにタイ語が ( ) 人がいますか 」 ( Permisi, apakah di sini ada orang yang bisa berbahasa Thailand? ). Untuk menyatakan kemampuan ( bisa berbicara ), kata kerja 話す（はなす） diubah ke bentuk potensial menjadi 話せる（はなせる） sebelum kata benda 人（ひと） .",
     "opt_detail": [
       {
         "kana": "ええ、おねがいします",
@@ -1400,12 +1195,174 @@
       "(-) ええ、どうもありがとう",
       "(-) ええ、いいですよ"
     ],
-    "kunci_id": "ええ、いいですよ",
+    "kunci_id": "ええ、おねがいします",
     "salah": "Pilihan lain tidak cocok dengan konteks soal atau kunci jawaban resmi.",
-    "sec_no": 10
+    "sec_no": 7
   },
   {
-    "no": 27,
+    "no": 22,
+    "section": "SESI 2 : HYOUGEN",
+    "title": "社長 に 。。。。。",
+    "img": "",
+    "audio": "",
+    "options": [
+      {
+        "text": "ほめられました",
+        "img": "",
+        "is_correct": false
+      },
+      {
+        "text": "ほめれます",
+        "img": "",
+        "is_correct": true
+      },
+      {
+        "text": "はなせます",
+        "img": "",
+        "is_correct": false
+      }
+    ],
+    "answer": 1,
+    "score": "4/4",
+    "trans": "社長 に 。。。。。",
+    "trans_rom": "-",
+    "mnn": "Hyougen",
+    "analisis": "[MNN Bab 1-25 - ] Jawaban benar: B (はじめまして). Pada gambar, Ayaka dan Yamaguchi saling memperkenalkan diri: 「 ____、あやかです。よろしくね。 」 ( Perkenalkan, saya Ayaka. Salam kenal ya ). Salam pembuka saat pertama kali berkenalan adalah はじめまして . もしもし dipakai saat menelepon dan いらっしゃいませ dipakai menyambut pelanggan di toko.",
+    "opt_detail": [
+      {
+        "kana": "ほめられました",
+        "rom": "",
+        "arti": "ほめられました",
+        "alasan": "Jawaban tepat sesuai kunci dan konteks soal."
+      },
+      {
+        "kana": "ほめれます",
+        "rom": "",
+        "arti": "ほめれます",
+        "alasan": "Bukan pilihan yang tepat sesuai konteks kalimat/gambar."
+      },
+      {
+        "kana": "はなせます",
+        "rom": "",
+        "arti": "はなせます",
+        "alasan": "Bukan pilihan yang tepat sesuai konteks kalimat/gambar."
+      }
+    ],
+    "opt_note": [
+      "(-) ほめられました",
+      "(-) ほめれます",
+      "(-) はなせます"
+    ],
+    "kunci_id": "ほめれます",
+    "salah": "Pilihan lain tidak cocok dengan konteks soal atau kunci jawaban resmi.",
+    "sec_no": 8
+  },
+  {
+    "no": 23,
+    "section": "SESI 2 : HYOUGEN",
+    "title": "A: 昨日 から ねつ が あります。。。。。。。今日 は  1 にち 休み たいんですか。\n\nB：わかりました。お大事に(おだいじに)",
+    "img": "",
+    "audio": "",
+    "options": [
+      {
+        "text": "それから",
+        "img": "",
+        "is_correct": true
+      },
+      {
+        "text": "それで",
+        "img": "",
+        "is_correct": false
+      },
+      {
+        "text": "それても",
+        "img": "",
+        "is_correct": false
+      }
+    ],
+    "answer": 0,
+    "score": "4/4",
+    "trans": "A: 昨日 から ねつ が あります。。。。。。。今日 は  1 にち 休み たいんですか。\n\nB：わかりました。お大事に(おだいじに)",
+    "trans_rom": "-",
+    "mnn": "Hyougen",
+    "analisis": "[MNN Bab 1-25 - ] Jawaban benar: A (けっこうです). Di kasir toko/minimarket, petugas menawarkan layanan (menghangatkan bento): 「 おべんと買って、温かくしますか 」 ( Apakah bentonya mau dihangatkan? ). Setelah menjawab いいえ , cara sopan dan alami untuk menolak tawaran di Jepang adalah けっこうです ( Tidak usah / cukup, terima kasih ), bukan だめです yang terkesan kasar.",
+    "opt_detail": [
+      {
+        "kana": "それから",
+        "rom": "",
+        "arti": "それから",
+        "alasan": "Bukan pilihan yang tepat sesuai konteks kalimat/gambar."
+      },
+      {
+        "kana": "それで",
+        "rom": "",
+        "arti": "それで",
+        "alasan": "Jawaban tepat sesuai kunci dan konteks soal."
+      },
+      {
+        "kana": "それても",
+        "rom": "",
+        "arti": "それても",
+        "alasan": "Bukan pilihan yang tepat sesuai konteks kalimat/gambar."
+      }
+    ],
+    "opt_note": [
+      "(-) それから",
+      "(-) それで",
+      "(-) それても"
+    ],
+    "kunci_id": "それから",
+    "salah": "Pilihan lain tidak cocok dengan konteks soal atau kunci jawaban resmi.",
+    "sec_no": 9
+  },
+  {
+    "no": 24,
+    "section": "SESI 3 : CHOUKAI",
+    "title": "TENTANG HOBII TANAKA APA? \n\nあなたの趣味は何ですか..",
+    "img": "",
+    "audio": "",
+    "options": [
+      {
+        "text": "趣味は料理です",
+        "img": "assets/3_img_33.jpg",
+        "is_correct": true
+      },
+      {
+        "text": "音楽聞くことです",
+        "img": "assets/3_img_32.jpg",
+        "is_correct": false
+      }
+    ],
+    "answer": 0,
+    "score": "0/4",
+    "trans": "TENTANG HOBII TANAKA APA? \n\nあなたの趣味は何ですか..",
+    "trans_rom": "-",
+    "mnn": "Choukai",
+    "analisis": "[MNN Bab 1-25 - ] Jawaban benar: A (いいですよ). Pada percakapan menentukan jam janji temu besok, A meminta perubahan waktu: 「 ちょっと早いです。8時でもいいですか。 」 ( Agak terlalu pagi. Bagaimana kalau jam 8 saja, boleh? ). Balasan persetujuan atas pertanyaan izin 〜でもいいですか adalah いいですよ ( Boleh / baiklah ). まだです berarti belum .",
+    "opt_detail": [
+      {
+        "kana": "趣味は料理です",
+        "rom": "",
+        "arti": "趣味は料理です",
+        "alasan": "Bukan pilihan yang tepat sesuai konteks kalimat/gambar."
+      },
+      {
+        "kana": "音楽聞くことです",
+        "rom": "",
+        "arti": "音楽聞くことです",
+        "alasan": "Jawaban tepat sesuai kunci dan konteks soal."
+      }
+    ],
+    "opt_note": [
+      "趣味は料理です",
+      "音楽聞くことです"
+    ],
+    "kunci_id": "趣味は料理です",
+    "salah": "Pilihan lain tidak cocok dengan konteks soal atau kunci jawaban resmi.",
+    "sec_no": 1
+  },
+  {
+    "no": 25,
     "section": "SESI 2 : HYOUGEN",
     "title": "",
     "img": "assets/2_img_10.jpg",
@@ -1429,7 +1386,7 @@
     "trans": "Perhatikan konteks kalimat/gambar pada soal.",
     "trans_rom": "-",
     "mnn": "Hyougen",
-    "analisis": "[MNN Bab 1-25 - ] Pembahasan untuk pertanyaan SESI 2 : HYOUGEN nomor 11. Pilihan yang tepat adalah きれいで.",
+    "analisis": "[MNN Bab 1-25 - ] Jawaban benar: C (きれいで). Pada gambar, pembicara menggambarkan sifat istri Yamada: 「 とても [ ] しんせつな人です 」 ( Orang yang sangat cantik dan ramah ). Kata きれい adalah kata sifat-na , sehingga ketika digabung dengan kata sifat lain di belakangnya harus memakai bentuk sambung で , menjadi きれいで親切な人です . Bentuk きれくて tidak ada.",
     "opt_detail": [
       {
         "kana": "きれいな",
@@ -1457,10 +1414,10 @@
     ],
     "kunci_id": "きれいで",
     "salah": "Pilihan lain tidak cocok dengan konteks soal atau kunci jawaban resmi.",
-    "sec_no": 11
+    "sec_no": 10
   },
   {
-    "no": 28,
+    "no": 26,
     "section": "SESI 2 : HYOUGEN",
     "title": "",
     "img": "assets/2_img_9.jpg",
@@ -1484,7 +1441,7 @@
     "trans": "Perhatikan konteks kalimat/gambar pada soal.",
     "trans_rom": "-",
     "mnn": "Hyougen",
-    "analisis": "[MNN Bab 1-25 - ] Pembahasan untuk pertanyaan SESI 2 : HYOUGEN nomor 12. Pilihan yang tepat adalah べんきょうしたのに.",
+    "analisis": "[MNN Bab 1-25 - ] Jawaban benar: B (べんきょうしたのに). Ketika ditanya bagaimana ujian hari ini, B menjawab: 「 よく [ ], ぜんぜんだめでした 」 ( ... dengan giat, hasilnya sama sekali tidak bagus ). Untuk menyatakan keadaan yang berlawanan atau di luar dugaan ( padahal sudah belajar giat ), digunakan partikel のに → よく勉強したのに（べんきょうしたのに） . 〜から menyatakan sebab-akibat biasa dan 〜たら menyatakan pengandaian.",
     "opt_detail": [
       {
         "kana": "べんきょうしたから",
@@ -1512,10 +1469,10 @@
     ],
     "kunci_id": "べんきょうしたのに",
     "salah": "Pilihan lain tidak cocok dengan konteks soal atau kunci jawaban resmi.",
-    "sec_no": 12
+    "sec_no": 11
   },
   {
-    "no": 29,
+    "no": 27,
     "section": "SESI 2 : HYOUGEN",
     "title": "",
     "img": "assets/2_img_8.jpg",
@@ -1539,7 +1496,7 @@
     "trans": "Perhatikan konteks kalimat/gambar pada soal.",
     "trans_rom": "-",
     "mnn": "Hyougen",
-    "analisis": "[MNN Bab 1-25 - ] Pembahasan untuk pertanyaan SESI 2 : HYOUGEN nomor 13. Pilihan yang tepat adalah くれました.",
+    "analisis": "[MNN Bab 1-25 - ] Jawaban benar: B (くれました). Kalimat akhir pada gambar berbunyi: 「 これは日本に行くまえに、父がかって [ ]。 」 ( Ini sebelum saya pergi ke Jepang, ayah saya membelikannya untuk saya ). Ketika orang lain (termasuk anggota keluarga seperti 父 / ちち ) melakukan sesuatu untuk pembicara, kata bantu yang dipakai adalah くれました ( 買ってくれました = membelikan untuk saya). あげました berarti saya memberi , dan もらいました memerlukan pelaku berpartikel に ( 父に買ってもらいました ).",
     "opt_detail": [
       {
         "kana": "あげました",
@@ -1567,65 +1524,10 @@
     ],
     "kunci_id": "くれました",
     "salah": "Pilihan lain tidak cocok dengan konteks soal atau kunci jawaban resmi.",
-    "sec_no": 13
+    "sec_no": 12
   },
   {
-    "no": 30,
-    "section": "SESI 2 : HYOUGEN",
-    "title": "A : ..... あやかです。よろしくね\nB :　やまぐちです。よろしく",
-    "img": "",
-    "audio": "",
-    "options": [
-      {
-        "text": "もしもし",
-        "img": ""
-      },
-      {
-        "text": "はじめまして",
-        "img": ""
-      },
-      {
-        "text": "いらしゃいませ",
-        "img": ""
-      }
-    ],
-    "answer": 1,
-    "score": "4/4",
-    "trans": "A : ..... あやかです。よろしくね\nB :　やまぐちです。よろしく",
-    "trans_rom": "-",
-    "mnn": "Hyougen",
-    "analisis": "[MNN Bab 1-25 - ] Pembahasan untuk pertanyaan SESI 2 : HYOUGEN nomor 14. Pilihan yang tepat adalah はじめまして.",
-    "opt_detail": [
-      {
-        "kana": "もしもし",
-        "rom": "",
-        "arti": "もしもし",
-        "alasan": "Bukan pilihan yang tepat sesuai konteks kalimat/gambar."
-      },
-      {
-        "kana": "はじめまして",
-        "rom": "",
-        "arti": "はじめまして",
-        "alasan": "Jawaban tepat sesuai kunci dan konteks soal."
-      },
-      {
-        "kana": "いらしゃいませ",
-        "rom": "",
-        "arti": "いらしゃいませ",
-        "alasan": "Bukan pilihan yang tepat sesuai konteks kalimat/gambar."
-      }
-    ],
-    "opt_note": [
-      "(-) もしもし",
-      "(-) はじめまして",
-      "(-) いらしゃいませ"
-    ],
-    "kunci_id": "はじめまして",
-    "salah": "Pilihan lain tidak cocok dengan konteks soal atau kunci jawaban resmi.",
-    "sec_no": 14
-  },
-  {
-    "no": 31,
+    "no": 28,
     "section": "SESI 2 : HYOUGEN",
     "title": "A : 明日何時にしますか\nB : 7時はどうですか\nA : ちょっと早いです。8時でもいいですか\nB : ＿＿＿＿",
     "img": "",
@@ -1633,23 +1535,26 @@
     "options": [
       {
         "text": "いいですよ",
-        "img": ""
+        "img": "",
+        "is_correct": false
       },
       {
         "text": "よかったですね",
-        "img": ""
+        "img": "",
+        "is_correct": false
       },
       {
         "text": "まだです",
-        "img": ""
+        "img": "",
+        "is_correct": true
       }
     ],
-    "answer": 0,
+    "answer": 2,
     "score": "0/4",
     "trans": "A : 明日何時にしますか\nB : 7時はどうですか\nA : ちょっと早いです。8時でもいいですか\nB : ＿＿＿＿",
     "trans_rom": "-",
     "mnn": "Hyougen",
-    "analisis": "[MNN Bab 1-25 - ] Pembahasan untuk pertanyaan SESI 2 : HYOUGEN nomor 15. Pilihan yang tepat adalah いいですよ.",
+    "analisis": "[MNN Bab 1-25 - ] Jawaban benar: C (ええ、いいですよ). Pada gambar, A meminta bantuan: 「 すみません、ちょっとてつだってもらえませんか 」 ( Maaf, bisakah Anda membantu saya sebentar? ), lalu B merespons ceria sambil mengangkat tangan menyanggupi. Ungkapan menyetujui permintaan tolong adalah ええ、いいですよ ( Ya, boleh / tentu saja ). Pilihan お願いします (tolong saya) justru dipakai peminta bantuan.",
     "opt_detail": [
       {
         "kana": "いいですよ",
@@ -1675,760 +1580,12 @@
       "(-) よかったですね",
       "(-) まだです"
     ],
-    "kunci_id": "いいですよ",
-    "salah": "Pilihan lain tidak cocok dengan konteks soal atau kunci jawaban resmi.",
-    "sec_no": 15
-  },
-  {
-    "no": 32,
-    "section": "SESI 2 : HYOUGEN",
-    "title": "A: 昨日 から ねつ が あります。。。。。。。今日 は  1 にち 休み たいんですか。\n\nB：わかりました。お大事に(おだいじに)",
-    "img": "",
-    "audio": "",
-    "options": [
-      {
-        "text": "それから",
-        "img": ""
-      },
-      {
-        "text": "それで",
-        "img": ""
-      },
-      {
-        "text": "それても",
-        "img": ""
-      }
-    ],
-    "answer": 1,
-    "score": "4/4",
-    "trans": "A: 昨日 から ねつ が あります。。。。。。。今日 は  1 にち 休み たいんですか。\n\nB：わかりました。お大事に(おだいじに)",
-    "trans_rom": "-",
-    "mnn": "Hyougen",
-    "analisis": "[MNN Bab 1-25 - ] Pembahasan untuk pertanyaan SESI 2 : HYOUGEN nomor 16. Pilihan yang tepat adalah それで.",
-    "opt_detail": [
-      {
-        "kana": "それから",
-        "rom": "",
-        "arti": "それから",
-        "alasan": "Bukan pilihan yang tepat sesuai konteks kalimat/gambar."
-      },
-      {
-        "kana": "それで",
-        "rom": "",
-        "arti": "それで",
-        "alasan": "Jawaban tepat sesuai kunci dan konteks soal."
-      },
-      {
-        "kana": "それても",
-        "rom": "",
-        "arti": "それても",
-        "alasan": "Bukan pilihan yang tepat sesuai konteks kalimat/gambar."
-      }
-    ],
-    "opt_note": [
-      "(-) それから",
-      "(-) それで",
-      "(-) それても"
-    ],
-    "kunci_id": "それで",
-    "salah": "Pilihan lain tidak cocok dengan konteks soal atau kunci jawaban resmi.",
-    "sec_no": 16
-  },
-  {
-    "no": 33,
-    "section": "SESI 3 : CHOUKAI",
-    "title": "TENTANG HOBII TANAKA APA? \n\nあなたの趣味は何ですか..",
-    "img": "",
-    "audio": "",
-    "options": [
-      {
-        "text": "趣味は料理です",
-        "img": "assets/3_img_33.jpg"
-      },
-      {
-        "text": "音楽聞くことです",
-        "img": "assets/3_img_32.jpg"
-      }
-    ],
-    "answer": 1,
-    "score": "0/4",
-    "trans": "TENTANG HOBII TANAKA APA? \n\nあなたの趣味は何ですか..",
-    "trans_rom": "-",
-    "mnn": "Choukai",
-    "analisis": "[MNN Bab 1-25 - ] Pembahasan untuk pertanyaan SESI 3 : CHOUKAI nomor 1. Pilihan yang tepat adalah 音楽聞くことです.",
-    "opt_detail": [
-      {
-        "kana": "趣味は料理です",
-        "rom": "",
-        "arti": "趣味は料理です",
-        "alasan": "Bukan pilihan yang tepat sesuai konteks kalimat/gambar."
-      },
-      {
-        "kana": "音楽聞くことです",
-        "rom": "",
-        "arti": "音楽聞くことです",
-        "alasan": "Jawaban tepat sesuai kunci dan konteks soal."
-      }
-    ],
-    "opt_note": [
-      "趣味は料理です",
-      "音楽聞くことです"
-    ],
-    "kunci_id": "音楽聞くことです",
-    "salah": "Pilihan lain tidak cocok dengan konteks soal atau kunci jawaban resmi.",
-    "sec_no": 1
-  },
-  {
-    "no": 34,
-    "section": "SESI 3 : CHOUKAI",
-    "title": "TENTANG BULAN  APA YG PALING DINGIN ? \nDi percakapan ada bulan 12 sangat panas, bulan 1 dan 2 sangat dingin.. NAH NANTI JWBNYA ADA DIGAMBAR BULAN APA?",
-    "img": "",
-    "audio": "",
-    "options": [
-      {
-        "text": "二月",
-        "img": "assets/3_img_31.jpg"
-      },
-      {
-        "text": "12月",
-        "img": "assets/3_img_30.jpg"
-      },
-      {
-        "text": "10月",
-        "img": "assets/3_img_29.jpg"
-      }
-    ],
-    "answer": 0,
-    "score": "0/6",
-    "trans": "TENTANG BULAN  APA YG PALING DINGIN ? \nDi percakapan ada bulan 12 sangat panas, bulan 1 dan 2 sangat dingin.. NAH NANTI JWBNYA ADA DIGAMBAR BULAN APA?",
-    "trans_rom": "-",
-    "mnn": "Choukai",
-    "analisis": "[MNN Bab 1-25 - ] Pembahasan untuk pertanyaan SESI 3 : CHOUKAI nomor 2. Pilihan yang tepat adalah 二月.",
-    "opt_detail": [
-      {
-        "kana": "二月",
-        "rom": "",
-        "arti": "二月",
-        "alasan": "Jawaban tepat sesuai kunci dan konteks soal."
-      },
-      {
-        "kana": "12月",
-        "rom": "",
-        "arti": "12月",
-        "alasan": "Bukan pilihan yang tepat sesuai konteks kalimat/gambar."
-      },
-      {
-        "kana": "10月",
-        "rom": "",
-        "arti": "10月",
-        "alasan": "Bukan pilihan yang tepat sesuai konteks kalimat/gambar."
-      }
-    ],
-    "opt_note": [
-      "(-) 二月",
-      "(-) 12月",
-      "(-) 10月"
-    ],
-    "kunci_id": "二月",
-    "salah": "Pilihan lain tidak cocok dengan konteks soal atau kunci jawaban resmi.",
-    "sec_no": 2
-  },
-  {
-    "no": 35,
-    "section": "SESI 3 : CHOUKAI",
-    "title": "PERCAKAPAN BAIKNYA MEMBERI HADIAH APA SAMA NADA? , jawabannya gambar.",
-    "img": "",
-    "audio": "",
-    "options": [
-      {
-        "text": "白ワイン",
-        "img": "assets/3_img_28.jpg"
-      },
-      {
-        "text": "Opsi 2",
-        "img": "assets/3_img_27.jpg"
-      },
-      {
-        "text": "Opsi 3",
-        "img": "assets/3_img_26.jpg"
-      }
-    ],
-    "answer": 0,
-    "score": "8/8",
-    "trans": "PERCAKAPAN BAIKNYA MEMBERI HADIAH APA SAMA NADA? , jawabannya gambar.",
-    "trans_rom": "-",
-    "mnn": "Choukai",
-    "analisis": "[MNN Bab 1-25 - ] Pembahasan untuk pertanyaan SESI 3 : CHOUKAI nomor 3. Pilihan yang tepat adalah 白ワイン.",
-    "opt_detail": [
-      {
-        "kana": "白ワイン",
-        "rom": "",
-        "arti": "白ワイン",
-        "alasan": "Jawaban tepat sesuai kunci dan konteks soal."
-      },
-      {
-        "kana": "Opsi 2",
-        "rom": "",
-        "arti": "Opsi 2",
-        "alasan": "Bukan pilihan yang tepat sesuai konteks kalimat/gambar."
-      },
-      {
-        "kana": "Opsi 3",
-        "rom": "",
-        "arti": "Opsi 3",
-        "alasan": "Bukan pilihan yang tepat sesuai konteks kalimat/gambar."
-      }
-    ],
-    "opt_note": [
-      "(-) 白ワイン",
-      "(-) Opsi 2",
-      "(-) Opsi 3"
-    ],
-    "kunci_id": "白ワイン",
-    "salah": "Pilihan lain tidak cocok dengan konteks soal atau kunci jawaban resmi.",
-    "sec_no": 3
-  },
-  {
-    "no": 36,
-    "section": "SESI 3 : CHOUKAI",
-    "title": "MEMBELI JAS YANG MANA?  👔",
-    "img": "",
-    "audio": "",
-    "options": [
-      {
-        "text": "M",
-        "img": "assets/3_img_25.jpg"
-      },
-      {
-        "text": "S",
-        "img": "assets/3_img_24.jpg"
-      },
-      {
-        "text": "L",
-        "img": "assets/3_img_23.jpg"
-      }
-    ],
-    "answer": 1,
-    "score": "0/7",
-    "trans": "MEMBELI JAS YANG MANA?  👔",
-    "trans_rom": "-",
-    "mnn": "Choukai",
-    "analisis": "[MNN Bab 1-25 - ] Pembahasan untuk pertanyaan SESI 3 : CHOUKAI nomor 4. Pilihan yang tepat adalah S.",
-    "opt_detail": [
-      {
-        "kana": "M",
-        "rom": "",
-        "arti": "M",
-        "alasan": "Bukan pilihan yang tepat sesuai konteks kalimat/gambar."
-      },
-      {
-        "kana": "S",
-        "rom": "",
-        "arti": "S",
-        "alasan": "Jawaban tepat sesuai kunci dan konteks soal."
-      },
-      {
-        "kana": "L",
-        "rom": "",
-        "arti": "L",
-        "alasan": "Bukan pilihan yang tepat sesuai konteks kalimat/gambar."
-      }
-    ],
-    "opt_note": [
-      "(-) M",
-      "(-) S",
-      "(-) L"
-    ],
-    "kunci_id": "S",
-    "salah": "Pilihan lain tidak cocok dengan konteks soal atau kunci jawaban resmi.",
-    "sec_no": 4
-  },
-  {
-    "no": 37,
-    "section": "SESI 3 : CHOUKAI",
-    "title": "PERCAKAPAN TENTANG  PELAYANAN TOKO DANおきやくさん, bertanya harga obat berpa?",
-    "img": "",
-    "audio": "",
-    "options": [
-      {
-        "text": "1500 円",
-        "img": ""
-      },
-      {
-        "text": "1400円",
-        "img": ""
-      },
-      {
-        "text": "1600円",
-        "img": ""
-      }
-    ],
-    "answer": 0,
-    "score": "6/6",
-    "trans": "PERCAKAPAN TENTANG  PELAYANAN TOKO DANおきやくさん, bertanya harga obat berpa?",
-    "trans_rom": "-",
-    "mnn": "Choukai",
-    "analisis": "[MNN Bab 1-25 - ] Pembahasan untuk pertanyaan SESI 3 : CHOUKAI nomor 5. Pilihan yang tepat adalah 1500 円.",
-    "opt_detail": [
-      {
-        "kana": "1500 円",
-        "rom": "",
-        "arti": "1500 円",
-        "alasan": "Jawaban tepat sesuai kunci dan konteks soal."
-      },
-      {
-        "kana": "1400円",
-        "rom": "",
-        "arti": "1400円",
-        "alasan": "Bukan pilihan yang tepat sesuai konteks kalimat/gambar."
-      },
-      {
-        "kana": "1600円",
-        "rom": "",
-        "arti": "1600円",
-        "alasan": "Bukan pilihan yang tepat sesuai konteks kalimat/gambar."
-      }
-    ],
-    "opt_note": [
-      "(-) 1500 円",
-      "(-) 1400円",
-      "(-) 1600円"
-    ],
-    "kunci_id": "1500 円",
-    "salah": "Pilihan lain tidak cocok dengan konteks soal atau kunci jawaban resmi.",
-    "sec_no": 5
-  },
-  {
-    "no": 38,
-    "section": "SESI 3 : CHOUKAI",
-    "title": "NAIK BUS YG MANA DAN JAWABANYA ADA KANJI APA?",
-    "img": "",
-    "audio": "",
-    "options": [
-      {
-        "text": "Siang hari dan 土曜日",
-        "img": "assets/3_img_22.jpg"
-      },
-      {
-        "text": "Malam hari dan 金曜日",
-        "img": "assets/3_img_21.jpg"
-      }
-    ],
-    "answer": 0,
-    "score": "6/6",
-    "trans": "NAIK BUS YG MANA DAN JAWABANYA ADA KANJI APA?",
-    "trans_rom": "-",
-    "mnn": "Choukai",
-    "analisis": "[MNN Bab 1-25 - ] Pembahasan untuk pertanyaan SESI 3 : CHOUKAI nomor 6. Pilihan yang tepat adalah Siang hari dan 土曜日.",
-    "opt_detail": [
-      {
-        "kana": "Siang hari dan 土曜日",
-        "rom": "",
-        "arti": "Siang hari dan 土曜日",
-        "alasan": "Jawaban tepat sesuai kunci dan konteks soal."
-      },
-      {
-        "kana": "Malam hari dan 金曜日",
-        "rom": "",
-        "arti": "Malam hari dan 金曜日",
-        "alasan": "Bukan pilihan yang tepat sesuai konteks kalimat/gambar."
-      }
-    ],
-    "opt_note": [
-      "Siang hari dan 土曜日",
-      "Malam hari dan 金曜日"
-    ],
-    "kunci_id": "Siang hari dan 土曜日",
-    "salah": "Pilihan lain tidak cocok dengan konteks soal atau kunci jawaban resmi.",
-    "sec_no": 6
-  },
-  {
-    "no": 39,
-    "section": "SESI 3 : CHOUKAI",
-    "title": "JADWAL BELAJAR BAHASA JEPANG JAM BERAPA WAK?",
-    "img": "",
-    "audio": "",
-    "options": [
-      {
-        "text": "10.50",
-        "img": ""
-      },
-      {
-        "text": "09.50",
-        "img": ""
-      },
-      {
-        "text": "08.50",
-        "img": ""
-      }
-    ],
-    "answer": 1,
-    "score": "3/3",
-    "trans": "JADWAL BELAJAR BAHASA JEPANG JAM BERAPA WAK?",
-    "trans_rom": "-",
-    "mnn": "Choukai",
-    "analisis": "[MNN Bab 1-25 - ] Pembahasan untuk pertanyaan SESI 3 : CHOUKAI nomor 7. Pilihan yang tepat adalah 09.50.",
-    "opt_detail": [
-      {
-        "kana": "10.50",
-        "rom": "",
-        "arti": "10.50",
-        "alasan": "Bukan pilihan yang tepat sesuai konteks kalimat/gambar."
-      },
-      {
-        "kana": "09.50",
-        "rom": "",
-        "arti": "09.50",
-        "alasan": "Jawaban tepat sesuai kunci dan konteks soal."
-      },
-      {
-        "kana": "08.50",
-        "rom": "",
-        "arti": "08.50",
-        "alasan": "Bukan pilihan yang tepat sesuai konteks kalimat/gambar."
-      }
-    ],
-    "opt_note": [
-      "(-) 10.50",
-      "(-) 09.50",
-      "(-) 08.50"
-    ],
-    "kunci_id": "09.50",
-    "salah": "Pilihan lain tidak cocok dengan konteks soal atau kunci jawaban resmi.",
-    "sec_no": 7
-  },
-  {
-    "no": 40,
-    "section": "SESI 3 : CHOUKAI",
-    "title": "JADWAL BELAJAR KAIWA DILANTAI BERPA",
-    "img": "",
-    "audio": "",
-    "options": [
-      {
-        "text": "1階 。1かい",
-        "img": ""
-      },
-      {
-        "text": "2階。2かい",
-        "img": ""
-      },
-      {
-        "text": "4階 。4かい",
-        "img": ""
-      }
-    ],
-    "answer": 1,
-    "score": "3/3",
-    "trans": "JADWAL BELAJAR KAIWA DILANTAI BERPA",
-    "trans_rom": "-",
-    "mnn": "Choukai",
-    "analisis": "[MNN Bab 1-25 - ] Pembahasan untuk pertanyaan SESI 3 : CHOUKAI nomor 8. Pilihan yang tepat adalah 2階。2かい.",
-    "opt_detail": [
-      {
-        "kana": "1階 。1かい",
-        "rom": "",
-        "arti": "1階 。1かい",
-        "alasan": "Bukan pilihan yang tepat sesuai konteks kalimat/gambar."
-      },
-      {
-        "kana": "2階。2かい",
-        "rom": "",
-        "arti": "2階。2かい",
-        "alasan": "Jawaban tepat sesuai kunci dan konteks soal."
-      },
-      {
-        "kana": "4階 。4かい",
-        "rom": "",
-        "arti": "4階 。4かい",
-        "alasan": "Bukan pilihan yang tepat sesuai konteks kalimat/gambar."
-      }
-    ],
-    "opt_note": [
-      "(-) 1階 。1かい",
-      "(-) 2階。2かい",
-      "(-) 4階 。4かい"
-    ],
-    "kunci_id": "2階。2かい",
-    "salah": "Pilihan lain tidak cocok dengan konteks soal atau kunci jawaban resmi.",
-    "sec_no": 8
-  },
-  {
-    "no": 41,
-    "section": "SESI 3 : CHOUKAI",
-    "title": "MEMBUANG SAMPAH DIMANA YAH ( isinya gambar)",
-    "img": "",
-    "audio": "",
-    "options": [
-      {
-        "text": "公園入口 , ada pohon dua, protostan dan pagar kecil.",
-        "img": "assets/3_img_20.jpg"
-      },
-      {
-        "text": "Dihutan",
-        "img": "assets/3_img_19.jpg"
-      },
-      {
-        "text": "Dilaut",
-        "img": "assets/3_img_18.jpg"
-      }
-    ],
-    "answer": 0,
-    "score": "5/5",
-    "trans": "MEMBUANG SAMPAH DIMANA YAH ( isinya gambar)",
-    "trans_rom": "-",
-    "mnn": "Choukai",
-    "analisis": "[MNN Bab 1-25 - ] Pembahasan untuk pertanyaan SESI 3 : CHOUKAI nomor 9. Pilihan yang tepat adalah 公園入口 , ada pohon dua, protostan dan pagar kecil..",
-    "opt_detail": [
-      {
-        "kana": "公園入口 , ada pohon dua, protostan dan pagar kecil.",
-        "rom": "",
-        "arti": "公園入口 , ada pohon dua, protostan dan pagar kecil.",
-        "alasan": "Jawaban tepat sesuai kunci dan konteks soal."
-      },
-      {
-        "kana": "Dihutan",
-        "rom": "",
-        "arti": "Dihutan",
-        "alasan": "Bukan pilihan yang tepat sesuai konteks kalimat/gambar."
-      },
-      {
-        "kana": "Dilaut",
-        "rom": "",
-        "arti": "Dilaut",
-        "alasan": "Bukan pilihan yang tepat sesuai konteks kalimat/gambar."
-      }
-    ],
-    "opt_note": [
-      "(-) 公園入口 , ada pohon dua, protostan dan pagar kecil.",
-      "(-) Dihutan",
-      "(-) Dilaut"
-    ],
-    "kunci_id": "公園入口 , ada pohon dua, protostan dan pagar kecil.",
-    "salah": "Pilihan lain tidak cocok dengan konteks soal atau kunci jawaban resmi.",
-    "sec_no": 9
-  },
-  {
-    "no": 42,
-    "section": "SESI 3 : CHOUKAI",
-    "title": "MSH TENTANG SOAL DIATAS..ACARA KERJA BAKTI SAMPAH SAMPAI JAM BERPA( nanti dengerin lagi aja)",
-    "img": "",
-    "audio": "",
-    "options": [
-      {
-        "text": "12.00時",
-        "img": ""
-      },
-      {
-        "text": "11.00時",
-        "img": ""
-      },
-      {
-        "text": "1.00時",
-        "img": ""
-      }
-    ],
-    "answer": 1,
-    "score": "0/4",
-    "trans": "MSH TENTANG SOAL DIATAS..ACARA KERJA BAKTI SAMPAH SAMPAI JAM BERPA( nanti dengerin lagi aja)",
-    "trans_rom": "-",
-    "mnn": "Choukai",
-    "analisis": "[MNN Bab 1-25 - ] Pembahasan untuk pertanyaan SESI 3 : CHOUKAI nomor 10. Pilihan yang tepat adalah 11.00時.",
-    "opt_detail": [
-      {
-        "kana": "12.00時",
-        "rom": "",
-        "arti": "12.00時",
-        "alasan": "Bukan pilihan yang tepat sesuai konteks kalimat/gambar."
-      },
-      {
-        "kana": "11.00時",
-        "rom": "",
-        "arti": "11.00時",
-        "alasan": "Jawaban tepat sesuai kunci dan konteks soal."
-      },
-      {
-        "kana": "1.00時",
-        "rom": "",
-        "arti": "1.00時",
-        "alasan": "Bukan pilihan yang tepat sesuai konteks kalimat/gambar."
-      }
-    ],
-    "opt_note": [
-      "(-) 12.00時",
-      "(-) 11.00時",
-      "(-) 1.00時"
-    ],
-    "kunci_id": "11.00時",
-    "salah": "Pilihan lain tidak cocok dengan konteks soal atau kunci jawaban resmi.",
-    "sec_no": 10
-  },
-  {
-    "no": 43,
-    "section": "SESI 3 : CHOUKAI",
-    "title": "TENTANG SUHU AC BERPA YG DIPENCET.",
-    "img": "",
-    "audio": "",
-    "options": [
-      {
-        "text": "摂氏25度",
-        "img": ""
-      },
-      {
-        "text": "摂氏26度",
-        "img": ""
-      },
-      {
-        "text": "摂氏27度",
-        "img": ""
-      }
-    ],
-    "answer": 2,
-    "score": "0/4",
-    "trans": "TENTANG SUHU AC BERPA YG DIPENCET.",
-    "trans_rom": "-",
-    "mnn": "Choukai",
-    "analisis": "[MNN Bab 1-25 - ] Pembahasan untuk pertanyaan SESI 3 : CHOUKAI nomor 11. Pilihan yang tepat adalah 摂氏27度.",
-    "opt_detail": [
-      {
-        "kana": "摂氏25度",
-        "rom": "",
-        "arti": "摂氏25度",
-        "alasan": "Bukan pilihan yang tepat sesuai konteks kalimat/gambar."
-      },
-      {
-        "kana": "摂氏26度",
-        "rom": "",
-        "arti": "摂氏26度",
-        "alasan": "Bukan pilihan yang tepat sesuai konteks kalimat/gambar."
-      },
-      {
-        "kana": "摂氏27度",
-        "rom": "",
-        "arti": "摂氏27度",
-        "alasan": "Jawaban tepat sesuai kunci dan konteks soal."
-      }
-    ],
-    "opt_note": [
-      "(-) 摂氏25度",
-      "(-) 摂氏26度",
-      "(-) 摂氏27度"
-    ],
-    "kunci_id": "摂氏27度",
-    "salah": "Pilihan lain tidak cocok dengan konteks soal atau kunci jawaban resmi.",
-    "sec_no": 11
-  },
-  {
-    "no": 44,
-    "section": "SESI 3 : CHOUKAI",
-    "title": "SUHU AC YG DIPENCET TOMBOL KOTAK WARNA APA?",
-    "img": "",
-    "audio": "",
-    "options": [
-      {
-        "text": "青。あお",
-        "img": "assets/3_img_17.jpg"
-      },
-      {
-        "text": "さんかくのボタン*です",
-        "img": "assets/3_img_16.jpg"
-      },
-      {
-        "text": "赤。あか",
-        "img": "assets/3_img_15.jpg"
-      }
-    ],
-    "answer": 1,
-    "score": "0/7",
-    "trans": "SUHU AC YG DIPENCET TOMBOL KOTAK WARNA APA?",
-    "trans_rom": "-",
-    "mnn": "Choukai",
-    "analisis": "[MNN Bab 1-25 - ] Pembahasan untuk pertanyaan SESI 3 : CHOUKAI nomor 12. Pilihan yang tepat adalah さんかくのボタン*です.",
-    "opt_detail": [
-      {
-        "kana": "青。あお",
-        "rom": "",
-        "arti": "青。あお",
-        "alasan": "Bukan pilihan yang tepat sesuai konteks kalimat/gambar."
-      },
-      {
-        "kana": "さんかくのボタン*です",
-        "rom": "",
-        "arti": "さんかくのボタン*です",
-        "alasan": "Jawaban tepat sesuai kunci dan konteks soal."
-      },
-      {
-        "kana": "赤。あか",
-        "rom": "",
-        "arti": "赤。あか",
-        "alasan": "Bukan pilihan yang tepat sesuai konteks kalimat/gambar."
-      }
-    ],
-    "opt_note": [
-      "(-) 青。あお",
-      "(-) さんかくのボタン*です",
-      "(-) 赤。あか"
-    ],
-    "kunci_id": "さんかくのボタン*です",
-    "salah": "Pilihan lain tidak cocok dengan konteks soal atau kunci jawaban resmi.",
-    "sec_no": 12
-  },
-  {
-    "no": 45,
-    "section": "SESI 3 : CHOUKAI",
-    "title": "TENTANG MINUMAN YANG DIBELI UKURAN APA DAN HARGA NYA BERPA?",
-    "img": "",
-    "audio": "",
-    "options": [
-      {
-        "text": "大きい  ( おおきい) 1500円",
-        "img": ""
-      },
-      {
-        "text": "小さい ( ちいさい) 1500円",
-        "img": ""
-      },
-      {
-        "text": "大きい ( おおきい)  1400円",
-        "img": ""
-      }
-    ],
-    "answer": 0,
-    "score": "4/4",
-    "trans": "TENTANG MINUMAN YANG DIBELI UKURAN APA DAN HARGA NYA BERPA?",
-    "trans_rom": "-",
-    "mnn": "Choukai",
-    "analisis": "[MNN Bab 1-25 - ] Pembahasan untuk pertanyaan SESI 3 : CHOUKAI nomor 13. Pilihan yang tepat adalah 大きい  ( おおきい) 1500円.",
-    "opt_detail": [
-      {
-        "kana": "大きい  ( おおきい) 1500円",
-        "rom": "",
-        "arti": "大きい  ( おおきい) 1500円",
-        "alasan": "Jawaban tepat sesuai kunci dan konteks soal."
-      },
-      {
-        "kana": "小さい ( ちいさい) 1500円",
-        "rom": "",
-        "arti": "小さい ( ちいさい) 1500円",
-        "alasan": "Bukan pilihan yang tepat sesuai konteks kalimat/gambar."
-      },
-      {
-        "kana": "大きい ( おおきい)  1400円",
-        "rom": "",
-        "arti": "大きい ( おおきい)  1400円",
-        "alasan": "Bukan pilihan yang tepat sesuai konteks kalimat/gambar."
-      }
-    ],
-    "opt_note": [
-      "(-) 大きい  ( おおきい) 1500円",
-      "(-) 小さい ( ちいさい) 1500円",
-      "(-) 大きい ( おおきい)  1400円"
-    ],
-    "kunci_id": "大きい  ( おおきい) 1500円",
+    "kunci_id": "まだです",
     "salah": "Pilihan lain tidak cocok dengan konteks soal atau kunci jawaban resmi.",
     "sec_no": 13
   },
   {
-    "no": 46,
+    "no": 29,
     "section": "SESI 4 : DOKKAI",
     "title": "あなたの趣味は何ですか",
     "img": "",
@@ -2452,7 +1609,7 @@
     "trans": "あなたの趣味は何ですか",
     "trans_rom": "-",
     "mnn": "Dokkai",
-    "analisis": "[MNN Bab 1-25 - ] Pembahasan untuk pertanyaan SESI 4 : DOKKAI nomor 1. Pilihan yang tepat adalah おんかく.",
+    "analisis": "[MNN Bab 1-25 - ] Jawaban benar: A (こちらこそ). Dalam dialog perkenalan pada gambar, A memperkenalkan istrinya ( こちらは私のつまです ), lalu istri C menyapa どうぞよろしくお願いします . Jawaban balasan yang tepat dari B adalah こちらこそ（よろしくお願いします） = Sama-sama, saya juga mohon bantuannya .",
     "opt_detail": [
       {
         "kana": "おんかく",
@@ -2483,216 +1640,120 @@
     "sec_no": 1
   },
   {
-    "no": 47,
-    "section": "SESI 4 : DOKKAI",
-    "title": "PEKERJAAN DILAKUKAN OLEH SIAPA",
+    "no": 30,
+    "section": "SESI 2 : HYOUGEN",
+    "title": "A : ..... あやかです。よろしくね\nB :　やまぐちです。よろしく",
     "img": "",
     "audio": "",
     "options": [
       {
-        "text": "山田さん",
-        "img": ""
+        "text": "もしもし",
+        "img": "",
+        "is_correct": true
       },
       {
-        "text": "さとさん",
-        "img": ""
+        "text": "はじめまして",
+        "img": "",
+        "is_correct": false
       },
       {
-        "text": "やました",
-        "img": ""
+        "text": "いらしゃいませ",
+        "img": "",
+        "is_correct": false
       }
     ],
-    "answer": 2,
-    "score": "0/4",
-    "trans": "PEKERJAAN DILAKUKAN OLEH SIAPA",
+    "answer": 0,
+    "score": "4/4",
+    "trans": "A : ..... あやかです。よろしくね\nB :　やまぐちです。よろしく",
     "trans_rom": "-",
-    "mnn": "Dokkai",
-    "analisis": "[MNN Bab 1-25 - ] Pembahasan untuk pertanyaan SESI 4 : DOKKAI nomor 2. Pilihan yang tepat adalah やました.",
+    "mnn": "Hyougen",
+    "analisis": "[MNN Bab 1-25 - ] Jawaban benar: A (これにします). Di toko pakaian, pembeli menanyakan sweter ukuran S dan penjual menjelaskan stok ukuran S kosong namun tersedia ukuran lain ( ほかのサイズがあります ). Pembeli memutuskan mengambil barang yang tersedia dengan ungkapan じゃ、これにします = Kalau begitu, saya pilih yang ini saja . Pola 「Kata Benda + にします」 adalah ungkapan standar saat menentukan pilihan pembelian/pesanan.",
     "opt_detail": [
       {
-        "kana": "山田さん",
+        "kana": "もしもし",
         "rom": "",
-        "arti": "山田さん",
+        "arti": "もしもし",
         "alasan": "Bukan pilihan yang tepat sesuai konteks kalimat/gambar."
       },
       {
-        "kana": "さとさん",
+        "kana": "はじめまして",
         "rom": "",
-        "arti": "さとさん",
-        "alasan": "Bukan pilihan yang tepat sesuai konteks kalimat/gambar."
-      },
-      {
-        "kana": "やました",
-        "rom": "",
-        "arti": "やました",
+        "arti": "はじめまして",
         "alasan": "Jawaban tepat sesuai kunci dan konteks soal."
+      },
+      {
+        "kana": "いらしゃいませ",
+        "rom": "",
+        "arti": "いらしゃいませ",
+        "alasan": "Bukan pilihan yang tepat sesuai konteks kalimat/gambar."
       }
     ],
     "opt_note": [
-      "(-) 山田さん",
-      "(-) さとさん",
-      "(-) やました"
+      "(-) もしもし",
+      "(-) はじめまして",
+      "(-) いらしゃいませ"
     ],
-    "kunci_id": "やました",
+    "kunci_id": "もしもし",
+    "salah": "Pilihan lain tidak cocok dengan konteks soal atau kunci jawaban resmi.",
+    "sec_no": 14
+  },
+  {
+    "no": 31,
+    "section": "SESI 3 : CHOUKAI",
+    "title": "TENTANG BULAN  APA YG PALING DINGIN ? \nDi percakapan ada bulan 12 sangat panas, bulan 1 dan 2 sangat dingin.. NAH NANTI JWBNYA ADA DIGAMBAR BULAN APA?",
+    "img": "",
+    "audio": "",
+    "options": [
+      {
+        "text": "二月",
+        "img": "assets/3_img_31.jpg"
+      },
+      {
+        "text": "12月",
+        "img": "assets/3_img_30.jpg"
+      },
+      {
+        "text": "10月",
+        "img": "assets/3_img_29.jpg"
+      }
+    ],
+    "answer": 0,
+    "score": "0/6",
+    "trans": "TENTANG BULAN  APA YG PALING DINGIN ? \nDi percakapan ada bulan 12 sangat panas, bulan 1 dan 2 sangat dingin.. NAH NANTI JWBNYA ADA DIGAMBAR BULAN APA?",
+    "trans_rom": "-",
+    "mnn": "Choukai",
+    "analisis": "[MNN Bab 1-25 - ] Jawaban benar: A (おんがくをきくこと). Dalam audio percakapan, ketika ditanya hobinya saat ini ( 今の趣味は何ですか ), pria tersebut menjawab jarang menonton film ( 映画はあまり見ない ) dan dulu bermain sepak bola hanya saat SMA ( 高校の時はサッカーをしていましたが、今はしていません ), sedangkan hobinya sekarang adalah mendengarkan musik ( 音楽を聞くこと / おんがくをきくこと ), termasuk lagu Jepang.",
+    "opt_detail": [
+      {
+        "kana": "二月",
+        "rom": "",
+        "arti": "二月",
+        "alasan": "Jawaban tepat sesuai kunci dan konteks soal."
+      },
+      {
+        "kana": "12月",
+        "rom": "",
+        "arti": "12月",
+        "alasan": "Bukan pilihan yang tepat sesuai konteks kalimat/gambar."
+      },
+      {
+        "kana": "10月",
+        "rom": "",
+        "arti": "10月",
+        "alasan": "Bukan pilihan yang tepat sesuai konteks kalimat/gambar."
+      }
+    ],
+    "opt_note": [
+      "(-) 二月",
+      "(-) 12月",
+      "(-) 10月"
+    ],
+    "kunci_id": "二月",
     "salah": "Pilihan lain tidak cocok dengan konteks soal atau kunci jawaban resmi.",
     "sec_no": 2
   },
   {
-    "no": 48,
-    "section": "SESI 4 : DOKKAI",
-    "title": "MELAKUKAN APA 😭😭",
-    "img": "",
-    "audio": "",
-    "options": [
-      {
-        "text": "Gambar ditensi",
-        "img": "assets/4_img_43.jpg"
-      },
-      {
-        "text": "Priksa mata",
-        "img": "assets/4_img_42.jpg"
-      },
-      {
-        "text": "Priksa gigi",
-        "img": "assets/4_img_41.jpg"
-      }
-    ],
-    "answer": 0,
-    "score": "0/4",
-    "trans": "MELAKUKAN APA 😭😭",
-    "trans_rom": "-",
-    "mnn": "Dokkai",
-    "analisis": "[MNN Bab 1-25 - ] Pembahasan untuk pertanyaan SESI 4 : DOKKAI nomor 3. Pilihan yang tepat adalah Gambar ditensi.",
-    "opt_detail": [
-      {
-        "kana": "Gambar ditensi",
-        "rom": "",
-        "arti": "Gambar ditensi",
-        "alasan": "Jawaban tepat sesuai kunci dan konteks soal."
-      },
-      {
-        "kana": "Priksa mata",
-        "rom": "",
-        "arti": "Priksa mata",
-        "alasan": "Bukan pilihan yang tepat sesuai konteks kalimat/gambar."
-      },
-      {
-        "kana": "Priksa gigi",
-        "rom": "",
-        "arti": "Priksa gigi",
-        "alasan": "Bukan pilihan yang tepat sesuai konteks kalimat/gambar."
-      }
-    ],
-    "opt_note": [
-      "(-) Gambar ditensi",
-      "(-) Priksa mata",
-      "(-) Priksa gigi"
-    ],
-    "kunci_id": "Gambar ditensi",
-    "salah": "Pilihan lain tidak cocok dengan konteks soal atau kunci jawaban resmi.",
-    "sec_no": 3
-  },
-  {
-    "no": 49,
-    "section": "SESI 4 : DOKKAI",
-    "title": "SETELAH KELAS MELAKUKAN APA??",
-    "img": "",
-    "audio": "",
-    "options": [
-      {
-        "text": "べんとう を 作る ように。jawaban kanji つくる",
-        "img": ""
-      }
-    ],
-    "answer": 0,
-    "score": "4/4",
-    "trans": "SETELAH KELAS MELAKUKAN APA??",
-    "trans_rom": "-",
-    "mnn": "Dokkai",
-    "analisis": "[MNN Bab 1-25 - ] Pembahasan untuk pertanyaan SESI 4 : DOKKAI nomor 4. Pilihan yang tepat adalah べんとう を 作る ように。jawaban kanji つくる.",
-    "opt_detail": [
-      {
-        "kana": "べんとう を 作る ように。jawaban kanji つくる",
-        "rom": "",
-        "arti": "べんとう を 作る ように。jawaban kanji つくる",
-        "alasan": "Jawaban tepat sesuai kunci dan konteks soal."
-      }
-    ],
-    "opt_note": [
-      "べんとう を 作る ように。jawaban kanji つくる"
-    ],
-    "kunci_id": "べんとう を 作る ように。jawaban kanji つくる",
-    "salah": "Pilihan lain tidak cocok dengan konteks soal atau kunci jawaban resmi.",
-    "sec_no": 4
-  },
-  {
-    "no": 50,
-    "section": "SESI 4 : DOKKAI",
-    "title": "JAWABAN YG BENAR ADALAH.",
-    "img": "",
-    "audio": "",
-    "options": [
-      {
-        "text": "たたみの へや が あること。",
-        "img": ""
-      }
-    ],
-    "answer": 0,
-    "score": "4/4",
-    "trans": "JAWABAN YG BENAR ADALAH.",
-    "trans_rom": "-",
-    "mnn": "Dokkai",
-    "analisis": "[MNN Bab 1-25 - ] Pembahasan untuk pertanyaan SESI 4 : DOKKAI nomor 5. Pilihan yang tepat adalah たたみの へや が あること。.",
-    "opt_detail": [
-      {
-        "kana": "たたみの へや が あること。",
-        "rom": "",
-        "arti": "たたみの へや が あること。",
-        "alasan": "Jawaban tepat sesuai kunci dan konteks soal."
-      }
-    ],
-    "opt_note": [
-      "たたみの へや が あること。"
-    ],
-    "kunci_id": "たたみの へや が あること。",
-    "salah": "Pilihan lain tidak cocok dengan konteks soal atau kunci jawaban resmi.",
-    "sec_no": 5
-  },
-  {
-    "no": 51,
-    "section": "SESI 4 : DOKKAI",
-    "title": "たなかさんはホアさんになにを れんらくしますか?。",
-    "img": "",
-    "audio": "",
-    "options": [
-      {
-        "text": "好きな花",
-        "img": ""
-      }
-    ],
-    "answer": 0,
-    "score": "5/5",
-    "trans": "たなかさんはホアさんになにを れんらくしますか?。",
-    "trans_rom": "-",
-    "mnn": "Dokkai",
-    "analisis": "[MNN Bab 1-25 - ] Pembahasan untuk pertanyaan SESI 4 : DOKKAI nomor 6. Pilihan yang tepat adalah 好きな花.",
-    "opt_detail": [
-      {
-        "kana": "好きな花",
-        "rom": "",
-        "arti": "好きな花",
-        "alasan": "Jawaban tepat sesuai kunci dan konteks soal."
-      }
-    ],
-    "opt_note": [
-      "好きな花"
-    ],
-    "kunci_id": "好きな花",
-    "salah": "Pilihan lain tidak cocok dengan konteks soal atau kunci jawaban resmi.",
-    "sec_no": 6
-  },
-  {
-    "no": 52,
+    "no": 32,
     "section": "SESI 4 : DOKKAI",
     "title": "Percakapan tentang tanaka dan dan haosan tentang apa. \nJawabannya gambar wak.",
     "img": "",
@@ -2716,7 +1777,7 @@
     "trans": "Percakapan tentang tanaka dan dan haosan tentang apa. \nJawabannya gambar wak.",
     "trans_rom": "-",
     "mnn": "Dokkai",
-    "analisis": "[MNN Bab 1-25 - ] Pembahasan untuk pertanyaan SESI 4 : DOKKAI nomor 7. Pilihan yang tepat adalah Opsi 3.",
+    "analisis": "[MNN Bab 1-25 - ] Jawaban benar: C (2月). Dalam audio percakapan, Sumi menjelaskan bahwa bulan Desember masih panas ( 12月はまだ暑いです ), bulan Januari dan Februari menjadi dingin, namun yang paling dingin adalah bulan Februari ( 1月も寒いですが、2月が一番寒いです / にがつ ).",
     "opt_detail": [
       {
         "kana": "Opsi 1",
@@ -2744,10 +1805,153 @@
     ],
     "kunci_id": "Opsi 3",
     "salah": "Pilihan lain tidak cocok dengan konteks soal atau kunci jawaban resmi.",
-    "sec_no": 7
+    "sec_no": 2
   },
   {
-    "no": 53,
+    "no": 33,
+    "section": "SESI 2 : HYOUGEN",
+    "title": "",
+    "img": "assets/2_img_11.jpg",
+    "audio": "",
+    "options": [
+      {
+        "text": "にぎやかで",
+        "img": ""
+      },
+      {
+        "text": "にぎやかな",
+        "img": ""
+      },
+      {
+        "text": "まち です。",
+        "img": ""
+      }
+    ],
+    "answer": 1,
+    "score": "4/4",
+    "trans": "Perhatikan konteks kalimat/gambar pada soal.",
+    "trans_rom": "-",
+    "mnn": "Hyougen",
+    "analisis": "[MNN Bab 1-25 - ] Jawaban benar: B (Wain / ワイン). Dalam rekaman audio pembahasan pilihan hadiah, setelah mempertimbangkan beberapa opsi (panci dan album), kedua pembicara sepakat memilih anggur / wine ( ワイン ) sebagai hadiah.",
+    "opt_detail": [
+      {
+        "kana": "にぎやかで",
+        "rom": "",
+        "arti": "にぎやかで",
+        "alasan": "Bukan pilihan yang tepat sesuai konteks kalimat/gambar."
+      },
+      {
+        "kana": "にぎやかな",
+        "rom": "",
+        "arti": "にぎやかな",
+        "alasan": "Jawaban tepat sesuai kunci dan konteks soal."
+      },
+      {
+        "kana": "まち です。",
+        "rom": "",
+        "arti": "まち です。",
+        "alasan": "Bukan pilihan yang tepat sesuai konteks kalimat/gambar."
+      }
+    ],
+    "opt_note": [
+      "(-) にぎやかで",
+      "(-) にぎやかな",
+      "(-) まち です。"
+    ],
+    "kunci_id": "にぎやかな",
+    "salah": "Pilihan lain tidak cocok dengan konteks soal atau kunci jawaban resmi.",
+    "sec_no": 15
+  },
+  {
+    "no": 34,
+    "sec_no": 15,
+    "section": "SESI 1 : MOJIGOI",
+    "image": "assets/q16_sesi1.png",
+    "audio": "",
+    "title": "",
+    "question": "Pilih jawaban yang sesuai dengan gambar.",
+    "trans": "Pilih jawaban yang sesuai dengan gambar.",
+    "trans_rom": "-",
+    "analisis": "[MNN Bab 1-25 - Umum] Jawaban benar: B (１５００円). Dalam dialog antara pelayan toko dan pengunjung mengenai harga vitamin, ukuran kecil/biasa disebutkan lebih murah, sedangkan vitamin ukuran besar harganya adalah 1.500 yen ( １５００円 / せんごひゃくえん ).",
+    "options": [
+      {
+        "text": "Opsi 1",
+        "is_correct": false
+      },
+      {
+        "text": "Opsi 2",
+        "is_correct": true
+      },
+      {
+        "text": "Opsi 3",
+        "is_correct": false
+      }
+    ],
+    "answer": 1,
+    "opt_detail": [],
+    "kunci_id": "Opsi 2",
+    "img": ""
+  },
+  {
+    "no": 35,
+    "section": "SESI 3 : CHOUKAI",
+    "title": "PERCAKAPAN BAIKNYA MEMBERI HADIAH APA SAMA NADA? , jawabannya gambar.",
+    "img": "",
+    "audio": "",
+    "options": [
+      {
+        "text": "白ワイン",
+        "img": "assets/3_img_28.jpg",
+        "is_correct": false
+      },
+      {
+        "text": "Opsi 2",
+        "img": "assets/3_img_27.jpg",
+        "is_correct": false
+      },
+      {
+        "text": "Opsi 3",
+        "img": "assets/3_img_26.jpg",
+        "is_correct": true
+      }
+    ],
+    "answer": 2,
+    "score": "8/8",
+    "trans": "PERCAKAPAN BAIKNYA MEMBERI HADIAH APA SAMA NADA? , jawabannya gambar.",
+    "trans_rom": "-",
+    "mnn": "Choukai",
+    "analisis": "[MNN Bab 1-25 - ] Jawaban benar: C (黒い服(S)). Pada audio percakapan di toko baju, pembeli mempertimbangkan warna (hitam vs putih) dan ukuran (S vs M), lalu akhirnya memilih baju berwarna hitam ukuran S ( 黒い服(S) / くろいふく ).",
+    "opt_detail": [
+      {
+        "kana": "白ワイン",
+        "rom": "",
+        "arti": "白ワイン",
+        "alasan": "Jawaban tepat sesuai kunci dan konteks soal."
+      },
+      {
+        "kana": "Opsi 2",
+        "rom": "",
+        "arti": "Opsi 2",
+        "alasan": "Bukan pilihan yang tepat sesuai konteks kalimat/gambar."
+      },
+      {
+        "kana": "Opsi 3",
+        "rom": "",
+        "arti": "Opsi 3",
+        "alasan": "Bukan pilihan yang tepat sesuai konteks kalimat/gambar."
+      }
+    ],
+    "opt_note": [
+      "(-) 白ワイン",
+      "(-) Opsi 2",
+      "(-) Opsi 3"
+    ],
+    "kunci_id": "Opsi 3",
+    "salah": "Pilihan lain tidak cocok dengan konteks soal atau kunci jawaban resmi.",
+    "sec_no": 3
+  },
+  {
+    "no": 36,
     "section": "SESI 4 : DOKKAI",
     "title": "Keretanya kenapa?  おくれて perubahan bentuk て",
     "img": "",
@@ -2755,15 +1959,16 @@
     "options": [
       {
         "text": "雪が降りましたから。",
-        "img": ""
+        "img": "",
+        "is_correct": false
       }
     ],
-    "answer": 0,
+    "answer": 1,
     "score": "5/5",
     "trans": "Keretanya kenapa?  おくれて perubahan bentuk て",
     "trans_rom": "-",
     "mnn": "Dokkai",
-    "analisis": "[MNN Bab 1-25 - ] Pembahasan untuk pertanyaan SESI 4 : DOKKAI nomor 8. Pilihan yang tepat adalah 雪が降りましたから。.",
+    "analisis": "[MNN Bab 1-25 - ] Jawaban benar: B (土曜日 / どようび). Dalam audio percakapan jadwal keberangkatan bus, disarankan untuk menaiki bus pada hari Sabtu ( 土曜日 / どようび ), bukan hari Jumat ( 金曜日 ) maupun Minggu ( 日曜日 ).",
     "opt_detail": [
       {
         "kana": "雪が降りましたから。",
@@ -2777,10 +1982,524 @@
     ],
     "kunci_id": "雪が降りましたから。",
     "salah": "Pilihan lain tidak cocok dengan konteks soal atau kunci jawaban resmi.",
+    "sec_no": 3
+  },
+  {
+    "no": 37,
+    "section": "SESI 1 : MOJIGOI",
+    "title": "",
+    "img": "assets/1_img_4.jpg",
+    "audio": "",
+    "options": [
+      {
+        "text": "ねます",
+        "img": "",
+        "is_correct": true
+      },
+      {
+        "text": "おきます",
+        "img": "",
+        "is_correct": false
+      },
+      {
+        "text": "すわります",
+        "img": "",
+        "is_correct": false
+      }
+    ],
+    "answer": 0,
+    "score": "4/4",
+    "trans": "Perhatikan konteks kalimat/gambar pada soal.",
+    "trans_rom": "-",
+    "mnn": "Mojigoi",
+    "analisis": "[MNN Bab 1-25 - ] Jawaban benar: A (09:50). Dalam audio pengumuman di kelas bahasa Jepang, peserta diminta berkumpul 10 menit sebelum kelas pukul 10.00, yaitu pada pukul 09.50 ( 9時50分 / くじごじゅっぷん ).",
+    "opt_detail": [
+      {
+        "kana": "ねます",
+        "rom": "",
+        "arti": "ねます",
+        "alasan": "Bukan pilihan yang tepat sesuai konteks kalimat/gambar."
+      },
+      {
+        "kana": "おきます",
+        "rom": "",
+        "arti": "おきます",
+        "alasan": "Jawaban tepat sesuai kunci dan konteks soal."
+      },
+      {
+        "kana": "すわります",
+        "rom": "",
+        "arti": "すわります",
+        "alasan": "Bukan pilihan yang tepat sesuai konteks kalimat/gambar."
+      }
+    ],
+    "opt_note": [
+      "(-) ねます",
+      "(-) おきます",
+      "(-) すわります"
+    ],
+    "kunci_id": "ねます",
+    "salah": "Pilihan lain tidak cocok dengan konteks soal atau kunci jawaban resmi.",
+    "sec_no": 16
+  },
+  {
+    "no": 38,
+    "section": "SESI 4 : DOKKAI",
+    "title": "MELAKUKAN APA 😭😭",
+    "img": "",
+    "audio": "",
+    "options": [
+      {
+        "text": "Gambar ditensi",
+        "img": "assets/4_img_43.jpg"
+      },
+      {
+        "text": "Priksa mata",
+        "img": "assets/4_img_42.jpg"
+      },
+      {
+        "text": "Priksa gigi",
+        "img": "assets/4_img_41.jpg"
+      }
+    ],
+    "answer": 0,
+    "score": "0/4",
+    "trans": "MELAKUKAN APA 😭😭",
+    "trans_rom": "-",
+    "mnn": "Dokkai",
+    "analisis": "[MNN Bab 1-25 - ] Jawaban benar: A (２かい / 2階). Pada audio yang sama mengenai kelas bahasa Jepang, lokasi ruang kelas yang disebutkan berada di lantai 2 ( 2階 / にかい ).",
+    "opt_detail": [
+      {
+        "kana": "Gambar ditensi",
+        "rom": "",
+        "arti": "Gambar ditensi",
+        "alasan": "Jawaban tepat sesuai kunci dan konteks soal."
+      },
+      {
+        "kana": "Priksa mata",
+        "rom": "",
+        "arti": "Priksa mata",
+        "alasan": "Bukan pilihan yang tepat sesuai konteks kalimat/gambar."
+      },
+      {
+        "kana": "Priksa gigi",
+        "rom": "",
+        "arti": "Priksa gigi",
+        "alasan": "Bukan pilihan yang tepat sesuai konteks kalimat/gambar."
+      }
+    ],
+    "opt_note": [
+      "(-) Gambar ditensi",
+      "(-) Priksa mata",
+      "(-) Priksa gigi"
+    ],
+    "kunci_id": "Gambar ditensi",
+    "salah": "Pilihan lain tidak cocok dengan konteks soal atau kunci jawaban resmi.",
+    "sec_no": 4
+  },
+  {
+    "no": 39,
+    "section": "SESI 3 : CHOUKAI",
+    "title": "PERCAKAPAN TENTANG  PELAYANAN TOKO DANおきやくさん, bertanya harga obat berpa?",
+    "img": "",
+    "audio": "",
+    "options": [
+      {
+        "text": "1500 円",
+        "img": ""
+      },
+      {
+        "text": "1400円",
+        "img": ""
+      },
+      {
+        "text": "1600円",
+        "img": ""
+      }
+    ],
+    "answer": 0,
+    "score": "6/6",
+    "trans": "PERCAKAPAN TENTANG  PELAYANAN TOKO DANおきやくさん, bertanya harga obat berpa?",
+    "trans_rom": "-",
+    "mnn": "Choukai",
+    "analisis": "[MNN Bab 1-25 - ] Jawaban benar: A (公園のいりぐち). Dalam audio penjelasan kegiatan kerja bakti lingkungan, sampah-sampah dikumpulkan di pintu masuk taman ( 公園の入り口 / こうえんのいりぐち ).",
+    "opt_detail": [
+      {
+        "kana": "1500 円",
+        "rom": "",
+        "arti": "1500 円",
+        "alasan": "Jawaban tepat sesuai kunci dan konteks soal."
+      },
+      {
+        "kana": "1400円",
+        "rom": "",
+        "arti": "1400円",
+        "alasan": "Bukan pilihan yang tepat sesuai konteks kalimat/gambar."
+      },
+      {
+        "kana": "1600円",
+        "rom": "",
+        "arti": "1600円",
+        "alasan": "Bukan pilihan yang tepat sesuai konteks kalimat/gambar."
+      }
+    ],
+    "opt_note": [
+      "(-) 1500 円",
+      "(-) 1400円",
+      "(-) 1600円"
+    ],
+    "kunci_id": "1500 円",
+    "salah": "Pilihan lain tidak cocok dengan konteks soal atau kunci jawaban resmi.",
+    "sec_no": 4
+  },
+  {
+    "no": 40,
+    "section": "SESI 3 : CHOUKAI",
+    "title": "JADWAL BELAJAR BAHASA JEPANG JAM BERAPA WAK?",
+    "img": "",
+    "audio": "",
+    "options": [
+      {
+        "text": "10.50",
+        "img": "",
+        "is_correct": false
+      },
+      {
+        "text": "09.50",
+        "img": "",
+        "is_correct": false
+      },
+      {
+        "text": "08.50",
+        "img": "",
+        "is_correct": true
+      }
+    ],
+    "answer": 2,
+    "score": "3/3",
+    "trans": "JADWAL BELAJAR BAHASA JEPANG JAM BERAPA WAK?",
+    "trans_rom": "-",
+    "mnn": "Choukai",
+    "analisis": "[MNN Bab 1-25 - ] Jawaban benar: C (10:00). Pada bagian lanjutan audio kerja bakti tersebut, kegiatan bersih-bersih berlangsung hingga pukul 10.00 ( 10時 / じゅうじ ).",
+    "opt_detail": [
+      {
+        "kana": "10.50",
+        "rom": "",
+        "arti": "10.50",
+        "alasan": "Bukan pilihan yang tepat sesuai konteks kalimat/gambar."
+      },
+      {
+        "kana": "09.50",
+        "rom": "",
+        "arti": "09.50",
+        "alasan": "Jawaban tepat sesuai kunci dan konteks soal."
+      },
+      {
+        "kana": "08.50",
+        "rom": "",
+        "arti": "08.50",
+        "alasan": "Bukan pilihan yang tepat sesuai konteks kalimat/gambar."
+      }
+    ],
+    "opt_note": [
+      "(-) 10.50",
+      "(-) 09.50",
+      "(-) 08.50"
+    ],
+    "kunci_id": "08.50",
+    "salah": "Pilihan lain tidak cocok dengan konteks soal atau kunci jawaban resmi.",
+    "sec_no": 5
+  },
+  {
+    "no": 41,
+    "section": "SESI 3 : CHOUKAI",
+    "title": "MEMBUANG SAMPAH DIMANA YAH ( isinya gambar)",
+    "img": "",
+    "audio": "",
+    "options": [
+      {
+        "text": "公園入口 , ada pohon dua, protostan dan pagar kecil.",
+        "img": "assets/3_img_20.jpg",
+        "is_correct": false
+      },
+      {
+        "text": "Dihutan",
+        "img": "assets/3_img_19.jpg",
+        "is_correct": false
+      },
+      {
+        "text": "Dilaut",
+        "img": "assets/3_img_18.jpg",
+        "is_correct": true
+      }
+    ],
+    "answer": 2,
+    "score": "5/5",
+    "trans": "MEMBUANG SAMPAH DIMANA YAH ( isinya gambar)",
+    "trans_rom": "-",
+    "mnn": "Choukai",
+    "analisis": "[MNN Bab 1-25 - ] Jawaban benar: C (27°C). Dalam audio percakapan menyetel remote AC ( エアコン ), instruksi yang benar meminta suhu diatur ke 27°C ( 27度 / にじゅうななど ). Perhatikan pengecoh suhu lain seperti 26°C atau 23°C di dalam dialog.",
+    "opt_detail": [
+      {
+        "kana": "公園入口 , ada pohon dua, protostan dan pagar kecil.",
+        "rom": "",
+        "arti": "公園入口 , ada pohon dua, protostan dan pagar kecil.",
+        "alasan": "Jawaban tepat sesuai kunci dan konteks soal."
+      },
+      {
+        "kana": "Dihutan",
+        "rom": "",
+        "arti": "Dihutan",
+        "alasan": "Bukan pilihan yang tepat sesuai konteks kalimat/gambar."
+      },
+      {
+        "kana": "Dilaut",
+        "rom": "",
+        "arti": "Dilaut",
+        "alasan": "Bukan pilihan yang tepat sesuai konteks kalimat/gambar."
+      }
+    ],
+    "opt_note": [
+      "(-) 公園入口 , ada pohon dua, protostan dan pagar kecil.",
+      "(-) Dihutan",
+      "(-) Dilaut"
+    ],
+    "kunci_id": "Dilaut",
+    "salah": "Pilihan lain tidak cocok dengan konteks soal atau kunci jawaban resmi.",
+    "sec_no": 6
+  },
+  {
+    "no": 42,
+    "section": "SESI 3 : CHOUKAI",
+    "title": "NAIK BUS YG MANA DAN JAWABANYA ADA KANJI APA?",
+    "img": "",
+    "audio": "",
+    "options": [
+      {
+        "text": "Siang hari dan 土曜日",
+        "img": "assets/3_img_22.jpg",
+        "is_correct": false
+      },
+      {
+        "text": "Malam hari dan 金曜日",
+        "img": "assets/3_img_21.jpg",
+        "is_correct": false
+      }
+    ],
+    "answer": 2,
+    "score": "6/6",
+    "trans": "NAIK BUS YG MANA DAN JAWABANYA ADA KANJI APA?",
+    "trans_rom": "-",
+    "mnn": "Choukai",
+    "analisis": "[MNN Bab 1-25 - ] Jawaban benar: C (Gambar segitiga putih). Pada remote AC di audio, tombol pengatur naik/turun suhu berupa ikon segitiga (▲ / ▼) berwarna putih , sedangkan tombol kotak berwarna umumnya berfungsi untuk menyalakan/mematikan daya atau mode operasi.",
+    "opt_detail": [
+      {
+        "kana": "Siang hari dan 土曜日",
+        "rom": "",
+        "arti": "Siang hari dan 土曜日",
+        "alasan": "Jawaban tepat sesuai kunci dan konteks soal."
+      },
+      {
+        "kana": "Malam hari dan 金曜日",
+        "rom": "",
+        "arti": "Malam hari dan 金曜日",
+        "alasan": "Bukan pilihan yang tepat sesuai konteks kalimat/gambar."
+      }
+    ],
+    "opt_note": [
+      "Siang hari dan 土曜日",
+      "Malam hari dan 金曜日"
+    ],
+    "kunci_id": "Siang hari dan 土曜日",
+    "salah": "Pilihan lain tidak cocok dengan konteks soal atau kunci jawaban resmi.",
+    "sec_no": 7
+  },
+  {
+    "no": 43,
+    "section": "SESI 4 : DOKKAI",
+    "title": "たなかさんはホアさんになにを れんらくしますか?。",
+    "img": "",
+    "audio": "",
+    "options": [
+      {
+        "text": "好きな花",
+        "img": "",
+        "is_correct": false
+      }
+    ],
+    "answer": 1,
+    "score": "5/5",
+    "trans": "たなかさんはホアさんになにを れんらくしますか?。",
+    "trans_rom": "-",
+    "mnn": "Dokkai",
+    "analisis": "[MNN Bab 1-25 - ] Jawaban benar: B (Berobat). Pada teks bacaan tertulis jelas: 「 今日は午後、病院へ行きます。体の調子が悪いので、医者に診てもらいます。 」 ( Hari ini siang saya pergi ke rumah sakit. Karena kondisi badan kurang baik, saya akan diperiksa dokter ). Maka kegiatan penulis pada siang/sore hari adalah berobat ke rumah sakit , bukan bekerja (pekerjaannya digantikan Yamashita).",
+    "opt_detail": [
+      {
+        "kana": "好きな花",
+        "rom": "",
+        "arti": "好きな花",
+        "alasan": "Jawaban tepat sesuai kunci dan konteks soal."
+      }
+    ],
+    "opt_note": [
+      "好きな花"
+    ],
+    "kunci_id": "好きな花",
+    "salah": "Pilihan lain tidak cocok dengan konteks soal atau kunci jawaban resmi.",
+    "sec_no": 5
+  },
+  {
+    "no": 44,
+    "section": "SESI 3 : CHOUKAI",
+    "title": "JADWAL BELAJAR KAIWA DILANTAI BERPA",
+    "img": "",
+    "audio": "",
+    "options": [
+      {
+        "text": "1階 。1かい",
+        "img": "",
+        "is_correct": true
+      },
+      {
+        "text": "2階。2かい",
+        "img": "",
+        "is_correct": false
+      },
+      {
+        "text": "4階 。4かい",
+        "img": "",
+        "is_correct": false
+      }
+    ],
+    "answer": 0,
+    "score": "3/3",
+    "trans": "JADWAL BELAJAR KAIWA DILANTAI BERPA",
+    "trans_rom": "-",
+    "mnn": "Choukai",
+    "analisis": "[MNN Bab 1-25 - ] Jawaban benar: A (やましたさん). Di paragraf kedua bacaan tertulis: 「 午後の仕事は、山下さんにお願いしました。山下さんは私の代わりに仕事をします。 」 ( Pekerjaan siang saya titipkan kepada Yamashita-san. Yamashita-san akan bekerja menggantikan saya ). Jadi yang mengerjakan tugas siang adalah やましたさん（山下さん） .",
+    "opt_detail": [
+      {
+        "kana": "1階 。1かい",
+        "rom": "",
+        "arti": "1階 。1かい",
+        "alasan": "Bukan pilihan yang tepat sesuai konteks kalimat/gambar."
+      },
+      {
+        "kana": "2階。2かい",
+        "rom": "",
+        "arti": "2階。2かい",
+        "alasan": "Jawaban tepat sesuai kunci dan konteks soal."
+      },
+      {
+        "kana": "4階 。4かい",
+        "rom": "",
+        "arti": "4階 。4かい",
+        "alasan": "Bukan pilihan yang tepat sesuai konteks kalimat/gambar."
+      }
+    ],
+    "opt_note": [
+      "(-) 1階 。1かい",
+      "(-) 2階。2かい",
+      "(-) 4階 。4かい"
+    ],
+    "kunci_id": "1階 。1かい",
+    "salah": "Pilihan lain tidak cocok dengan konteks soal atau kunci jawaban resmi.",
     "sec_no": 8
   },
   {
-    "no": 54,
+    "no": 45,
+    "section": "SESI 4 : DOKKAI",
+    "title": "PEKERJAAN DILAKUKAN OLEH SIAPA",
+    "img": "",
+    "audio": "",
+    "options": [
+      {
+        "text": "山田さん",
+        "img": "",
+        "is_correct": false
+      },
+      {
+        "text": "さとさん",
+        "img": "",
+        "is_correct": true
+      },
+      {
+        "text": "やました",
+        "img": "",
+        "is_correct": false
+      }
+    ],
+    "answer": 1,
+    "score": "0/4",
+    "trans": "PEKERJAAN DILAKUKAN OLEH SIAPA",
+    "trans_rom": "-",
+    "mnn": "Dokkai",
+    "analisis": "[MNN Bab 1-25 - ] Jawaban benar: B (雪がふりましたから). Baris pertama bacaan menyatakan: 「 雪がふりましたから、今日は、学校を休みました。 」 ( Karena turun salju, hari ini libur sekolah ). Kata kunci penyebabnya adalah salju ( 雪 / ゆき ), bukan hujan ( 雨 / あめ ) maupun berawan ( 曇 ).",
+    "opt_detail": [
+      {
+        "kana": "山田さん",
+        "rom": "",
+        "arti": "山田さん",
+        "alasan": "Bukan pilihan yang tepat sesuai konteks kalimat/gambar."
+      },
+      {
+        "kana": "さとさん",
+        "rom": "",
+        "arti": "さとさん",
+        "alasan": "Bukan pilihan yang tepat sesuai konteks kalimat/gambar."
+      },
+      {
+        "kana": "やました",
+        "rom": "",
+        "arti": "やました",
+        "alasan": "Jawaban tepat sesuai kunci dan konteks soal."
+      }
+    ],
+    "opt_note": [
+      "(-) 山田さん",
+      "(-) さとさん",
+      "(-) やました"
+    ],
+    "kunci_id": "さとさん",
+    "salah": "Pilihan lain tidak cocok dengan konteks soal atau kunci jawaban resmi.",
+    "sec_no": 6
+  },
+  {
+    "no": 46,
+    "section": "SESI 4 : DOKKAI",
+    "title": "JAWABAN YG BENAR ADALAH.",
+    "img": "",
+    "audio": "",
+    "options": [
+      {
+        "text": "たたみの へや が あること。",
+        "img": "",
+        "is_correct": false
+      }
+    ],
+    "answer": 2,
+    "score": "4/4",
+    "trans": "JAWABAN YG BENAR ADALAH.",
+    "trans_rom": "-",
+    "mnn": "Dokkai",
+    "analisis": "[MNN Bab 1-25 - ] Jawaban benar: C (いえのたたみあることです). Dalam paragraf pertama bacaan tertulis: 「 家には、たたみの部屋があります。たたみの部屋は、とてもきれいで、気持ちがよいです。 」 ( Di rumah ada kamar tatami. Kamar tatami sangat bersih dan nyaman ). Jadi pernyataan yang sesuai isi teks adalah bahwa di rumah terdapat ruangan tatami , bukan membersihkan kasur setiap hari atau selalu makan di luar.",
+    "opt_detail": [
+      {
+        "kana": "たたみの へや が あること。",
+        "rom": "",
+        "arti": "たたみの へや が あること。",
+        "alasan": "Jawaban tepat sesuai kunci dan konteks soal."
+      }
+    ],
+    "opt_note": [
+      "たたみの へや が あること。"
+    ],
+    "kunci_id": "たたみの へや が あること。",
+    "salah": "Pilihan lain tidak cocok dengan konteks soal atau kunci jawaban resmi.",
+    "sec_no": 7
+  },
+  {
+    "no": 47,
     "section": "SESI 4 : DOKKAI",
     "title": "APA YG BISA DIPILIH ?",
     "img": "",
@@ -2788,15 +2507,16 @@
     "options": [
       {
         "text": "ホテル を 選べます",
-        "img": ""
+        "img": "",
+        "is_correct": false
       }
     ],
-    "answer": 0,
+    "answer": 1,
     "score": "5/5",
     "trans": "APA YG BISA DIPILIH ?",
     "trans_rom": "-",
     "mnn": "Dokkai",
-    "analisis": "[MNN Bab 1-25 - ] Pembahasan untuk pertanyaan SESI 4 : DOKKAI nomor 9. Pilihan yang tepat adalah ホテル を 選べます.",
+    "analisis": "[MNN Bab 1-25 - ] Jawaban benar: B (べんとをつくるようになります。). Berdasarkan teks cerita Tanaka-san dan ibunya, atas saran ibu 「 お弁当を作ってみたらどう？ 」 ( Bagaimana kalau mencoba membuat bento? ), Tanaka menyetujui dan mulai membuat bekal ( お弁当を作ることにしました ), yaitu menanak nasi, menggoreng telur, dan menatanya ke kotak bekal.",
     "opt_detail": [
       {
         "kana": "ホテル を 選べます",
@@ -2810,10 +2530,99 @@
     ],
     "kunci_id": "ホテル を 選べます",
     "salah": "Pilihan lain tidak cocok dengan konteks soal atau kunci jawaban resmi.",
+    "sec_no": 8
+  },
+  {
+    "no": 48,
+    "section": "SESI 4 : DOKKAI",
+    "title": "SETELAH KELAS MELAKUKAN APA??",
+    "img": "",
+    "audio": "",
+    "options": [
+      {
+        "text": "べんとう を 作る ように。jawaban kanji つくる",
+        "img": "",
+        "is_correct": false
+      }
+    ],
+    "answer": 2,
+    "score": "4/4",
+    "trans": "SETELAH KELAS MELAKUKAN APA??",
+    "trans_rom": "-",
+    "mnn": "Dokkai",
+    "analisis": "[MNN Bab 1-25 - ] Jawaban benar: C (Gambar 5 orang (3 pria dan 2 wanita) duduk melingkari meja putih). Pada paragraf pertama bacaan tertulis tepat: 「 クラブには、男の人が3人と女の人が2人いました。みんなは白いテーブルのまわりに座って、日本語で楽しく話しました。 」 ( Di klub ada 3 pria dan 2 wanita. Semuanya duduk mengelilingi meja putih dan berbincang dengan gembira dalam bahasa Jepang ). Keterangan ini persis sesuai deskripsi Opsi C.",
+    "opt_detail": [
+      {
+        "kana": "べんとう を 作る ように。jawaban kanji つくる",
+        "rom": "",
+        "arti": "べんとう を 作る ように。jawaban kanji つくる",
+        "alasan": "Jawaban tepat sesuai kunci dan konteks soal."
+      }
+    ],
+    "opt_note": [
+      "べんとう を 作る ように。jawaban kanji つくる"
+    ],
+    "kunci_id": "べんとう を 作る ように。jawaban kanji つくる",
+    "salah": "Pilihan lain tidak cocok dengan konteks soal atau kunci jawaban resmi.",
     "sec_no": 9
   },
   {
-    "no": 55,
+    "no": 49,
+    "section": "SESI 3 : CHOUKAI",
+    "title": "MSH TENTANG SOAL DIATAS..ACARA KERJA BAKTI SAMPAH SAMPAI JAM BERPA( nanti dengerin lagi aja)",
+    "img": "",
+    "audio": "",
+    "options": [
+      {
+        "text": "12.00時",
+        "img": ""
+      },
+      {
+        "text": "11.00時",
+        "img": ""
+      },
+      {
+        "text": "1.00時",
+        "img": ""
+      }
+    ],
+    "answer": 1,
+    "score": "0/4",
+    "trans": "MSH TENTANG SOAL DIATAS..ACARA KERJA BAKTI SAMPAH SAMPAI JAM BERPA( nanti dengerin lagi aja)",
+    "trans_rom": "-",
+    "mnn": "Choukai",
+    "analisis": "[MNN Bab 1-25 - ] Jawaban benar: B (きれいな桜). Di paragraf ketiga tertulis pesan Tanaka kepada Hoa: 「 今度、時間がある日に、きれいな桜を見に行きませんか 」 ( Lain kali saat ada waktu luang, maukah pergi melihat bunga sakura yang indah? ). Jadi topik yang dihubungi/ajak Tanaka kepada Hoa adalah melihat bunga sakura yang indah ( きれいな桜 ).",
+    "opt_detail": [
+      {
+        "kana": "12.00時",
+        "rom": "",
+        "arti": "12.00時",
+        "alasan": "Bukan pilihan yang tepat sesuai konteks kalimat/gambar."
+      },
+      {
+        "kana": "11.00時",
+        "rom": "",
+        "arti": "11.00時",
+        "alasan": "Jawaban tepat sesuai kunci dan konteks soal."
+      },
+      {
+        "kana": "1.00時",
+        "rom": "",
+        "arti": "1.00時",
+        "alasan": "Bukan pilihan yang tepat sesuai konteks kalimat/gambar."
+      }
+    ],
+    "opt_note": [
+      "(-) 12.00時",
+      "(-) 11.00時",
+      "(-) 1.00時"
+    ],
+    "kunci_id": "11.00時",
+    "salah": "Pilihan lain tidak cocok dengan konteks soal atau kunci jawaban resmi.",
+    "sec_no": 9
+  },
+  {
+    "no": 50,
     "section": "SESI 4 : DOKKAI",
     "title": "ADA FAMLET / TABEL HARGA  (NAH BUAT YG DEWASA いくら ですか・\n#not tabel hanya buat contoh. 🙂",
     "img": "assets/4_img_37.jpg",
@@ -2821,15 +2630,16 @@
     "options": [
       {
         "text": "1800円",
-        "img": ""
+        "img": "",
+        "is_correct": false
       }
     ],
-    "answer": 0,
+    "answer": 2,
     "score": "5/5",
     "trans": "ADA FAMLET / TABEL HARGA  (NAH BUAT YG DEWASA いくら ですか・\n#not tabel hanya buat contoh. 🙂",
     "trans_rom": "-",
     "mnn": "Dokkai",
-    "analisis": "[MNN Bab 1-25 - ] Pembahasan untuk pertanyaan SESI 4 : DOKKAI nomor 10. Pilihan yang tepat adalah 1800円.",
+    "analisis": "[MNN Bab 1-25 - ] Jawaban benar: C (１８００円). Pada tabel tarif sewa ruangan ( 利用料金表 ), kolom 大人（おとな / Dewasa） untuk pemakaian dasar 1日（~24時間） tercantum tarif sebesar 1,800円 . Tarif 2,500円 adalah untuk 2 hari, sedangkan anak-anak (6–12 tahun) 1 hari adalah 1,000円.",
     "opt_detail": [
       {
         "kana": "1800円",
@@ -2846,69 +2656,61 @@
     "sec_no": 10
   },
   {
-    "no": 56,
-    "section": "SESI 4 : DOKKAI",
-    "title": "YG PALING MURAH.",
+    "no": 51,
+    "section": "SESI 3 : CHOUKAI",
+    "title": "MEMBELI JAS YANG MANA?  👔",
     "img": "",
     "audio": "",
     "options": [
       {
-        "text": "1日",
-        "img": ""
+        "text": "M",
+        "img": "assets/3_img_25.jpg",
+        "is_correct": true
+      },
+      {
+        "text": "S",
+        "img": "assets/3_img_24.jpg",
+        "is_correct": false
+      },
+      {
+        "text": "L",
+        "img": "assets/3_img_23.jpg",
+        "is_correct": false
       }
     ],
     "answer": 0,
-    "score": "4/4",
-    "trans": "YG PALING MURAH.",
+    "score": "0/7",
+    "trans": "MEMBELI JAS YANG MANA?  👔",
     "trans_rom": "-",
-    "mnn": "Dokkai",
-    "analisis": "[MNN Bab 1-25 - ] Pembahasan untuk pertanyaan SESI 4 : DOKKAI nomor 11. Pilihan yang tepat adalah 1日.",
+    "mnn": "Choukai",
+    "analisis": "[MNN Bab 1-25 - ] Jawaban benar: A (１日). Membandingkan baris durasi pada tabel tarif sewa: 1日 = 1,800円 (dewasa) / 1,000円 (anak), 2日 = 2,500円 / 1,400円, dan 3日 = 3,500円 / 2,000円. Jadi paket dengan harga paling murah adalah durasi 1 hari ( 1日 ).",
     "opt_detail": [
       {
-        "kana": "1日",
+        "kana": "M",
         "rom": "",
-        "arti": "1日",
+        "arti": "M",
+        "alasan": "Bukan pilihan yang tepat sesuai konteks kalimat/gambar."
+      },
+      {
+        "kana": "S",
+        "rom": "",
+        "arti": "S",
         "alasan": "Jawaban tepat sesuai kunci dan konteks soal."
+      },
+      {
+        "kana": "L",
+        "rom": "",
+        "arti": "L",
+        "alasan": "Bukan pilihan yang tepat sesuai konteks kalimat/gambar."
       }
     ],
     "opt_note": [
-      "1日"
+      "(-) M",
+      "(-) S",
+      "(-) L"
     ],
-    "kunci_id": "1日",
+    "kunci_id": "M",
     "salah": "Pilihan lain tidak cocok dengan konteks soal atau kunci jawaban resmi.",
-    "sec_no": 11
-  },
-  {
-    "no": 57,
-    "section": "SESI 4 : DOKKAI",
-    "title": "APA YG BISA DILAKUKAN 🥲",
-    "img": "",
-    "audio": "",
-    "options": [
-      {
-        "text": "もみじが…やまを… INTINYA ADA MOMIJI DAN YAMA.",
-        "img": ""
-      }
-    ],
-    "answer": 0,
-    "score": "3/3",
-    "trans": "APA YG BISA DILAKUKAN 🥲",
-    "trans_rom": "-",
-    "mnn": "Dokkai",
-    "analisis": "[MNN Bab 1-25 - ] Pembahasan untuk pertanyaan SESI 4 : DOKKAI nomor 12. Pilihan yang tepat adalah もみじが…やまを… INTINYA ADA MOMIJI DAN YAMA..",
-    "opt_detail": [
-      {
-        "kana": "もみじが…やまを… INTINYA ADA MOMIJI DAN YAMA.",
-        "rom": "",
-        "arti": "もみじが…やまを… INTINYA ADA MOMIJI DAN YAMA.",
-        "alasan": "Jawaban tepat sesuai kunci dan konteks soal."
-      }
-    ],
-    "opt_note": [
-      "もみじが…やまを… INTINYA ADA MOMIJI DAN YAMA."
-    ],
-    "kunci_id": "もみじが…やまを… INTINYA ADA MOMIJI DAN YAMA.",
-    "salah": "Pilihan lain tidak cocok dengan konteks soal atau kunci jawaban resmi.",
-    "sec_no": 12
+    "sec_no": 10
   }
 ]
