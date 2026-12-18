@@ -536,7 +536,7 @@
       try {
         const [resKanji, resKotoba, resHyougen, resDokkai, resPicfilo] = await Promise.all([
           fetch('/kanji-jft-a2.json'),
-          fetch('/kotoba-lolosyuk.json'),
+          fetch('/kotoba-desjan.json'),
           fetch('/hyougen-jft-a2.json'),
           fetch('/dokkai-jft-a2.json'),
           fetch('/assets/data/kanji-picfilo.json')
