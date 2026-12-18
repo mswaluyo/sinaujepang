@@ -2040,24 +2040,6 @@
     ]
   },
   {
-    "kanji": "どうぞ よろしく",
-    "kana": "どうぞ よろしく",
-    "rom": "-",
-    "arti": "どうぞ よろしく",
-    "paket": [
-      "kudamono2612-tambahan"
-    ]
-  },
-  {
-    "kanji": "もう いちど",
-    "kana": "もう いちど",
-    "rom": "-",
-    "arti": "もう いちど",
-    "paket": [
-      "kudamono2612-tambahan"
-    ]
-  },
-  {
     "kanji": "のりやすい",
     "kana": "のりやすい",
     "rom": "-",
@@ -3010,33 +2992,6 @@
     "kana": "寝たあとで",
     "rom": "neta ato de",
     "arti": "setelah tidur",
-    "paket": [
-      "kuroi2612"
-    ]
-  },
-  {
-    "kanji": "Filiphina",
-    "kana": "Filiphina",
-    "rom": "Firipin",
-    "arti": "Filipina",
-    "paket": [
-      "kuroi2612"
-    ]
-  },
-  {
-    "kanji": "Amerika",
-    "kana": "Amerika",
-    "rom": "Amerika",
-    "arti": "Amerika",
-    "paket": [
-      "kuroi2612"
-    ]
-  },
-  {
-    "kanji": "India",
-    "kana": "India",
-    "rom": "Indo",
-    "arti": "India",
     "paket": [
       "kuroi2612"
     ]
@@ -4509,15 +4464,6 @@
     ]
   },
   {
-    "kanji": "まち です。",
-    "kana": "まち です。",
-    "rom": "",
-    "arti": "まち です。",
-    "paket": [
-      "okimasu2612"
-    ]
-  },
-  {
     "kanji": "まわすこと",
     "kana": "まわすこと",
     "rom": "",
@@ -4594,15 +4540,6 @@
     "kana": "はなせます",
     "rom": "",
     "arti": "はなせます",
-    "paket": [
-      "okimasu2612"
-    ]
-  },
-  {
-    "kanji": "話せる 。はなせる",
-    "kana": "話せる 。はなせる",
-    "rom": "",
-    "arti": "話せる 。はなせる",
     "paket": [
       "okimasu2612"
     ]
@@ -4878,24 +4815,6 @@
     ]
   },
   {
-    "kanji": "Dihutan",
-    "kana": "Dihutan",
-    "rom": "",
-    "arti": "Dihutan",
-    "paket": [
-      "okimasu2612"
-    ]
-  },
-  {
-    "kanji": "Dilaut",
-    "kana": "Dilaut",
-    "rom": "",
-    "arti": "Dilaut",
-    "paket": [
-      "okimasu2612"
-    ]
-  },
-  {
     "kanji": "青。あお",
     "kana": "青。あお",
     "rom": "",
@@ -4977,15 +4896,6 @@
     ]
   },
   {
-    "kanji": "たたみの へや が あること。",
-    "kana": "たたみの へや が あること。",
-    "rom": "",
-    "arti": "たたみの へや が あること。",
-    "paket": [
-      "okimasu2612"
-    ]
-  },
-  {
     "kanji": "好きな花",
     "kana": "好きな花",
     "rom": "",
@@ -5001,24 +4911,6 @@
     "arti": "雪が降りましたから。",
     "paket": [
       "okimasu2612"
-    ]
-  },
-  {
-    "kanji": "ホテル を 選べます",
-    "kana": "ホテル を 選べます",
-    "rom": "",
-    "arti": "ホテル を 選べます",
-    "paket": [
-      "okimasu2612"
-    ]
-  },
-  {
-    "kanji": "さいふ - 財布",
-    "kana": "さいふ - 財布",
-    "rom": "saifu",
-    "arti": "dompet",
-    "paket": [
-      "saifu2612"
     ]
   },
   {
@@ -5116,222 +5008,6 @@
     "kana": "安い",
     "rom": "yasui",
     "arti": "murah",
-    "paket": [
-      "saifu2612"
-    ]
-  },
-  {
-    "kanji": "うつくしいけしき - 美しい景色",
-    "kana": "うつくしいけしき - 美しい景色",
-    "rom": "utsukushii keshiki",
-    "arti": "pemandangan yang indah",
-    "paket": [
-      "saifu2612"
-    ]
-  },
-  {
-    "kanji": "にぎやかなまつり - 賑やかな祭り",
-    "kana": "にぎやかなまつり - 賑やかな祭り",
-    "rom": "nigiyaka na matsuri",
-    "arti": "festival yang ramai",
-    "paket": [
-      "saifu2612"
-    ]
-  },
-  {
-    "kanji": "あぶないところ - 危ない所",
-    "kana": "あぶないところ - 危ない所",
-    "rom": "abunai tokoro",
-    "arti": "tempat berbahaya",
-    "paket": [
-      "saifu2612"
-    ]
-  },
-  {
-    "kanji": "しんせつ - 親切",
-    "kana": "しんせつ - 親切",
-    "rom": "shinsetsu",
-    "arti": "baik hati / ramah",
-    "paket": [
-      "saifu2612"
-    ]
-  },
-  {
-    "kanji": "しんぱい - 心配",
-    "kana": "しんぱい - 心配",
-    "rom": "shinpai",
-    "arti": "khawatir",
-    "paket": [
-      "saifu2612"
-    ]
-  },
-  {
-    "kanji": "しずか - 静か",
-    "kana": "しずか - 静か",
-    "rom": "shizuka",
-    "arti": "tenang / sepi",
-    "paket": [
-      "saifu2612"
-    ]
-  },
-  {
-    "kanji": "さくねん - 昨年",
-    "kana": "さくねん - 昨年",
-    "rom": "sakunen",
-    "arti": "tahun lalu (ragam formal 昨年)",
-    "paket": [
-      "saifu2612"
-    ]
-  },
-  {
-    "kanji": "きょねん - 去年",
-    "kana": "きょねん - 去年",
-    "rom": "kyonen",
-    "arti": "tahun lalu",
-    "paket": [
-      "saifu2612"
-    ]
-  },
-  {
-    "kanji": "ねんまつ - 年末",
-    "kana": "ねんまつ - 年末",
-    "rom": "nenmatsu",
-    "arti": "akhir tahun",
-    "paket": [
-      "saifu2612"
-    ]
-  },
-  {
-    "kanji": "たばこ - 煙草",
-    "kana": "たばこ - 煙草",
-    "rom": "tabako",
-    "arti": "rokok",
-    "paket": [
-      "saifu2612"
-    ]
-  },
-  {
-    "kanji": "みず - 水",
-    "kana": "みず - 水",
-    "rom": "mizu",
-    "arti": "air",
-    "paket": [
-      "saifu2612"
-    ]
-  },
-  {
-    "kanji": "ごはん - ご飯",
-    "kana": "ごはん - ご飯",
-    "rom": "gohan",
-    "arti": "nasi / makanan",
-    "paket": [
-      "saifu2612"
-    ]
-  },
-  {
-    "kanji": "ぜんぜん - 全然",
-    "kana": "ぜんぜん - 全然",
-    "rom": "zenzen",
-    "arti": "sama sekali (diikuti negatif)",
-    "paket": [
-      "saifu2612"
-    ]
-  },
-  {
-    "kanji": "できるだけ - 出来るだけ",
-    "kana": "できるだけ - 出来るだけ",
-    "rom": "dekiru dake",
-    "arti": "sebisa mungkin",
-    "paket": [
-      "saifu2612"
-    ]
-  },
-  {
-    "kanji": "たぶん - 多分",
-    "kana": "たぶん - 多分",
-    "rom": "tabun",
-    "arti": "mungkin",
-    "paket": [
-      "saifu2612"
-    ]
-  },
-  {
-    "kanji": "きたぐち - 北口",
-    "kana": "きたぐち - 北口",
-    "rom": "kitaguchi",
-    "arti": "pintu utara (北口)",
-    "paket": [
-      "saifu2612"
-    ]
-  },
-  {
-    "kanji": "にしぐち - 西口",
-    "kana": "にしぐち - 西口",
-    "rom": "nishiguchi",
-    "arti": "pintu barat (西口)",
-    "paket": [
-      "saifu2612"
-    ]
-  },
-  {
-    "kanji": "ひがしぐち - 東口",
-    "kana": "ひがしぐち - 東口",
-    "rom": "higashiguchi",
-    "arti": "pintu timur (東口)",
-    "paket": [
-      "saifu2612"
-    ]
-  },
-  {
-    "kanji": "おやすみなさい - お休みなさい",
-    "kana": "おやすみなさい - お休みなさい",
-    "rom": "oyasuminasai",
-    "arti": "selamat tidur",
-    "paket": [
-      "saifu2612"
-    ]
-  },
-  {
-    "kanji": "いただきます - 頂きます",
-    "kana": "いただきます - 頂きます",
-    "rom": "itadakimasu",
-    "arti": "selamat makan",
-    "paket": [
-      "saifu2612"
-    ]
-  },
-  {
-    "kanji": "しずかな - 静かな",
-    "kana": "しずかな - 静かな",
-    "rom": "shizuka na",
-    "arti": "tenang",
-    "paket": [
-      "saifu2612"
-    ]
-  },
-  {
-    "kanji": "にぎやかな - 賑やかな",
-    "kana": "にぎやかな - 賑やかな",
-    "rom": "nigiyaka na",
-    "arti": "ramai",
-    "paket": [
-      "saifu2612"
-    ]
-  },
-  {
-    "kanji": "とくべつな - 特別な",
-    "kana": "とくべつな - 特別な",
-    "rom": "tokubetsu na",
-    "arti": "spesial / istimewa",
-    "paket": [
-      "saifu2612"
-    ]
-  },
-  {
-    "kanji": "そうですか - 左様ですか",
-    "kana": "そうですか - 左様ですか",
-    "rom": "sou desu ka",
-    "arti": "begitu ya",
     "paket": [
       "saifu2612"
     ]
@@ -5445,60 +5121,6 @@
     ]
   },
   {
-    "kanji": "からいきました - から行きました",
-    "kana": "からいきました - から行きました",
-    "rom": "kara ikimashita",
-    "arti": "pergi dari",
-    "paket": [
-      "saifu2612"
-    ]
-  },
-  {
-    "kanji": "からきました - から来ました",
-    "kana": "からきました - から来ました",
-    "rom": "kara kimashita",
-    "arti": "datang dari",
-    "paket": [
-      "saifu2612"
-    ]
-  },
-  {
-    "kanji": "からかえりました - から帰りました",
-    "kana": "からかえりました - から帰りました",
-    "rom": "kara kaerimashita",
-    "arti": "pulang dari",
-    "paket": [
-      "saifu2612"
-    ]
-  },
-  {
-    "kanji": "あけまして - 明けまして",
-    "kana": "あけまして - 明けまして",
-    "rom": "akemashite",
-    "arti": "Selamat Tahun Baru",
-    "paket": [
-      "saifu2612"
-    ]
-  },
-  {
-    "kanji": "おたんじょうび - お誕生日",
-    "kana": "おたんじょうび - お誕生日",
-    "rom": "otanjoubi",
-    "arti": "ulang tahun",
-    "paket": [
-      "saifu2612"
-    ]
-  },
-  {
-    "kanji": "けっこん - 結婚",
-    "kana": "けっこん - 結婚",
-    "rom": "kekkon",
-    "arti": "pernikahan",
-    "paket": [
-      "saifu2612"
-    ]
-  },
-  {
     "kanji": "調子を知りません",
     "kana": "調子を知りません",
     "rom": "choushi o shirimasen",
@@ -5526,181 +5148,10 @@
     ]
   },
   {
-    "kanji": "だれ - 誰",
-    "kana": "だれ - 誰",
-    "rom": "dare",
-    "arti": "siapa",
-    "paket": [
-      "saifu2612"
-    ]
-  },
-  {
-    "kanji": "なん - 何",
-    "kana": "なん - 何",
-    "rom": "nan",
-    "arti": "apa",
-    "paket": [
-      "saifu2612"
-    ]
-  },
-  {
-    "kanji": "どこ - 何処",
-    "kana": "どこ - 何処",
-    "rom": "doko",
-    "arti": "di mana",
-    "paket": [
-      "saifu2612"
-    ]
-  },
-  {
-    "kanji": "はやく - 早く",
-    "kana": "はやく - 早く",
-    "rom": "hayaku",
-    "arti": "dengan cepat / lebih awal",
-    "paket": [
-      "saifu2612"
-    ]
-  },
-  {
-    "kanji": "はやい - 早い",
-    "kana": "はやい - 早い",
-    "rom": "hayai",
-    "arti": "cepat (bentuk kamus)",
-    "paket": [
-      "saifu2612"
-    ]
-  },
-  {
-    "kanji": "やすい - 安い",
-    "kana": "やすい - 安い",
-    "rom": "yasui",
-    "arti": "murah",
-    "paket": [
-      "saifu2612"
-    ]
-  },
-  {
-    "kanji": "のんで - 飲んで",
-    "kana": "のんで - 飲んで",
-    "rom": "nonde",
-    "arti": "minum",
-    "paket": [
-      "saifu2612"
-    ]
-  },
-  {
-    "kanji": "よんで - 読んで",
-    "kana": "よんで - 読んで",
-    "rom": "yonde",
-    "arti": "membaca",
-    "paket": [
-      "saifu2612"
-    ]
-  },
-  {
-    "kanji": "もって - 持って",
-    "kana": "もって - 持って",
-    "rom": "motte",
-    "arti": "membawa",
-    "paket": [
-      "saifu2612"
-    ]
-  },
-  {
-    "kanji": "つくった - 作った",
-    "kana": "つくった - 作った",
-    "rom": "tsukutta",
-    "arti": "sudah membuat",
-    "paket": [
-      "saifu2612"
-    ]
-  },
-  {
-    "kanji": "つくると - 作ると",
-    "kana": "つくると - 作ると",
-    "rom": "tsukuru to",
-    "arti": "kalau membuat",
-    "paket": [
-      "saifu2612"
-    ]
-  },
-  {
-    "kanji": "つくる - 作る",
-    "kana": "つくる - 作る",
-    "rom": "tsukuru",
-    "arti": "membuat",
-    "paket": [
-      "saifu2612"
-    ]
-  },
-  {
-    "kanji": "いい - 良い",
-    "kana": "いい - 良い",
-    "rom": "ii",
-    "arti": "baik / cukup",
-    "paket": [
-      "saifu2612"
-    ]
-  },
-  {
-    "kanji": "わるい - 悪い",
-    "kana": "わるい - 悪い",
-    "rom": "warui",
-    "arti": "buruk",
-    "paket": [
-      "saifu2612"
-    ]
-  },
-  {
-    "kanji": "まるい - 丸い",
-    "kana": "まるい - 丸い",
-    "rom": "marui",
-    "arti": "bulat",
-    "paket": [
-      "saifu2612"
-    ]
-  },
-  {
-    "kanji": "できる - 出来る",
-    "kana": "できる - 出来る",
-    "rom": "dekiru",
-    "arti": "bisa",
-    "paket": [
-      "saifu2612"
-    ]
-  },
-  {
-    "kanji": "できない - 出来ない",
-    "kana": "できない - 出来ない",
-    "rom": "dekinai",
-    "arti": "tidak bisa",
-    "paket": [
-      "saifu2612"
-    ]
-  },
-  {
-    "kanji": "ことができます。 - 事が出来ます。",
-    "kana": "ことができます。 - 事が出来ます。",
-    "rom": "koto ga dekimasu.",
-    "arti": "bisa",
-    "paket": [
-      "saifu2612"
-    ]
-  },
-  {
     "kanji": "にしますにします",
     "kana": "にしますにします",
     "rom": "-",
     "arti": "(tidak tepat)",
-    "paket": [
-      "saifu2612"
-    ]
-  },
-  {
-    "kanji": "ようにしています - 様にしています",
-    "kana": "ようにしています - 様にしています",
-    "rom": "you ni shite imasu",
-    "arti": "berusaha / membiasakan",
     "paket": [
       "saifu2612"
     ]
@@ -5760,96 +5211,6 @@
     ]
   },
   {
-    "kanji": "Memotong sayur",
-    "kana": "Memotong sayur",
-    "rom": "yasai o kiru",
-    "arti": "Memotong sayur",
-    "paket": [
-      "saifu2612"
-    ]
-  },
-  {
-    "kanji": "Menghidupkan api",
-    "kana": "Menghidupkan api",
-    "rom": "hi o tsukeru",
-    "arti": "Menghidupkan api",
-    "paket": [
-      "saifu2612"
-    ]
-  },
-  {
-    "kanji": "Memasukan minyak",
-    "kana": "Memasukan minyak",
-    "rom": "abura o ireru",
-    "arti": "Memasukkan minyak",
-    "paket": [
-      "saifu2612"
-    ]
-  },
-  {
-    "kanji": "Menonton TV / drama",
-    "kana": "Menonton TV / drama",
-    "rom": "terebi o miru",
-    "arti": "Menonton TV / drama",
-    "paket": [
-      "saifu2612"
-    ]
-  },
-  {
-    "kanji": "Membaca buku",
-    "kana": "Membaca buku",
-    "rom": "hon o yomu",
-    "arti": "Membaca buku",
-    "paket": [
-      "saifu2612"
-    ]
-  },
-  {
-    "kanji": "A. コート・ジャケット（上着）",
-    "kana": "A. コート・ジャケット（上着）",
-    "rom": "kooto / jaketto (uwagi)",
-    "arti": "Mantel, jaket, dll (pakaian luar)",
-    "paket": [
-      "saifu2612"
-    ]
-  },
-  {
-    "kanji": "B. お菓子・お酒",
-    "kana": "B. お菓子・お酒",
-    "rom": "okashi / osake",
-    "arti": "Kue & minuman keras",
-    "paket": [
-      "saifu2612"
-    ]
-  },
-  {
-    "kanji": "C. 普段の服",
-    "kana": "C. 普段の服",
-    "rom": "fudan no fuku",
-    "arti": "Pakaian sehari-hari",
-    "paket": [
-      "saifu2612"
-    ]
-  },
-  {
-    "kanji": "Tiket",
-    "kana": "Tiket",
-    "rom": "chiketto",
-    "arti": "Tiket",
-    "paket": [
-      "saifu2612"
-    ]
-  },
-  {
-    "kanji": "Uang tunai",
-    "kana": "Uang tunai",
-    "rom": "genkin",
-    "arti": "Uang tunai",
-    "paket": [
-      "saifu2612"
-    ]
-  },
-  {
     "kanji": "卵",
     "kana": "卵",
     "rom": "tamago",
@@ -5863,15 +5224,6 @@
     "kana": "魚",
     "rom": "sakana",
     "arti": "ikan / sashimi",
-    "paket": [
-      "saifu2612"
-    ]
-  },
-  {
-    "kanji": "のみもの - 飲み物",
-    "kana": "のみもの - 飲み物",
-    "rom": "nomimono",
-    "arti": "minuman",
     "paket": [
       "saifu2612"
     ]
@@ -6007,33 +5359,6 @@
     "kana": "誰もが自分の願いを自由に書く",
     "rom": "daremo ga jibun no negai o jiyuu ni kaku",
     "arti": "siapa saja bebas menulis harapannya sendiri",
-    "paket": [
-      "saifu2612"
-    ]
-  },
-  {
-    "kanji": "Menari",
-    "kana": "Menari",
-    "rom": "odoru",
-    "arti": "Menari",
-    "paket": [
-      "saifu2612"
-    ]
-  },
-  {
-    "kanji": "Bernyanyi",
-    "kana": "Bernyanyi",
-    "rom": "utau",
-    "arti": "Bernyanyi",
-    "paket": [
-      "saifu2612"
-    ]
-  },
-  {
-    "kanji": "Menonton",
-    "kana": "Menonton",
-    "rom": "miru",
-    "arti": "Menonton",
     "paket": [
       "saifu2612"
     ]
